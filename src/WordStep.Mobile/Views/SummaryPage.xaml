@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="WordStep.Mobile.Views.SummaryPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:WordStep.Mobile.ViewModels"
+    x:DataType="vm:SummaryViewModel"
+    BackgroundColor="#F8F9FA"
+    Shell.NavBarIsVisible="False">
+
+    <Grid RowDefinitions="*,Auto" HorizontalOptions="Fill">
+
+        <ScrollView Grid.Row="0" HorizontalOptions="Fill">
+            <VerticalStackLayout
+                MaximumWidthRequest="480"
+                HorizontalOptions="Center"
+                Padding="16,20"
+                Spacing="20">
+
+                <!-- Minimalist Celebration Header -->
+                <VerticalStackLayout HorizontalOptions="Center" Spacing="10">
+                    <Border
+                        WidthRequest="52"
+                        HeightRequest="52"
+                        StrokeShape="RoundRectangle 26"
+                        Stroke="{StaticResource Emerald}"
+                        StrokeThickness="1.5"
+                        BackgroundColor="{StaticResource CompletedWord}"
+                        HorizontalOptions="Center">
+                        <Label
+                            Text="✓"
+                            FontSize="24"
+                            FontAttributes="Bold"
+                            TextColor="{StaticResource OnCompletedWord}"
+                            HorizontalOptions="Center"
+                            VerticalOptions="Center" />
+                    </Border>
+
+                    <VerticalStackLayout Spacing="4" HorizontalOptions="Center">
+                        <Label
+                            Text="Puzzle Completed!"
+                            Style="{StaticResource DisplayMdMobile}"
+                            HorizontalTextAlignment="Center" />
+                        <Label
+                            Text="{Binding SubtitleText}"
+                            Style="{StaticResource BodySm}"
+                            HorizontalTextAlignment="Center" />
+                    </VerticalStackLayout>
+
+                    <HorizontalStackLayout Spacing="8" HorizontalOptions="Center">
+                        <Border
+                            Style="{StaticResource PillBadgeBorder}"
+                            BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceCard}, Dark={StaticResource DarkSurfaceCard}}">
+                            <HorizontalStackLayout Spacing="4">
+                                <Label Text="⏱" FontSize="12" VerticalOptions="Center" />
+                                <Label Text="{Binding CompletionTimeText}" Style="{StaticResource MetricMd}" VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                        </Border>
+
+                        <Border
+                            Style="{StaticResource PillBadgeBorder}"
+                            BackgroundColor="{StaticResource AccentContainer}">
+                            <HorizontalStackLayout Spacing="4">
+                                <Label Text="⚡" FontSize="12" TextColor="{StaticResource WarmAmber}" VerticalOptions="Center" />
+                                <Label
+                                    Text="{Binding EarnedXpText}"
+                                    Style="{StaticResource LabelSm}"
+                                    TextColor="{StaticResource OnAccentContainer}"
+                                    VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                        </Border>
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+
+                <!-- Words Learned List -->
+                <VerticalStackLayout Spacing="10" HorizontalOptions="Fill">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                        <Label
+                            Grid.Column="0"
+                            Text="Words Learned"
+                            Style="{StaticResource TitleMd}"
+                            LineBreakMode="TailTruncation" />
+                        <Label
+                            Grid.Column="1"
+                            Text="{Binding WordCountText}"
+                            Style="{StaticResource BodySm}"
+                            VerticalOptions="Center" />
+                    </Grid>
+
+                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding Words}" Spacing="8">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="vm:SummaryWordItemViewModel">
+                                <Border Style="{StaticResource ElevatedCardBorder}" Padding="14,10">
+                                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                                        <VerticalStackLayout Grid.Column="0" Spacing="3" VerticalOptions="Center">
+                                            <Label
+                                                Text="{Binding WordText}"
+                                                Style="{StaticResource TitleMd}"
+                                                TextColor="{StaticResource Primary}" />
+                                            <Label
+                                                Text="{Binding TurkishMeaning}"
+                                                Style="{StaticResource BodySm}"
+                                                TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}" />
+                                            <Label
+                                                Text="{Binding ExampleSentence}"
+                                                Style="{StaticResource BodySm}"
+                                                FontSize="12"
+                                                LineBreakMode="WordWrap" />
+                                        </VerticalStackLayout>
+
+                                        <HorizontalStackLayout Grid.Column="1" Spacing="6" VerticalOptions="Center">
+                                            <Button
+                                                Text="🔊"
+                                                FontSize="14"
+                                                WidthRequest="36"
+                                                HeightRequest="36"
+                                                MinimumWidthRequest="36"
+                                                MinimumHeightRequest="36"
+                                                CornerRadius="18"
+                                                Padding="0"
+                                                BackgroundColor="{StaticResource PrimarySoft}"
+                                                TextColor="{StaticResource Primary}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SummaryViewModel}}, Path=SpeakWordCommand}"
+                                                CommandParameter="{Binding .}" />
+
+                                            <Button
+                                                Text="{Binding BookmarkGlyph}"
+                                                FontSize="17"
+                                                WidthRequest="36"
+                                                HeightRequest="36"
+                                                MinimumWidthRequest="36"
+                                                MinimumHeightRequest="36"
+                                                CornerRadius="18"
+                                                Padding="0"
+                                                BackgroundColor="{Binding BookmarkBackground}"
+                                                TextColor="{Binding BookmarkTextColor}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SummaryViewModel}}, Path=ToggleBookmarkCommand}"
+                                                CommandParameter="{Binding .}" />
+                                        </HorizontalStackLayout>
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Bottom Sticky Footer -->
+        <Border
+            Grid.Row="1"
+            StrokeShape="Rectangle"
+            StrokeThickness="0"
+            BackgroundColor="{AppThemeBinding Light={StaticResource Surface}, Dark={StaticResource DarkSurface}}"
+            Padding="16,12">
+            <VerticalStackLayout
+                MaximumWidthRequest="480"
+                HorizontalOptions="Center"
+                Spacing="8">
+                <Button
+                    Text="{Binding NextPuzzleButtonText}"
+                    Style="{StaticResource PrimaryButtonStyle}"
+                    Command="{Binding NextPuzzleCommand}" />
+                <Button
+                    Text="Back to Home"
+                    Style="{StaticResource SecondaryOutlinedButtonStyle}"
+                    Command="{Binding BackToHomeCommand}" />
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+</ContentPage>

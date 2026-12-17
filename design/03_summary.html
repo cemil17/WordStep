@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordStep — Puzzle Completed</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="dbc41a79d3fc5a60===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-indigo': '#3F51B5',
+                        'warm-amber': '#FFB300',
+                        'soft-off-white': '#F8F9FA',
+                        'accent': '#FFB300',
+                        'on-accent': '#281900',
+                        'accent-container': '#FFEEDA',
+                        'on-accent-container': '#432C00',
+                        'success': '#2E7D32',
+                        'on-success': '#FFFFFF',
+                        'light-primary': '#3F51B5',
+                        'light-on-primary': '#FFFFFF',
+                        'light-primary-container': '#DEE0FF',
+                        'light-on-primary-container': '#08218A',
+                        'light-primary-soft': '#F0EFFF',
+                        'light-surface': '#F8F9FA',
+                        'light-surface-card': '#FFFFFF',
+                        'light-surface-container': '#F0F1F2',
+                        'light-on-surface': '#191B26',
+                        'light-on-surface-variant': '#5C5D6B',
+                        'light-outline': '#AAABAC',
+                        'light-outline-variant': '#E2E1F1',
+                        'light-active-row': '#E6ECFF',
+                        'light-on-active-row': '#191B26',
+                        'light-completed-word': '#E8F5E9',
+                        'light-on-completed-word': '#1B5E20',
+                        'light-emerald': '#4CAF50',
+                        'light-grid-block': '#2E3440',
+                        'dark-primary': '#BAC3FF',
+                        'dark-on-primary': '#08218A',
+                        'dark-primary-container': '#293CA0',
+                        'dark-on-primary-container': '#DEE0FF',
+                        'dark-primary-soft': '#191B26',
+                        'dark-surface': '#12131A',
+                        'dark-surface-card': '#1B1D26',
+                        'dark-surface-container': '#262834',
+                        'dark-on-surface': '#F0F1F2',
+                        'dark-on-surface-variant': '#AAAAB9',
+                        'dark-outline': '#757684',
+                        'dark-outline-variant': '#2E303B',
+                    },
+                    borderRadius: {
+                        'sm': '6px',
+                        'DEFAULT': '10px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        'full': '9999px',
+                    },
+                    spacing: {
+                        'gutter-xs': '4px',
+                        'gutter-sm': '8px',
+                        'gutter-md': '12px',
+                        'gutter-lg': '16px',
+                        'gutter-xl': '20px',
+                        'section': '24px',
+                        'page-margin': '20px',
+                    },
+                    fontFamily: {
+                        'display': ['"Red Hat Display"', 'sans-serif'],
+                        'headline': ['"Red Hat Display"', 'sans-serif'],
+                        'title': ['"Red Hat Display"', 'sans-serif'],
+                        'body': ['"Commissioner"', 'sans-serif'],
+                        'label': ['"Commissioner"', 'sans-serif'],
+                        'metric': ['"Reddit Mono"', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+                        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+                        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+                        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+                        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+                        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+                        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+                        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+                        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+                        'metric-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+                    },
+                    transitionDuration: {
+                        'state-change': '120ms',
+                        'surface-enter': '240ms',
+                    },
+                    transitionDelay: {
+                        'state-change': '0ms',
+                        'surface-enter': '0ms',
+                    },
+                    transitionTimingFunction: {
+                        'state-change': 'ease-out',
+                        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+                    },
+                },
+            },
+        };
+        if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@500;600;700;800&amp;family=Reddit+Mono:wght@500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined,
+        .material-symbols-rounded,
+        .material-symbols-sharp,
+        .material-icons {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            box-sizing: content-box;
+            overflow: hidden;
+            white-space: nowrap;
+            direction: ltr;
+            vertical-align: middle;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col justify-between"
+        data-stitch-vh="min-h-[884px]===min-h-screen">
+
+        <div class="px-page-margin pt-section pb-gutter-xl flex flex-col gap-section">
+            <!-- Top Section: Minimalist Celebration Header -->
+            <header class="flex flex-col items-center text-center gap-gutter-md">
+                <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-light-completed-word border border-light-emerald text-light-on-completed-word shadow-sm"
+                    aria-hidden="true">
+                    <span class="material-symbols-outlined text-[28px]"
+                        style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-gutter-xs">
+                    <!-- COMPONENT: typography-display -->
+                    <h1 data-component-id="typography-display" data-component-type="typography"
+                        data-component-variant="display" data-design-text-token="display-md-mobile"
+                        class="font-display text-display-md-mobile text-light-on-surface text-balance">Puzzle Completed!
+                    </h1>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                        B1 - Travel Crossword
+                    </p>
+                </div>
+
+                <div class="flex items-center justify-center gap-gutter-sm">
+                    <!-- Completion Time Pill -->
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status"
+                        role="status" aria-label="Completion time 3 minutes 12 seconds"
+                        class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-card text-light-on-surface shadow-sm">
+                        <span class="material-symbols-outlined text-[16px] text-light-primary"
+                            aria-hidden="true">schedule</span>
+                        <span class="font-metric text-metric-md tabular-nums"
+                            data-design-text-token="metric-md">03:12</span>
+                    </span>
+
+                    <!-- +15 XP Pill Badge -->
+                    <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric"
+                        role="status" aria-label="Earned 15 XP"
+                        class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-accent-container text-on-accent-container">
+                        <span class="material-symbols-outlined text-[16px] text-warm-amber" aria-hidden="true"
+                            style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+                        <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+15
+                            XP</span>
+                    </span>
+                </div>
+            </header>
+
+            <!-- Main Section: Words Learned in This Puzzle -->
+            <main class="flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between">
+                    <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">
+                        Words Learned in This Puzzle</h2>
+                    <span class="font-metric text-metric-md text-light-on-surface-variant tabular-nums"
+                        data-design-text-token="metric-md">7 words</span>
+                </div>
+
+                <ul class="flex flex-col gap-gutter-sm">
+                    <!-- Word 1: Passport -->
+                    <li>
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="bg-light-surface-card rounded-lg px-gutter-lg py-gutter-md shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] flex items-center justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs min-w-0">
+                                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                                    <h3 class="font-headline text-title-md text-light-primary"
+                                        data-design-text-token="title-md">Passport</h3>
+                                    <span class="font-metric text-body-sm text-light-on-surface-variant"
+                                        data-design-text-token="body-sm">/ˈpɑːspɔːrt/</span>
+                                </div>
+                                <p class="font-body text-body-sm text-light-on-surface"
+                                    data-design-text-token="body-sm">Pasaport</p>
+                            </div>
+                            <div class="flex items-center gap-gutter-xs shrink-0">
+                                <button type="button" aria-label="Listen to Passport pronunciation"
+                                    class="audio-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-soft text-light-primary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[18px]">volume_up</span>
+                                </button>
+                                <button type="button" aria-label="Save Passport to personal vocabulary"
+                                    aria-pressed="false"
+                                    class="bookmark-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface text-light-on-surface-variant hover:bg-accent-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[20px]">star</span>
+                                </button>
+                            </div>
+                        </article>
+                    </li>
+
+                    <!-- Word 2: Suitcase -->
+                    <li>
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="bg-light-surface-card rounded-lg px-gutter-lg py-gutter-md shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] flex items-center justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs min-w-0">
+                                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                                    <h3 class="font-headline text-title-md text-light-primary"
+                                        data-design-text-token="title-md">Suitcase</h3>
+                                    <span class="font-metric text-body-sm text-light-on-surface-variant"
+                                        data-design-text-token="body-sm">/ˈsuːtkeɪs/</span>
+                                </div>
+                                <p class="font-body text-body-sm text-light-on-surface"
+                                    data-design-text-token="body-sm">Bavul, valiz</p>
+                            </div>
+                            <div class="flex items-center gap-gutter-xs shrink-0">
+                                <button type="button" aria-label="Listen to Suitcase pronunciation"
+                                    class="audio-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-soft text-light-primary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[18px]">volume_up</span>
+                                </button>
+                                <button type="button" aria-label="Save Suitcase to personal vocabulary"
+                                    aria-pressed="true"
+                                    class="bookmark-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-accent-container text-warm-amber active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[20px]"
+                                        style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                                </button>
+                            </div>
+                        </article>
+                    </li>
+
+                    <!-- Word 3: Onboard -->
+                    <li>
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="bg-light-surface-card rounded-lg px-gutter-lg py-gutter-md shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] flex items-center justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs min-w-0">
+                                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                                    <h3 class="font-headline text-title-md text-light-primary"
+                                        data-design-text-token="title-md">Onboard</h3>
+                                    <span class="font-metric text-body-sm text-light-on-surface-variant"
+                                        data-design-text-token="body-sm">/ˌɒnˈbɔːrd/</span>
+                                </div>
+                                <p class="font-body text-body-sm text-light-on-surface"
+                                    data-design-text-token="body-sm">Uçakta, gemide</p>
+                            </div>
+                            <div class="flex items-center gap-gutter-xs shrink-0">
+                                <button type="button" aria-label="Listen to Onboard pronunciation"
+                                    class="audio-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-soft text-light-primary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[18px]">volume_up</span>
+                                </button>
+                                <button type="button" aria-label="Save Onboard to personal vocabulary"
+                                    aria-pressed="false"
+                                    class="bookmark-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface text-light-on-surface-variant hover:bg-accent-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[20px]">star</span>
+                                </button>
+                            </div>
+                        </article>
+                    </li>
+
+                    <!-- Word 4: Book -->
+                    <li>
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="bg-light-surface-card rounded-lg px-gutter-lg py-gutter-md shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] flex items-center justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs min-w-0">
+                                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                                    <h3 class="font-headline text-title-md text-light-primary"
+                                        data-design-text-token="title-md">Book</h3>
+                                    <span class="font-metric text-body-sm text-light-on-surface-variant"
+                                        data-design-text-token="body-sm">/bʊk/</span>
+                                </div>
+                                <p class="font-body text-body-sm text-light-on-surface"
+                                    data-design-text-token="body-sm">Rezervasyon yapmak</p>
+                            </div>
+                            <div class="flex items-center gap-gutter-xs shrink-0">
+                                <button type="button" aria-label="Listen to Book pronunciation"
+                                    class="audio-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-soft text-light-primary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[18px]">volume_up</span>
+                                </button>
+                                <button type="button" aria-label="Save Book to personal vocabulary" aria-pressed="true"
+                                    class="bookmark-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-accent-container text-warm-amber active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[20px]"
+                                        style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                                </button>
+                            </div>
+                        </article>
+                    </li>
+
+                    <!-- Word 5: Send -->
+                    <li>
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="bg-light-surface-card rounded-lg px-gutter-lg py-gutter-md shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] flex items-center justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs min-w-0">
+                                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                                    <h3 class="font-headline text-title-md text-light-primary"
+                                        data-design-text-token="title-md">Send</h3>
+                                    <span class="font-metric text-body-sm text-light-on-surface-variant"
+                                        data-design-text-token="body-sm">/send/</span>
+                                </div>
+                                <p class="font-body text-body-sm text-light-on-surface"
+                                    data-design-text-token="body-sm">Göndermek</p>
+                            </div>
+                            <div class="flex items-center gap-gutter-xs shrink-0">
+                                <button type="button" aria-label="Listen to Send pronunciation"
+                                    class="audio-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-soft text-light-primary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[18px]">volume_up</span>
+                                </button>
+                                <button type="button" aria-label="Save Send to personal vocabulary" aria-pressed="false"
+                                    class="bookmark-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface text-light-on-surface-variant hover:bg-accent-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[20px]">star</span>
+                                </button>
+                            </div>
+                        </article>
+                    </li>
+
+                    <!-- Word 6: Check -->
+                    <li>
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="bg-light-surface-card rounded-lg px-gutter-lg py-gutter-md shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] flex items-center justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs min-w-0">
+                                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                                    <h3 class="font-headline text-title-md text-light-primary"
+                                        data-design-text-token="title-md">Check</h3>
+                                    <span class="font-metric text-body-sm text-light-on-surface-variant"
+                                        data-design-text-token="body-sm">/tʃek/</span>
+                                </div>
+                                <p class="font-body text-body-sm text-light-on-surface"
+                                    data-design-text-token="body-sm">Kontrol etmek</p>
+                            </div>
+                            <div class="flex items-center gap-gutter-xs shrink-0">
+                                <button type="button" aria-label="Listen to Check pronunciation"
+                                    class="audio-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-soft text-light-primary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[18px]">volume_up</span>
+                                </button>
+                                <button type="button" aria-label="Save Check to personal vocabulary"
+                                    aria-pressed="false"
+                                    class="bookmark-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface text-light-on-surface-variant hover:bg-accent-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[20px]">star</span>
+                                </button>
+                            </div>
+                        </article>
+                    </li>
+
+                    <!-- Word 7: Taxi -->
+                    <li>
+                        <article data-component-id="card-elevated" data-component-type="card"
+                            data-component-variant="elevated"
+                            class="bg-light-surface-card rounded-lg px-gutter-lg py-gutter-md shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] flex items-center justify-between gap-gutter-md">
+                            <div class="flex flex-col gap-gutter-xs min-w-0">
+                                <div class="flex items-baseline gap-gutter-sm flex-wrap">
+                                    <h3 class="font-headline text-title-md text-light-primary"
+                                        data-design-text-token="title-md">Taxi</h3>
+                                    <span class="font-metric text-body-sm text-light-on-surface-variant"
+                                        data-design-text-token="body-sm">/ˈtæksi/</span>
+                                </div>
+                                <p class="font-body text-body-sm text-light-on-surface"
+                                    data-design-text-token="body-sm">Taksi</p>
+                            </div>
+                            <div class="flex items-center gap-gutter-xs shrink-0">
+                                <button type="button" aria-label="Listen to Taxi pronunciation"
+                                    class="audio-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-soft text-light-primary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[18px]">volume_up</span>
+                                </button>
+                                <button type="button" aria-label="Save Taxi to personal vocabulary" aria-pressed="false"
+                                    class="bookmark-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface text-light-on-surface-variant hover:bg-accent-container active:scale-95 transition-colors duration-state-change cursor-pointer">
+                                    <span class="material-symbols-outlined text-[20px]">star</span>
+                                </button>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </main>
+        </div>
+
+        <!-- Bottom Sticky Area -->
+        <footer
+            class="sticky bottom-0 z-10 bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-lg flex flex-col gap-gutter-sm">
+            <!-- Primary Deep Indigo Button -->
+            <!-- COMPONENT: button-primary -->
+            <a href="../gameplay/WordStepGameplay.html" data-component-id="button-primary" data-component-type="button"
+                data-component-variant="primary"
+                class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-transform duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Next B1 Puzzle</span>
+            </a>
+
+            <!-- Secondary Outlined Button -->
+            <a href="../home/WordStepHome.html" data-component-id="button-secondary" data-component-type="button"
+                data-component-variant="secondary"
+                class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-surface-card text-light-primary border border-light-primary hover:bg-light-primary-soft active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Back to Home</span>
+            </a>
+        </footer>
+
+    </div>
+
+    <script>
+        (function () {
+            document.querySelectorAll(".bookmark-btn").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    var isSaved = btn.getAttribute("aria-pressed") === "true";
+                    var icon = btn.querySelector(".material-symbols-outlined");
+                    if (isSaved) {
+                        btn.setAttribute("aria-pressed", "false");
+                        btn.classList.remove("bg-accent-container", "text-warm-amber");
+                        btn.classList.add("bg-light-surface", "text-light-on-surface-variant");
+                        icon.style.fontVariationSettings = "'FILL' 0";
+                    } else {
+                        btn.setAttribute("aria-pressed", "true");
+                        btn.classList.remove("bg-light-surface", "text-light-on-surface-variant");
+                        btn.classList.add("bg-accent-container", "text-warm-amber");
+                        icon.style.fontVariationSettings = "'FILL' 1";
+                    }
+                });
+            });
+        })();
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,5402 @@
+[
+    {
+        "LanguageCode": "pt",
+        "Text": "CASA",
+        "NormalizedGridText": "CASA",
+        "Level": "A1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A building for human habitation; a home.",
+        "ExampleSentence": "Eu volto para _____ depois do trabalho."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ÁGUA",
+        "NormalizedGridText": "AGUA",
+        "Level": "A1",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A clear liquid essential for life.",
+        "ExampleSentence": "Eu bebo um copo de _____ fresca."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PÃO",
+        "NormalizedGridText": "PAO",
+        "Level": "A1",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A basic food made from flour and water.",
+        "ExampleSentence": "Comprei _____ fresco na padaria."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LIVRO",
+        "NormalizedGridText": "LIVRO",
+        "Level": "A1",
+        "Category": "Education",
+        "TurkishMeaning": "A set of printed pages bound together.",
+        "ExampleSentence": "Estou lendo um _____ muito interessante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AMIGO",
+        "NormalizedGridText": "AMIGO",
+        "Level": "A1",
+        "Category": "People",
+        "TurkishMeaning": "A person whom one knows and likes well.",
+        "ExampleSentence": "Lucas é o meu melhor _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESCOLA",
+        "NormalizedGridText": "ESCOLA",
+        "Level": "A1",
+        "Category": "Education",
+        "TurkishMeaning": "A place where children go to learn.",
+        "ExampleSentence": "As crianças vão para a _____ às oito."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TEMPO",
+        "NormalizedGridText": "TEMPO",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "The indefinite continued progress of existence; also weather.",
+        "ExampleSentence": "Não tenho muito _____ hoje."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIA",
+        "NormalizedGridText": "DIA",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "A period of twenty-four hours.",
+        "ExampleSentence": "Hoje está um lindo _____ de sol."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NOITE",
+        "NormalizedGridText": "NOITE",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "The period of darkness between sunset and sunrise.",
+        "ExampleSentence": "A _____ está muito calma e fresca."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SOL",
+        "NormalizedGridText": "SOL",
+        "Level": "A1",
+        "Category": "Nature",
+        "TurkishMeaning": "The star around which the earth orbits.",
+        "ExampleSentence": "O _____ brilha no céu azul."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LUA",
+        "NormalizedGridText": "LUA",
+        "Level": "A1",
+        "Category": "Nature",
+        "TurkishMeaning": "The natural satellite of the earth.",
+        "ExampleSentence": "Esta noite a _____ está cheia."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MAR",
+        "NormalizedGridText": "MAR",
+        "Level": "A1",
+        "Category": "Nature",
+        "TurkishMeaning": "A large body of salt water.",
+        "ExampleSentence": "No verão vamos para o _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MONTANHA",
+        "NormalizedGridText": "MONTANHA",
+        "Level": "A1",
+        "Category": "Nature",
+        "TurkishMeaning": "A large natural elevation of the earth's surface.",
+        "ExampleSentence": "Nós caminhamos na _____ no fim de semana."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ÁRVORE",
+        "NormalizedGridText": "ARVORE",
+        "Level": "A1",
+        "Category": "Nature",
+        "TurkishMeaning": "A tall plant with a wooden trunk.",
+        "ExampleSentence": "Há uma grande _____ no jardim."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FLOR",
+        "NormalizedGridText": "FLOR",
+        "Level": "A1",
+        "Category": "Nature",
+        "TurkishMeaning": "The seed-bearing colorful part of a plant.",
+        "ExampleSentence": "Esta _____ tem um cheiro muito bom."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CÃO",
+        "NormalizedGridText": "CAO",
+        "Level": "A1",
+        "Category": "Animals",
+        "TurkishMeaning": "A domesticated carnivorous mammal kept as a pet.",
+        "ExampleSentence": "O meu _____ gosta de correr no parque."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "GATO",
+        "NormalizedGridText": "GATO",
+        "Level": "A1",
+        "Category": "Animals",
+        "TurkishMeaning": "A small domesticated feline animal.",
+        "ExampleSentence": "O _____ dorme no sofá."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PÁSSARO",
+        "NormalizedGridText": "PASSARO",
+        "Level": "A1",
+        "Category": "Animals",
+        "TurkishMeaning": "A warm-blooded egg-laying animal with feathers.",
+        "ExampleSentence": "Um pequeno _____ canta no galho."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PEIXE",
+        "NormalizedGridText": "PEIXE",
+        "Level": "A1",
+        "Category": "Animals",
+        "TurkishMeaning": "A cold-blooded aquatic animal with fins.",
+        "ExampleSentence": "Vamos comer _____ hoje à noite."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CAFÉ",
+        "NormalizedGridText": "CAFE",
+        "Level": "A1",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A hot dark drink made from roasted beans.",
+        "ExampleSentence": "Eu tomo sempre um _____ de manhã."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LEITE",
+        "NormalizedGridText": "LEITE",
+        "Level": "A1",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A white liquid produced by mammals.",
+        "ExampleSentence": "Coloco um pouco de _____ no meu chá."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VINHO",
+        "NormalizedGridText": "VINHO",
+        "Level": "A1",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "An alcoholic drink made from fermented grapes.",
+        "ExampleSentence": "Este _____ tinto é excelente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MAÇÃ",
+        "NormalizedGridText": "MACA",
+        "Level": "A1",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A round fruit with red, yellow, or green skin.",
+        "ExampleSentence": "Eu como uma _____ no lanche."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "QUEIJO",
+        "NormalizedGridText": "QUEIJO",
+        "Level": "A1",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A food made from the pressed curds of milk.",
+        "ExampleSentence": "Gosto muito de _____ fresco."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AÇÚCAR",
+        "NormalizedGridText": "ACUCAR",
+        "Level": "A1",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A sweet crystalline substance used in food.",
+        "ExampleSentence": "Prefiro o chá sem _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SAL",
+        "NormalizedGridText": "SAL",
+        "Level": "A1",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A white crystalline substance used to season food.",
+        "ExampleSentence": "Passe-me o _____, por favor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MESA",
+        "NormalizedGridText": "MESA",
+        "Level": "A1",
+        "Category": "Home",
+        "TurkishMeaning": "A piece of furniture with a flat top and legs.",
+        "ExampleSentence": "O livro está sobre a _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CADEIRA",
+        "NormalizedGridText": "CADEIRA",
+        "Level": "A1",
+        "Category": "Home",
+        "TurkishMeaning": "A separate seat for one person with a back.",
+        "ExampleSentence": "Sente-se nesta _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CAMA",
+        "NormalizedGridText": "CAMA",
+        "Level": "A1",
+        "Category": "Home",
+        "TurkishMeaning": "A piece of furniture for sleeping on.",
+        "ExampleSentence": "Vou para a _____ cedo hoje."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PORTA",
+        "NormalizedGridText": "PORTA",
+        "Level": "A1",
+        "Category": "Home",
+        "TurkishMeaning": "A hinged barrier used to close an entrance.",
+        "ExampleSentence": "Feche a _____ ao sair."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "JANELA",
+        "NormalizedGridText": "JANELA",
+        "Level": "A1",
+        "Category": "Home",
+        "TurkishMeaning": "An opening in a wall fitted with glass.",
+        "ExampleSentence": "Abra a _____ para ventilar o quarto."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CHAVE",
+        "NormalizedGridText": "CHAVE",
+        "Level": "A1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A small metal instrument for opening locks.",
+        "ExampleSentence": "Perdi a _____ de casa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CIDADE",
+        "NormalizedGridText": "CIDADE",
+        "Level": "A1",
+        "Category": "Places",
+        "TurkishMeaning": "A large and densely populated town or city.",
+        "ExampleSentence": "Lisboa é uma _____ linda."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RUA",
+        "NormalizedGridText": "RUA",
+        "Level": "A1",
+        "Category": "Places",
+        "TurkishMeaning": "A public road in a city or town.",
+        "ExampleSentence": "Atravesse a _____ com cuidado."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRAÇA",
+        "NormalizedGridText": "PRACA",
+        "Level": "A1",
+        "Category": "Places",
+        "TurkishMeaning": "An open public square in a town.",
+        "ExampleSentence": "Encontramo-nos na _____ às cinco."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PARQUE",
+        "NormalizedGridText": "PARQUE",
+        "Level": "A1",
+        "Category": "Places",
+        "TurkishMeaning": "A large public garden area in a town.",
+        "ExampleSentence": "Faço uma caminhada no _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TREM",
+        "NormalizedGridText": "TREM",
+        "Level": "A1",
+        "Category": "Travel",
+        "TurkishMeaning": "A series of connected railway carriages.",
+        "ExampleSentence": "O _____ parte da plataforma três."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AVIÃO",
+        "NormalizedGridText": "AVIAO",
+        "Level": "A1",
+        "Category": "Travel",
+        "TurkishMeaning": "A powered flying vehicle with wings.",
+        "ExampleSentence": "Viajamos de _____ até o Porto."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CARRO",
+        "NormalizedGridText": "CARRO",
+        "Level": "A1",
+        "Category": "Travel",
+        "TurkishMeaning": "A road vehicle with four wheels; a car.",
+        "ExampleSentence": "Vou ao trabalho de _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BICICLETA",
+        "NormalizedGridText": "BICICLETA",
+        "Level": "A1",
+        "Category": "Travel",
+        "TurkishMeaning": "A two-wheeled vehicle powered by pedals.",
+        "ExampleSentence": "Gosto de andar de _____ aos domingos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MÃE",
+        "NormalizedGridText": "MAE",
+        "Level": "A1",
+        "Category": "Family",
+        "TurkishMeaning": "A female parent.",
+        "ExampleSentence": "Minha _____ cozinha muito bem."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PAI",
+        "NormalizedGridText": "PAI",
+        "Level": "A1",
+        "Category": "Family",
+        "TurkishMeaning": "A male parent.",
+        "ExampleSentence": "Meu _____ trabalha num escritório."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IRMÃO",
+        "NormalizedGridText": "IRMAO",
+        "Level": "A1",
+        "Category": "Family",
+        "TurkishMeaning": "A male sibling.",
+        "ExampleSentence": "Meu _____ mora em Coimbra."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IRMÃ",
+        "NormalizedGridText": "IRMA",
+        "Level": "A1",
+        "Category": "Family",
+        "TurkishMeaning": "A female sibling.",
+        "ExampleSentence": "Minha _____ estuda medicina."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FILHO",
+        "NormalizedGridText": "FILHO",
+        "Level": "A1",
+        "Category": "Family",
+        "TurkishMeaning": "A male child of parents.",
+        "ExampleSentence": "O _____ deles tem dez anos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NOME",
+        "NormalizedGridText": "NOME",
+        "Level": "A1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A word by which a person or thing is known.",
+        "ExampleSentence": "Qual é o seu _____ completo?"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TRABALHO",
+        "NormalizedGridText": "TRABALHO",
+        "Level": "A1",
+        "Category": "Work",
+        "TurkishMeaning": "Activity involving effort to earn money.",
+        "ExampleSentence": "Começo o _____ às nove horas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESCRITÓRIO",
+        "NormalizedGridText": "ESCRITORIO",
+        "Level": "A1",
+        "Category": "Work",
+        "TurkishMeaning": "A room or building for business work.",
+        "ExampleSentence": "Estou no _____ até às cinco."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DINHEIRO",
+        "NormalizedGridText": "DINHEIRO",
+        "Level": "A1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "Currency used to buy goods and services.",
+        "ExampleSentence": "Não tenho _____ suficiente comigo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MÃO",
+        "NormalizedGridText": "MAO",
+        "Level": "A1",
+        "Category": "Body",
+        "TurkishMeaning": "The end part of the arm used for holding.",
+        "ExampleSentence": "Lave a _____ antes de comer."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PÉ",
+        "NormalizedGridText": "PE",
+        "Level": "A1",
+        "Category": "Body",
+        "TurkishMeaning": "The lower extremity of the leg.",
+        "ExampleSentence": "Dói-me o _____ direito."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CABEÇA",
+        "NormalizedGridText": "CABECA",
+        "Level": "A1",
+        "Category": "Body",
+        "TurkishMeaning": "The upper part of the body containing the brain.",
+        "ExampleSentence": "Estou com uma leve dor de _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OLHO",
+        "NormalizedGridText": "OLHO",
+        "Level": "A1",
+        "Category": "Body",
+        "TurkishMeaning": "The organ of sight.",
+        "ExampleSentence": "Ele fechou o _____ para descansar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CORAÇÃO",
+        "NormalizedGridText": "CORACAO",
+        "Level": "A1",
+        "Category": "Body",
+        "TurkishMeaning": "The muscular organ that pumps blood.",
+        "ExampleSentence": "O meu _____ bate muito rápido."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BOCA",
+        "NormalizedGridText": "BOCA",
+        "Level": "A1",
+        "Category": "Body",
+        "TurkishMeaning": "The opening in the face used for eating and speaking.",
+        "ExampleSentence": "Abra a _____ no dentista."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VESTIDO",
+        "NormalizedGridText": "VESTIDO",
+        "Level": "A1",
+        "Category": "Clothing",
+        "TurkishMeaning": "A one-piece garment for women or girls.",
+        "ExampleSentence": "Ela usa um _____ muito elegante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SAPATO",
+        "NormalizedGridText": "SAPATO",
+        "Level": "A1",
+        "Category": "Clothing",
+        "TurkishMeaning": "A covering for the foot.",
+        "ExampleSentence": "Este _____ é muito confortável."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CHAPÉU",
+        "NormalizedGridText": "CHAPEU",
+        "Level": "A1",
+        "Category": "Clothing",
+        "TurkishMeaning": "A shaped covering for the head.",
+        "ExampleSentence": "Uso um _____ quando há muito sol."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VERMELHO",
+        "NormalizedGridText": "VERMELHO",
+        "Level": "A1",
+        "Category": "Colors",
+        "TurkishMeaning": "A color resembling blood or ripe tomatoes.",
+        "ExampleSentence": "Comprei uma mochila _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AZUL",
+        "NormalizedGridText": "AZUL",
+        "Level": "A1",
+        "Category": "Colors",
+        "TurkishMeaning": "A deep color like the sky or sea.",
+        "ExampleSentence": "O céu está muito _____ hoje."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VERDE",
+        "NormalizedGridText": "VERDE",
+        "Level": "A1",
+        "Category": "Colors",
+        "TurkishMeaning": "The color of grass and leaves.",
+        "ExampleSentence": "O sinal está _____ agora."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AMARELO",
+        "NormalizedGridText": "AMARELO",
+        "Level": "A1",
+        "Category": "Colors",
+        "TurkishMeaning": "The color of lemons or sunflowers.",
+        "ExampleSentence": "Um táxi _____ parou ali."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BRANCO",
+        "NormalizedGridText": "BRANCO",
+        "Level": "A1",
+        "Category": "Colors",
+        "TurkishMeaning": "The color of snow or milk.",
+        "ExampleSentence": "Preciso de uma folha _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRETO",
+        "NormalizedGridText": "PRETO",
+        "Level": "A1",
+        "Category": "Colors",
+        "TurkishMeaning": "The darkest color, the absence of light.",
+        "ExampleSentence": "Bebo o meu café _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "GRANDE",
+        "NormalizedGridText": "GRANDE",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Of considerable size or extent.",
+        "ExampleSentence": "Eles moram num apartamento muito _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PEQUENO",
+        "NormalizedGridText": "PEQUENO",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Of a size that is less than normal.",
+        "ExampleSentence": "Tenho um _____ problema técnico."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BOM",
+        "NormalizedGridText": "BOM",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Having positive qualities; tasty or kind.",
+        "ExampleSentence": "Este bolo está realmente _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BONITO",
+        "NormalizedGridText": "BONITO",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Pleasing to the senses or mind.",
+        "ExampleSentence": "Que lugar _____ se vê aqui!"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NOVO",
+        "NormalizedGridText": "NOVO",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Recently made, acquired, or discovered.",
+        "ExampleSentence": "Comprei um telemóvel _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VELHO",
+        "NormalizedGridText": "VELHO",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Having lived or existed for a long time.",
+        "ExampleSentence": "Este castelo é muito _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "QUENTE",
+        "NormalizedGridText": "QUENTE",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Having a high temperature.",
+        "ExampleSentence": "Está muito _____ hoje."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FRIO",
+        "NormalizedGridText": "FRIO",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Having a low temperature.",
+        "ExampleSentence": "No inverno faz muito _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FÁCIL",
+        "NormalizedGridText": "FACIL",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Achieved without great effort.",
+        "ExampleSentence": "Este exercício é muito _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RÁPIDO",
+        "NormalizedGridText": "RAPIDO",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Moving or capable of moving at high speed.",
+        "ExampleSentence": "Este comboio é muito _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LENTO",
+        "NormalizedGridText": "LENTO",
+        "Level": "A1",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Moving at a low speed.",
+        "ExampleSentence": "Hoje o trânsito está muito _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FELIZ",
+        "NormalizedGridText": "FELIZ",
+        "Level": "A1",
+        "Category": "Emotions",
+        "TurkishMeaning": "Feeling or showing pleasure and joy.",
+        "ExampleSentence": "Estou muito _____ por te ver."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TRISTE",
+        "NormalizedGridText": "TRISTE",
+        "Level": "A1",
+        "Category": "Emotions",
+        "TurkishMeaning": "Feeling or showing sorrow.",
+        "ExampleSentence": "Ele ficou _____ com a notícia."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CANSADO",
+        "NormalizedGridText": "CANSADO",
+        "Level": "A1",
+        "Category": "Emotions",
+        "TurkishMeaning": "In need of sleep or rest.",
+        "ExampleSentence": "Depois da corrida estou _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MANHÃ",
+        "NormalizedGridText": "MANHA",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "The early part of the day before noon.",
+        "ExampleSentence": "De _____ tomo o pequeno-almoço cedo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TARDE",
+        "NormalizedGridText": "TARDE",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "The period of time between noon and evening.",
+        "ExampleSentence": "À _____ estudo um pouco."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ANO",
+        "NormalizedGridText": "ANO",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "A period of twelve months.",
+        "ExampleSentence": "No próximo _____ quero viajar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MÊS",
+        "NormalizedGridText": "MES",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "One of the twelve divisions of a year.",
+        "ExampleSentence": "Agosto é um _____ muito quente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HORA",
+        "NormalizedGridText": "HORA",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "A period of sixty minutes.",
+        "ExampleSentence": "Chego dentro de uma _____ exata."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MINUTO",
+        "NormalizedGridText": "MINUTO",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "A period of sixty seconds.",
+        "ExampleSentence": "Espera só um _____, já vou."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AMANHÃ",
+        "NormalizedGridText": "AMANHA",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "On the day after today.",
+        "ExampleSentence": "Vemo-nos _____ no escritório."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ONTEM",
+        "NormalizedGridText": "ONTEM",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "On the day before today.",
+        "ExampleSentence": "_____ choveu o dia todo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AQUI",
+        "NormalizedGridText": "AQUI",
+        "Level": "A1",
+        "Category": "Places",
+        "TurkishMeaning": "In, at, or to this place.",
+        "ExampleSentence": "Vem _____, por favor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DENTRO",
+        "NormalizedGridText": "DENTRO",
+        "Level": "A1",
+        "Category": "Places",
+        "TurkishMeaning": "On or into the interior side.",
+        "ExampleSentence": "As chaves estão _____ da mala."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FORA",
+        "NormalizedGridText": "FORA",
+        "Level": "A1",
+        "Category": "Places",
+        "TurkishMeaning": "Outside a building or room.",
+        "ExampleSentence": "As crianças brincam lá _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SEMPRE",
+        "NormalizedGridText": "SEMPRE",
+        "Level": "A1",
+        "Category": "Adverbs",
+        "TurkishMeaning": "At all times; on every occasion.",
+        "ExampleSentence": "Ela chega _____ a horas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NUNCA",
+        "NormalizedGridText": "NUNCA",
+        "Level": "A1",
+        "Category": "Adverbs",
+        "TurkishMeaning": "At no time in the past or future.",
+        "ExampleSentence": "_____ fui a Espanha."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MUITO",
+        "NormalizedGridText": "MUITO",
+        "Level": "A1",
+        "Category": "Adverbs",
+        "TurkishMeaning": "A large amount or to a high degree.",
+        "ExampleSentence": "Gosto _____ desta música."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "POUCO",
+        "NormalizedGridText": "POUCO",
+        "Level": "A1",
+        "Category": "Adverbs",
+        "TurkishMeaning": "A small amount or quantity.",
+        "ExampleSentence": "Dormi _____ esta noite."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OBRIGADO",
+        "NormalizedGridText": "OBRIGADO",
+        "Level": "A1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "An expression of gratitude.",
+        "ExampleSentence": "Muito _____ pela tua ajuda!"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OLÁ",
+        "NormalizedGridText": "OLA",
+        "Level": "A1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A friendly greeting for hello.",
+        "ExampleSentence": "_____, como estás hoje?"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SIM",
+        "NormalizedGridText": "SIM",
+        "Level": "A1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "Used to give an affirmative response.",
+        "ExampleSentence": "_____, estou pronto para começar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NÃO",
+        "NormalizedGridText": "NAO",
+        "Level": "A1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "Used to give a negative response.",
+        "ExampleSentence": "_____, obrigado, não quero."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MUNDO",
+        "NormalizedGridText": "MUNDO",
+        "Level": "A1",
+        "Category": "Places",
+        "TurkishMeaning": "The earth together with all of its countries and peoples.",
+        "ExampleSentence": "Ele viaja por todo o _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HOJE",
+        "NormalizedGridText": "HOJE",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "On or during the present day.",
+        "ExampleSentence": "_____ vou estudar português."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AGORA",
+        "NormalizedGridText": "AGORA",
+        "Level": "A1",
+        "Category": "Time",
+        "TurkishMeaning": "At the present time or moment.",
+        "ExampleSentence": "Vamos começar o jogo _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VIAGEM",
+        "NormalizedGridText": "VIAGEM",
+        "Level": "A2",
+        "Category": "Travel",
+        "TurkishMeaning": "An act of traveling from one place to another.",
+        "ExampleSentence": "Preparamos uma _____ para o Algarve."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BILHETE",
+        "NormalizedGridText": "BILHETE",
+        "Level": "A2",
+        "Category": "Travel",
+        "TurkishMeaning": "A piece of paper or digital pass giving entry or transport.",
+        "ExampleSentence": "Comprei o meu _____ de comboio online."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MALA",
+        "NormalizedGridText": "MALA",
+        "Level": "A2",
+        "Category": "Travel",
+        "TurkishMeaning": "A case used for carrying clothes while traveling.",
+        "ExampleSentence": "Já fiz a minha _____ para amanhã."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HOTEL",
+        "NormalizedGridText": "HOTEL",
+        "Level": "A2",
+        "Category": "Travel",
+        "TurkishMeaning": "A commercial establishment providing lodging and meals.",
+        "ExampleSentence": "Reservámos um _____ perto do centro."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESTAÇÃO",
+        "NormalizedGridText": "ESTACAO",
+        "Level": "A2",
+        "Category": "Travel",
+        "TurkishMeaning": "A place where trains or buses stop regularly.",
+        "ExampleSentence": "Encontramo-nos em frente à _____ às oito."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AEROPORTO",
+        "NormalizedGridText": "AEROPORTO",
+        "Level": "A2",
+        "Category": "Travel",
+        "TurkishMeaning": "A complex of runways and buildings for air travel.",
+        "ExampleSentence": "Precisamos chegar ao _____ duas horas antes."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRAIA",
+        "NormalizedGridText": "PRAIA",
+        "Level": "A2",
+        "Category": "Travel",
+        "TurkishMeaning": "A pebbly or sandy shore by the sea.",
+        "ExampleSentence": "Passamos a tarde toda na _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MAPA",
+        "NormalizedGridText": "MAPA",
+        "Level": "A2",
+        "Category": "Travel",
+        "TurkishMeaning": "A diagrammatic representation of an area.",
+        "ExampleSentence": "Olha no _____ para encontrar a rua."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COZINHA",
+        "NormalizedGridText": "COZINHA",
+        "Level": "A2",
+        "Category": "Home",
+        "TurkishMeaning": "A room or area where food is prepared and cooked.",
+        "ExampleSentence": "A mãe está na _____ a preparar o jantar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BANHO",
+        "NormalizedGridText": "BANHO",
+        "Level": "A2",
+        "Category": "Home",
+        "TurkishMeaning": "A bath or shower; also related to the bathroom.",
+        "ExampleSentence": "A casa de _____ fica no fim do corredor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "JARDIM",
+        "NormalizedGridText": "JARDIM",
+        "Level": "A2",
+        "Category": "Home",
+        "TurkishMeaning": "A piece of ground adjoining a house with plants.",
+        "ExampleSentence": "As crianças brincam no _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESPELHO",
+        "NormalizedGridText": "ESPELHO",
+        "Level": "A2",
+        "Category": "Home",
+        "TurkishMeaning": "A reflective surface, usually made of glass.",
+        "ExampleSentence": "Ele olhou-se no _____ antes de sair."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CANDIEIRO",
+        "NormalizedGridText": "CANDIEIRO",
+        "Level": "A2",
+        "Category": "Home",
+        "TurkishMeaning": "A device for giving light; a lamp.",
+        "ExampleSentence": "Acende o _____ em cima da mesa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ALMOÇO",
+        "NormalizedGridText": "ALMOCO",
+        "Level": "A2",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A meal eaten in the middle of the day; lunch.",
+        "ExampleSentence": "Para o _____, vou comer uma salada."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "JANTAR",
+        "NormalizedGridText": "JANTAR",
+        "Level": "A2",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "The main meal eaten in the evening; dinner.",
+        "ExampleSentence": "Hoje à noite preparamos o _____ juntos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RESTAURANTE",
+        "NormalizedGridText": "RESTAURANTE",
+        "Level": "A2",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A place where people pay to sit and eat meals.",
+        "ExampleSentence": "Vamos comer num novo _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LEGUME",
+        "NormalizedGridText": "LEGUME",
+        "Level": "A2",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A plant or part of a plant used as food.",
+        "ExampleSentence": "Como pelo menos um _____ verde por dia."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FRUTA",
+        "NormalizedGridText": "FRUTA",
+        "Level": "A2",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "The sweet and fleshy product of a tree or plant.",
+        "ExampleSentence": "Depois da refeição, como _____ fresca."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONTA",
+        "NormalizedGridText": "CONTA",
+        "Level": "A2",
+        "Category": "Food & Drink",
+        "TurkishMeaning": "A bill listing the cost of food or services.",
+        "ExampleSentence": "A _____, por favor!"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MERCADO",
+        "NormalizedGridText": "MERCADO",
+        "Level": "A2",
+        "Category": "Places",
+        "TurkishMeaning": "A regular gathering for the purchase and sale of goods.",
+        "ExampleSentence": "Compro maçãs no _____ local."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LOJA",
+        "NormalizedGridText": "LOJA",
+        "Level": "A2",
+        "Category": "Places",
+        "TurkishMeaning": "A building or part of a building where goods are sold.",
+        "ExampleSentence": "Esta _____ abre às nove da manhã."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FARMÁCIA",
+        "NormalizedGridText": "FARMACIA",
+        "Level": "A2",
+        "Category": "Places",
+        "TurkishMeaning": "A store where medicinal drugs are dispensed.",
+        "ExampleSentence": "Preciso passar na _____ para comprar vitaminas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HOSPITAL",
+        "NormalizedGridText": "HOSPITAL",
+        "Level": "A2",
+        "Category": "Places",
+        "TurkishMeaning": "An institution providing medical and surgical treatment.",
+        "ExampleSentence": "Meu tio trabalha no _____ como médico."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BANCO",
+        "NormalizedGridText": "BANCO",
+        "Level": "A2",
+        "Category": "Places",
+        "TurkishMeaning": "A financial institution that handles money; also a bench.",
+        "ExampleSentence": "Vou ao _____ para abrir uma conta."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MUSEU",
+        "NormalizedGridText": "MUSEU",
+        "Level": "A2",
+        "Category": "Places",
+        "TurkishMeaning": "A building displaying objects of historical or artistic interest.",
+        "ExampleSentence": "No domingo visitamos o _____ de arte."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CINEMA",
+        "NormalizedGridText": "CINEMA",
+        "Level": "A2",
+        "Category": "Entertainment",
+        "TurkishMeaning": "A theater where films are shown for public entertainment.",
+        "ExampleSentence": "Vamos ao _____ na sexta-feira à noite."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TEATRO",
+        "NormalizedGridText": "TEATRO",
+        "Level": "A2",
+        "Category": "Entertainment",
+        "TurkishMeaning": "A building where plays and performances are staged.",
+        "ExampleSentence": "Comprei dois lugares no _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MÚSICA",
+        "NormalizedGridText": "MUSICA",
+        "Level": "A2",
+        "Category": "Entertainment",
+        "TurkishMeaning": "Vocal or instrumental sounds combined harmoniously.",
+        "ExampleSentence": "Ouço _____ enquanto trabalho."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CANÇÃO",
+        "NormalizedGridText": "CANCAO",
+        "Level": "A2",
+        "Category": "Entertainment",
+        "TurkishMeaning": "A short musical composition with words.",
+        "ExampleSentence": "Esta _____ deixa-me sempre bem-disposto."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESPORTE",
+        "NormalizedGridText": "ESPORTE",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "An activity involving physical exertion and skill.",
+        "ExampleSentence": "Pratico _____ três vezes por semana."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EQUIPA",
+        "NormalizedGridText": "EQUIPA",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A group of players forming one side in a game.",
+        "ExampleSentence": "A nossa _____ venceu o jogo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXAME",
+        "NormalizedGridText": "EXAME",
+        "Level": "A2",
+        "Category": "Education",
+        "TurkishMeaning": "A formal test of knowledge or proficiency.",
+        "ExampleSentence": "Tenho um _____ de história na segunda-feira."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LIÇÃO",
+        "NormalizedGridText": "LICAO",
+        "Level": "A2",
+        "Category": "Education",
+        "TurkishMeaning": "A period of learning or teaching.",
+        "ExampleSentence": "A _____ de português começa às dez."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TAREFA",
+        "NormalizedGridText": "TAREFA",
+        "Level": "A2",
+        "Category": "Education",
+        "TurkishMeaning": "A piece of work assigned to someone; a duty.",
+        "ExampleSentence": "Tenho de terminar esta _____ antes de jantar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SALÁRIO",
+        "NormalizedGridText": "SALARIO",
+        "Level": "A2",
+        "Category": "Work",
+        "TurkishMeaning": "A fixed regular payment for work done.",
+        "ExampleSentence": "Recebo o meu _____ no final do mês."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COLEGA",
+        "NormalizedGridText": "COLEGA",
+        "Level": "A2",
+        "Category": "Work",
+        "TurkishMeaning": "A person with whom one works.",
+        "ExampleSentence": "Almoço sempre com o meu _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "REUNIÃO",
+        "NormalizedGridText": "REUNIAO",
+        "Level": "A2",
+        "Category": "Work",
+        "TurkishMeaning": "An assembly of people for a particular purpose.",
+        "ExampleSentence": "Temos uma _____ importante às onze."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MENSAGEM",
+        "NormalizedGridText": "MENSAGEM",
+        "Level": "A2",
+        "Category": "Technology",
+        "TurkishMeaning": "A verbal, written, or recorded communication sent to someone.",
+        "ExampleSentence": "Mando-te uma _____ assim que chegar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ECRÃ",
+        "NormalizedGridText": "ECRA",
+        "Level": "A2",
+        "Category": "Technology",
+        "TurkishMeaning": "A flat panel displaying images and data.",
+        "ExampleSentence": "O _____ do telemóvel é muito brilhante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TECLADO",
+        "NormalizedGridText": "TECLADO",
+        "Level": "A2",
+        "Category": "Technology",
+        "TurkishMeaning": "A panel of keys for typing on a computer.",
+        "ExampleSentence": "Comprei um novo _____ silencioso."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SAÚDE",
+        "NormalizedGridText": "SAUDE",
+        "Level": "A2",
+        "Category": "Health",
+        "TurkishMeaning": "The state of being free from illness or injury.",
+        "ExampleSentence": "Fazer exercício faz bem à _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FEBRE",
+        "NormalizedGridText": "FEBRE",
+        "Level": "A2",
+        "Category": "Health",
+        "TurkishMeaning": "An abnormally high body temperature.",
+        "ExampleSentence": "Ontem tive _____ e fiquei na cama."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MÉDICO",
+        "NormalizedGridText": "MEDICO",
+        "Level": "A2",
+        "Category": "Health",
+        "TurkishMeaning": "A qualified practitioner of medicine.",
+        "ExampleSentence": "Preciso marcar uma consulta com o _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DOR",
+        "NormalizedGridText": "DOR",
+        "Level": "A2",
+        "Category": "Health",
+        "TurkishMeaning": "Physical suffering or discomfort.",
+        "ExampleSentence": "Sinto uma leve _____ nas costas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CHUVA",
+        "NormalizedGridText": "CHUVA",
+        "Level": "A2",
+        "Category": "Weather",
+        "TurkishMeaning": "Water falling in drops from clouds.",
+        "ExampleSentence": "Leva o guarda-chuva por causa da _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NEVE",
+        "NormalizedGridText": "NEVE",
+        "Level": "A2",
+        "Category": "Weather",
+        "TurkishMeaning": "Atmospheric water vapor frozen into ice crystals.",
+        "ExampleSentence": "Na serra há muita _____ este ano."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VENTO",
+        "NormalizedGridText": "VENTO",
+        "Level": "A2",
+        "Category": "Weather",
+        "TurkishMeaning": "The perceptible natural movement of the air.",
+        "ExampleSentence": "Hoje o _____ sopra muito forte."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NUVEM",
+        "NormalizedGridText": "NUVEM",
+        "Level": "A2",
+        "Category": "Weather",
+        "TurkishMeaning": "A visible mass of condensed water vapor in the sky.",
+        "ExampleSentence": "Não há uma única _____ no céu."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RIO",
+        "NormalizedGridText": "RIO",
+        "Level": "A2",
+        "Category": "Nature",
+        "TurkishMeaning": "A large natural stream of water flowing to the sea.",
+        "ExampleSentence": "O _____ atravessa todo o vale."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LAGO",
+        "NormalizedGridText": "LAGO",
+        "Level": "A2",
+        "Category": "Nature",
+        "TurkishMeaning": "A large body of water surrounded by land.",
+        "ExampleSentence": "Demos a volta ao _____ de bicicleta."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FLORESTA",
+        "NormalizedGridText": "FLORESTA",
+        "Level": "A2",
+        "Category": "Nature",
+        "TurkishMeaning": "An area of land covered with trees.",
+        "ExampleSentence": "Caminhamos na _____ para respirar ar puro."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ILHA",
+        "NormalizedGridText": "ILHA",
+        "Level": "A2",
+        "Category": "Nature",
+        "TurkishMeaning": "A piece of land surrounded by water.",
+        "ExampleSentence": "Sonho em visitar uma pequena _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CAVALO",
+        "NormalizedGridText": "CAVALO",
+        "Level": "A2",
+        "Category": "Animals",
+        "TurkishMeaning": "A large four-legged mammal used for riding.",
+        "ExampleSentence": "O _____ corre rápido no campo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BORBOLETA",
+        "NormalizedGridText": "BORBOLETA",
+        "Level": "A2",
+        "Category": "Animals",
+        "TurkishMeaning": "An insect with two pairs of colorful wings.",
+        "ExampleSentence": "Uma _____ pousou na flor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRESENTE",
+        "NormalizedGridText": "PRESENTE",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A thing given willingly without payment; a gift.",
+        "ExampleSentence": "Comprei um _____ para o teu aniversário."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FESTA",
+        "NormalizedGridText": "FESTA",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A social gathering of invited guests.",
+        "ExampleSentence": "No sábado há uma _____ em casa do Pedro."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SORRISO",
+        "NormalizedGridText": "SORRISO",
+        "Level": "A2",
+        "Category": "Emotions",
+        "TurkishMeaning": "A pleased, kind, or amused facial expression.",
+        "ExampleSentence": "Ela recebeu-me com um grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MEDO",
+        "NormalizedGridText": "MEDO",
+        "Level": "A2",
+        "Category": "Emotions",
+        "TurkishMeaning": "An unpleasant emotion caused by threat or danger.",
+        "ExampleSentence": "Não tenhas _____ de cometer erros."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RAIVA",
+        "NormalizedGridText": "RAIVA",
+        "Level": "A2",
+        "Category": "Emotions",
+        "TurkishMeaning": "A strong feeling of annoyance or hostility.",
+        "ExampleSentence": "Tenta controlar a tua _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SORTE",
+        "NormalizedGridText": "SORTE",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "Success or failure apparently brought by chance.",
+        "ExampleSentence": "Desejo-te boa _____ no exame!"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESPERANÇA",
+        "NormalizedGridText": "ESPERANCA",
+        "Level": "A2",
+        "Category": "Emotions",
+        "TurkishMeaning": "A feeling of expectation and desire for a good outcome.",
+        "ExampleSentence": "Nunca percas a _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IDEIA",
+        "NormalizedGridText": "IDEIA",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A thought or suggestion as to a possible course of action.",
+        "ExampleSentence": "Tiveste uma ótima _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERGUNTA",
+        "NormalizedGridText": "PERGUNTA",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A sentence worded to elicit information.",
+        "ExampleSentence": "Posso fazer-te uma _____ rápida?"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RESPOSTA",
+        "NormalizedGridText": "RESPOSTA",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A thing said or written to deal with a question.",
+        "ExampleSentence": "Espero a tua _____ até amanhã."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ERRO",
+        "NormalizedGridText": "ERRO",
+        "Level": "A2",
+        "Category": "Education",
+        "TurkishMeaning": "A mistake or something done incorrectly.",
+        "ExampleSentence": "Há um pequeno _____ nesta frase."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESCOLHA",
+        "NormalizedGridText": "ESCOLHA",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "An act of selecting between two or more possibilities.",
+        "ExampleSentence": "Foi uma _____ muito difícil."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PREÇO",
+        "NormalizedGridText": "PRECO",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The amount of money required as payment.",
+        "ExampleSentence": "O _____ deste livro é justo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DESCONTO",
+        "NormalizedGridText": "DESCONTO",
+        "Level": "A2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A deduction from the usual cost of something.",
+        "ExampleSentence": "Há um _____ de vinte por cento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CASACO",
+        "NormalizedGridText": "CASACO",
+        "Level": "A2",
+        "Category": "Clothing",
+        "TurkishMeaning": "An outer garment extending either to the waist or hips.",
+        "ExampleSentence": "Leva o _____ porque está fresco."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CAMISA",
+        "NormalizedGridText": "CAMISA",
+        "Level": "A2",
+        "Category": "Clothing",
+        "TurkishMeaning": "A garment for the upper body with sleeves and buttons.",
+        "ExampleSentence": "Ele veste uma _____ branca para a reunião."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SAIA",
+        "NormalizedGridText": "SAIA",
+        "Level": "A2",
+        "Category": "Clothing",
+        "TurkishMeaning": "A garment fastened around the waist hanging down.",
+        "ExampleSentence": "Esta _____ azul fica-te muito bem."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RELÓGIO",
+        "NormalizedGridText": "RELOGIO",
+        "Level": "A2",
+        "Category": "Clothing",
+        "TurkishMeaning": "A small timepiece worn on the wrist.",
+        "ExampleSentence": "Olho para o _____ para não me atrasar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SACO",
+        "NormalizedGridText": "SACO",
+        "Level": "A2",
+        "Category": "Clothing",
+        "TurkishMeaning": "A flexible container with an opening at the top.",
+        "ExampleSentence": "Coloquei a carteira no _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VERÃO",
+        "NormalizedGridText": "VERAO",
+        "Level": "A2",
+        "Category": "Time",
+        "TurkishMeaning": "The warmest season of the year.",
+        "ExampleSentence": "No _____, os dias são mais longos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INVERNO",
+        "NormalizedGridText": "INVERNO",
+        "Level": "A2",
+        "Category": "Time",
+        "TurkishMeaning": "The coldest season of the year.",
+        "ExampleSentence": "No _____, bebo muito chá quente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OUTONO",
+        "NormalizedGridText": "OUTONO",
+        "Level": "A2",
+        "Category": "Time",
+        "TurkishMeaning": "The season between summer and winter.",
+        "ExampleSentence": "No _____, as folhas mudam de cor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SEMANA",
+        "NormalizedGridText": "SEMANA",
+        "Level": "A2",
+        "Category": "Time",
+        "TurkishMeaning": "A period of seven days.",
+        "ExampleSentence": "Na próxima _____ vou a Lisboa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SÁBADO",
+        "NormalizedGridText": "SABADO",
+        "Level": "A2",
+        "Category": "Time",
+        "TurkishMeaning": "The day of the week before Sunday.",
+        "ExampleSentence": "No _____, durmo um pouco mais."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DOMINGO",
+        "NormalizedGridText": "DOMINGO",
+        "Level": "A2",
+        "Category": "Time",
+        "TurkishMeaning": "The day of the week between Saturday and Monday.",
+        "ExampleSentence": "No _____, leio livros com calma."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ABRIR",
+        "NormalizedGridText": "ABRIR",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To move something to allow access or passage.",
+        "ExampleSentence": "Podes _____ a janela, por favor?"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FECHAR",
+        "NormalizedGridText": "FECHAR",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To move something so as to block an opening.",
+        "ExampleSentence": "Não te esqueças de _____ a porta ao sair."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESCREVER",
+        "NormalizedGridText": "ESCREVER",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To mark letters or words on a surface.",
+        "ExampleSentence": "Tenho de _____ um e-mail ao cliente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LER",
+        "NormalizedGridText": "LER",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To look at and comprehend the meaning of written matter.",
+        "ExampleSentence": "Gosto de _____ romances históricos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ENTENDER",
+        "NormalizedGridText": "ENTENDER",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To perceive the intended meaning of words or ideas.",
+        "ExampleSentence": "Podes repetir? Não consigo _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "APRENDER",
+        "NormalizedGridText": "APRENDER",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To gain or acquire knowledge or skill.",
+        "ExampleSentence": "Quero _____ uma nova língua."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AJUDAR",
+        "NormalizedGridText": "AJUDAR",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To make it easier for someone to do something.",
+        "ExampleSentence": "Posso _____ a pôr a mesa?"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COMPRAR",
+        "NormalizedGridText": "COMPRAR",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To obtain in exchange for payment.",
+        "ExampleSentence": "Preciso _____ pão antes de voltar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VENDER",
+        "NormalizedGridText": "VENDER",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To give or hand over in exchange for money.",
+        "ExampleSentence": "Eles querem _____ o carro antigo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ENCONTRAR",
+        "NormalizedGridText": "ENCONTRAR",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To discover or perceive by chance or search.",
+        "ExampleSentence": "Não consigo _____ as minhas chaves."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERDER",
+        "NormalizedGridText": "PERDER",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To be deprived of or cease to have something.",
+        "ExampleSentence": "Não quero _____ o comboio das oito."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TRAZER",
+        "NormalizedGridText": "TRAZER",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To take or bring someone or something to a place.",
+        "ExampleSentence": "Podes _____ água para a mesa?"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESPERAR",
+        "NormalizedGridText": "ESPERAR",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To stay where one is until an event happens.",
+        "ExampleSentence": "Posso _____ por ti em frente ao café."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CAMINHAR",
+        "NormalizedGridText": "CAMINHAR",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To move at a regular pace by lifting and setting down each foot.",
+        "ExampleSentence": "Gosto de _____ no parque à noite."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CORRER",
+        "NormalizedGridText": "CORRER",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To move at a speed faster than a walk.",
+        "ExampleSentence": "Vou _____ todas as manhãs cedo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NADAR",
+        "NormalizedGridText": "NADAR",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To propel the body through water.",
+        "ExampleSentence": "Nas férias, adoro _____ no mar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIRIGIR",
+        "NormalizedGridText": "DIRIGIR",
+        "Level": "A2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To operate and control the direction of a vehicle.",
+        "ExampleSentence": "Aprendi a _____ aos dezoito anos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SEGURO",
+        "NormalizedGridText": "SEGURO",
+        "Level": "A2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Protected from or not exposed to danger; certain.",
+        "ExampleSentence": "Tens a certeza? Estás _____ dessa resposta?"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRONTO",
+        "NormalizedGridText": "PRONTO",
+        "Level": "A2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "In a suitable state for an action or situation.",
+        "ExampleSentence": "Estou _____ para sair agora."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CALMO",
+        "NormalizedGridText": "CALMO",
+        "Level": "A2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Not showing or feeling nervousness, anger, or strong emotions.",
+        "ExampleSentence": "Fica _____ e respira fundo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LIMPO",
+        "NormalizedGridText": "LIMPO",
+        "Level": "A2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Free from dirt, marks, or stains; clean.",
+        "ExampleSentence": "O meu quarto está sempre _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HÁBITO",
+        "NormalizedGridText": "HABITO",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A settled or regular tendency or practice.",
+        "ExampleSentence": "Ler à noite é um bom _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AMBIENTE",
+        "NormalizedGridText": "AMBIENTE",
+        "Level": "B1",
+        "Category": "Nature",
+        "TurkishMeaning": "The surroundings or natural world in which we live.",
+        "ExampleSentence": "Devemos proteger o meio _____ todos os dias."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ANÚNCIO",
+        "NormalizedGridText": "ANUNCIO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A public or formal notice about a fact or plan.",
+        "ExampleSentence": "Vi um _____ de emprego muito interessante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ASSUNTO",
+        "NormalizedGridText": "ASSUNTO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "A topic or subject of discussion or study.",
+        "ExampleSentence": "Este _____ é muito atual e relevante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ATENÇÃO",
+        "NormalizedGridText": "ATENCAO",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "Notice taken of someone or something; focus.",
+        "ExampleSentence": "Presta _____ ao atravessar a rua."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AVENTURA",
+        "NormalizedGridText": "AVENTURA",
+        "Level": "B1",
+        "Category": "Travel",
+        "TurkishMeaning": "An unusual and exciting or daring experience.",
+        "ExampleSentence": "A viagem à Islândia foi uma grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ORÇAMENTO",
+        "NormalizedGridText": "ORCAMENTO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "An estimate of income and expenditure for a set period.",
+        "ExampleSentence": "No fim do mês verifico sempre o meu _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CARÁTER",
+        "NormalizedGridText": "CARATER",
+        "Level": "B1",
+        "Category": "People",
+        "TurkishMeaning": "The mental and moral qualities distinctive to an individual.",
+        "ExampleSentence": "Ele tem um _____ muito calmo e paciente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CARREIRA",
+        "NormalizedGridText": "CARREIRA",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "An occupation undertaken for a significant period of a person's life.",
+        "ExampleSentence": "Ela construiu uma brilhante _____ na tecnologia."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CATEGORIA",
+        "NormalizedGridText": "CATEGORIA",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A class or division of people or things.",
+        "ExampleSentence": "Escolhe a tua _____ favorita no menu."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CIDADÃO",
+        "NormalizedGridText": "CIDADAO",
+        "Level": "B1",
+        "Category": "People",
+        "TurkishMeaning": "A legally recognized inhabitant of a city or state.",
+        "ExampleSentence": "Cada _____ tem direitos e deveres."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CLIMA",
+        "NormalizedGridText": "CLIMA",
+        "Level": "B1",
+        "Category": "Weather",
+        "TurkishMeaning": "The weather conditions prevailing in an area over a long period.",
+        "ExampleSentence": "O _____ desta região é muito agradável."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONCEITO",
+        "NormalizedGridText": "CONCEITO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "An abstract idea or general notion.",
+        "ExampleSentence": "O professor explicou muito bem o _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONCURSO",
+        "NormalizedGridText": "CONCURSO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "An event or exam in which people compete for a job or prize.",
+        "ExampleSentence": "Ele está a preparar-se para um _____ público."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONDIÇÃO",
+        "NormalizedGridText": "CONDICAO",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The state of something with regard to its appearance or quality.",
+        "ExampleSentence": "A casa está em ótima _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONFIRMAÇÃO",
+        "NormalizedGridText": "CONFIRMACAO",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A statement or proof that something is true or finalized.",
+        "ExampleSentence": "Espero a _____ da reserva por e-mail."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COMPARAÇÃO",
+        "NormalizedGridText": "COMPARACAO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "A consideration of similarities or dissimilarities between things.",
+        "ExampleSentence": "Esta _____ entre as duas versões é útil."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONSELHO",
+        "NormalizedGridText": "CONSELHO",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "Guidance or recommendations offered regarding action.",
+        "ExampleSentence": "Obrigado pelo teu valioso _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONTATO",
+        "NormalizedGridText": "CONTATO",
+        "Level": "B1",
+        "Category": "Technology",
+        "TurkishMeaning": "The state or condition of communication or connection.",
+        "ExampleSentence": "Vamos manter o _____ para o projeto."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONTRATO",
+        "NormalizedGridText": "CONTRATO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A written or spoken agreement intended to be enforceable by law.",
+        "ExampleSentence": "Assinei o meu novo _____ de trabalho."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CORAGEM",
+        "NormalizedGridText": "CORAGEM",
+        "Level": "B1",
+        "Category": "Emotions",
+        "TurkishMeaning": "The ability to do something that frightens one; bravery.",
+        "ExampleSentence": "É preciso _____ para mudar de vida."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COSTUME",
+        "NormalizedGridText": "COSTUME",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A traditional and widely accepted way of behaving.",
+        "ExampleSentence": "Cada região tem os seus próprios _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CULTURA",
+        "NormalizedGridText": "CULTURA",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "The arts, customs, and achievements of a particular nation or group.",
+        "ExampleSentence": "A _____ japonesa fascina-me muito."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CURIOSIDADE",
+        "NormalizedGridText": "CURIOSIDADE",
+        "Level": "B1",
+        "Category": "Emotions",
+        "TurkishMeaning": "A strong desire to know or learn something.",
+        "ExampleSentence": "A _____ leva a novas descobertas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DECISÃO",
+        "NormalizedGridText": "DECISAO",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A conclusion or resolution reached after consideration.",
+        "ExampleSentence": "Foi uma _____ tomada com calma."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DETALHE",
+        "NormalizedGridText": "DETALHE",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "An individual feature, fact, or item.",
+        "ExampleSentence": "Ela cuidou de cada pequeno _____ do evento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIFERENÇA",
+        "NormalizedGridText": "DIFERENCA",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "A point or way in which people or things are not the same.",
+        "ExampleSentence": "Há uma grande _____ entre os dois métodos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIFICULDADE",
+        "NormalizedGridText": "DIFICULDADE",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The state or condition of being hard to accomplish.",
+        "ExampleSentence": "Ele superou a _____ sem desistir."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIREÇÃO",
+        "NormalizedGridText": "DIRECAO",
+        "Level": "B1",
+        "Category": "Travel",
+        "TurkishMeaning": "A course along which someone or something moves.",
+        "ExampleSentence": "Estás a ir na _____ certa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DISCURSO",
+        "NormalizedGridText": "DISCURSO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "A formal talk or expression of thoughts in spoken words.",
+        "ExampleSentence": "Ele fez um _____ breve mas claro."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DISTÂNCIA",
+        "NormalizedGridText": "DISTANCIA",
+        "Level": "B1",
+        "Category": "Travel",
+        "TurkishMeaning": "An amount of space between two things or people.",
+        "ExampleSentence": "A _____ entre as duas cidades é curta."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DOCUMENTO",
+        "NormalizedGridText": "DOCUMENTO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A piece of written, printed, or electronic matter providing information.",
+        "ExampleSentence": "Não te esqueças de levar um _____ de identidade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ECONOMIA",
+        "NormalizedGridText": "ECONOMIA",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "The wealth and resources of a country or region.",
+        "ExampleSentence": "A _____ local está a crescer este ano."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EFEITO",
+        "NormalizedGridText": "EFEITO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "A change which is a result or consequence of an action.",
+        "ExampleSentence": "O café tem um _____ imediato em mim."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ELEIÇÃO",
+        "NormalizedGridText": "ELEICAO",
+        "Level": "B1",
+        "Category": "Places",
+        "TurkishMeaning": "A formal and organized choice by vote.",
+        "ExampleSentence": "No domingo será a _____ do presidente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EMOÇÃO",
+        "NormalizedGridText": "EMOCAO",
+        "Level": "B1",
+        "Category": "Emotions",
+        "TurkishMeaning": "A natural instinctive state of mind deriving from circumstances.",
+        "ExampleSentence": "Ele falou com grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ENERGIA",
+        "NormalizedGridText": "ENERGIA",
+        "Level": "B1",
+        "Category": "Health",
+        "TurkishMeaning": "The strength and vitality required for sustained activity.",
+        "ExampleSentence": "Depois da caminhada tenho muito mais _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EQUILÍBRIO",
+        "NormalizedGridText": "EQUILIBRIO",
+        "Level": "B1",
+        "Category": "Health",
+        "TurkishMeaning": "A condition in which different elements are equal or in proportion.",
+        "ExampleSentence": "É importante encontrar um _____ entre trabalho e descanso."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXPERIÊNCIA",
+        "NormalizedGridText": "EXPERIENCIA",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "Practical contact with and observation of facts or events.",
+        "ExampleSentence": "Ele tem cinco anos de _____ nesta função."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXPRESSÃO",
+        "NormalizedGridText": "EXPRESSAO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "The process of making known one's thoughts or feelings.",
+        "ExampleSentence": "Esta _____ idiomática é muito usada."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONFIANÇA",
+        "NormalizedGridText": "CONFIANCA",
+        "Level": "B1",
+        "Category": "Emotions",
+        "TurkishMeaning": "Firm belief in the reliability, truth, or ability of someone.",
+        "ExampleSentence": "Tenho plena _____ na nossa equipa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FENÓMENO",
+        "NormalizedGridText": "FENOMENO",
+        "Level": "B1",
+        "Category": "Nature",
+        "TurkishMeaning": "A fact or situation that is observed to exist or happen.",
+        "ExampleSentence": "A aurora boreal é um _____ espetacular."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FORMAÇÃO",
+        "NormalizedGridText": "FORMACAO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "The action of forming or process of being trained.",
+        "ExampleSentence": "A _____ contínua é fundamental."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FREQUÊNCIA",
+        "NormalizedGridText": "FREQUENCIA",
+        "Level": "B1",
+        "Category": "Time",
+        "TurkishMeaning": "The rate at which something occurs over a particular period.",
+        "ExampleSentence": "Eu treino com uma certa _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FUNÇÃO",
+        "NormalizedGridText": "FUNCAO",
+        "Level": "B1",
+        "Category": "Technology",
+        "TurkishMeaning": "An activity or purpose natural to or intended for a person or thing.",
+        "ExampleSentence": "Esta aplicação tem uma _____ muito útil."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "GARANTIA",
+        "NormalizedGridText": "GARANTIA",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A formal promise that a product will be repaired or replaced.",
+        "ExampleSentence": "O telemóvel ainda está na _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "GESTÃO",
+        "NormalizedGridText": "GESTAO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "The process of dealing with or controlling things or people.",
+        "ExampleSentence": "A _____ do tempo melhora a produtividade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "JORNADA",
+        "NormalizedGridText": "JORNADA",
+        "Level": "B1",
+        "Category": "Time",
+        "TurkishMeaning": "A day's journey or the entire span of a working day.",
+        "ExampleSentence": "Desejo-te uma ótima _____ hoje!"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "GOVERNO",
+        "NormalizedGridText": "GOVERNO",
+        "Level": "B1",
+        "Category": "Places",
+        "TurkishMeaning": "The governing body of a nation, state, or community.",
+        "ExampleSentence": "O _____ aprovou a nova lei."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IDENTIDADE",
+        "NormalizedGridText": "IDENTIDADE",
+        "Level": "B1",
+        "Category": "People",
+        "TurkishMeaning": "The fact of being who or what a person or thing is.",
+        "ExampleSentence": "Ele verificou a sua _____ online."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMAGEM",
+        "NormalizedGridText": "IMAGEM",
+        "Level": "B1",
+        "Category": "Technology",
+        "TurkishMeaning": "A representation of the external form of a person or thing.",
+        "ExampleSentence": "Esta _____ está em alta resolução."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COMPROMISSO",
+        "NormalizedGridText": "COMPROMISSO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A promise or firm decision to do something; commitment.",
+        "ExampleSentence": "Alcançar o objetivo exige _____ constante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EMPRESA",
+        "NormalizedGridText": "EMPRESA",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A business or company; a difficult undertaking.",
+        "ExampleSentence": "Ele fundou uma pequena _____ familiar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ENCONTRO",
+        "NormalizedGridText": "ENCONTRO",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A planned or chance meeting between people.",
+        "ExampleSentence": "O _____ com o cliente correu muito bem."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MORADA",
+        "NormalizedGridText": "MORADA",
+        "Level": "B1",
+        "Category": "Places",
+        "TurkishMeaning": "The particulars of the place where someone lives or works.",
+        "ExampleSentence": "Escreve-me a tua _____ completa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INFLUÊNCIA",
+        "NormalizedGridText": "INFLUENCIA",
+        "Level": "B1",
+        "Category": "Health",
+        "TurkishMeaning": "The capacity to have an effect on character or behavior.",
+        "ExampleSentence": "A música tem uma grande _____ no humor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTERESSE",
+        "NormalizedGridText": "INTERESSE",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "The state of wanting to know or learn about something.",
+        "ExampleSentence": "Ele mostra muito _____ por história."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INVENÇÃO",
+        "NormalizedGridText": "INVENCAO",
+        "Level": "B1",
+        "Category": "Technology",
+        "TurkishMeaning": "The action of inventing something, typically a process or device.",
+        "ExampleSentence": "A imprensa foi uma grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INSCRIÇÃO",
+        "NormalizedGridText": "INSCRICAO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "The act of enrolling or signing up for something.",
+        "ExampleSentence": "A _____ no curso fecha na sexta-feira."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LIBERDADE",
+        "NormalizedGridText": "LIBERDADE",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The power or right to act, speak, or think freely.",
+        "ExampleSentence": "A _____ de escolha é muito importante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LINGUAGEM",
+        "NormalizedGridText": "LINGUAGEM",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "The method of human communication, spoken or written.",
+        "ExampleSentence": "C# é uma _____ de programação poderosa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MATERIAL",
+        "NormalizedGridText": "MATERIAL",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "The matter or equipment from which a thing is made or done.",
+        "ExampleSentence": "Este _____ é muito resistente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MEMÓRIA",
+        "NormalizedGridText": "MEMORIA",
+        "Level": "B1",
+        "Category": "Technology",
+        "TurkishMeaning": "The faculty by which the mind stores and remembers information.",
+        "ExampleSentence": "Este exercício treina a _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MÉTODO",
+        "NormalizedGridText": "METODO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "A particular form of procedure for accomplishing something.",
+        "ExampleSentence": "Encontrei um _____ eficaz para estudar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MEDIDA",
+        "NormalizedGridText": "MEDIDA",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A plan or course of action; the size or amount of something.",
+        "ExampleSentence": "Tira a _____ exata da mesa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MODELO",
+        "NormalizedGridText": "MODELO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A standard or example for imitation or comparison.",
+        "ExampleSentence": "Este é o novo _____ de smartphone."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MOMENTO",
+        "NormalizedGridText": "MOMENTO",
+        "Level": "B1",
+        "Category": "Time",
+        "TurkishMeaning": "A very brief period of time.",
+        "ExampleSentence": "Este é o _____ perfeito para começar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RAZÃO",
+        "NormalizedGridText": "RAZAO",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A cause, explanation, or justification for an action.",
+        "ExampleSentence": "Qual é a _____ desta escolha?"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NECESSIDADE",
+        "NormalizedGridText": "NECESSIDADE",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The fact of being required or indispensable.",
+        "ExampleSentence": "A água é uma _____ vital."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NOTÍCIA",
+        "NormalizedGridText": "NOTICIA",
+        "Level": "B1",
+        "Category": "Entertainment",
+        "TurkishMeaning": "Newly received or noteworthy information.",
+        "ExampleSentence": "Tenho uma boa _____ para te contar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OBJETIVO",
+        "NormalizedGridText": "OBJETIVO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A thing aimed at or sought; a goal.",
+        "ExampleSentence": "O meu _____ é falar inglês com segurança."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OCASIÃO",
+        "NormalizedGridText": "OCASIAO",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A particular time or instance of an event; opportunity.",
+        "ExampleSentence": "Não percas esta ótima _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OPINIÃO",
+        "NormalizedGridText": "OPINIAO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "A view or judgment formed about something.",
+        "ExampleSentence": "Qual é a tua _____ sobre este livro?"
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ORDEM",
+        "NormalizedGridText": "ORDEM",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The arrangement or disposition of people or things.",
+        "ExampleSentence": "Mantenho sempre a minha secretária em _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PAISAGEM",
+        "NormalizedGridText": "PAISAGEM",
+        "Level": "B1",
+        "Category": "Nature",
+        "TurkishMeaning": "All the visible features of an area of countryside or land.",
+        "ExampleSentence": "Da janela vê-se uma _____ linda."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PARECER",
+        "NormalizedGridText": "PARECER",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "An opinion or advice given by someone.",
+        "ExampleSentence": "Vou pedir o _____ do meu colega."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PAIXÃO",
+        "NormalizedGridText": "PAIXAO",
+        "Level": "B1",
+        "Category": "Emotions",
+        "TurkishMeaning": "Strong and barely controllable emotion or enthusiasm.",
+        "ExampleSentence": "Ela trabalha com uma grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PACIÊNCIA",
+        "NormalizedGridText": "PACIENCIA",
+        "Level": "B1",
+        "Category": "Emotions",
+        "TurkishMeaning": "The capacity to accept or tolerate delay without getting angry.",
+        "ExampleSentence": "Aprender uma língua exige _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PENSAMENTO",
+        "NormalizedGridText": "PENSAMENTO",
+        "Level": "B1",
+        "Category": "Emotions",
+        "TurkishMeaning": "An idea or opinion produced by thinking.",
+        "ExampleSentence": "Um _____ positivo muda o dia."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERCURSO",
+        "NormalizedGridText": "PERCURSO",
+        "Level": "B1",
+        "Category": "Travel",
+        "TurkishMeaning": "A way or course taken in getting from a starting point to a destination.",
+        "ExampleSentence": "Este _____ na floresta é relaxante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERÍODO",
+        "NormalizedGridText": "PERIODO",
+        "Level": "B1",
+        "Category": "Time",
+        "TurkishMeaning": "A length or portion of time.",
+        "ExampleSentence": "É um _____ muito intenso no trabalho."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERSONAGEM",
+        "NormalizedGridText": "PERSONAGEM",
+        "Level": "B1",
+        "Category": "Entertainment",
+        "TurkishMeaning": "A person in a novel, play, or movie.",
+        "ExampleSentence": "Esta _____ está muito bem escrita."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRAZER",
+        "NormalizedGridText": "PRAZER",
+        "Level": "B1",
+        "Category": "Emotions",
+        "TurkishMeaning": "A feeling of happy satisfaction and enjoyment.",
+        "ExampleSentence": "É um verdadeiro _____ conhecer-te."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "POSSIBILIDADE",
+        "NormalizedGridText": "POSSIBILIDADE",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A thing that may happen or be the case.",
+        "ExampleSentence": "Há a _____ de partir amanhã."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRÁTICA",
+        "NormalizedGridText": "PRATICA",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "The actual application or use of an idea or method.",
+        "ExampleSentence": "Com a _____ diária melhoras muito."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRESENÇA",
+        "NormalizedGridText": "PRESENCA",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The state or fact of existing, occurring, or being present.",
+        "ExampleSentence": "A tua _____ deixou-nos felizes."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROBLEMA",
+        "NormalizedGridText": "PROBLEMA",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A matter or situation regarded as unwelcome or needing solution.",
+        "ExampleSentence": "Resolvemos o _____ rapidamente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRODUTO",
+        "NormalizedGridText": "PRODUTO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "An article or substance that is manufactured or refined.",
+        "ExampleSentence": "Este _____ é de alta qualidade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROJETO",
+        "NormalizedGridText": "PROJETO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "An individual or collaborative enterprise carefully planned.",
+        "ExampleSentence": "Estou a trabalhar num novo _____ móvel."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROGRESSO",
+        "NormalizedGridText": "PROGRESSO",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "Forward or onward movement toward a destination or goal.",
+        "ExampleSentence": "Vejo um grande _____ no teu inglês."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROMESSA",
+        "NormalizedGridText": "PROMESSA",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A declaration or assurance that one will do a particular thing.",
+        "ExampleSentence": "Ele cumpre sempre a sua _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROPOSTA",
+        "NormalizedGridText": "PROPOSTA",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A plan or suggestion put forward for consideration.",
+        "ExampleSentence": "A tua _____ parece muito lógica."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "QUALIDADE",
+        "NormalizedGridText": "QUALIDADE",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "The standard of something as measured against other things.",
+        "ExampleSentence": "A _____ do código é essencial."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "REALIDADE",
+        "NormalizedGridText": "REALIDADE",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The state of things as they actually exist.",
+        "ExampleSentence": "Na _____, é mais simples do que parece."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "REGRA",
+        "NormalizedGridText": "REGRA",
+        "Level": "B1",
+        "Category": "Education",
+        "TurkishMeaning": "A prescribed guide for conduct or action.",
+        "ExampleSentence": "É uma _____ fácil de lembrar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LEMBRANÇA",
+        "NormalizedGridText": "LEMBRANCA",
+        "Level": "B1",
+        "Category": "Emotions",
+        "TurkishMeaning": "Something remembered from the past; a memory.",
+        "ExampleSentence": "Tenho uma bela _____ dessa viagem."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HISTÓRIA",
+        "NormalizedGridText": "HISTORIA",
+        "Level": "B1",
+        "Category": "Entertainment",
+        "TurkishMeaning": "An account of imaginary or real people and events.",
+        "ExampleSentence": "Li uma curta _____ antes de dormir."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RESULTADO",
+        "NormalizedGridText": "RESULTADO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A consequence, effect, or outcome of something.",
+        "ExampleSentence": "O _____ final é muito satisfatório."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SOLUÇÃO",
+        "NormalizedGridText": "SOLUCAO",
+        "Level": "B1",
+        "Category": "Work",
+        "TurkishMeaning": "A means of solving a problem or dealing with a difficult situation.",
+        "ExampleSentence": "Encontrámos uma _____ elegante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VALOR",
+        "NormalizedGridText": "VALOR",
+        "Level": "B1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The regard that something is held to deserve; importance or worth.",
+        "ExampleSentence": "O tempo tem um grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ABANDONAR",
+        "NormalizedGridText": "ABANDONAR",
+        "Level": "B2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To leave behind or give up completely.",
+        "ExampleSentence": "Não deves _____ o projeto a meio do caminho."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ACORDO",
+        "NormalizedGridText": "ACORDO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "A negotiated and legally binding arrangement between parties.",
+        "ExampleSentence": "As duas empresas assinaram um _____ estratégico."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FIÁVEL",
+        "NormalizedGridText": "FIAVEL",
+        "Level": "B2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Consistently good in quality or performance; trustworthy.",
+        "ExampleSentence": "Precisamos de um sistema seguro e _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ATUALIZAÇÃO",
+        "NormalizedGridText": "ATUALIZACAO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "The act of bringing software or information up to date.",
+        "ExampleSentence": "A última _____ corrigiu vários erros críticos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ALTERNATIVA",
+        "NormalizedGridText": "ALTERNATIVA",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "One of two or more available possibilities.",
+        "ExampleSentence": "Temos de encontrar uma _____ válida para este plano."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AMBIÇÃO",
+        "NormalizedGridText": "AMBICAO",
+        "Level": "B2",
+        "Category": "Emotions",
+        "TurkishMeaning": "A strong desire to achieve success or distinction.",
+        "ExampleSentence": "A sua _____ leva-o a melhorar sempre."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ANÁLISE",
+        "NormalizedGridText": "ANALISE",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "A detailed examination of the elements or structure of something.",
+        "ExampleSentence": "Concluímos a _____ dos dados trimestrais."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ABORDAGEM",
+        "NormalizedGridText": "ABORDAGEM",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "A way of dealing with a situation or problem.",
+        "ExampleSentence": "É necessária uma _____ mais pragmática para esta tarefa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "APROVAÇÃO",
+        "NormalizedGridText": "APROVACAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "Official consent or endorsement of a proposal.",
+        "ExampleSentence": "O documento aguarda a _____ do diretor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ARQUITETURA",
+        "NormalizedGridText": "ARQUITETURA",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "The complex structure and design of a building or software system.",
+        "ExampleSentence": "Uma boa _____ de software facilita a manutenção."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXPECTATIVA",
+        "NormalizedGridText": "EXPECTATIVA",
+        "Level": "B2",
+        "Category": "Emotions",
+        "TurkishMeaning": "A strong belief that something will happen or be achieved.",
+        "ExampleSentence": "O resultado superou toda a nossa _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ATMOSFERA",
+        "NormalizedGridText": "ATMOSFERA",
+        "Level": "B2",
+        "Category": "Nature",
+        "TurkishMeaning": "The envelope of gases surrounding the earth; also the mood of a place.",
+        "ExampleSentence": "Neste café respira-se uma _____ muito acolhedora."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ATITUDE",
+        "NormalizedGridText": "ATITUDE",
+        "Level": "B2",
+        "Category": "People",
+        "TurkishMeaning": "A settled way of thinking or feeling about someone or something.",
+        "ExampleSentence": "Uma _____ positiva ajuda a superar obstáculos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AUMENTO",
+        "NormalizedGridText": "AUMENTO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "An instance of growing or making greater in size or amount.",
+        "ExampleSentence": "Este ano houve um _____ na produtividade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AUTONOMIA",
+        "NormalizedGridText": "AUTONOMIA",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The right or condition of self-government; independence.",
+        "ExampleSentence": "Trabalhar com _____ exige muita disciplina."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BENEFÍCIO",
+        "NormalizedGridText": "BENEFICIO",
+        "Level": "B2",
+        "Category": "Health",
+        "TurkishMeaning": "An advantage or profit gained from something.",
+        "ExampleSentence": "O descanso traz um grande _____ para a mente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MUDANÇA",
+        "NormalizedGridText": "MUDANCA",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The act or instance of making or becoming different.",
+        "ExampleSentence": "Cada pequena _____ cria novos hábitos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CAPACIDADE",
+        "NormalizedGridText": "CAPACIDADE",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The ability or power to do, experience, or understand something.",
+        "ExampleSentence": "Ele tem uma grande _____ para resolver problemas complexos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CIRCUNSTÂNCIA",
+        "NormalizedGridText": "CIRCUNSTANCIA",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A fact or condition connected with or relevant to an event.",
+        "ExampleSentence": "Nesta _____, é melhor agir com prudência."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COERÊNCIA",
+        "NormalizedGridText": "COERENCIA",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The quality of being logical and consistent.",
+        "ExampleSentence": "A _____ no design melhora a experiência do utilizador."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COLABORAÇÃO",
+        "NormalizedGridText": "COLABORACAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The action of working with someone to produce something.",
+        "ExampleSentence": "O sucesso nasce da _____ entre as equipas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COMPETÊNCIA",
+        "NormalizedGridText": "COMPETENCIA",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The ability to do something successfully or efficiently.",
+        "ExampleSentence": "Desenvolver uma nova _____ requer tempo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COMPORTAMENTO",
+        "NormalizedGridText": "COMPORTAMENTO",
+        "Level": "B2",
+        "Category": "People",
+        "TurkishMeaning": "The way in which one acts or conducts oneself.",
+        "ExampleSentence": "O seu _____ foi sempre respeitoso."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COMUNICAÇÃO",
+        "NormalizedGridText": "COMUNICACAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The imparting or exchanging of information or news.",
+        "ExampleSentence": "Uma _____ clara evita muitos mal-entendidos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONCLUSÃO",
+        "NormalizedGridText": "CONCLUSAO",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The end or finish of an event, process, or text.",
+        "ExampleSentence": "Chegámos a uma _____ partilhada."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONCORRÊNCIA",
+        "NormalizedGridText": "CONCORRENCIA",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The activity or condition of competing in a market.",
+        "ExampleSentence": "A _____ estimula a inovação contínua."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONSEQUÊNCIA",
+        "NormalizedGridText": "CONSEQUENCIA",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "A result or effect of an action or condition.",
+        "ExampleSentence": "É preciso avaliar cada _____ antes de decidir."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONSERVAÇÃO",
+        "NormalizedGridText": "CONSERVACAO",
+        "Level": "B2",
+        "Category": "Nature",
+        "TurkishMeaning": "Preservation, protection, or restoration of the natural environment.",
+        "ExampleSentence": "A _____ da água é uma prioridade mundial."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONSIDERAÇÃO",
+        "NormalizedGridText": "CONSIDERACAO",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "Careful thought, typically over a period of time.",
+        "ExampleSentence": "Levamos em _____ cada sugestão recebida."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONSOLIDAR",
+        "NormalizedGridText": "CONSOLIDAR",
+        "Level": "B2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To make something physically stronger or more solid.",
+        "ExampleSentence": "Este exercício ajuda a _____ as bases da língua."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONTRIBUIR",
+        "NormalizedGridText": "CONTRIBUIR",
+        "Level": "B2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To give something in order to help achieve or provide something.",
+        "ExampleSentence": "Cada membro pode _____ para o sucesso da equipa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONVICÇÃO",
+        "NormalizedGridText": "CONVICCAO",
+        "Level": "B2",
+        "Category": "Emotions",
+        "TurkishMeaning": "A firmly held belief or opinion.",
+        "ExampleSentence": "Ele expressou a sua _____ com calma e firmeza."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COOPERAÇÃO",
+        "NormalizedGridText": "COOPERACAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The process of working together to the same end.",
+        "ExampleSentence": "A _____ internacional favorece a investigação."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CRIATIVIDADE",
+        "NormalizedGridText": "CRIATIVIDADE",
+        "Level": "B2",
+        "Category": "Entertainment",
+        "TurkishMeaning": "The use of imagination or original ideas to create something.",
+        "ExampleSentence": "A _____ é essencial no design moderno."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CRITÉRIO",
+        "NormalizedGridText": "CRITERIO",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "A principle or standard by which something may be judged.",
+        "ExampleSentence": "Escolhemos as palavras segundo um _____ preciso."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CRÍTICA",
+        "NormalizedGridText": "CRITICA",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The expression of disapproval or careful evaluation of merits and faults.",
+        "ExampleSentence": "Uma _____ construtiva ajuda a progredir."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DEFINIÇÃO",
+        "NormalizedGridText": "DEFINICAO",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "A statement of the exact meaning of a word.",
+        "ExampleSentence": "Lê a _____ para adivinhar a palavra."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DETERMINAÇÃO",
+        "NormalizedGridText": "DETERMINACAO",
+        "Level": "B2",
+        "Category": "Emotions",
+        "TurkishMeaning": "Firmness of purpose; resoluteness.",
+        "ExampleSentence": "Com _____, alcançam-se grandes objetivos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DECLARAÇÃO",
+        "NormalizedGridText": "DECLARACAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "A formal or explicit statement or announcement.",
+        "ExampleSentence": "Ele fez uma _____ oficial à imprensa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIMENSÃO",
+        "NormalizedGridText": "DIMENSAO",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A measurable extent of some kind, such as length or width.",
+        "ExampleSentence": "Verifica a _____ do ícone antes da exportação."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DINÂMICA",
+        "NormalizedGridText": "DINAMICA",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "A force or process that stimulates change or progress.",
+        "ExampleSentence": "A _____ do grupo é muito colaborativa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DISPONIBILIDADE",
+        "NormalizedGridText": "DISPONIBILIDADE",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The quality of being able to be used or obtained.",
+        "ExampleSentence": "Obrigado pela tua _____ constante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DISTRIBUIÇÃO",
+        "NormalizedGridText": "DISTRIBUICAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The action of sharing something out among a number of recipients.",
+        "ExampleSentence": "A _____ do software acontecerá amanhã."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIVERSIDADE",
+        "NormalizedGridText": "DIVERSIDADE",
+        "Level": "B2",
+        "Category": "People",
+        "TurkishMeaning": "The state of being diverse; variety.",
+        "ExampleSentence": "A _____ cultural enriquece a sociedade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EFICIÊNCIA",
+        "NormalizedGridText": "EFICIENCIA",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The state or quality of achieving maximum productivity with minimum waste.",
+        "ExampleSentence": "Este algoritmo melhora a _____ do sistema."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ELABORAR",
+        "NormalizedGridText": "ELABORAR",
+        "Level": "B2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To develop or present in detail; to process data.",
+        "ExampleSentence": "O servidor deve _____ vários pedidos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ELEMENTO",
+        "NormalizedGridText": "ELEMENTO",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A part or aspect of something abstract or physical.",
+        "ExampleSentence": "Cada _____ da interface está bem equilibrado."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "URGÊNCIA",
+        "NormalizedGridText": "URGENCIA",
+        "Level": "B2",
+        "Category": "Health",
+        "TurkishMeaning": "A serious, unexpected, and often dangerous situation requiring immediate action.",
+        "ExampleSentence": "Mantém a calma em caso de _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ENTUSIASMO",
+        "NormalizedGridText": "ENTUSIASMO",
+        "Level": "B2",
+        "Category": "Emotions",
+        "TurkishMeaning": "Intense and eager enjoyment, interest, or approval.",
+        "ExampleSentence": "Ele começou o desafio com grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXIGÊNCIA",
+        "NormalizedGridText": "EXIGENCIA",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "An urgent need or demand.",
+        "ExampleSentence": "A aplicação adapta-se a cada _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXTENSÃO",
+        "NormalizedGridText": "EXTENSAO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "A part added to enlarge or prolong something; a file format suffix.",
+        "ExampleSentence": "Verifica a _____ do ficheiro antes de guardar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EVOLUÇÃO",
+        "NormalizedGridText": "EVOLUCAO",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The gradual development of something over time.",
+        "ExampleSentence": "A _____ tecnológica é muito rápida."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FATOR",
+        "NormalizedGridText": "FATOR",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "A circumstance, fact, or influence that contributes to a result.",
+        "ExampleSentence": "A regularidade é um _____ chave para aprender."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FLEXIBILIDADE",
+        "NormalizedGridText": "FLEXIBILIDADE",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The quality of bending easily or adapting to change.",
+        "ExampleSentence": "A _____ de horários ajuda a concentração."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FUNDAMENTAL",
+        "NormalizedGridText": "FUNDAMENTAL",
+        "Level": "B2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Forming a necessary base or core; of central importance.",
+        "ExampleSentence": "A segurança é um aspeto _____ do código."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "GERAÇÃO",
+        "NormalizedGridText": "GERACAO",
+        "Level": "B2",
+        "Category": "People",
+        "TurkishMeaning": "All of the people born and living at about the same time.",
+        "ExampleSentence": "Cada _____ tem os seus próprios desafios."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "JULGAMENTO",
+        "NormalizedGridText": "JULGAMENTO",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The ability to make considered decisions or form sensible opinions.",
+        "ExampleSentence": "Evita fazer um _____ precipitado."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IDENTIFICAR",
+        "NormalizedGridText": "IDENTIFICAR",
+        "Level": "B2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To establish or indicate who or what someone or something is.",
+        "ExampleSentence": "É fácil _____ o problema através dos registos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMPACTO",
+        "NormalizedGridText": "IMPACTO",
+        "Level": "B2",
+        "Category": "Nature",
+        "TurkishMeaning": "A marked effect or influence.",
+        "ExampleSentence": "Esta escolha teve um _____ muito positivo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMPLEMENTAR",
+        "NormalizedGridText": "IMPLEMENTAR",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "To put a decision, plan, or software feature into effect.",
+        "ExampleSentence": "Temos de _____ o suporte para seis línguas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INCENTIVO",
+        "NormalizedGridText": "INCENTIVO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "A thing that motivates or encourages one to do something.",
+        "ExampleSentence": "Ver o progresso é um excelente _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INDEPENDÊNCIA",
+        "NormalizedGridText": "INDEPENDENCIA",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The fact or state of being free from outside control.",
+        "ExampleSentence": "Alcançar a _____ financeira exige um plano."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INFORMAÇÃO",
+        "NormalizedGridText": "INFORMACAO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "Facts provided or learned about something or someone.",
+        "ExampleSentence": "Esta _____ é útil para completar o guia."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INICIATIVA",
+        "NormalizedGridText": "INICIATIVA",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The ability to assess and initiate things independently.",
+        "ExampleSentence": "Aprecio muito a tua _____ pessoal."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INOVAÇÃO",
+        "NormalizedGridText": "INOVACAO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "A new method, idea, or product.",
+        "ExampleSentence": "A _____ guia o futuro do desenvolvimento móvel."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTEGRAÇÃO",
+        "NormalizedGridText": "INTEGRACAO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "The action or process of combining parts into a whole.",
+        "ExampleSentence": "A _____ da base SQLite está concluída."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTENÇÃO",
+        "NormalizedGridText": "INTENCAO",
+        "Level": "B2",
+        "Category": "Emotions",
+        "TurkishMeaning": "A thing intended; an aim or plan.",
+        "ExampleSentence": "Tenho toda a _____ de aprender bem alemão."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTERAÇÃO",
+        "NormalizedGridText": "INTERACAO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "Reciprocal action or influence between people or systems.",
+        "ExampleSentence": "A _____ com a grelha deve ser fluida."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTERPRETAÇÃO",
+        "NormalizedGridText": "INTERPRETACAO",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The action of explaining the meaning of something.",
+        "ExampleSentence": "Esta _____ do texto é muito precisa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INVESTIMENTO",
+        "NormalizedGridText": "INVESTIMENTO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The action of investing time, effort, or money for future benefit.",
+        "ExampleSentence": "Estudar uma língua é um bom _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HIPÓTESE",
+        "NormalizedGridText": "HIPOTESE",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "A supposition or proposed explanation made on the basis of limited evidence.",
+        "ExampleSentence": "Vamos testar esta _____ com algumas experiências."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MANUTENÇÃO",
+        "NormalizedGridText": "MANUTENCAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The process of preserving a condition or situation.",
+        "ExampleSentence": "A _____ da rotina dá resultados duradouros."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MECANISMO",
+        "NormalizedGridText": "MECANISMO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "A system of parts working together in a machine or process.",
+        "ExampleSentence": "O _____ de atualização funciona bem."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MELHORIA",
+        "NormalizedGridText": "MELHORIA",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The act of making or becoming better.",
+        "ExampleSentence": "Há uma clara _____ na fluência oral."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MOTIVAÇÃO",
+        "NormalizedGridText": "MOTIVACAO",
+        "Level": "B2",
+        "Category": "Emotions",
+        "TurkishMeaning": "The reason or reasons one has for acting or behaving in a particular way.",
+        "ExampleSentence": "A _____ interna é mais forte do que a externa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NEGOCIAÇÃO",
+        "NormalizedGridText": "NEGOCIACAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "Discussion aimed at reaching an agreement.",
+        "ExampleSentence": "A _____ exigiu várias horas de conversa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ORGANIZAÇÃO",
+        "NormalizedGridText": "ORGANIZACAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The action of organizing something in an orderly manner.",
+        "ExampleSentence": "Uma boa _____ reduz o stress diário."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ORIENTAÇÃO",
+        "NormalizedGridText": "ORIENTACAO",
+        "Level": "B2",
+        "Category": "Travel",
+        "TurkishMeaning": "The determination of the relative position of something or oneself.",
+        "ExampleSentence": "O mapa facilita a _____ numa cidade nova."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OBSERVAÇÃO",
+        "NormalizedGridText": "OBSERVACAO",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The action or process of closely observing or monitoring.",
+        "ExampleSentence": "Fizeste uma _____ muito pertinente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OTIMIZAR",
+        "NormalizedGridText": "OTIMIZAR",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "To make the best or most effective use of a situation or resource.",
+        "ExampleSentence": "Precisamos _____ o tempo de carregamento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PARTICIPAÇÃO",
+        "NormalizedGridText": "PARTICIPACAO",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The action of taking part in something.",
+        "ExampleSentence": "A _____ ativa torna o clube mais interessante."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERCEÇÃO",
+        "NormalizedGridText": "PERCECAO",
+        "Level": "B2",
+        "Category": "Emotions",
+        "TurkishMeaning": "The ability to see, hear, or become aware of something through the senses.",
+        "ExampleSentence": "As cores influenciam a _____ da interface."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PLANEAMENTO",
+        "NormalizedGridText": "PLANEAMENTO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The process of making plans for something.",
+        "ExampleSentence": "O _____ semanal ajuda a manter o foco."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "POTENCIAL",
+        "NormalizedGridText": "POTENCIAL",
+        "Level": "B2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Having or showing the capacity to develop into something in the future.",
+        "ExampleSentence": "Esta aplicação tem um grande _____ de crescimento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRECAUÇÃO",
+        "NormalizedGridText": "PRECAUCAO",
+        "Level": "B2",
+        "Category": "Health",
+        "TurkishMeaning": "A measure taken in advance to prevent something dangerous or unpleasant.",
+        "ExampleSentence": "Fiz uma cópia de segurança por simples _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRECISÃO",
+        "NormalizedGridText": "PRECISAO",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "A clarification or exact detail to make something accurate.",
+        "ExampleSentence": "Esta _____ torna a regra muito mais clara."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PREFERÊNCIA",
+        "NormalizedGridText": "PREFERENCIA",
+        "Level": "B2",
+        "Category": "Daily Life",
+        "TurkishMeaning": "A greater liking for one alternative over another.",
+        "ExampleSentence": "A tua _____ de idioma fica guardada localmente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DESEMPENHO",
+        "NormalizedGridText": "DESEMPENHO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "An action or process of carrying out a task; execution speed.",
+        "ExampleSentence": "O _____ no Android é rápido e estável."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRIORIDADE",
+        "NormalizedGridText": "PRIORIDADE",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The fact or condition of being regarded or treated as more important.",
+        "ExampleSentence": "Corrigir este erro é a nossa _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROCEDIMENTO",
+        "NormalizedGridText": "PROCEDIMENTO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "An established or official way of doing something.",
+        "ExampleSentence": "Segue o _____ passo a passo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRODUTIVIDADE",
+        "NormalizedGridText": "PRODUTIVIDADE",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The effectiveness of productive effort.",
+        "ExampleSentence": "Pausas curtas aumentam a _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROFISSIONAL",
+        "NormalizedGridText": "PROFISSIONAL",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "Relating to or connected with a profession; competent.",
+        "ExampleSentence": "A interface tem um aspeto limpo e _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROTEÇÃO",
+        "NormalizedGridText": "PROTECAO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "The action of keeping someone or something safe from harm.",
+        "ExampleSentence": "A _____ de dados exige protocolos seguros."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "REALIZAÇÃO",
+        "NormalizedGridText": "REALIZACAO",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The fulfillment or achievement of something desired or planned.",
+        "ExampleSentence": "A _____ deste projeto deixa-me orgulhoso."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RESISTÊNCIA",
+        "NormalizedGridText": "RESISTENCIA",
+        "Level": "B2",
+        "Category": "Health",
+        "TurkishMeaning": "The ability to withstand hardship, fatigue, or force.",
+        "ExampleSentence": "A corrida regular melhora a _____ física."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RESPONSABILIDADE",
+        "NormalizedGridText": "RESPONSABILIDADE",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "The state or fact of having a duty to deal with something.",
+        "ExampleSentence": "Cada um assume a _____ pelo seu código."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "REFERÊNCIA",
+        "NormalizedGridText": "REFERENCIA",
+        "Level": "B2",
+        "Category": "Education",
+        "TurkishMeaning": "The action of mentioning or alluding to something; a benchmark.",
+        "ExampleSentence": "Este manual é um excelente ponto de _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RESOLUÇÃO",
+        "NormalizedGridText": "RESOLUCAO",
+        "Level": "B2",
+        "Category": "Technology",
+        "TurkishMeaning": "A firm decision; also the detail an image or screen holds.",
+        "ExampleSentence": "Exporta o logótipo em alta _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SATISFAÇÃO",
+        "NormalizedGridText": "SATISFACAO",
+        "Level": "B2",
+        "Category": "Emotions",
+        "TurkishMeaning": "Fulfillment of one's wishes, expectations, or needs.",
+        "ExampleSentence": "Concluir o nível dá uma grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESTRATÉGIA",
+        "NormalizedGridText": "ESTRATEGIA",
+        "Level": "B2",
+        "Category": "Work",
+        "TurkishMeaning": "A plan of action designed to achieve a long-term or overall aim.",
+        "ExampleSentence": "A nossa _____ é adicionar seis línguas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AQUISIÇÃO",
+        "NormalizedGridText": "AQUISICAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The learning or developing of a skill, habit, or quality; a purchase.",
+        "ExampleSentence": "A _____ de uma nova língua exige prática regular."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "REFINAMENTO",
+        "NormalizedGridText": "REFINAMENTO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The process of making subtle improvements to something.",
+        "ExampleSentence": "O _____ do algoritmo reduziu o tempo de resposta."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ALINHAMENTO",
+        "NormalizedGridText": "ALINHAMENTO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "Arrangement in a straight line or in correct relative positions.",
+        "ExampleSentence": "O _____ entre o design e o código está impecável."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AMBIGUIDADE",
+        "NormalizedGridText": "AMBIGUIDADE",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The quality of being open to more than one interpretation.",
+        "ExampleSentence": "Uma boa especificação técnica elimina qualquer _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ANOMALIA",
+        "NormalizedGridText": "ANOMALIA",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "Something that deviates from what is standard, normal, or expected.",
+        "ExampleSentence": "Detetámos uma _____ nos registos do servidor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "APROFUNDAMENTO",
+        "NormalizedGridText": "APROFUNDAMENTO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "An in-depth study or detailed exploration of a subject.",
+        "ExampleSentence": "Este capítulo oferece um _____ histórico muito útil."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ARTICULAÇÃO",
+        "NormalizedGridText": "ARTICULACAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The formation of clear and distinct sounds in speech.",
+        "ExampleSentence": "Uma _____ clara melhora a compreensão oral."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ASSIMETRIA",
+        "NormalizedGridText": "ASSIMETRIA",
+        "Level": "C1",
+        "Category": "Design",
+        "TurkishMeaning": "Lack of equality or equivalence between parts or aspects.",
+        "ExampleSentence": "A _____ visual cria dinamismo na página."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ASSERÇÃO",
+        "NormalizedGridText": "ASSERCAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "A confident and forceful statement of fact or belief.",
+        "ExampleSentence": "Verifica sempre a _____ com testes automatizados."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ABSTRATO",
+        "NormalizedGridText": "ABSTRATO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "Existing in thought or as an idea but not having a physical existence.",
+        "ExampleSentence": "Este conceito é bastante _____ sem exemplos concretos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMPLEMENTAÇÃO",
+        "NormalizedGridText": "IMPLEMENTACAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The action of putting a plan or system into operation.",
+        "ExampleSentence": "A _____ da nova diretiva começa na segunda-feira."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AUTENTICAÇÃO",
+        "NormalizedGridText": "AUTENTICACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The process of verifying the identity of a user or system.",
+        "ExampleSentence": "A _____ segura protege os dados sensíveis."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AUTORIDADE",
+        "NormalizedGridText": "AUTORIDADE",
+        "Level": "C1",
+        "Category": "People",
+        "TurkishMeaning": "The quality of being trusted and respected as reliable or in command.",
+        "ExampleSentence": "Ela fala sempre com grande _____ e calma."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "APROXIMAÇÃO",
+        "NormalizedGridText": "APROXIMACAO",
+        "Level": "C1",
+        "Category": "Daily Life",
+        "TurkishMeaning": "The action of drawing nearer in space, time, or stance.",
+        "ExampleSentence": "O clube promove a _____ entre diferentes culturas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BIFURCAÇÃO",
+        "NormalizedGridText": "BIFURCACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The division of something into two branches or parts.",
+        "ExampleSentence": "No repositório há uma nova _____ de desenvolvimento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CALIBRAÇÃO",
+        "NormalizedGridText": "CALIBRACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The action of adjusting a device or algorithm for accuracy.",
+        "ExampleSentence": "A _____ dos parâmetros melhora bastante o resultado."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RECENSEAMENTO",
+        "NormalizedGridText": "RECENSEAMENTO",
+        "Level": "C1",
+        "Category": "Places",
+        "TurkishMeaning": "An official count or survey of a population or inventory.",
+        "ExampleSentence": "O _____ de vocabulário já chegou às seiscentas palavras."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CERTIFICAÇÃO",
+        "NormalizedGridText": "CERTIFICACAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "An official document attesting a status or level of achievement.",
+        "ExampleSentence": "Ele está a preparar-se para a _____ linguística C1."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CIRCUNSCREVER",
+        "NormalizedGridText": "CIRCUNSCREVER",
+        "Level": "C1",
+        "Category": "Verbs",
+        "TurkishMeaning": "To restrict something within limits; to isolate a problem.",
+        "ExampleSentence": "Precisamos de _____ o erro ao módulo Android."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COESÃO",
+        "NormalizedGridText": "COESAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The action or fact of forming a united whole.",
+        "ExampleSentence": "A _____ da equipa acelera cada lançamento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COLOCAÇÃO",
+        "NormalizedGridText": "COLOCACAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The habitual juxtaposition of a particular word with another.",
+        "ExampleSentence": "Esta _____ soa muito natural aos falantes nativos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COMPENSAÇÃO",
+        "NormalizedGridText": "COMPENSACAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "Something awarded or adjusted to balance a loss or effort.",
+        "ExampleSentence": "O descanso serve de _____ ao stress profissional."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COMPLEXIDADE",
+        "NormalizedGridText": "COMPLEXIDADE",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The state or quality of being intricate or complicated.",
+        "ExampleSentence": "Vamos reduzir a _____ do código separando camadas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONCEPTUAL",
+        "NormalizedGridText": "CONCEPTUAL",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "Relating to or based on mental concepts.",
+        "ExampleSentence": "Antes de programar definimos o modelo _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONCOMITÂNCIA",
+        "NormalizedGridText": "CONCOMITANCIA",
+        "Level": "C1",
+        "Category": "Time",
+        "TurkishMeaning": "The fact of occurring or existing at the same time.",
+        "ExampleSentence": "Em _____ com o lançamento atualizamos o guia."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PARTILHA",
+        "NormalizedGridText": "PARTILHA",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The act of sharing resources, files, or knowledge.",
+        "ExampleSentence": "A _____ de conhecimento faz todos crescerem."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONOTAÇÃO",
+        "NormalizedGridText": "CONOTACAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "An idea or feeling that a word invokes in addition to its literal meaning.",
+        "ExampleSentence": "Esta palavra tem uma _____ muito positiva."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONSCIÊNCIA",
+        "NormalizedGridText": "CONSCIENCIA",
+        "Level": "C1",
+        "Category": "Emotions",
+        "TurkishMeaning": "Knowledge or perception of a situation or fact; mindfulness.",
+        "ExampleSentence": "A _____ dos próprios limites guia a melhoria."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONSTÂNCIA",
+        "NormalizedGridText": "CONSTANCIA",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The quality of achieving a level of performance that does not vary.",
+        "ExampleSentence": "A _____ diária supera o esforço ocasional."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONTEXTUAL",
+        "NormalizedGridText": "CONTEXTUAL",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "Depending on or relating to the circumstances of a statement.",
+        "ExampleSentence": "O significado muda consoante o quadro _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONTRADIÇÃO",
+        "NormalizedGridText": "CONTRADICAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "A combination of statements or ideas that are opposed to one another.",
+        "ExampleSentence": "Há uma _____ entre a regra e o exemplo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONVERGÊNCIA",
+        "NormalizedGridText": "CONVERGENCIA",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The process or state of coming together from different directions.",
+        "ExampleSentence": "Procuramos uma _____ entre estética e usabilidade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CORRELAÇÃO",
+        "NormalizedGridText": "CORRELACAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "A mutual relationship or connection between two or more things.",
+        "ExampleSentence": "Existe uma clara _____ entre leitura e vocabulário."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CRONOLÓGICO",
+        "NormalizedGridText": "CRONOLOGICO",
+        "Level": "C1",
+        "Category": "Time",
+        "TurkishMeaning": "Starting with the earliest and following the order in which things occurred.",
+        "ExampleSentence": "Ordena os eventos por ordem _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DECIFRAÇÃO",
+        "NormalizedGridText": "DECIFRACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The conversion of encrypted or obscure text into understandable form.",
+        "ExampleSentence": "A _____ da mensagem exige a chave privada."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DEDUÇÃO",
+        "NormalizedGridText": "DEDUCAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The inference of particular instances by reference to a general rule.",
+        "ExampleSentence": "A tua _____ lógica está totalmente correta."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DELIMITAÇÃO",
+        "NormalizedGridText": "DELIMITACAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The action of fixing the boundary or limits of something.",
+        "ExampleSentence": "Uma clara _____ do âmbito evita atrasos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DETERIORAÇÃO",
+        "NormalizedGridText": "DETERIORACAO",
+        "Level": "C1",
+        "Category": "Health",
+        "TurkishMeaning": "The process of becoming progressively worse.",
+        "ExampleSentence": "Evita a _____ do desempenho limpando a cache."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIAGNÓSTICO",
+        "NormalizedGridText": "DIAGNOSTICO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The practice or techniques used to identify the nature of an issue.",
+        "ExampleSentence": "O _____ integrado assinala logo as anomalias."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DEFESA",
+        "NormalizedGridText": "DEFESA",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The action of protecting from harm or vulnerability.",
+        "ExampleSentence": "A encriptação é a primeira linha de _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIVERGÊNCIA",
+        "NormalizedGridText": "DIVERGENCIA",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The process or state of moving or drawing apart in opinion or path.",
+        "ExampleSentence": "A _____ de opiniões foi resolvida com diálogo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ELASTICIDADE",
+        "NormalizedGridText": "ELASTICIDADE",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The ability to adapt to new conditions or varying loads.",
+        "ExampleSentence": "A _____ da arquitetura suporta o crescimento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ÊNFASE",
+        "NormalizedGridText": "ENFASE",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "Special importance, value, or prominence given to something.",
+        "ExampleSentence": "Põe _____ nas palavras aprendidas com dificuldade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EQUIVALÊNCIA",
+        "NormalizedGridText": "EQUIVALENCIA",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The condition of being equal or interchangeable in value or meaning.",
+        "ExampleSentence": "Encontra a _____ exata entre os dois termos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXECUÇÃO",
+        "NormalizedGridText": "EXECUCAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The carrying out of a plan, order, or computer program.",
+        "ExampleSentence": "A _____ em dispositivos móveis é muito fluida."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXPLICITAR",
+        "NormalizedGridText": "EXPLICITAR",
+        "Level": "C1",
+        "Category": "Verbs",
+        "TurkishMeaning": "To state clearly and in detail, leaving no room for confusion.",
+        "ExampleSentence": "É melhor _____ a regra nos comentários."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXPOSIÇÃO",
+        "NormalizedGridText": "EXPOSICAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The state of being exposed to contact with something, like a language.",
+        "ExampleSentence": "A _____ diária acelera a memorização."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXTRAPOLAR",
+        "NormalizedGridText": "EXTRAPOLAR",
+        "Level": "C1",
+        "Category": "Verbs",
+        "TurkishMeaning": "To extend the application of a method or conclusion from known facts.",
+        "ExampleSentence": "Podemos _____ a tendência a partir dos dados mensais."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VIABILIDADE",
+        "NormalizedGridText": "VIABILIDADE",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The state or degree of being easily or conveniently done.",
+        "ExampleSentence": "Avaliamos a _____ técnica antes de começar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FILTRAGEM",
+        "NormalizedGridText": "FILTRAGEM",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The process of separating or selecting items based on criteria.",
+        "ExampleSentence": "A _____ por língua evita erros no crucigrama."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FINALIZAÇÃO",
+        "NormalizedGridText": "FINALIZACAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The act of completing and bringing something to a finished state.",
+        "ExampleSentence": "Estamos perto da _____ da versão móvel."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FORMULAÇÃO",
+        "NormalizedGridText": "FORMULACAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The action of devising or expressing a plan or idea clearly.",
+        "ExampleSentence": "Uma _____ precisa torna a definição intuitiva."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FRAGMENTAÇÃO",
+        "NormalizedGridText": "FRAGMENTACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The process or state of breaking into smaller parts.",
+        "ExampleSentence": "Evita a _____ de ficheiros com uma estrutura limpa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HIERARQUIA",
+        "NormalizedGridText": "HIERARQUIA",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "A system in which items or people are ranked one above the other.",
+        "ExampleSentence": "A _____ visual guia logo o olhar."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "GRADUALIDADE",
+        "NormalizedGridText": "GRADUALIDADE",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The quality of proceeding or changing by small steps or degrees.",
+        "ExampleSentence": "A _____ de A1 a C2 motiva quem estuda."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMPLICAÇÃO",
+        "NormalizedGridText": "IMPLICACAO",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The conclusion that can be drawn from something although not stated explicitly.",
+        "ExampleSentence": "Considera cada _____ desta alteração."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MISSÃO",
+        "NormalizedGridText": "MISSAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "A specific task or official responsibility assigned to someone.",
+        "ExampleSentence": "Ele cumpriu a sua _____ com grande rigor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INCLUSÃO",
+        "NormalizedGridText": "INCLUSAO",
+        "Level": "C1",
+        "Category": "People",
+        "TurkishMeaning": "The practice of providing equal access and opportunities.",
+        "ExampleSentence": "A _____ de várias línguas amplia o público."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INCOERÊNCIA",
+        "NormalizedGridText": "INCOERENCIA",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The quality of being illogical, inconsistent, or contradictory.",
+        "ExampleSentence": "Corrigimos a _____ nas cores do logótipo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INDICADOR",
+        "NormalizedGridText": "INDICADOR",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "A thing, especially a trend or fact, that indicates the state or level of something.",
+        "ExampleSentence": "A barra de progresso é um bom _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INDIVIDUALIDADE",
+        "NormalizedGridText": "INDIVIDUALIDADE",
+        "Level": "C1",
+        "Category": "People",
+        "TurkishMeaning": "The quality or character of a particular person or thing.",
+        "ExampleSentence": "Cada língua preserva a sua própria _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INFRAESTRUTURA",
+        "NormalizedGridText": "INFRAESTRUTURA",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The basic physical and organizational structures needed for operation.",
+        "ExampleSentence": "A _____ multilingue da base está pronta."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INICIALIZAR",
+        "NormalizedGridText": "INICIALIZAR",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "To set a system, variable, or database to its starting state.",
+        "ExampleSentence": "Ao iniciar, a aplicação deve _____ as tabelas SQLite."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTEGRIDADE",
+        "NormalizedGridText": "INTEGRIDADE",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The quality of being honest, strong, or uncorrupted (also data integrity).",
+        "ExampleSentence": "A _____ dos dados é garantida por índices únicos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTERDEPENDÊNCIA",
+        "NormalizedGridText": "INTERDEPENDENCIA",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The dependence of two or more people or modules on each other.",
+        "ExampleSentence": "Reduzimos a _____ entre interface e lógica."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTERLOCUTOR",
+        "NormalizedGridText": "INTERLOCUTOR",
+        "Level": "C1",
+        "Category": "People",
+        "TurkishMeaning": "A person who takes part in a dialogue or conversation.",
+        "ExampleSentence": "Ouve com atenção o teu _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTERPOLAÇÃO",
+        "NormalizedGridText": "INTERPOLACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The insertion of an intermediate value or variable inside text or data.",
+        "ExampleSentence": "Usamos _____ de strings em C#."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTUIÇÃO",
+        "NormalizedGridText": "INTUICAO",
+        "Level": "C1",
+        "Category": "Emotions",
+        "TurkishMeaning": "The ability to understand something immediately without conscious reasoning.",
+        "ExampleSentence": "Uma boa _____ guia as escolhas de design."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ITERAÇÃO",
+        "NormalizedGridText": "ITERACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The repetition of a process or utterance in development.",
+        "ExampleSentence": "Cada _____ melhora a qualidade do produto."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LEGITIMIDADE",
+        "NormalizedGridText": "LEGITIMIDADE",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "Conformity to the law or to established rules and standards.",
+        "ExampleSentence": "O certificado confirma a _____ do servidor."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LINEARIDADE",
+        "NormalizedGridText": "LINEARIDADE",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The quality of being arranged along a straight, logical progression.",
+        "ExampleSentence": "A _____ dos passos facilita a leitura."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MANUTENIBILIDADE",
+        "NormalizedGridText": "MANUTENIBILIDADE",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The ease with which a system or codebase can be maintained.",
+        "ExampleSentence": "Um código limpo aumenta a _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "METODOLOGIA",
+        "NormalizedGridText": "METODOLOGIA",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "A system of methods used in a particular area of study or activity.",
+        "ExampleSentence": "Seguimos uma _____ de desenvolvimento incremental."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MITIGAÇÃO",
+        "NormalizedGridText": "MITIGACAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The action of reducing the severity, seriousness, or impact of something.",
+        "ExampleSentence": "A atualização garante a _____ da vulnerabilidade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MODULARIDADE",
+        "NormalizedGridText": "MODULARIDADE",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The degree to which a system's components may be separated and recombined.",
+        "ExampleSentence": "A _____ simplifica a adição de novas línguas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MONITORIZAÇÃO",
+        "NormalizedGridText": "MONITORIZACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The act of observing and checking the progress or quality of something.",
+        "ExampleSentence": "A _____ contínua previne falhas imprevistas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NORMALIZAR",
+        "NormalizedGridText": "NORMALIZAR",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "To bring or return to a normal or standard form or state.",
+        "ExampleSentence": "É necessário _____ os acentos para a grelha A-Z."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HOMOGENEIDADE",
+        "NormalizedGridText": "HOMOGENEIDADE",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The quality or state of being all the same or all of the same kind.",
+        "ExampleSentence": "A _____ dos ícones torna a app profissional."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ÓTICA",
+        "NormalizedGridText": "OTICA",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "A particular perspective or way of viewing a situation.",
+        "ExampleSentence": "Nessa _____, faz sentido adicionar o português."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PARÂMETRO",
+        "NormalizedGridText": "PARAMETRO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "A numerical or other measurable factor defining a system.",
+        "ExampleSentence": "Passa o código da língua como _____ ao comando."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERMANÊNCIA",
+        "NormalizedGridText": "PERMANENCIA",
+        "Level": "C1",
+        "Category": "Time",
+        "TurkishMeaning": "The state or quality of lasting or remaining unchanged indefinitely.",
+        "ExampleSentence": "A _____ do progresso fica guardada no SQLite."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERSISTÊNCIA",
+        "NormalizedGridText": "PERSISTENCIA",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "Firm or obstinate continuance; storing data beyond process lifetime.",
+        "ExampleSentence": "A _____ local permite jogar offline."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERTINÊNCIA",
+        "NormalizedGridText": "PERTINENCIA",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The quality or state of being closely connected or appropriate.",
+        "ExampleSentence": "Verifica a _____ das definições por nível."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PREDISPOSIÇÃO",
+        "NormalizedGridText": "PREDISPOSICAO",
+        "Level": "C1",
+        "Category": "People",
+        "TurkishMeaning": "A liability or tendency to excel at something or behave in a certain way.",
+        "ExampleSentence": "Ele tem uma _____ natural para línguas estrangeiras."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PREVALÊNCIA",
+        "NormalizedGridText": "PREVALENCIA",
+        "Level": "C1",
+        "Category": "Education",
+        "TurkishMeaning": "The fact or condition of being widespread or more common.",
+        "ExampleSentence": "Há uma _____ de utilizadores móveis em Android."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROPENSÃO",
+        "NormalizedGridText": "PROPENSAO",
+        "Level": "C1",
+        "Category": "Emotions",
+        "TurkishMeaning": "An inclination or natural tendency to behave in a particular way.",
+        "ExampleSentence": "Ela mostra uma forte _____ para aprender sozinha."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RACIONALIZAR",
+        "NormalizedGridText": "RACIONALIZAR",
+        "Level": "C1",
+        "Category": "Verbs",
+        "TurkishMeaning": "To reorganize a process or system to increase its efficiency.",
+        "ExampleSentence": "Precisamos de _____ os ficheiros JSON numa pasta única."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "REDISTRIBUIÇÃO",
+        "NormalizedGridText": "REDISTRIBUICAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The action of distributing something again in a different way.",
+        "ExampleSentence": "A _____ do espaço na grelha está ótima."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "REPRODUTIBILIDADE",
+        "NormalizedGridText": "REPRODUTIBILIDADE",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The capacity to be reliably reproduced or repeated.",
+        "ExampleSentence": "Os testes automáticos garantem a _____ dos resultados."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RESILIÊNCIA",
+        "NormalizedGridText": "RESILIENCIA",
+        "Level": "C1",
+        "Category": "Emotions",
+        "TurkishMeaning": "The capacity to withstand or recover quickly from difficulties.",
+        "ExampleSentence": "A _____ é fundamental em projetos de longo prazo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RETROATIVIDADE",
+        "NormalizedGridText": "RETROATIVIDADE",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The quality of taking effect from a date in the past.",
+        "ExampleSentence": "A alteração não tem _____ nos registos antigos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RECONCILIAÇÃO",
+        "NormalizedGridText": "RECONCILIACAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The restoration of consistency between records or friendly relations.",
+        "ExampleSentence": "A _____ entre local e servidor correu bem."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESCALABILIDADE",
+        "NormalizedGridText": "ESCALABILIDADE",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The capacity to be changed in size or scale without losing performance.",
+        "ExampleSentence": "A _____ do módulo permite adicionar muitas línguas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SINERGIA",
+        "NormalizedGridText": "SINERGIA",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The interaction of elements producing a combined effect greater than the sum.",
+        "ExampleSentence": "Há uma ótima _____ entre grafismo e usabilidade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SUSTENTABILIDADE",
+        "NormalizedGridText": "SUSTENTABILIDADE",
+        "Level": "C1",
+        "Category": "Nature",
+        "TurkishMeaning": "The ability to be maintained at a certain rate or level.",
+        "ExampleSentence": "A _____ dos hábitos garante o sucesso."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "TRANSPARÊNCIA",
+        "NormalizedGridText": "TRANSPARENCIA",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The condition of being clear, open, and easy to perceive.",
+        "ExampleSentence": "A _____ nas definições ajuda o jogador."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RASTREABILIDADE",
+        "NormalizedGridText": "RASTREABILIDADE",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The ability to trace the history, application, or location of an item.",
+        "ExampleSentence": "Os registos asseguram a _____ das alterações."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VALIDAÇÃO",
+        "NormalizedGridText": "VALIDACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The action of checking or proving the validity or accuracy of something.",
+        "ExampleSentence": "A _____ das entradas protege a base de dados."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VERIFICAÇÃO",
+        "NormalizedGridText": "VERIFICACAO",
+        "Level": "C1",
+        "Category": "Work",
+        "TurkishMeaning": "The process of establishing the truth, accuracy, or validity of something.",
+        "ExampleSentence": "Uma _____ final está prevista antes da publicação."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SINCRONIZAÇÃO",
+        "NormalizedGridText": "SINCRONIZACAO",
+        "Level": "C1",
+        "Category": "Technology",
+        "TurkishMeaning": "The operation of coordinating two or more devices or datasets in time.",
+        "ExampleSentence": "A _____ dos dados é agora automática."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ABNEGAÇÃO",
+        "NormalizedGridText": "ABNEGACAO",
+        "Level": "C2",
+        "Category": "Emotions",
+        "TurkishMeaning": "The act of renouncing or rejecting something; self-denial.",
+        "ExampleSentence": "Trabalhou com rara _____ ao serviço da comunidade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ACUIDADE",
+        "NormalizedGridText": "ACUIDADE",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "Sharpness or keenness of thought, vision, or hearing.",
+        "ExampleSentence": "Resolveu a questão com extraordinária _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AFABULAÇÃO",
+        "NormalizedGridText": "AFABULACAO",
+        "Level": "C2",
+        "Category": "Entertainment",
+        "TurkishMeaning": "The act of inventing stories or crafting engaging narratives.",
+        "ExampleSentence": "O seu relato parecia mais _____ do que factos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AGNOSTICISMO",
+        "NormalizedGridText": "AGNOSTICISMO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "The belief that the existence of certain truths is unknown or unknowable.",
+        "ExampleSentence": "O seu _____ intelectual leva-o a verificar cada hipótese."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ALACREMENTE",
+        "NormalizedGridText": "ALACREMENTE",
+        "Level": "C2",
+        "Category": "Adverbs",
+        "TurkishMeaning": "With brisk and cheerful readiness.",
+        "ExampleSentence": "A equipa trabalhou _____ para cumprir o prazo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ANACRONISMO",
+        "NormalizedGridText": "ANACRONISMO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A thing belonging to a period other than that in which it exists.",
+        "ExampleSentence": "Inserir este termo moderno seria um claro _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ANTÍTESE",
+        "NormalizedGridText": "ANTITESE",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A person or thing that is the direct opposite of someone or something else.",
+        "ExampleSentence": "Esta abordagem é a exata _____ do método anterior."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "APORIA",
+        "NormalizedGridText": "APORIA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "An irresolvable internal contradiction or logical impasse.",
+        "ExampleSentence": "O filósofo analisa a _____ oculta no argumento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ARQUÉTIPO",
+        "NormalizedGridText": "ARQUETIPO",
+        "Level": "C2",
+        "Category": "Entertainment",
+        "TurkishMeaning": "A very typical example or original model of a certain person or thing.",
+        "ExampleSentence": "O herói solitário representa um _____ literário clássico."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AXIOMÁTICO",
+        "NormalizedGridText": "AXIOMATICO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Self-evident or unquestionable.",
+        "ExampleSentence": "Este princípio é considerado _____ em matemática."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "AVALIZAR",
+        "NormalizedGridText": "AVALIZAR",
+        "Level": "C2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To endorse, guarantee, or formally support a decision.",
+        "ExampleSentence": "A direção decidiu _____ a proposta técnica."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BIFURCADO",
+        "NormalizedGridText": "BIFURCADO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Divided into two branches or forks.",
+        "ExampleSentence": "O caminho _____ leva a dois vales distintos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "BAJULAR",
+        "NormalizedGridText": "BAJULAR",
+        "Level": "C2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To coax or flatter excessively in order to gain favor.",
+        "ExampleSentence": "Não vale a pena _____ o público com promessas vazias."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CADUCO",
+        "NormalizedGridText": "CADUCO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "No longer valid, obsolete, or short-lived.",
+        "ExampleSentence": "Esta regra antiga tornou-se totalmente _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CALIGRÁFICO",
+        "NormalizedGridText": "CALIGRAFICO",
+        "Level": "C2",
+        "Category": "Design",
+        "TurkishMeaning": "Relating to decorative handwriting or refined visual strokes.",
+        "ExampleSentence": "O título usa um elegante traço _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CAPCIOSO",
+        "NormalizedGridText": "CAPCIOSO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Intended to deceive or raise misleading objections.",
+        "ExampleSentence": "Ele fez uma pergunta _____ para confundir o orador."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CATEGÓRICO",
+        "NormalizedGridText": "CATEGORICO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Unambiguously explicit and direct.",
+        "ExampleSentence": "A sua recusa foi totalmente _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "QUIMÉRICO",
+        "NormalizedGridText": "QUIMERICO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Hoped for but illusory or impossible to achieve.",
+        "ExampleSentence": "Sem planeamento, o objetivo permanece _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CIRCUNLOCUÇÃO",
+        "NormalizedGridText": "CIRCUNLOCUCAO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "The use of many words where fewer would do, especially evasively.",
+        "ExampleSentence": "Evita qualquer _____ e explica o conceito diretamente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COERCITIVO",
+        "NormalizedGridText": "COERCITIVO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Relating to or using force or threats to ensure compliance.",
+        "ExampleSentence": "Um tom _____ prejudica a colaboração."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONLUIO",
+        "NormalizedGridText": "CONLUIO",
+        "Level": "C2",
+        "Category": "Work",
+        "TurkishMeaning": "Secret or illegal cooperation to deceive others.",
+        "ExampleSentence": "A investigação exclui qualquer forma de _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COMPÊNDIO",
+        "NormalizedGridText": "COMPENDIO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A collection of concise but detailed information about a subject.",
+        "ExampleSentence": "Este volume é um ótimo _____ de história moderna."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONGÉNITO",
+        "NormalizedGridText": "CONGENITO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Present from birth; inherent in nature.",
+        "ExampleSentence": "Tem uma aptidão quase _____ para resolver enigmas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONJETURA",
+        "NormalizedGridText": "CONJETURA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "An opinion or conclusion formed on the basis of incomplete information.",
+        "ExampleSentence": "Isso continua a ser apenas uma _____ sem provas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONSCIENTE",
+        "NormalizedGridText": "CONSCIENTE",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Aware of and responding to one's surroundings or situation.",
+        "ExampleSentence": "Ele estava plenamente _____ dos riscos da operação."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CONTÍGUO",
+        "NormalizedGridText": "CONTIGUO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Sharing a common border; touching or adjacent.",
+        "ExampleSentence": "As duas salas formam um espaço _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "COROLÁRIO",
+        "NormalizedGridText": "COROLARIO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A proposition that follows from one already proved.",
+        "ExampleSentence": "Este resultado é um _____ natural da teoria."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DEDUTIVO",
+        "NormalizedGridText": "DEDUTIVO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Characterized by inference of particular instances from a general law.",
+        "ExampleSentence": "O raciocínio _____ leva a conclusões rigorosas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DELETÉRIO",
+        "NormalizedGridText": "DELETERIO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Causing harm or damage.",
+        "ExampleSentence": "A falta de sono tem um efeito _____ na memória."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OBSOLETO",
+        "NormalizedGridText": "OBSOLETO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "No longer in common use; out of date.",
+        "ExampleSentence": "Este pacote antigo já está completamente _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIATRIBE",
+        "NormalizedGridText": "DIATRIBE",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A forceful and bitter verbal attack against someone or something.",
+        "ExampleSentence": "A reunião transformou-se numa longa _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DICOTOMIA",
+        "NormalizedGridText": "DICOTOMIA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A division or contrast between two things represented as entirely different.",
+        "ExampleSentence": "Supera a falsa _____ entre velocidade e qualidade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DIDÁTICO",
+        "NormalizedGridText": "DIDATICO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Intended to teach, sometimes excessively explanatory.",
+        "ExampleSentence": "O estilo do manual é claro e _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "DILETANTE",
+        "NormalizedGridText": "DILETANTE",
+        "Level": "C2",
+        "Category": "People",
+        "TurkishMeaning": "A person who cultivates an area of interest without real commitment.",
+        "ExampleSentence": "Evita uma abordagem _____ na segurança de dados."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ECLÉTICO",
+        "NormalizedGridText": "ECLETICO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Deriving ideas, style, or taste from a broad range of sources.",
+        "ExampleSentence": "Ele tem um gosto musical verdadeiramente _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EFÉMERO",
+        "NormalizedGridText": "EFEMERO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Lasting for a very short time.",
+        "ExampleSentence": "As modas passageiras têm um sucesso _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HEGEMONIA",
+        "NormalizedGridText": "HEGEMONIA",
+        "Level": "C2",
+        "Category": "Places",
+        "TurkishMeaning": "Leadership or dominance, especially by one country or social group.",
+        "ExampleSentence": "Nenhum modelo único mantém a _____ para sempre."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ELUCIDAR",
+        "NormalizedGridText": "ELUCIDAR",
+        "Level": "C2",
+        "Category": "Verbs",
+        "TurkishMeaning": "To make something clear; to explain.",
+        "ExampleSentence": "Os exemplos servem para _____ os pontos complexos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EMPÍRICO",
+        "NormalizedGridText": "EMPIRICO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Based on observation or experience rather than pure theory.",
+        "ExampleSentence": "Esta escolha baseia-se em dados _____ fiáveis."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ENIGMÁTICO",
+        "NormalizedGridText": "ENIGMATICO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Difficult to interpret or understand; mysterious.",
+        "ExampleSentence": "O final do romance permanece propositadamente _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EPISTEMOLOGIA",
+        "NormalizedGridText": "EPISTEMOLOGIA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "The theory of knowledge, especially regarding its methods and validity.",
+        "ExampleSentence": "A _____ estuda como construímos o conhecimento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EQUÍVOCO",
+        "NormalizedGridText": "EQUIVOCO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "Open to more than one interpretation; ambiguous.",
+        "ExampleSentence": "Uma explicação precisa previne qualquer _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "HERMENÊUTICA",
+        "NormalizedGridText": "HERMENEUTICA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "The branch of knowledge dealing with interpretation of texts.",
+        "ExampleSentence": "A _____ ajuda a compreender o contexto histórico."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ERUDITO",
+        "NormalizedGridText": "ERUDITO",
+        "Level": "C2",
+        "Category": "People",
+        "TurkishMeaning": "Having or showing great knowledge or learning.",
+        "ExampleSentence": "O professor é um _____ especialista em línguas antigas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXEGESE",
+        "NormalizedGridText": "EXEGESE",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "Critical explanation or interpretation of a text.",
+        "ExampleSentence": "O ensaio propõe uma _____ rigorosa do documento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EMINENTE",
+        "NormalizedGridText": "EMINENTE",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Distinguished, famous, and respected within a sphere.",
+        "ExampleSentence": "Agradecemos ao _____ convidado pela sua intervenção."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ESOTÉRICO",
+        "NormalizedGridText": "ESOTERICO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Intended for or understood by only a small number of people.",
+        "ExampleSentence": "O código usa uma sintaxe demasiado _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EXAUSTIVO",
+        "NormalizedGridText": "EXAUSTIVO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Including or considering all elements or aspects; fully comprehensive.",
+        "ExampleSentence": "A documentação fornece um guia _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ETÉREO",
+        "NormalizedGridText": "ETEREO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Extremely delicate and light in a way that seems unearthly.",
+        "ExampleSentence": "A luz da manhã criava uma atmosfera _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "EUFONIA",
+        "NormalizedGridText": "EUFONIA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "The quality of being pleasing to the ear.",
+        "ExampleSentence": "A poesia procura sempre a _____ das palavras."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ELOQUÊNCIA",
+        "NormalizedGridText": "ELOQUENCIA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "Fluent or persuasive speaking or writing.",
+        "ExampleSentence": "Ele fala inglês com uma _____ crescente."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FALACIOSO",
+        "NormalizedGridText": "FALACIOSO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Based on a mistaken belief; deceptive or misleading.",
+        "ExampleSentence": "Esta suposição revelou-se _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FILANTROPIA",
+        "NormalizedGridText": "FILANTROPIA",
+        "Level": "C2",
+        "Category": "People",
+        "TurkishMeaning": "The desire to promote the welfare of others.",
+        "ExampleSentence": "A sua _____ apoiou muitas escolas locais."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "FLEUMÁTICO",
+        "NormalizedGridText": "FLEUMATICO",
+        "Level": "C2",
+        "Category": "People",
+        "TurkishMeaning": "Having an unemotional and stolidly calm disposition.",
+        "ExampleSentence": "Ele permanece _____ mesmo sob forte pressão."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PIVÔ",
+        "NormalizedGridText": "PIVO",
+        "Level": "C2",
+        "Category": "Work",
+        "TurkishMeaning": "The central point on which a mechanism or strategy turns.",
+        "ExampleSentence": "O motor de busca é o _____ da aplicação."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LOQUAZ",
+        "NormalizedGridText": "LOQUAZ",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Tending to talk a great deal; talkative.",
+        "ExampleSentence": "O texto perde força quando fica demasiado _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IDIOSSINCRASIA",
+        "NormalizedGridText": "IDIOSSINCRASIA",
+        "Level": "C2",
+        "Category": "People",
+        "TurkishMeaning": "A mode of behavior or way of thought peculiar to an individual.",
+        "ExampleSentence": "Cada língua tem as suas próprias _____ gramaticais."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMANENTE",
+        "NormalizedGridText": "IMANENTE",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Existing or operating within; inherent.",
+        "ExampleSentence": "O princípio de equilíbrio é _____ à natureza."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMPECÁVEL",
+        "NormalizedGridText": "IMPECAVEL",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "In accordance with the highest standards; faultless.",
+        "ExampleSentence": "O aspeto gráfico do logótipo está _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMPERATIVO",
+        "NormalizedGridText": "IMPERATIVO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Of vital importance; crucial.",
+        "ExampleSentence": "É _____ atualizar a biblioteca por segurança."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMPERTURBÁVEL",
+        "NormalizedGridText": "IMPERTURBAVEL",
+        "Level": "C2",
+        "Category": "Emotions",
+        "TurkishMeaning": "Unable to be upset or excited; calm.",
+        "ExampleSentence": "Continuou a apresentação de forma _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IMPRESCINDÍVEL",
+        "NormalizedGridText": "IMPRESCINDIVEL",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Impossible to do without; indispensable.",
+        "ExampleSentence": "A fase de testes é _____ antes do lançamento."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INABALÁVEL",
+        "NormalizedGridText": "INABALAVEL",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Unshaken, firm, and steadfast.",
+        "ExampleSentence": "Ela mantém uma confiança _____ no projeto."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INELUTÁVEL",
+        "NormalizedGridText": "INELUTAVEL",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Unable to be resisted or avoided; inescapable.",
+        "ExampleSentence": "A evolução tecnológica é um processo _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INEQUÍVOCO",
+        "NormalizedGridText": "INEQUIVOCO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Leaving no doubt; unambiguous.",
+        "ExampleSentence": "O registo mostra um erro _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INFALÍVEL",
+        "NormalizedGridText": "INFALIVEL",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Incapable of making mistakes or being wrong.",
+        "ExampleSentence": "Nenhum sistema humano é totalmente _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INFERÊNCIA",
+        "NormalizedGridText": "INFERENCIA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A conclusion reached on the basis of evidence and reasoning.",
+        "ExampleSentence": "A _____ estatística ajuda a prever tendências."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INFLEXÍVEL",
+        "NormalizedGridText": "INFLEXIVEL",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Unwilling to change or compromise; rigid.",
+        "ExampleSentence": "Uma regra demasiado _____ prejudica a usabilidade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTELECTUAL",
+        "NormalizedGridText": "INTELECTUAL",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "Relating to the intellect and analytical thought.",
+        "ExampleSentence": "Resolver palavras cruzadas é um bom exercício _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "INTRÍNSECO",
+        "NormalizedGridText": "INTRINSECO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Belonging naturally; essential.",
+        "ExampleSentence": "O valor _____ do projeto está na simplicidade."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "IRREVOGÁVEL",
+        "NormalizedGridText": "IRREVOGAVEL",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Not able to be changed, reversed, or recovered.",
+        "ExampleSentence": "Eliminar o ficheiro é uma ação _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LACÓNICO",
+        "NormalizedGridText": "LACONICO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Using very few words; concise to the point of seeming curt.",
+        "ExampleSentence": "A mensagem de erro era demasiado _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "LIMPIDEZ",
+        "NormalizedGridText": "LIMPIDEZ",
+        "Level": "C2",
+        "Category": "Design",
+        "TurkishMeaning": "Clarity and transparency in style, thought, or image.",
+        "ExampleSentence": "A _____ da interface agrada logo aos utilizadores."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "CLARIVIDÊNCIA",
+        "NormalizedGridText": "CLARIVIDENCIA",
+        "Level": "C2",
+        "Category": "Work",
+        "TurkishMeaning": "The ability to perceive matters clearly and plan wisely.",
+        "ExampleSentence": "Prever seis línguas demonstra grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MAGNÂNIMO",
+        "NormalizedGridText": "MAGNANIMO",
+        "Level": "C2",
+        "Category": "People",
+        "TurkishMeaning": "Generous or forgiving, especially toward a rival.",
+        "ExampleSentence": "Foi _____ ao aceitar as desculpas."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "MALEÁVEL",
+        "NormalizedGridText": "MALEAVEL",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Easily influenced, shaped, or adapted.",
+        "ExampleSentence": "Esta estrutura de dados é muito _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "METÁFORA",
+        "NormalizedGridText": "METAFORA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A figure of speech applied to an object not literally applicable.",
+        "ExampleSentence": "Os degraus do logótipo são uma _____ de progresso."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "METICULOSO",
+        "NormalizedGridText": "METICULOSO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Showing great attention to detail; very careful and precise.",
+        "ExampleSentence": "Um controlo _____ evita falhas em produção."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "NEOLOGISMO",
+        "NormalizedGridText": "NEOLOGISMO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A newly coined word or expression.",
+        "ExampleSentence": "A informática introduz frequentemente um novo _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OBSOLESCÊNCIA",
+        "NormalizedGridText": "OBSOLESCENCIA",
+        "Level": "C2",
+        "Category": "Technology",
+        "TurkishMeaning": "The process of becoming outdated or no longer used.",
+        "ExampleSentence": "Atualiza os pacotes para evitar a _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ONISCIENTE",
+        "NormalizedGridText": "ONISCIENTE",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Knowing everything.",
+        "ExampleSentence": "O narrador do romance é _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "OXÍMORO",
+        "NormalizedGridText": "OXIMORO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A figure of speech combining contradictory terms.",
+        "ExampleSentence": "Um silêncio ensurdecedor é um _____ clássico."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PARADIGMA",
+        "NormalizedGridText": "PARADIGMA",
+        "Level": "C2",
+        "Category": "Technology",
+        "TurkishMeaning": "A typical example, pattern, or model of something.",
+        "ExampleSentence": "MVVM é um _____ muito usado em .NET MAUI."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PARADOXO",
+        "NormalizedGridText": "PARADOXO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "A seemingly absurd statement that may prove to be true.",
+        "ExampleSentence": "Simplificar dá mais controlo: um belo _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERENTÓRIO",
+        "NormalizedGridText": "PERENTORIO",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Insisting on immediate attention or obedience.",
+        "ExampleSentence": "O prazo de entrega era _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PERSPICAZ",
+        "NormalizedGridText": "PERSPICAZ",
+        "Level": "C2",
+        "Category": "People",
+        "TurkishMeaning": "Having a ready insight into and understanding of things.",
+        "ExampleSentence": "Um observador _____ nota logo o detalhe."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PLEONASMO",
+        "NormalizedGridText": "PLEONASMO",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "The use of more words than are necessary to convey meaning.",
+        "ExampleSentence": "Elimina qualquer _____ para simplificar o texto."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "POLIVALENTE",
+        "NormalizedGridText": "POLIVALENTE",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Having many different functions or skills; versatile.",
+        "ExampleSentence": "É um programador _____ com bom gosto visual."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRAGMATISMO",
+        "NormalizedGridText": "PRAGMATISMO",
+        "Level": "C2",
+        "Category": "Work",
+        "TurkishMeaning": "A practical approach that evaluates ideas by their results.",
+        "ExampleSentence": "O _____ ajuda a entregar projetos a tempo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PRERROGATIVA",
+        "NormalizedGridText": "PRERROGATIVA",
+        "Level": "C2",
+        "Category": "Work",
+        "TurkishMeaning": "A right or privilege exclusive to a particular person or class.",
+        "ExampleSentence": "A segurança continua a ser uma _____ da equipa."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROCLIVIDADE",
+        "NormalizedGridText": "PROCLIVIDADE",
+        "Level": "C2",
+        "Category": "Emotions",
+        "TurkishMeaning": "A tendency to choose or do something regularly.",
+        "ExampleSentence": "Tem uma _____ natural para desafios lógicos."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "PROLIXIDADE",
+        "NormalizedGridText": "PROLIXIDADE",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "The quality of using too many words; wordiness.",
+        "ExampleSentence": "Evita a _____ nas definições do jogo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "QUINTESSÊNCIA",
+        "NormalizedGridText": "QUINTESSENCIA",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "The most perfect or typical example of a quality or class.",
+        "ExampleSentence": "Esta interface é a _____ da clareza."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "RETICÊNCIA",
+        "NormalizedGridText": "RETICENCIA",
+        "Level": "C2",
+        "Category": "Emotions",
+        "TurkishMeaning": "The quality of not revealing one's thoughts or feelings readily.",
+        "ExampleSentence": "Fala sem _____ das melhorias necessárias."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SAGACIDADE",
+        "NormalizedGridText": "SAGACIDADE",
+        "Level": "C2",
+        "Category": "People",
+        "TurkishMeaning": "The quality of having acute mental discernment and practical sense.",
+        "ExampleSentence": "Conduziu o projeto com grande _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "SÍNTESE",
+        "NormalizedGridText": "SINTESE",
+        "Level": "C2",
+        "Category": "Education",
+        "TurkishMeaning": "The combination of ideas to form a concise theory or summary.",
+        "ExampleSentence": "A força do design está na _____."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "UBIQUIDADE",
+        "NormalizedGridText": "UBIQUIDADE",
+        "Level": "C2",
+        "Category": "Technology",
+        "TurkishMeaning": "The fact of appearing everywhere or being very common.",
+        "ExampleSentence": "A _____ dos smartphones transforma a aprendizagem."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VERAZ",
+        "NormalizedGridText": "VERAZ",
+        "Level": "C2",
+        "Category": "Adjectives",
+        "TurkishMeaning": "Speaking or representing the truth; truthful.",
+        "ExampleSentence": "Este relatório fornece um balanço _____ e completo."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "VOLATILIDADE",
+        "NormalizedGridText": "VOLATILIDADE",
+        "Level": "C2",
+        "Category": "Work",
+        "TurkishMeaning": "Liability to change rapidly and unpredictably.",
+        "ExampleSentence": "Uma arquitetura sólida reduz a _____ do código."
+    },
+    {
+        "LanguageCode": "pt",
+        "Text": "ZÉFIRO",
+        "NormalizedGridText": "ZEFIRO",
+        "Level": "C2",
+        "Category": "Nature",
+        "TurkishMeaning": "A soft, gentle breeze.",
+        "ExampleSentence": "Um suave _____ refrescava a varanda à noite."
+    }
+]

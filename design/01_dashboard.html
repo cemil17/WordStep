@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordStep — Home</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="f08b17cb93884610===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-indigo': '#3F51B5',
+                        'warm-amber': '#FFB300',
+                        'soft-off-white': '#F8F9FA',
+                        'accent': '#FFB300',
+                        'on-accent': '#281900',
+                        'accent-container': '#FFEEDA',
+                        'on-accent-container': '#432C00',
+                        'success': '#2E7D32',
+                        'on-success': '#FFFFFF',
+                        'light-primary': '#3F51B5',
+                        'light-on-primary': '#FFFFFF',
+                        'light-primary-container': '#DEE0FF',
+                        'light-on-primary-container': '#08218A',
+                        'light-primary-soft': '#F0EFFF',
+                        'light-surface': '#F8F9FA',
+                        'light-surface-card': '#FFFFFF',
+                        'light-surface-container': '#F0F1F2',
+                        'light-on-surface': '#191B26',
+                        'light-on-surface-variant': '#5C5D6B',
+                        'light-outline': '#AAABAC',
+                        'light-outline-variant': '#E2E1F1',
+                        'dark-primary': '#BAC3FF',
+                        'dark-on-primary': '#08218A',
+                        'dark-primary-container': '#293CA0',
+                        'dark-on-primary-container': '#DEE0FF',
+                        'dark-primary-soft': '#191B26',
+                        'dark-surface': '#12131A',
+                        'dark-surface-card': '#1B1D26',
+                        'dark-surface-container': '#262834',
+                        'dark-on-surface': '#F0F1F2',
+                        'dark-on-surface-variant': '#AAAAB9',
+                        'dark-outline': '#757684',
+                        'dark-outline-variant': '#2E303B',
+                    },
+                    borderRadius: {
+                        'sm': '6px',
+                        'DEFAULT': '10px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        'full': '9999px',
+                    },
+                    spacing: {
+                        'gutter-xs': '4px',
+                        'gutter-sm': '8px',
+                        'gutter-md': '12px',
+                        'gutter-lg': '16px',
+                        'gutter-xl': '20px',
+                        'section': '24px',
+                        'page-margin': '20px',
+                    },
+                    fontFamily: {
+                        'display': ['"Red Hat Display"', 'sans-serif'],
+                        'headline': ['"Red Hat Display"', 'sans-serif'],
+                        'title': ['"Red Hat Display"', 'sans-serif'],
+                        'body': ['"Commissioner"', 'sans-serif'],
+                        'label': ['"Commissioner"', 'sans-serif'],
+                        'metric': ['"Reddit Mono"', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+                        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+                        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+                        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+                        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+                        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+                        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+                        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+                        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+                        'metric-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+                    },
+                    transitionDuration: {
+                        'state-change': '120ms',
+                        'surface-enter': '240ms',
+                    },
+                    transitionDelay: {
+                        'state-change': '0ms',
+                        'surface-enter': '0ms',
+                    },
+                    transitionTimingFunction: {
+                        'state-change': 'ease-out',
+                        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+                    },
+                },
+            },
+        };
+        if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@500;600;700;800&amp;family=Reddit+Mono:wght@500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined,
+        .material-symbols-rounded,
+        .material-symbols-sharp,
+        .material-icons {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            box-sizing: content-box;
+            overflow: hidden;
+            white-space: nowrap;
+            direction: ltr;
+            vertical-align: middle;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div class="min-h-[884px] w-full max-w-[430px] mx-auto px-page-margin py-section flex flex-col justify-between gap-section"
+        data-stitch-vh="min-h-[884px]===min-h-screen">
+
+        <div class="flex flex-col gap-section">
+            <!-- Top Header -->
+            <header class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex items-center gap-gutter-sm">
+                        <span
+                            class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-primary text-light-on-primary shadow-sm"
+                            aria-hidden="true">
+                            <span class="material-symbols-outlined text-[18px]">grid_on</span>
+                        </span>
+                        <span class="font-headline text-title-md text-light-on-surface"
+                            data-design-text-token="title-md">WordStep</span>
+                    </div>
+
+                    <div class="flex items-center gap-gutter-sm">
+                        <!-- COMPONENT: badge-numeric -->
+                        <span data-component-id="badge-numeric" data-component-type="badge"
+                            data-component-variant="numeric" role="status" aria-label="7 day streak"
+                            class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-accent-container text-on-accent-container">
+                            <span class="material-symbols-outlined text-[16px] text-warm-amber" aria-hidden="true"
+                                style="font-variation-settings: &#39;FILL&#39; 1;">local_fire_department</span>
+                            <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">7
+                                Days</span>
+                        </span>
+
+                        <!-- COMPONENT: badge-status -->
+                        <span data-component-id="badge-status" data-component-type="badge"
+                            data-component-variant="status" role="status" aria-label="342 total learned words"
+                            class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-soft text-light-on-primary-container">
+                            <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true"
+                                style="font-variation-settings: &#39;FILL&#39; 1;">menu_book</span>
+                            <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">342
+                                Words</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                    <!-- COMPONENT: typography-display -->
+                    <h1 data-component-id="typography-display" data-component-type="typography"
+                        data-component-variant="display" data-design-text-token="display-md-mobile"
+                        class="font-display text-display-md-mobile text-light-on-surface text-balance">Good morning,
+                        Maya</h1>
+                    <!-- COMPONENT: typography-body -->
+                    <p data-component-id="typography-body" data-component-type="typography"
+                        data-component-variant="body" data-design-text-token="body-md"
+                        class="font-body text-body-md text-light-on-surface-variant text-pretty">Ready for your daily
+                        vocabulary puzzle?</p>
+                </div>
+            </header>
+
+            <!-- Hero Section: Daily Coffee Break Puzzle -->
+            <section aria-labelledby="daily-puzzle-heading">
+                <!-- COMPONENT: card-action -->
+                <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+                    class="bg-light-surface-card rounded-xl p-gutter-xl shadow-[0_8px_24px_-4px_rgba(63,81,181,0.12),0_2px_6px_rgba(25,27,38,0.04)] flex flex-col gap-gutter-lg">
+                    <div class="flex items-start justify-between gap-gutter-lg">
+                        <div class="flex flex-col gap-gutter-xs flex-1">
+                            <div class="inline-flex items-center gap-gutter-xs">
+                                <span class="inline-block w-2 h-2 rounded-full bg-warm-amber" aria-hidden="true"></span>
+                                <span class="font-label text-label-sm text-light-primary uppercase tracking-wider"
+                                    data-design-text-token="label-sm">Today&#39;s Pick</span>
+                            </div>
+                            <h2 id="daily-puzzle-heading"
+                                class="font-headline text-headline-md text-light-on-surface text-balance"
+                                data-design-text-token="headline-md">
+                                Daily Coffee Break Puzzle
+                            </h2>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">
+                                5×5 mini grid • 10 fresh clues
+                            </p>
+                        </div>
+
+                        <!-- 5x5 Mini Crossword Grid Preview Icon -->
+                        <div aria-hidden="true"
+                            class="shrink-0 w-20 h-20 p-gutter-xs rounded-md bg-light-primary-soft grid grid-cols-5 grid-rows-5 gap-gutter-xs">
+                            <!-- Row 1 -->
+                            <span
+                                class="rounded-sm bg-light-surface-card flex items-center justify-center font-metric text-[9px] font-bold text-light-primary">W</span>
+                            <span
+                                class="rounded-sm bg-light-surface-card flex items-center justify-center font-metric text-[9px] font-bold text-light-primary">O</span>
+                            <span
+                                class="rounded-sm bg-light-surface-card flex items-center justify-center font-metric text-[9px] font-bold text-light-primary">R</span>
+                            <span
+                                class="rounded-sm bg-light-surface-card flex items-center justify-center font-metric text-[9px] font-bold text-light-primary">D</span>
+                            <span class="rounded-sm bg-light-primary"></span>
+                            <!-- Row 2 -->
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-primary"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-primary"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <!-- Row 3 -->
+                            <span
+                                class="rounded-sm bg-warm-amber flex items-center justify-center font-metric text-[9px] font-bold text-on-accent">S</span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <!-- Row 4 -->
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-primary"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-primary"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <!-- Row 5 -->
+                            <span class="rounded-sm bg-light-primary"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                            <span class="rounded-sm bg-light-surface-card"></span>
+                        </div>
+                    </div>
+
+                    <footer class="flex items-center justify-between gap-gutter-md">
+                        <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums"
+                            data-design-text-token="body-sm">~4 min solve</span>
+                        <!-- COMPONENT: button-with-icon -->
+                        <button data-component-id="button-with-icon" data-component-type="button"
+                            data-component-variant="with-icon" type="button"
+                            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-transform duration-state-change ease-state-change cursor-pointer">
+                            <span class="material-symbols-outlined text-[18px]" aria-hidden="true"
+                                style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                            <span class="font-label text-label-lg" data-design-text-token="label-lg">Play Now</span>
+                        </button>
+                    </footer>
+                </article>
+            </section>
+
+            <!-- Main Body: 2-Column Grid of CEFR Level Cards -->
+            <main class="flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between">
+                    <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">CEFR
+                        Levels</h2>
+                    <span class="font-body text-body-sm text-light-on-surface-variant"
+                        data-design-text-token="body-sm">6 tracks</span>
+                </div>
+
+                <div class="grid grid-cols-2 items-stretch gap-gutter-md">
+                    <!-- A1 -->
+                    <!-- COMPONENT: card-interactive -->
+                    <a href="#level-a1" data-component-id="card-interactive" data-component-type="card"
+                        data-component-variant="interactive"
+                        class="h-full bg-light-surface-card rounded-lg p-gutter-lg shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] hover:shadow-[0_8px_20px_-4px_rgba(63,81,181,0.14)] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-transform duration-state-change ease-state-change flex flex-col justify-between gap-gutter-md">
+                        <div class="flex flex-col gap-gutter-xs">
+                            <div class="flex items-center justify-between gap-gutter-xs">
+                                <h3 class="font-headline text-headline-md text-light-primary"
+                                    data-design-text-token="headline-md">A1</h3>
+                                <span class="font-metric text-metric-md text-light-on-surface tabular-nums"
+                                    data-design-text-token="metric-md">100%</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Beginner</p>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"
+                            role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"
+                            aria-label="A1 Beginner 100% completed">
+                            <div class="h-full w-full rounded-full bg-warm-amber"></div>
+                        </div>
+                    </a>
+
+                    <!-- A2 -->
+                    <a href="#level-a2" data-component-id="card-interactive" data-component-type="card"
+                        data-component-variant="interactive"
+                        class="h-full bg-light-surface-card rounded-lg p-gutter-lg shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] hover:shadow-[0_8px_20px_-4px_rgba(63,81,181,0.14)] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-transform duration-state-change ease-state-change flex flex-col justify-between gap-gutter-md">
+                        <div class="flex flex-col gap-gutter-xs">
+                            <div class="flex items-center justify-between gap-gutter-xs">
+                                <h3 class="font-headline text-headline-md text-light-primary"
+                                    data-design-text-token="headline-md">A2</h3>
+                                <span class="font-metric text-metric-md text-light-on-surface tabular-nums"
+                                    data-design-text-token="metric-md">76%</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Elementary</p>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"
+                            role="progressbar" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100"
+                            aria-label="A2 Elementary 76% completed">
+                            <div class="h-full w-[76%] rounded-full bg-light-primary"></div>
+                        </div>
+                    </a>
+
+                    <!-- B1 -->
+                    <a href="#level-b1" data-component-id="card-interactive" data-component-type="card"
+                        data-component-variant="interactive"
+                        class="h-full bg-light-surface-card rounded-lg p-gutter-lg shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] hover:shadow-[0_8px_20px_-4px_rgba(63,81,181,0.14)] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-transform duration-state-change ease-state-change flex flex-col justify-between gap-gutter-md">
+                        <div class="flex flex-col gap-gutter-xs">
+                            <div class="flex items-center justify-between gap-gutter-xs">
+                                <h3 class="font-headline text-headline-md text-light-primary"
+                                    data-design-text-token="headline-md">B1</h3>
+                                <span class="font-metric text-metric-md text-light-on-surface tabular-nums"
+                                    data-design-text-token="metric-md">48%</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Intermediate</p>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"
+                            role="progressbar" aria-valuenow="48" aria-valuemin="0" aria-valuemax="100"
+                            aria-label="B1 Intermediate 48% completed">
+                            <div class="h-full w-[48%] rounded-full bg-light-primary"></div>
+                        </div>
+                    </a>
+
+                    <!-- B2 -->
+                    <a href="#level-b2" data-component-id="card-interactive" data-component-type="card"
+                        data-component-variant="interactive"
+                        class="h-full bg-light-surface-card rounded-lg p-gutter-lg shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] hover:shadow-[0_8px_20px_-4px_rgba(63,81,181,0.14)] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-transform duration-state-change ease-state-change flex flex-col justify-between gap-gutter-md">
+                        <div class="flex flex-col gap-gutter-xs">
+                            <div class="flex items-center justify-between gap-gutter-xs">
+                                <h3 class="font-headline text-headline-md text-light-primary"
+                                    data-design-text-token="headline-md">B2</h3>
+                                <span class="font-metric text-metric-md text-light-on-surface tabular-nums"
+                                    data-design-text-token="metric-md">24%</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Upper-Int.</p>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"
+                            role="progressbar" aria-valuenow="24" aria-valuemin="0" aria-valuemax="100"
+                            aria-label="B2 Upper-Intermediate 24% completed">
+                            <div class="h-full w-[24%] rounded-full bg-light-primary"></div>
+                        </div>
+                    </a>
+
+                    <!-- C1 -->
+                    <a href="#level-c1" data-component-id="card-interactive" data-component-type="card"
+                        data-component-variant="interactive"
+                        class="h-full bg-light-surface-card rounded-lg p-gutter-lg shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] hover:shadow-[0_8px_20px_-4px_rgba(63,81,181,0.14)] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-transform duration-state-change ease-state-change flex flex-col justify-between gap-gutter-md">
+                        <div class="flex flex-col gap-gutter-xs">
+                            <div class="flex items-center justify-between gap-gutter-xs">
+                                <h3 class="font-headline text-headline-md text-light-primary"
+                                    data-design-text-token="headline-md">C1</h3>
+                                <span class="font-metric text-metric-md text-light-on-surface tabular-nums"
+                                    data-design-text-token="metric-md">12%</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Advanced</p>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"
+                            role="progressbar" aria-valuenow="12" aria-valuemin="0" aria-valuemax="100"
+                            aria-label="C1 Advanced 12% completed">
+                            <div class="h-full w-[12%] rounded-full bg-light-primary"></div>
+                        </div>
+                    </a>
+
+                    <!-- C2 -->
+                    <a href="#level-c2" data-component-id="card-interactive" data-component-type="card"
+                        data-component-variant="interactive"
+                        class="h-full bg-light-surface-card rounded-lg p-gutter-lg shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] hover:shadow-[0_8px_20px_-4px_rgba(63,81,181,0.14)] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-transform duration-state-change ease-state-change flex flex-col justify-between gap-gutter-md">
+                        <div class="flex flex-col gap-gutter-xs">
+                            <div class="flex items-center justify-between gap-gutter-xs">
+                                <h3 class="font-headline text-headline-md text-light-primary"
+                                    data-design-text-token="headline-md">C2</h3>
+                                <span class="font-metric text-metric-md text-light-on-surface-variant tabular-nums"
+                                    data-design-text-token="metric-md">0%</span>
+                            </div>
+                            <p class="font-body text-body-sm text-light-on-surface-variant"
+                                data-design-text-token="body-sm">Mastery</p>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"
+                            role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"
+                            aria-label="C2 Mastery 0% completed">
+                            <div class="h-full w-0 rounded-full bg-light-primary"></div>
+                        </div>
+                    </a>
+                </div>
+            </main>
+        </div>
+
+        <!-- Bottom Bar: Compact Review Weak Words Card -->
+        <footer>
+            <!-- COMPONENT: card-interactive-2 -->
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card"
+                data-component-variant="interactive"
+                class="w-full bg-light-surface-card rounded-lg p-gutter-lg shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] hover:shadow-[0_8px_20px_-4px_rgba(63,81,181,0.14)] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-transform duration-state-change ease-state-change flex items-center justify-between gap-gutter-md cursor-pointer">
+                <div class="flex items-center gap-gutter-md">
+                    <span
+                        class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-accent-container text-on-accent-container shrink-0"
+                        aria-hidden="true">
+                        <span class="material-symbols-outlined text-[20px] text-warm-amber"
+                            style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+                    </span>
+                    <div class="flex flex-col">
+                        <h3 class="font-headline text-title-md text-light-on-surface tabular-nums"
+                            data-design-text-token="title-md">Review Weak Words (12)</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant"
+                            data-design-text-token="body-sm">Quick 2-minute refresher</p>
+                    </div>
+                </div>
+                <span
+                    class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-soft text-light-primary shrink-0"
+                    aria-hidden="true">
+                    <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+                </span>
+            </div>
+        </footer>
+
+    </div>
+
+
+</body>
+
+</html>

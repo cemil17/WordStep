@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WordStep.Application/WordStep.Application.csproj" />
+    <Project Path="src/WordStep.Domain/WordStep.Domain.csproj" />
+    <Project Path="src/WordStep.Infrastructure/WordStep.Infrastructure.csproj" />
+    <Project Path="src/WordStep.Mobile/WordStep.Mobile.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WordStep.UnitTests/WordStep.UnitTests.csproj" />
+  </Folder>
+</Solution>

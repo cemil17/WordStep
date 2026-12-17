@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- Stitch Design System: WordStep Light Palette -->
+    <Color x:Key="Primary">#3F51B5</Color>
+    <Color x:Key="OnPrimary">#FFFFFF</Color>
+    <Color x:Key="PrimaryContainer">#DEE0FF</Color>
+    <Color x:Key="OnPrimaryContainer">#08218A</Color>
+    <Color x:Key="PrimarySoft">#F0EFFF</Color>
+
+    <Color x:Key="WarmAmber">#FFB300</Color>
+    <Color x:Key="Accent">#FFB300</Color>
+    <Color x:Key="OnAccent">#281900</Color>
+    <Color x:Key="AccentContainer">#FFEEDA</Color>
+    <Color x:Key="OnAccentContainer">#432C00</Color>
+
+    <Color x:Key="Success">#2E7D32</Color>
+    <Color x:Key="OnSuccess">#FFFFFF</Color>
+    <Color x:Key="Emerald">#4CAF50</Color>
+    <Color x:Key="CompletedWord">#E8F5E9</Color>
+    <Color x:Key="OnCompletedWord">#1B5E20</Color>
+
+    <Color x:Key="Error">#E53935</Color>
+    <Color x:Key="OnError">#FFFFFF</Color>
+    <Color x:Key="ErrorContainer">#FFEBEE</Color>
+    <Color x:Key="OnErrorContainer">#B71C1C</Color>
+
+    <Color x:Key="Surface">#F8F9FA</Color>
+    <Color x:Key="SurfaceCard">#FFFFFF</Color>
+    <Color x:Key="SurfaceContainer">#F0F1F2</Color>
+    <Color x:Key="OnSurface">#191B26</Color>
+    <Color x:Key="OnSurfaceVariant">#5C5D6B</Color>
+    <Color x:Key="Outline">#AAABAC</Color>
+    <Color x:Key="OutlineVariant">#E2E1F1</Color>
+
+    <Color x:Key="ActiveRow">#E6ECFF</Color>
+    <Color x:Key="OnActiveRow">#191B26</Color>
+    <Color x:Key="GridBlock">#2E3440</Color>
+
+    <!-- Stitch Design System: WordStep Dark Palette -->
+    <Color x:Key="DarkPrimary">#BAC3FF</Color>
+    <Color x:Key="DarkOnPrimary">#08218A</Color>
+    <Color x:Key="DarkPrimaryContainer">#293CA0</Color>
+    <Color x:Key="DarkOnPrimaryContainer">#DEE0FF</Color>
+    <Color x:Key="DarkPrimarySoft">#191B26</Color>
+    <Color x:Key="DarkSurface">#12131A</Color>
+    <Color x:Key="DarkSurfaceCard">#1B1D26</Color>
+    <Color x:Key="DarkSurfaceContainer">#262834</Color>
+    <Color x:Key="DarkOnSurface">#F0F1F2</Color>
+    <Color x:Key="DarkOnSurfaceVariant">#AAAAB9</Color>
+    <Color x:Key="DarkOutline">#757684</Color>
+    <Color x:Key="DarkOutlineVariant">#2E303B</Color>
+
+    <!-- Legacy/Fallback Neutrals -->
+    <Color x:Key="Secondary">#DEE0FF</Color>
+    <Color x:Key="Tertiary">#293CA0</Color>
+    <Color x:Key="White">#FFFFFF</Color>
+    <Color x:Key="Black">#000000</Color>
+    <Color x:Key="OffBlack">#12131A</Color>
+    <Color x:Key="Gray100">#F0F1F2</Color>
+    <Color x:Key="Gray200">#E2E1F1</Color>
+    <Color x:Key="Gray300">#C8C8D4</Color>
+    <Color x:Key="Gray400">#AAABAC</Color>
+    <Color x:Key="Gray500">#757684</Color>
+    <Color x:Key="Gray600">#5C5D6B</Color>
+    <Color x:Key="Gray900">#191B26</Color>
+    <Color x:Key="Gray950">#12131A</Color>
+
+    <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource Primary}" />
+    <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource WarmAmber}" />
+    <SolidColorBrush x:Key="EmeraldBrush" Color="{StaticResource Emerald}" />
+    <SolidColorBrush x:Key="ErrorBrush" Color="{StaticResource Error}" />
+    <SolidColorBrush x:Key="SurfaceBrush" Color="{StaticResource Surface}" />
+    <SolidColorBrush x:Key="SurfaceCardBrush" Color="{StaticResource SurfaceCard}" />
+    <SolidColorBrush x:Key="WhiteBrush" Color="{StaticResource White}" />
+    <SolidColorBrush x:Key="BlackBrush" Color="{StaticResource Black}" />
+
+</ResourceDictionary>

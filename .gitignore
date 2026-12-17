@@ -1,0 +1,36 @@
+﻿# .NET
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+artifacts/
+coverage/
+
+# .NET MAUI
+**/Platforms/**/bin/
+**/Platforms/**/obj/
+*.apk
+*.aab
+*.ipa
+
+# IDE
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.*.local.json
+
+# Logs and crash reports
+*.log
+crash.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

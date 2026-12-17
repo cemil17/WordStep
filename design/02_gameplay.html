@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordStep — B1 Travel Gameplay</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="dbc41a79d3fc5a60===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-indigo': '#3F51B5',
+                        'warm-amber': '#FFB300',
+                        'soft-off-white': '#F8F9FA',
+                        'accent': '#FFB300',
+                        'on-accent': '#281900',
+                        'accent-container': '#FFEEDA',
+                        'on-accent-container': '#432C00',
+                        'success': '#2E7D32',
+                        'on-success': '#FFFFFF',
+                        'light-primary': '#3F51B5',
+                        'light-on-primary': '#FFFFFF',
+                        'light-primary-container': '#DEE0FF',
+                        'light-on-primary-container': '#08218A',
+                        'light-primary-soft': '#F0EFFF',
+                        'light-surface': '#F8F9FA',
+                        'light-surface-card': '#FFFFFF',
+                        'light-surface-container': '#F0F1F2',
+                        'light-on-surface': '#191B26',
+                        'light-on-surface-variant': '#5C5D6B',
+                        'light-outline': '#AAABAC',
+                        'light-outline-variant': '#E2E1F1',
+                        'light-active-row': '#E6ECFF',
+                        'light-on-active-row': '#191B26',
+                        'light-completed-word': '#E8F5E9',
+                        'light-on-completed-word': '#1B5E20',
+                        'light-emerald': '#4CAF50',
+                        'light-grid-block': '#2E3440',
+                        'dark-primary': '#BAC3FF',
+                        'dark-on-primary': '#08218A',
+                        'dark-primary-container': '#293CA0',
+                        'dark-on-primary-container': '#DEE0FF',
+                        'dark-primary-soft': '#191B26',
+                        'dark-surface': '#12131A',
+                        'dark-surface-card': '#1B1D26',
+                        'dark-surface-container': '#262834',
+                        'dark-on-surface': '#F0F1F2',
+                        'dark-on-surface-variant': '#AAAAB9',
+                        'dark-outline': '#757684',
+                        'dark-outline-variant': '#2E303B',
+                    },
+                    borderRadius: {
+                        'sm': '6px',
+                        'DEFAULT': '10px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        'full': '9999px',
+                    },
+                    spacing: {
+                        'gutter-xs': '4px',
+                        'gutter-sm': '8px',
+                        'gutter-md': '12px',
+                        'gutter-lg': '16px',
+                        'gutter-xl': '20px',
+                        'section': '24px',
+                        'page-margin': '20px',
+                    },
+                    fontFamily: {
+                        'display': ['"Red Hat Display"', 'sans-serif'],
+                        'headline': ['"Red Hat Display"', 'sans-serif'],
+                        'title': ['"Red Hat Display"', 'sans-serif'],
+                        'body': ['"Commissioner"', 'sans-serif'],
+                        'label': ['"Commissioner"', 'sans-serif'],
+                        'metric': ['"Reddit Mono"', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+                        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+                        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+                        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+                        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+                        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+                        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+                        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+                        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+                        'metric-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+                    },
+                    transitionDuration: {
+                        'state-change': '120ms',
+                        'surface-enter': '240ms',
+                    },
+                    transitionDelay: {
+                        'state-change': '0ms',
+                        'surface-enter': '0ms',
+                    },
+                    transitionTimingFunction: {
+                        'state-change': 'ease-out',
+                        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+                    },
+                },
+            },
+        };
+        if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@500;600;700;800&amp;family=Reddit+Mono:wght@500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined,
+        .material-symbols-rounded,
+        .material-symbols-sharp,
+        .material-icons {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            box-sizing: content-box;
+            overflow: hidden;
+            white-space: nowrap;
+            direction: ltr;
+            vertical-align: middle;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div class="min-h-[884px] w-full max-w-[430px] mx-auto flex flex-col justify-between gap-gutter-md pt-gutter-lg"
+        data-stitch-vh="min-h-[884px]===min-h-screen">
+
+        <!-- Top Bar -->
+        <header class="px-page-margin flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+                <!-- COMPONENT: button-icon -->
+                <a href="../home/WordStepHome.html" data-component-id="button-icon" data-component-type="button"
+                    data-component-variant="icon" aria-label="Back to home"
+                    class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-card text-light-on-surface shadow-sm hover:bg-light-primary-soft active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+                </a>
+
+                <!-- COMPONENT: badge-status -->
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status"
+                    role="status"
+                    class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-soft text-light-on-primary-container">
+                    <span class="font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">B1 -
+                        Travel</span>
+                </span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-card shadow-sm"
+                    aria-label="Elapsed time 2 minutes 45 seconds">
+                    <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant"
+                        aria-hidden="true">schedule</span>
+                    <span class="font-metric text-metric-md text-light-on-surface tabular-nums"
+                        data-design-text-token="metric-md">02:45</span>
+                </div>
+
+                <!-- Glowing Amber Hint Button -->
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button"
+                    data-component-variant="with-icon" type="button" id="hint-btn"
+                    class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-warm-amber text-on-accent shadow-[0_4px_14px_rgba(255,179,0,0.45)] hover:opacity-95 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-amber focus-visible:ring-offset-2 transition-transform duration-state-change ease-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true"
+                        style="font-variation-settings: &#39;FILL&#39; 1;">lightbulb</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Hint</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Upper Middle: 9x9 Crossword Puzzle Grid -->
+        <main class="px-page-margin flex-1 flex flex-col justify-center items-center gap-gutter-lg">
+            <div id="crossword-grid" role="grid" aria-label="9 by 9 English travel crossword puzzle"
+                class="w-full max-w-[350px] aspect-square grid grid-cols-9 grid-rows-9 gap-gutter-xs p-gutter-sm rounded-lg bg-light-surface-container shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)]">
+                <!-- Row 0: 1 ACROSS = PASSPORT (Completed - Emerald Green) -->
+                <button type="button" data-cell="0,0"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">
+                    <span
+                        class="absolute top-0 left-1 font-metric text-[9px] leading-none text-light-on-completed-word">1</span>P
+                </button>
+                <button type="button" data-cell="0,1"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">A</button>
+                <button type="button" data-cell="0,2"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">
+                    <span
+                        class="absolute top-0 left-1 font-metric text-[9px] leading-none text-light-on-completed-word">2</span>S
+                </button>
+                <button type="button" data-cell="0,3"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">S</button>
+                <button type="button" data-cell="0,4"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">P</button>
+                <button type="button" data-cell="0,5"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">
+                    <span
+                        class="absolute top-0 left-1 font-metric text-[9px] leading-none text-light-on-completed-word">3</span>O
+                </button>
+                <button type="button" data-cell="0,6"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">R</button>
+                <button type="button" data-cell="0,7"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">T</button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+
+                <!-- Row 1: 1D(A), 2D(U), 3D(N) -->
+                <button type="button" data-cell="1,0"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">A</button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="1,2"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer">U</button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="1,5"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer">N</button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+
+                <!-- Row 2: 1D(C), 2D(I), 3D(B) -->
+                <button type="button" data-cell="2,0"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">C</button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="2,2"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer">I</button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="2,5"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+
+                <!-- Row 3: 1D(K), 2D(T), 4 ACROSS = BOOK (Active Row in soft light blue, (3,6) selected in Deep Indigo) -->
+                <button type="button" data-cell="3,0"
+                    class="relative rounded-sm bg-light-completed-word border border-light-emerald flex items-center justify-center font-headline text-title-md text-light-on-completed-word cursor-pointer">K</button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="3,2"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer">T</button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="3,4"
+                    class="relative rounded-sm bg-light-active-row border border-light-primary-container flex items-center justify-center font-headline text-title-md text-light-on-active-row cursor-pointer">
+                    <span class="absolute top-0 left-1 font-metric text-[9px] leading-none text-light-primary">4</span>B
+                </button>
+                <button type="button" data-cell="3,5"
+                    class="relative rounded-sm bg-light-active-row border border-light-primary-container flex items-center justify-center font-headline text-title-md text-light-on-active-row cursor-pointer">O</button>
+                <button type="button" data-cell="3,6" aria-current="true"
+                    class="relative rounded-sm bg-light-primary shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-primary cursor-pointer">O</button>
+                <button type="button" data-cell="3,7"
+                    class="relative rounded-sm bg-light-active-row border border-light-primary-container flex items-center justify-center font-headline text-title-md text-light-on-active-row cursor-pointer"></button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+
+                <!-- Row 4: 2D(C), 3D(A) -->
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="4,2"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="4,5"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+
+                <!-- Row 5: 2D(A), 3D(R) -->
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="5,2"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="5,5"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+
+                <!-- Row 6: 5 ACROSS = SEND (2..5) -->
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="6,2"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer">
+                    <span
+                        class="absolute top-0 left-1 font-metric text-[9px] leading-none text-light-on-surface-variant">5</span>
+                </button>
+                <button type="button" data-cell="6,3"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <button type="button" data-cell="6,4"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <button type="button" data-cell="6,5"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+
+                <!-- Row 7: 6 ACROSS = CHECK (0..4) -->
+                <button type="button" data-cell="7,0"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer">
+                    <span
+                        class="absolute top-0 left-1 font-metric text-[9px] leading-none text-light-on-surface-variant">6</span>
+                </button>
+                <button type="button" data-cell="7,1"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <button type="button" data-cell="7,2"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <button type="button" data-cell="7,3"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <button type="button" data-cell="7,4"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+
+                <!-- Row 8: 7 ACROSS = TAXI (4..7) -->
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+                <button type="button" data-cell="8,4"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer">
+                    <span
+                        class="absolute top-0 left-1 font-metric text-[9px] leading-none text-light-on-surface-variant">7</span>
+                </button>
+                <button type="button" data-cell="8,5"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <button type="button" data-cell="8,6"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <button type="button" data-cell="8,7"
+                    class="relative rounded-sm bg-light-surface-card shadow-sm flex items-center justify-center font-headline text-title-md text-light-on-surface cursor-pointer"></button>
+                <div class="rounded-sm bg-light-grid-block" aria-hidden="true"></div>
+            </div>
+
+            <!-- Lower Middle: Sleek Horizontal Clue Banner -->
+            <section aria-label="Active clue" class="w-full">
+                <!-- COMPONENT: card-elevated -->
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+                    class="w-full bg-light-surface-card rounded-lg px-gutter-sm py-gutter-md shadow-[0_4px_16px_-2px_rgba(25,27,38,0.06),0_1px_3px_rgba(25,27,38,0.04)] flex items-center justify-between gap-gutter-sm">
+                    <button type="button" id="prev-clue-btn" aria-label="Previous clue"
+                        class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface text-light-on-surface hover:bg-light-primary-soft active:scale-95 transition-colors duration-state-change ease-state-change shrink-0 cursor-pointer">
+                        <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+                    </button>
+
+                    <p id="clue-text"
+                        class="font-body text-body-sm text-light-on-surface text-center text-pretty flex-1"
+                        data-design-text-token="body-sm">
+                        <span class="font-headline text-label-lg text-light-primary">4 ACROSS:</span> I need to _____ a
+                        flight to London.
+                    </p>
+
+                    <button type="button" id="next-clue-btn" aria-label="Next clue"
+                        class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface text-light-on-surface hover:bg-light-primary-soft active:scale-95 transition-colors duration-state-change ease-state-change shrink-0 cursor-pointer">
+                        <span class="material-symbols-outlined text-[20px]">chevron_right</span>
+                    </button>
+                </article>
+            </section>
+        </main>
+
+        <!-- Bottom Section: Custom English-Only QWERTY Touch Keyboard -->
+        <footer
+            class="w-full bg-light-surface-container rounded-t-xl px-gutter-sm pt-gutter-md pb-gutter-lg flex flex-col gap-gutter-sm shadow-[0_-4px_16px_-4px_rgba(25,27,38,0.06)]">
+            <!-- Row 1: Q W E R T Y U I O P -->
+            <div class="grid grid-cols-10 gap-gutter-xs">
+                <button type="button" data-key="Q"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">Q</button>
+                <button type="button" data-key="W"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">W</button>
+                <button type="button" data-key="E"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">E</button>
+                <button type="button" data-key="R"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">R</button>
+                <button type="button" data-key="T"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">T</button>
+                <button type="button" data-key="Y"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">Y</button>
+                <button type="button" data-key="U"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">U</button>
+                <button type="button" data-key="I"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">I</button>
+                <button type="button" data-key="O"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">O</button>
+                <button type="button" data-key="P"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">P</button>
+            </div>
+
+            <!-- Row 2: A S D F G H J K L -->
+            <div class="px-gutter-lg grid grid-cols-9 gap-gutter-xs">
+                <button type="button" data-key="A"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">A</button>
+                <button type="button" data-key="S"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">S</button>
+                <button type="button" data-key="D"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">D</button>
+                <button type="button" data-key="F"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">F</button>
+                <button type="button" data-key="G"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">G</button>
+                <button type="button" data-key="H"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">H</button>
+                <button type="button" data-key="J"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">J</button>
+                <button type="button" data-key="K"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">K</button>
+                <button type="button" data-key="L"
+                    class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">L</button>
+            </div>
+
+            <!-- Row 3: Z X C V B N M + Backspace -->
+            <div class="flex items-center gap-gutter-xs">
+                <div class="flex-1 grid grid-cols-7 gap-gutter-xs">
+                    <button type="button" data-key="Z"
+                        class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">Z</button>
+                    <button type="button" data-key="X"
+                        class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">X</button>
+                    <button type="button" data-key="C"
+                        class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">C</button>
+                    <button type="button" data-key="V"
+                        class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">V</button>
+                    <button type="button" data-key="B"
+                        class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">B</button>
+                    <button type="button" data-key="N"
+                        class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">N</button>
+                    <button type="button" data-key="M"
+                        class="h-11 rounded-sm bg-light-surface-card text-light-on-surface font-headline text-title-md shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change cursor-pointer">M</button>
+                </div>
+                <button type="button" id="backspace-btn" aria-label="Backspace"
+                    class="h-11 w-14 rounded-sm bg-light-surface-card text-light-on-surface shadow-[0_1px_2px_rgba(25,27,38,0.14)] active:bg-light-primary-soft active:scale-95 transition-transform duration-state-change flex items-center justify-center shrink-0 cursor-pointer">
+                    <span class="material-symbols-outlined text-[20px]">backspace</span>
+                </button>
+            </div>
+
+            <!-- Row 4: Dedicated Next Word Button -->
+            <div class="pt-gutter-xs">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary"
+                    type="button" id="next-word-btn"
+                    class="w-full h-11 inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-primary text-light-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-transform duration-state-change ease-state-change cursor-pointer">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Next Word</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        (function () {
+            const clues = [
+                { label: "4 ACROSS:", text: "I need to _____ a flight to London." },
+                { label: "2 DOWN:", text: "Pack your clothes inside a large _____." },
+                { label: "3 DOWN:", text: "Passengers are already _____ the plane." },
+                { label: "5 ACROSS:", text: "Please _____ your boarding pass to the gate." },
+                { label: "6 ACROSS:", text: "Go to the _____ desk before security." },
+                { label: "7 ACROSS:", text: "Take a _____ from the airport to your hotel." }
+            ];
+            let clueIndex = 0;
+            const clueEl = document.getElementById("clue-text");
+
+            function renderClue() {
+                const current = clues[clueIndex];
+                clueEl.innerHTML = `<span class="font-headline text-label-lg text-light-primary">${current.label}</span> ${current.text}`;
+            }
+
+            document.getElementById("prev-clue-btn").addEventListener("click", function () {
+                clueIndex = (clueIndex - 1 + clues.length) % clues.length;
+                renderClue();
+            });
+
+            document.getElementById("next-clue-btn").addEventListener("click", function () {
+                clueIndex = (clueIndex + 1) % clues.length;
+                renderClue();
+            });
+
+            document.getElementById("next-word-btn").addEventListener("click", function () {
+                clueIndex = (clueIndex + 1) % clues.length;
+                renderClue();
+            });
+
+            const activeCells = [
+                document.querySelector('[data-cell="3,4"]'),
+                document.querySelector('[data-cell="3,5"]'),
+                document.querySelector('[data-cell="3,6"]'),
+                document.querySelector('[data-cell="3,7"]')
+            ];
+            let selectedIdx = 2;
+
+            function updateSelection(newIdx) {
+                activeCells.forEach((cell, idx) => {
+                    if (idx === newIdx) {
+                        cell.classList.remove("bg-light-active-row", "text-light-on-active-row", "border", "border-light-primary-container");
+                        cell.classList.add("bg-light-primary", "text-light-on-primary", "shadow-sm");
+                        cell.setAttribute("aria-current", "true");
+                    } else {
+                        cell.classList.remove("bg-light-primary", "text-light-on-primary", "shadow-sm");
+                        cell.classList.add("bg-light-active-row", "text-light-on-active-row", "border", "border-light-primary-container");
+                        cell.removeAttribute("aria-current");
+                    }
+                });
+                selectedIdx = newIdx;
+            }
+
+            function setCellLetter(cell, letter) {
+                const badge = cell.querySelector("span");
+                if (badge) {
+                    cell.innerHTML = badge.outerHTML + letter;
+                } else {
+                    cell.textContent = letter;
+                }
+            }
+
+            document.querySelectorAll("[data-key]").forEach((btn) => {
+                btn.addEventListener("click", function () {
+                    const letter = btn.getAttribute("data-key");
+                    setCellLetter(activeCells[selectedIdx], letter);
+                    if (selectedIdx < activeCells.length - 1) {
+                        updateSelection(selectedIdx + 1);
+                    }
+                });
+            });
+
+            document.getElementById("backspace-btn").addEventListener("click", function () {
+                setCellLetter(activeCells[selectedIdx], "");
+                if (selectedIdx > 0) {
+                    updateSelection(selectedIdx - 1);
+                }
+            });
+
+            activeCells.forEach((cell, idx) => {
+                cell.addEventListener("click", function () {
+                    updateSelection(idx);
+                });
+            });
+        })();
+    </script>
+
+
+</body>
+
+</html>

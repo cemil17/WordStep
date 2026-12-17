@@ -1,0 +1,5400 @@
+[
+    {
+        "languageCode": "es",
+        "text": "HOLA",
+        "normalizedGridText": "HOLA",
+        "turkishMeaning": "merhaba",
+        "exampleSentence": "_____ , ¿cómo estás hoy?",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "ADIÓS",
+        "normalizedGridText": "ADIOS",
+        "turkishMeaning": "hoşça kal",
+        "exampleSentence": "Dijo _____ y salió de la casa.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "GRACIAS",
+        "normalizedGridText": "GRACIAS",
+        "turkishMeaning": "teşekkürler",
+        "exampleSentence": "Muchas _____ por tu ayuda.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CASA",
+        "normalizedGridText": "CASA",
+        "turkishMeaning": "ev",
+        "exampleSentence": "Mi _____ tiene un jardín pequeño.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "AGUA",
+        "normalizedGridText": "AGUA",
+        "turkishMeaning": "su",
+        "exampleSentence": "Quiero un vaso de _____ fría.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "PAN",
+        "normalizedGridText": "PAN",
+        "turkishMeaning": "ekmek",
+        "exampleSentence": "Compramos _____ fresco en la panadería.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "CAFÉ",
+        "normalizedGridText": "CAFE",
+        "turkishMeaning": "kahve",
+        "exampleSentence": "Tomo un _____ caliente por la mañana.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "LECHE",
+        "normalizedGridText": "LECHE",
+        "turkishMeaning": "süt",
+        "exampleSentence": "El niño bebe _____ en el desayuno.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "TÉ",
+        "normalizedGridText": "TE",
+        "turkishMeaning": "çay",
+        "exampleSentence": "¿Prefieres _____ o café?",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "MANZANA",
+        "normalizedGridText": "MANZANA",
+        "turkishMeaning": "elma",
+        "exampleSentence": "Como una _____ roja cada día.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "QUESO",
+        "normalizedGridText": "QUESO",
+        "turkishMeaning": "peynir",
+        "exampleSentence": "Me gusta el sándwich con _____.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "POLLO",
+        "normalizedGridText": "POLLO",
+        "turkishMeaning": "tavuk",
+        "exampleSentence": "Preparamos _____ con arroz para cenar.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "CARNE",
+        "normalizedGridText": "CARNE",
+        "turkishMeaning": "et",
+        "exampleSentence": "Mi hermana no come _____ roja.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "PESCADO",
+        "normalizedGridText": "PESCADO",
+        "turkishMeaning": "balık",
+        "exampleSentence": "El viernes comimos _____ fresco.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "ARROZ",
+        "normalizedGridText": "ARROZ",
+        "turkishMeaning": "pirinç",
+        "exampleSentence": "El _____ está listo en la olla.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOPA",
+        "normalizedGridText": "SOPA",
+        "turkishMeaning": "çorba",
+        "exampleSentence": "La _____ caliente es ideal en invierno.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "HUEVO",
+        "normalizedGridText": "HUEVO",
+        "exampleSentence": "Cocinó un _____ para el desayuno.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "SAL",
+        "normalizedGridText": "SAL",
+        "exampleSentence": "¿Me pasas la _____ por favor?",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "AZÚCAR",
+        "normalizedGridText": "AZUCAR",
+        "turkishMeaning": "şeker",
+        "exampleSentence": "No pongo _____ en mi café.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "FRUTA",
+        "normalizedGridText": "FRUTA",
+        "turkishMeaning": "meyve",
+        "exampleSentence": "Comer _____ fresca es muy saludable.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "MESA",
+        "normalizedGridText": "MESA",
+        "turkishMeaning": "masa",
+        "exampleSentence": "Pon los platos sobre la _____.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "SILLA",
+        "normalizedGridText": "SILLA",
+        "turkishMeaning": "sandalye",
+        "exampleSentence": "Siéntate en esta _____ cómoda.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "PUERTA",
+        "normalizedGridText": "PUERTA",
+        "turkishMeaning": "kapı",
+        "exampleSentence": "Por favor, cierra la _____ al salir.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "VENTANA",
+        "normalizedGridText": "VENTANA",
+        "turkishMeaning": "pencere",
+        "exampleSentence": "Abre la _____ para que entre aire.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "CAMA",
+        "normalizedGridText": "CAMA",
+        "turkishMeaning": "yatak",
+        "exampleSentence": "Estoy cansado y voy a la _____.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "CUARTO",
+        "normalizedGridText": "CUARTO",
+        "turkishMeaning": "oda",
+        "exampleSentence": "Mi _____ tiene una lámpara nueva.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "COCINA",
+        "normalizedGridText": "COCINA",
+        "turkishMeaning": "mutfak",
+        "exampleSentence": "Mi padre prepara la cena en la _____.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "BAÑO",
+        "normalizedGridText": "BANO",
+        "turkishMeaning": "banyo",
+        "exampleSentence": "El _____ está al fondo del pasillo.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "LLAVE",
+        "normalizedGridText": "LLAVE",
+        "turkishMeaning": "anahtar",
+        "exampleSentence": "No encuentro la _____ de mi coche.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "RELOJ",
+        "normalizedGridText": "RELOJ",
+        "turkishMeaning": "saat",
+        "exampleSentence": "Mira el _____ para saber la hora.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "LIBRO",
+        "normalizedGridText": "LIBRO",
+        "turkishMeaning": "kitap",
+        "exampleSentence": "Leo un _____ interesante antes de dormir.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESCUELA",
+        "normalizedGridText": "ESCUELA",
+        "turkishMeaning": "okul",
+        "exampleSentence": "Los niños van a la _____ en autobús.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "CLASE",
+        "normalizedGridText": "CLASE",
+        "turkishMeaning": "ders",
+        "exampleSentence": "Nuestra _____ de español empieza a las nueve.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PAPEL",
+        "normalizedGridText": "PAPEL",
+        "turkishMeaning": "kağıt",
+        "exampleSentence": "Escribe tu nombre en este _____.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "LÁPIZ",
+        "normalizedGridText": "LAPIZ",
+        "turkishMeaning": "kalem",
+        "exampleSentence": "¿Tienes un _____ que me prestes?",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PALABRA",
+        "normalizedGridText": "PALABRA",
+        "turkishMeaning": "kelime",
+        "exampleSentence": "Aprende una _____ nueva cada día.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "EXAMEN",
+        "normalizedGridText": "EXAMEN",
+        "turkishMeaning": "sınav",
+        "exampleSentence": "Estudio mucho para el _____ final.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "TREN",
+        "normalizedGridText": "TREN",
+        "turkishMeaning": "tren",
+        "exampleSentence": "El _____ de la mañana sale puntual.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "COCHE",
+        "normalizedGridText": "COCHE",
+        "turkishMeaning": "araba",
+        "exampleSentence": "Él conduce su _____ al trabajo.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "CALLE",
+        "normalizedGridText": "CALLE",
+        "turkishMeaning": "cadde",
+        "exampleSentence": "Hay una cafetería al otro lado de la _____.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "CIUDAD",
+        "normalizedGridText": "CIUDAD",
+        "turkishMeaning": "şehir",
+        "exampleSentence": "Madrid es una _____ muy animada.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "HOTEL",
+        "normalizedGridText": "HOTEL",
+        "turkishMeaning": "otel",
+        "exampleSentence": "Reservamos un _____ cerca del mar.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "MAPA",
+        "normalizedGridText": "MAPA",
+        "turkishMeaning": "harita",
+        "exampleSentence": "Mira el _____ para encontrar el museo.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "PLAYA",
+        "normalizedGridText": "PLAYA",
+        "turkishMeaning": "plaj",
+        "exampleSentence": "En verano vamos mucho a la _____.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "VIAJE",
+        "normalizedGridText": "VIAJE",
+        "turkishMeaning": "yolculuk",
+        "exampleSentence": "Tuvimos un _____ muy tranquilo.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOL",
+        "normalizedGridText": "SOL",
+        "turkishMeaning": "güneş",
+        "exampleSentence": "El _____ brilla fuerte hoy.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "LLUVIA",
+        "normalizedGridText": "LLUVIA",
+        "turkishMeaning": "yağmur",
+        "exampleSentence": "Lleva paraguas por la _____.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "ÁRBOL",
+        "normalizedGridText": "ARBOL",
+        "turkishMeaning": "ağaç",
+        "exampleSentence": "Hay un _____ grande en el parque.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "FLOR",
+        "normalizedGridText": "FLOR",
+        "turkishMeaning": "çiçek",
+        "exampleSentence": "Le regaló una _____ roja a su madre.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "MAR",
+        "normalizedGridText": "MAR",
+        "turkishMeaning": "deniz",
+        "exampleSentence": "Nos gusta nadar en el _____ azul.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "RÍO",
+        "normalizedGridText": "RIO",
+        "turkishMeaning": "nehir",
+        "exampleSentence": "El puente cruza el _____ ancho.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "LAGO",
+        "normalizedGridText": "LAGO",
+        "turkishMeaning": "göl",
+        "exampleSentence": "Los patos nadan en el _____.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "CIELO",
+        "normalizedGridText": "CIELO",
+        "turkishMeaning": "gökyüzü",
+        "exampleSentence": "No hay nubes en el _____ hoy.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "VIENTO",
+        "normalizedGridText": "VIENTO",
+        "turkishMeaning": "rüzgar",
+        "exampleSentence": "Hace mucho _____ en la costa.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "NIEVE",
+        "normalizedGridText": "NIEVE",
+        "turkishMeaning": "kar",
+        "exampleSentence": "La _____ cubrió toda la montaña.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "GATO",
+        "normalizedGridText": "GATO",
+        "turkishMeaning": "kedi",
+        "exampleSentence": "El _____ duerme sobre el sofá.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "PERRO",
+        "normalizedGridText": "PERRO",
+        "turkishMeaning": "köpek",
+        "exampleSentence": "Paseo a mi _____ cada tarde.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "AMIGO",
+        "normalizedGridText": "AMIGO",
+        "turkishMeaning": "arkadaş",
+        "exampleSentence": "Mi mejor _____ vive en Ankara.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "FAMILIA",
+        "normalizedGridText": "FAMILIA",
+        "turkishMeaning": "aile",
+        "exampleSentence": "Toda mi _____ cena junta los domingos.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "MADRE",
+        "normalizedGridText": "MADRE",
+        "turkishMeaning": "anne",
+        "exampleSentence": "Mi _____ cocina muy bien.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "PADRE",
+        "normalizedGridText": "PADRE",
+        "turkishMeaning": "baba",
+        "exampleSentence": "Mi _____ trabaja en una oficina.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "HERMANO",
+        "normalizedGridText": "HERMANO",
+        "turkishMeaning": "erkek kardeş",
+        "exampleSentence": "Mi _____ estudia en la universidad.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "NIÑO",
+        "normalizedGridText": "NINO",
+        "turkishMeaning": "çocuk",
+        "exampleSentence": "El _____ juega en el jardín.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "NOMBRE",
+        "normalizedGridText": "NOMBRE",
+        "turkishMeaning": "isim",
+        "exampleSentence": "¿Cuál es tu _____ completo?",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "DÍA",
+        "normalizedGridText": "DIA",
+        "turkishMeaning": "gün",
+        "exampleSentence": "Hoy es un _____ muy bonito.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "NOCHE",
+        "normalizedGridText": "NOCHE",
+        "turkishMeaning": "gece",
+        "exampleSentence": "Buenas _____, que descanses bien.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "TARDE",
+        "normalizedGridText": "TARDE",
+        "turkishMeaning": "öğleden sonra",
+        "exampleSentence": "Nos vemos esta _____ en el parque.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "SEMANA",
+        "normalizedGridText": "SEMANA",
+        "turkishMeaning": "hafta",
+        "exampleSentence": "Estudio español tres días por _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "MES",
+        "normalizedGridText": "MES",
+        "turkishMeaning": "ay",
+        "exampleSentence": "Agosto es un _____ muy caluroso.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "AÑO",
+        "normalizedGridText": "ANO",
+        "turkishMeaning": "yıl",
+        "exampleSentence": "El próximo _____ viajaré a España.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "TIEMPO",
+        "normalizedGridText": "TIEMPO",
+        "turkishMeaning": "zaman",
+        "exampleSentence": "No tengo _____ libre hoy.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "HOY",
+        "normalizedGridText": "HOY",
+        "turkishMeaning": "bugün",
+        "exampleSentence": "_____ hace sol y calor.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "MAÑANA",
+        "normalizedGridText": "MANANA",
+        "turkishMeaning": "yarın",
+        "exampleSentence": "Nos reunimos _____ por la mañana.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "AYER",
+        "normalizedGridText": "AYER",
+        "turkishMeaning": "dün",
+        "exampleSentence": "_____ llovió toda la tarde.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "TRABAJO",
+        "normalizedGridText": "TRABAJO",
+        "turkishMeaning": "iş",
+        "exampleSentence": "Empiezo mi _____ a las nueve.",
+        "level": "A1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "DINERO",
+        "normalizedGridText": "DINERO",
+        "turkishMeaning": "para",
+        "exampleSentence": "Ahorro un poco de _____ cada mes.",
+        "level": "A1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "TIENDA",
+        "normalizedGridText": "TIENDA",
+        "turkishMeaning": "mağaza",
+        "exampleSentence": "La _____ abre a las diez.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRECIO",
+        "normalizedGridText": "PRECIO",
+        "turkishMeaning": "fiyat",
+        "exampleSentence": "El _____ de este libro es bajo.",
+        "level": "A1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "BOLSA",
+        "normalizedGridText": "BOLSA",
+        "turkishMeaning": "çanta",
+        "exampleSentence": "Guardó su teléfono en la _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "ROPA",
+        "normalizedGridText": "ROPA",
+        "turkishMeaning": "kıyafet",
+        "exampleSentence": "Necesito comprar _____ de invierno.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CAMISA",
+        "normalizedGridText": "CAMISA",
+        "turkishMeaning": "gömlek",
+        "exampleSentence": "Lleva una _____ blanca muy limpia.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "ZAPATO",
+        "normalizedGridText": "ZAPATO",
+        "turkishMeaning": "ayakkabı",
+        "exampleSentence": "Me aprieta el _____ izquierdo.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "ABRIGO",
+        "normalizedGridText": "ABRIGO",
+        "turkishMeaning": "mont",
+        "exampleSentence": "Ponte tu _____ porque hace frío.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "MANO",
+        "normalizedGridText": "MANO",
+        "turkishMeaning": "el",
+        "exampleSentence": "Lávate las _____ antes de comer.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "CABEZA",
+        "normalizedGridText": "CABEZA",
+        "turkishMeaning": "baş",
+        "exampleSentence": "Me duele un poco la _____.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "OJO",
+        "normalizedGridText": "OJO",
+        "turkishMeaning": "göz",
+        "exampleSentence": "Tiene el _____ derecho cansado.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "BOCA",
+        "normalizedGridText": "BOCA",
+        "turkishMeaning": "ağız",
+        "exampleSentence": "Cierra la _____ al masticar.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "SALUD",
+        "normalizedGridText": "SALUD",
+        "turkishMeaning": "sağlık",
+        "exampleSentence": "Caminar cada día mejora la _____.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "MÉDICO",
+        "normalizedGridText": "MEDICO",
+        "turkishMeaning": "doktor",
+        "exampleSentence": "El _____ me recomendó descansar.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "MÚSICA",
+        "normalizedGridText": "MUSICA",
+        "turkishMeaning": "müzik",
+        "exampleSentence": "Escucho _____ suave mientras trabajo.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "JUEGO",
+        "normalizedGridText": "JUEGO",
+        "turkishMeaning": "oyun",
+        "exampleSentence": "Este _____ de palabras es divertido.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "FOTO",
+        "normalizedGridText": "FOTO",
+        "turkishMeaning": "fotoğraf",
+        "exampleSentence": "Sacamos una _____ frente al mar.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CARTA",
+        "normalizedGridText": "CARTA",
+        "turkishMeaning": "mektup",
+        "exampleSentence": "Escribió una _____ a su abuela.",
+        "level": "A1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "COLOR",
+        "normalizedGridText": "COLOR",
+        "turkishMeaning": "renk",
+        "exampleSentence": "Mi _____ favorito es el azul.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "VERDE",
+        "normalizedGridText": "VERDE",
+        "turkishMeaning": "yeşil",
+        "exampleSentence": "El jardín está muy _____ en primavera.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "ROJO",
+        "normalizedGridText": "ROJO",
+        "turkishMeaning": "kırmızı",
+        "exampleSentence": "El semáforo está en _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "AZUL",
+        "normalizedGridText": "AZUL",
+        "turkishMeaning": "mavi",
+        "exampleSentence": "Lleva una chaqueta de color _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "NEGRO",
+        "normalizedGridText": "NEGRO",
+        "turkishMeaning": "siyah",
+        "exampleSentence": "Tengo un bolígrafo _____ nuevo.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "BLANCO",
+        "normalizedGridText": "BLANCO",
+        "turkishMeaning": "beyaz",
+        "exampleSentence": "Su casa tiene un muro _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "GRANDE",
+        "normalizedGridText": "GRANDE",
+        "turkishMeaning": "büyük",
+        "exampleSentence": "Esta ciudad es muy _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "AEROPUERTO",
+        "normalizedGridText": "AEROPUERTO",
+        "turkishMeaning": "havalimanı",
+        "exampleSentence": "Llega al _____ dos horas antes del vuelo.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESTACIÓN",
+        "normalizedGridText": "ESTACION",
+        "turkishMeaning": "istasyon",
+        "exampleSentence": "Te espero fuera de la _____ de metro.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "PUENTE",
+        "normalizedGridText": "PUENTE",
+        "turkishMeaning": "köprü",
+        "exampleSentence": "El _____ antiguo cruza todo el río.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "BILLETE",
+        "normalizedGridText": "BILLETE",
+        "turkishMeaning": "bilet",
+        "exampleSentence": "Compré un _____ de tren de ida y vuelta.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "MALETA",
+        "normalizedGridText": "MALETA",
+        "turkishMeaning": "bavul",
+        "exampleSentence": "Mi _____ pesa demasiado para el avión.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "PASAPORTE",
+        "normalizedGridText": "PASAPORTE",
+        "turkishMeaning": "pasaport",
+        "exampleSentence": "No olvides llevar tu _____ al viaje.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "BARRIO",
+        "normalizedGridText": "BARRIO",
+        "turkishMeaning": "mahalle",
+        "exampleSentence": "Este _____ es muy tranquilo por la noche.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "PLAZA",
+        "normalizedGridText": "PLAZA",
+        "turkishMeaning": "meydan",
+        "exampleSentence": "Nos encontramos en la _____ principal.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "MUSEO",
+        "normalizedGridText": "MUSEO",
+        "turkishMeaning": "müze",
+        "exampleSentence": "Visitamos un _____ de historia muy interesante.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "AUTOBÚS",
+        "normalizedGridText": "AUTOBUS",
+        "turkishMeaning": "otobüs",
+        "exampleSentence": "Tomo el _____ número diez cada mañana.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "JARDÍN",
+        "normalizedGridText": "JARDIN",
+        "turkishMeaning": "bahçe",
+        "exampleSentence": "Plantamos flores en el _____ de atrás.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESPEJO",
+        "normalizedGridText": "ESPEJO",
+        "turkishMeaning": "ayna",
+        "exampleSentence": "Se miró en el _____ del pasillo.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "ALMOHADA",
+        "normalizedGridText": "ALMOHADA",
+        "turkishMeaning": "yastık",
+        "exampleSentence": "Necesito una _____ más suave para dormir.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "PARED",
+        "normalizedGridText": "PARED",
+        "turkishMeaning": "duvar",
+        "exampleSentence": "Colgó un cuadro grande en la _____.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "SUELO",
+        "normalizedGridText": "SUELO",
+        "turkishMeaning": "zemin",
+        "exampleSentence": "Las llaves se cayeron al _____.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "TECHO",
+        "normalizedGridText": "TECHO",
+        "turkishMeaning": "tavan",
+        "exampleSentence": "El _____ de la sala es muy alto.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "LÁMPARA",
+        "normalizedGridText": "LAMPARA",
+        "turkishMeaning": "lamba",
+        "exampleSentence": "Enciende la _____ del escritorio por favor.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "DUCHA",
+        "normalizedGridText": "DUCHA",
+        "turkishMeaning": "duş",
+        "exampleSentence": "Tomo una _____ rápida antes de salir.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "TOALLA",
+        "normalizedGridText": "TOALLA",
+        "turkishMeaning": "havlu",
+        "exampleSentence": "Deja la _____ limpia sobre la silla.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "NEVERA",
+        "normalizedGridText": "NEVERA",
+        "turkishMeaning": "buzdolabı",
+        "exampleSentence": "La leche está fría dentro de la _____.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "CENA",
+        "normalizedGridText": "CENA",
+        "turkishMeaning": "akşam yemeği",
+        "exampleSentence": "Invitamos a nuestros vecinos a la _____.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "ALMUERZO",
+        "normalizedGridText": "ALMUERZO",
+        "turkishMeaning": "öğle yemeği",
+        "exampleSentence": "El _____ es a la una en la oficina.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "DESAYUNO",
+        "normalizedGridText": "DESAYUNO",
+        "turkishMeaning": "kahvaltı",
+        "exampleSentence": "El _____ incluye pan, queso y té.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "MANTEQUILLA",
+        "normalizedGridText": "MANTEQUILLA",
+        "turkishMeaning": "tereyağı",
+        "exampleSentence": "Pon un poco de _____ en la tostada.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "NARANJA",
+        "normalizedGridText": "NARANJA",
+        "turkishMeaning": "portakal",
+        "exampleSentence": "Preparó zumo de _____ natural.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "PLÁTANO",
+        "normalizedGridText": "PLATANO",
+        "turkishMeaning": "muz",
+        "exampleSentence": "Siempre llevo un _____ en mi mochila.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "TOMATE",
+        "normalizedGridText": "TOMATE",
+        "turkishMeaning": "domates",
+        "exampleSentence": "Esta ensalada tiene _____ fresco.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "PATATA",
+        "normalizedGridText": "PATATA",
+        "turkishMeaning": "patates",
+        "exampleSentence": "Comimos pescado con _____ asada.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "CEBOLLA",
+        "normalizedGridText": "CEBOLLA",
+        "turkishMeaning": "soğan",
+        "exampleSentence": "Corta la _____ en trozos pequeños.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "POSTRE",
+        "normalizedGridText": "POSTRE",
+        "turkishMeaning": "tatlı",
+        "exampleSentence": "¿Qué quieres tomar de _____ hoy?",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "CUCHARA",
+        "normalizedGridText": "CUCHARA",
+        "turkishMeaning": "kaşık",
+        "exampleSentence": "Necesito una _____ para la sopa.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "TENEDOR",
+        "normalizedGridText": "TENEDOR",
+        "turkishMeaning": "çatal",
+        "exampleSentence": "Usa el _____ para comer la pasta.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "CUCHILLO",
+        "normalizedGridText": "CUCHILLO",
+        "turkishMeaning": "bıçak",
+        "exampleSentence": "Corta el pan con este _____.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "VASO",
+        "normalizedGridText": "VASO",
+        "turkishMeaning": "bardak",
+        "exampleSentence": "Sirve el agua en un _____ limpio.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "PLATO",
+        "normalizedGridText": "PLATO",
+        "turkishMeaning": "tabak",
+        "exampleSentence": "Este _____ típico lleva arroz y especias.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "BOSQUE",
+        "normalizedGridText": "BOSQUE",
+        "turkishMeaning": "orman",
+        "exampleSentence": "Caminamos por un sendero del _____.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "NUBE",
+        "normalizedGridText": "NUBE",
+        "turkishMeaning": "bulut",
+        "exampleSentence": "Una _____ oscura tapó el sol.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "TIEMPO",
+        "normalizedGridText": "TIEMPO",
+        "turkishMeaning": "hava durumu",
+        "exampleSentence": "Mira el _____ antes de salir.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "MONTAÑA",
+        "normalizedGridText": "MONTANA",
+        "turkishMeaning": "dağ",
+        "exampleSentence": "Subimos a la _____ el fin de semana.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "CAMPO",
+        "normalizedGridText": "CAMPO",
+        "turkishMeaning": "kırsal",
+        "exampleSentence": "Prefiere vivir en el _____ tranquilo.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESTRELLA",
+        "normalizedGridText": "ESTRELLA",
+        "turkishMeaning": "yıldız",
+        "exampleSentence": "Una _____ brillante apareció en el cielo.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "LUNA",
+        "normalizedGridText": "LUNA",
+        "turkishMeaning": "ay",
+        "exampleSentence": "La _____ llena iluminó toda la calle.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "PÁJARO",
+        "normalizedGridText": "PAJARO",
+        "turkishMeaning": "kuş",
+        "exampleSentence": "Un _____ pequeño cantó en el árbol.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "CABALLO",
+        "normalizedGridText": "CABALLO",
+        "turkishMeaning": "at",
+        "exampleSentence": "El _____ corre rápido por el valle.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "HOJA",
+        "normalizedGridText": "HOJA",
+        "turkishMeaning": "yaprak",
+        "exampleSentence": "En otoño cada _____ cambia de color.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "OFICINA",
+        "normalizedGridText": "OFICINA",
+        "turkishMeaning": "ofis",
+        "exampleSentence": "Trabajo en una _____ en el centro.",
+        "level": "A2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "JEFE",
+        "normalizedGridText": "JEFE",
+        "turkishMeaning": "patron",
+        "exampleSentence": "Mi _____ aprobó el nuevo horario.",
+        "level": "A2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "EMPLEO",
+        "normalizedGridText": "EMPLEO",
+        "turkishMeaning": "iş",
+        "exampleSentence": "Busco un _____ cerca de mi casa.",
+        "level": "A2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "EQUIPO",
+        "normalizedGridText": "EQUIPO",
+        "turkishMeaning": "ekip",
+        "exampleSentence": "Nuestro _____ trabaja muy bien unido.",
+        "level": "A2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "CORREO",
+        "normalizedGridText": "CORREO",
+        "turkishMeaning": "e-posta",
+        "exampleSentence": "Te envié un _____ con los datos.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "TELÉFONO",
+        "normalizedGridText": "TELEFONO",
+        "turkishMeaning": "telefon",
+        "exampleSentence": "La batería de mi _____ está baja.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "RESPUESTA",
+        "normalizedGridText": "RESPUESTA",
+        "turkishMeaning": "cevap",
+        "exampleSentence": "Escribe tu _____ en este espacio.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "PREGUNTA",
+        "normalizedGridText": "PREGUNTA",
+        "turkishMeaning": "soru",
+        "exampleSentence": "Tengo una _____ sobre el ejercicio.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "IDIOMA",
+        "normalizedGridText": "IDIOMA",
+        "turkishMeaning": "dil",
+        "exampleSentence": "El español es un _____ muy útil.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "HISTORIA",
+        "normalizedGridText": "HISTORIA",
+        "turkishMeaning": "hikaye",
+        "exampleSentence": "Me gusta leer libros de _____.",
+        "level": "A2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "CUADERNO",
+        "normalizedGridText": "CUADERNO",
+        "turkishMeaning": "defter",
+        "exampleSentence": "Anota las palabras nuevas en tu _____.",
+        "level": "A2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PROFESOR",
+        "normalizedGridText": "PROFESOR",
+        "turkishMeaning": "öğretmen",
+        "exampleSentence": "El _____ explicó la regla muy claro.",
+        "level": "A2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "ALUMNO",
+        "normalizedGridText": "ALUMNO",
+        "turkishMeaning": "öğrenci",
+        "exampleSentence": "Cada _____ leyó una frase en voz alta.",
+        "level": "A2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "BIBLIOTECA",
+        "normalizedGridText": "BIBLIOTECA",
+        "turkishMeaning": "kütüphane",
+        "exampleSentence": "Estudio en silencio en la _____.",
+        "level": "A2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "TAREA",
+        "normalizedGridText": "TAREA",
+        "turkishMeaning": "ödev",
+        "exampleSentence": "Terminé mi _____ antes de cenar.",
+        "level": "A2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "MEDICINA",
+        "normalizedGridText": "MEDICINA",
+        "turkishMeaning": "ilaç",
+        "exampleSentence": "Toma esta _____ después de comer.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "HOSPITAL",
+        "normalizedGridText": "HOSPITAL",
+        "turkishMeaning": "hastane",
+        "exampleSentence": "El _____ está cerca de la estación.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "FARMACIA",
+        "normalizedGridText": "FARMACIA",
+        "turkishMeaning": "eczane",
+        "exampleSentence": "Voy a la _____ a comprar vitaminas.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "DOLOR",
+        "normalizedGridText": "DOLOR",
+        "turkishMeaning": "ağrı",
+        "exampleSentence": "Siento un leve _____ en la espalda.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "FIEBRE",
+        "normalizedGridText": "FIEBRE",
+        "turkishMeaning": "ateş",
+        "exampleSentence": "El niño tiene un poco de _____.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "CUERPO",
+        "normalizedGridText": "CUERPO",
+        "turkishMeaning": "vücut",
+        "exampleSentence": "El ejercicio fortalece todo el _____.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "CORAZÓN",
+        "normalizedGridText": "CORAZON",
+        "turkishMeaning": "kalp",
+        "exampleSentence": "Correr cuida la salud del _____.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "PIERNA",
+        "normalizedGridText": "PIERNA",
+        "turkishMeaning": "bacak",
+        "exampleSentence": "Se lastimó la _____ jugando fútbol.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "BRAZO",
+        "normalizedGridText": "BRAZO",
+        "turkishMeaning": "kol",
+        "exampleSentence": "Lleva dos bolsas en el _____ derecho.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "CARTERA",
+        "normalizedGridText": "CARTERA",
+        "turkishMeaning": "cüzdan",
+        "exampleSentence": "Olvidó su _____ sobre la mesa.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "TARJETA",
+        "normalizedGridText": "TARJETA",
+        "turkishMeaning": "kart",
+        "exampleSentence": "¿Puedo pagar con _____ aquí?",
+        "level": "A2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "CUENTA",
+        "normalizedGridText": "CUENTA",
+        "turkishMeaning": "hesap",
+        "exampleSentence": "Camarero, la _____ por favor.",
+        "level": "A2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "BANCO",
+        "normalizedGridText": "BANCO",
+        "turkishMeaning": "banka",
+        "exampleSentence": "El _____ abre a las nueve de la mañana.",
+        "level": "A2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "OFERTA",
+        "normalizedGridText": "OFERTA",
+        "turkishMeaning": "indirim",
+        "exampleSentence": "Hoy hay una buena _____ en zapatos.",
+        "level": "A2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "REGALO",
+        "normalizedGridText": "REGALO",
+        "turkishMeaning": "hediye",
+        "exampleSentence": "Compré un _____ para mi hermano.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "FIESTA",
+        "normalizedGridText": "FIESTA",
+        "turkishMeaning": "parti",
+        "exampleSentence": "El sábado tenemos una _____ en casa.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "SONRISA",
+        "normalizedGridText": "SONRISA",
+        "turkishMeaning": "gülümseme",
+        "exampleSentence": "Nos recibió con una cálida _____.",
+        "level": "A2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "VECINO",
+        "normalizedGridText": "VECINO",
+        "turkishMeaning": "komşu",
+        "exampleSentence": "Mi _____ es muy amable y tranquilo.",
+        "level": "A2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ABUELO",
+        "normalizedGridText": "ABUELO",
+        "turkishMeaning": "dede",
+        "exampleSentence": "Visitamos a mi _____ cada domingo.",
+        "level": "A2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "CHAQUETA",
+        "normalizedGridText": "CHAQUETA",
+        "turkishMeaning": "ceket",
+        "exampleSentence": "Ponte una _____ porque hace viento.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PANTALÓN",
+        "normalizedGridText": "PANTALON",
+        "turkishMeaning": "pantolon",
+        "exampleSentence": "Este _____ azul me queda bien.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOMBRERO",
+        "normalizedGridText": "SOMBRERO",
+        "turkishMeaning": "şapka",
+        "exampleSentence": "Lleva un _____ para protegerse del sol.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PARAGUAS",
+        "normalizedGridText": "PARAGUAS",
+        "turkishMeaning": "şemsiye",
+        "exampleSentence": "Lleva el _____ si empieza a llover.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PELÍCULA",
+        "normalizedGridText": "PELICULA",
+        "turkishMeaning": "film",
+        "exampleSentence": "Vimos una _____ de comedia anoche.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CINE",
+        "normalizedGridText": "CINE",
+        "turkishMeaning": "sinema",
+        "exampleSentence": "Vamos al _____ este viernes por la noche.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "DEPORTE",
+        "normalizedGridText": "DEPORTE",
+        "turkishMeaning": "spor",
+        "exampleSentence": "Nadar es mi _____ favorito.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "CANCIÓN",
+        "normalizedGridText": "CANCION",
+        "turkishMeaning": "şarkı",
+        "exampleSentence": "Me gusta la letra de esta _____.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "RUIDO",
+        "normalizedGridText": "RUIDO",
+        "turkishMeaning": "gürültü",
+        "exampleSentence": "Hay mucho _____ en la calle hoy.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "SILENCIO",
+        "normalizedGridText": "SILENCIO",
+        "turkishMeaning": "sessizlik",
+        "exampleSentence": "Por favor, guarda _____ en la sala.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "VERDAD",
+        "normalizedGridText": "VERDAD",
+        "turkishMeaning": "gerçek",
+        "exampleSentence": "Siempre es mejor decir la _____.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "MENTIRA",
+        "normalizedGridText": "MENTIRA",
+        "turkishMeaning": "yalan",
+        "exampleSentence": "No me gusta decir ninguna _____.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "SUEÑO",
+        "normalizedGridText": "SUENO",
+        "turkishMeaning": "rüya",
+        "exampleSentence": "Anoche tuve un _____ muy extraño.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "MIEDO",
+        "normalizedGridText": "MIEDO",
+        "turkishMeaning": "korku",
+        "exampleSentence": "No tengas _____ de hablar español.",
+        "level": "A2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "SUERTE",
+        "normalizedGridText": "SUERTE",
+        "turkishMeaning": "şans",
+        "exampleSentence": "Mucha _____ en tu nuevo trabajo.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRISA",
+        "normalizedGridText": "PRISA",
+        "turkishMeaning": "acele",
+        "exampleSentence": "Tengo _____ porque llego tarde.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CALMA",
+        "normalizedGridText": "CALMA",
+        "turkishMeaning": "sakinlik",
+        "exampleSentence": "Respira hondo y mantén la _____.",
+        "level": "A2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "VERANO",
+        "normalizedGridText": "VERANO",
+        "turkishMeaning": "yaz",
+        "exampleSentence": "En _____ viajamos cerca del mar.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "INVIERNO",
+        "normalizedGridText": "INVIERNO",
+        "turkishMeaning": "kış",
+        "exampleSentence": "En _____ hace frío y nieva.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRIMAVERA",
+        "normalizedGridText": "PRIMAVERA",
+        "turkishMeaning": "ilkbahar",
+        "exampleSentence": "En _____ nacen muchas flores.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "OTOÑO",
+        "normalizedGridText": "OTONO",
+        "turkishMeaning": "sonbahar",
+        "exampleSentence": "En _____ las hojas caen al suelo.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "HÁBITO",
+        "normalizedGridText": "HABITO",
+        "turkishMeaning": "alışkanlık",
+        "exampleSentence": "Leer antes de dormir es un buen _____.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "OPCIÓN",
+        "normalizedGridText": "OPCION",
+        "turkishMeaning": "seçenek",
+        "exampleSentence": "Esta es la mejor _____ para nuestro grupo.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "COSTUMBRE",
+        "normalizedGridText": "COSTUMBRE",
+        "turkishMeaning": "gelenek",
+        "exampleSentence": "Es una _____ quitarse los zapatos al entrar.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "CULTURA",
+        "normalizedGridText": "CULTURA",
+        "turkishMeaning": "kültür",
+        "exampleSentence": "Viajar ayuda a conocer otra _____.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOCIEDAD",
+        "normalizedGridText": "SOCIEDAD",
+        "turkishMeaning": "toplum",
+        "exampleSentence": "La educación mejora toda la _____.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "SEGURIDAD",
+        "normalizedGridText": "SEGURIDAD",
+        "turkishMeaning": "güvenlik",
+        "exampleSentence": "Usa casco siempre por tu propia _____.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "DERECHO",
+        "normalizedGridText": "DERECHO",
+        "turkishMeaning": "hak",
+        "exampleSentence": "Todos tienen _____ a la educación.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "LEY",
+        "normalizedGridText": "LEY",
+        "turkishMeaning": "yasa",
+        "exampleSentence": "La nueva _____ protege el medio ambiente.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "PÚBLICO",
+        "normalizedGridText": "PUBLICO",
+        "turkishMeaning": "halka açık",
+        "exampleSentence": "El parque _____ abre muy temprano.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "EVENTO",
+        "normalizedGridText": "EVENTO",
+        "turkishMeaning": "etkinlik",
+        "exampleSentence": "Mañana asistimos a un _____ cultural.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESFUERZO",
+        "normalizedGridText": "ESFUERZO",
+        "turkishMeaning": "çaba",
+        "exampleSentence": "El éxito requiere constancia y _____.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "CARRERA",
+        "normalizedGridText": "CARRERA",
+        "turkishMeaning": "kariyer",
+        "exampleSentence": "Construyó una gran _____ en tecnología.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "REUNIÓN",
+        "normalizedGridText": "REUNION",
+        "turkishMeaning": "toplantı",
+        "exampleSentence": "La _____ empieza en diez minutos.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "EMPRESA",
+        "normalizedGridText": "EMPRESA",
+        "turkishMeaning": "şirket",
+        "exampleSentence": "Trabaja en una _____ internacional.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "PROYECTO",
+        "normalizedGridText": "PROYECTO",
+        "turkishMeaning": "proje",
+        "exampleSentence": "Lanzamos un nuevo _____ este mes.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "EXPERIENCIA",
+        "normalizedGridText": "EXPERIENCIA",
+        "turkishMeaning": "deneyim",
+        "exampleSentence": "Tiene mucha _____ en programación.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "TÍTULO",
+        "normalizedGridText": "TITULO",
+        "turkishMeaning": "diploma",
+        "exampleSentence": "Obtuvo su _____ universitario en junio.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "CURSO",
+        "normalizedGridText": "CURSO",
+        "turkishMeaning": "kurs",
+        "exampleSentence": "Se inscribió en un _____ de fotografía.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "RESULTADO",
+        "normalizedGridText": "RESULTADO",
+        "turkishMeaning": "sonuç",
+        "exampleSentence": "Esperamos el _____ final del examen.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "INVESTIGAR",
+        "normalizedGridText": "INVESTIGAR",
+        "turkishMeaning": "araştırmak",
+        "exampleSentence": "Vamos a _____ este tema en la biblioteca.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "SALARIO",
+        "normalizedGridText": "SALARIO",
+        "turkishMeaning": "maaş",
+        "exampleSentence": "Recibe su _____ mensual cada viernes.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRESUPUESTO",
+        "normalizedGridText": "PRESUPUESTO",
+        "turkishMeaning": "bütçe",
+        "exampleSentence": "Necesitamos un _____ claro para el viaje.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "RECIBO",
+        "normalizedGridText": "RECIBO",
+        "turkishMeaning": "fiş",
+        "exampleSentence": "Guarda el _____ por si cambias la camisa.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "AHORRAR",
+        "normalizedGridText": "AHORRAR",
+        "turkishMeaning": "biriktirmek",
+        "exampleSentence": "Intento _____ un poco cada mes.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "GASTO",
+        "normalizedGridText": "GASTO",
+        "turkishMeaning": "masraf",
+        "exampleSentence": "El alquiler es mi mayor _____ mensual.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "DEUDA",
+        "normalizedGridText": "DEUDA",
+        "turkishMeaning": "borç",
+        "exampleSentence": "Por fin pagó toda su _____ del banco.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "MENSAJE",
+        "normalizedGridText": "MENSAJE",
+        "turkishMeaning": "mesaj",
+        "exampleSentence": "Te dejé un _____ de voz ayer.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "OPINIÓN",
+        "normalizedGridText": "OPINION",
+        "turkishMeaning": "fikir",
+        "exampleSentence": "Todos compartieron su _____ en clase.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "PROMESA",
+        "normalizedGridText": "PROMESA",
+        "turkishMeaning": "söz",
+        "exampleSentence": "Cumplió su _____ y llegó puntual.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONSEJO",
+        "normalizedGridText": "CONSEJO",
+        "turkishMeaning": "tavsiye",
+        "exampleSentence": "Gracias por darme un _____ tan útil.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "EXPLICAR",
+        "normalizedGridText": "EXPLICAR",
+        "turkishMeaning": "açıklamak",
+        "exampleSentence": "¿Puedes _____ esa regla otra vez?",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONVENCER",
+        "normalizedGridText": "CONVENCER",
+        "turkishMeaning": "ikna etmek",
+        "exampleSentence": "Logró _____ al equipo con buenos datos.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "DISCUTIR",
+        "normalizedGridText": "DISCUTIR",
+        "turkishMeaning": "tartışmak",
+        "exampleSentence": "No quiero _____ por algo tan pequeño.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "SALUDAR",
+        "normalizedGridText": "SALUDAR",
+        "turkishMeaning": "selamlamak",
+        "exampleSentence": "Siempre hay que _____ al entrar.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "ENERGÍA",
+        "normalizedGridText": "ENERGIA",
+        "turkishMeaning": "enerji",
+        "exampleSentence": "Un buen desayuno te da _____ para todo el día.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESTRÉS",
+        "normalizedGridText": "ESTRES",
+        "turkishMeaning": "stres",
+        "exampleSentence": "Hacer ejercicio reduce el _____ diario.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "PACIENTE",
+        "normalizedGridText": "PACIENTE",
+        "turkishMeaning": "hasta",
+        "exampleSentence": "La enfermera visitó al _____ cada hora.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "RECETA",
+        "normalizedGridText": "RECETA",
+        "turkishMeaning": "tarif",
+        "exampleSentence": "Seguí esta _____ para hacer galletas.",
+        "level": "B1",
+        "category": "Food & Drink"
+    },
+    {
+        "languageCode": "es",
+        "text": "SÍNTOMA",
+        "normalizedGridText": "SINTOMA",
+        "turkishMeaning": "belirti",
+        "exampleSentence": "La fiebre es un _____ común de gripe.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "DIETA",
+        "normalizedGridText": "DIETA",
+        "turkishMeaning": "diyet",
+        "exampleSentence": "Lleva una _____ equilibrada y variada.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "DESCANSO",
+        "normalizedGridText": "DESCANSO",
+        "turkishMeaning": "dinlenme",
+        "exampleSentence": "Necesitas un poco de _____ este domingo.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "VUELO",
+        "normalizedGridText": "VUELO",
+        "turkishMeaning": "uçuş",
+        "exampleSentence": "Nuestro _____ se retrasó por la niebla.",
+        "level": "B1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "EQUIPAJE",
+        "normalizedGridText": "EQUIPAJE",
+        "turkishMeaning": "bagaj",
+        "exampleSentence": "No dejes tu _____ sin vigilancia aquí.",
+        "level": "B1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "RUTA",
+        "normalizedGridText": "RUTA",
+        "turkishMeaning": "rota",
+        "exampleSentence": "Esta _____ pasa cerca del lago azul.",
+        "level": "B1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "DESTINO",
+        "normalizedGridText": "DESTINO",
+        "turkishMeaning": "varış yeri",
+        "exampleSentence": "Nuestro _____ final es la ciudad de Valencia.",
+        "level": "B1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "FRONTERA",
+        "normalizedGridText": "FRONTERA",
+        "turkishMeaning": "sınır",
+        "exampleSentence": "Mostramos el pasaporte en la _____.",
+        "level": "B1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "PAISAJE",
+        "normalizedGridText": "PAISAJE",
+        "turkishMeaning": "manzara",
+        "exampleSentence": "El _____ desde la montaña es increíble.",
+        "level": "B1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "ISLA",
+        "normalizedGridText": "ISLA",
+        "turkishMeaning": "ada",
+        "exampleSentence": "Navegaron hacia una _____ muy tranquila.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "CLIMA",
+        "normalizedGridText": "CLIMA",
+        "turkishMeaning": "iklim",
+        "exampleSentence": "Esta región tiene un _____ mediterráneo.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "AMBIENTE",
+        "normalizedGridText": "AMBIENTE",
+        "turkishMeaning": "ortam",
+        "exampleSentence": "Hay un _____ muy agradable en este café.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "RECURSO",
+        "normalizedGridText": "RECURSO",
+        "turkishMeaning": "kaynak",
+        "exampleSentence": "El agua limpia es un _____ vital.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "PLANTAR",
+        "normalizedGridText": "PLANTAR",
+        "turkishMeaning": "dikmek",
+        "exampleSentence": "Queremos _____ dos árboles en el patio.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "PANTALLA",
+        "normalizedGridText": "PANTALLA",
+        "turkishMeaning": "ekran",
+        "exampleSentence": "Limpia la _____ del portátil con cuidado.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "BUSCAR",
+        "normalizedGridText": "BUSCAR",
+        "turkishMeaning": "aramak",
+        "exampleSentence": "Puedes _____ esa palabra en el diccionario.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "ARCHIVO",
+        "normalizedGridText": "ARCHIVO",
+        "turkishMeaning": "dosya",
+        "exampleSentence": "Guarda el _____ antes de cerrar el programa.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "CARPETA",
+        "normalizedGridText": "CARPETA",
+        "turkishMeaning": "klasör",
+        "exampleSentence": "Organiza tus fotos en una nueva _____.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONEXIÓN",
+        "normalizedGridText": "CONEXION",
+        "turkishMeaning": "bağlantı",
+        "exampleSentence": "La _____ a internet está muy lenta hoy.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "DESCARGAR",
+        "normalizedGridText": "DESCARGAR",
+        "turkishMeaning": "indirmek",
+        "exampleSentence": "Voy a _____ la aplicación en mi móvil.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "SISTEMA",
+        "normalizedGridText": "SISTEMA",
+        "turkishMeaning": "sistem",
+        "exampleSentence": "El nuevo _____ es más rápido y seguro.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "SEGUNDO",
+        "normalizedGridText": "SEGUNDO",
+        "turkishMeaning": "saniye",
+        "exampleSentence": "Espera un _____ por favor.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "FUTURO",
+        "normalizedGridText": "FUTURO",
+        "turkishMeaning": "gelecek",
+        "exampleSentence": "Tengo muchos planes para el _____.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PASADO",
+        "normalizedGridText": "PASADO",
+        "turkishMeaning": "geçmiş",
+        "exampleSentence": "Aprendemos mucho de nuestro _____.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRESENTE",
+        "normalizedGridText": "PRESENTE",
+        "turkishMeaning": "şimdiki zaman",
+        "exampleSentence": "Disfruta del momento _____.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "DECISIÓN",
+        "normalizedGridText": "DECISION",
+        "turkishMeaning": "karar",
+        "exampleSentence": "Fue una _____ difícil pero correcta.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "OBJETIVO",
+        "normalizedGridText": "OBJETIVO",
+        "turkishMeaning": "hedef",
+        "exampleSentence": "Mi _____ es hablar español con fluidez.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOLUCIÓN",
+        "normalizedGridText": "SOLUCION",
+        "turkishMeaning": "çözüm",
+        "exampleSentence": "Encontramos una _____ sencilla al problema.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CAMBIO",
+        "normalizedGridText": "CAMBIO",
+        "turkishMeaning": "değişim",
+        "exampleSentence": "El _____ de horario nos ayuda mucho.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "MEJORAR",
+        "normalizedGridText": "MEJORAR",
+        "turkishMeaning": "geliştirmek",
+        "exampleSentence": "Practicar cada día ayuda a _____.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "LOGRAR",
+        "normalizedGridText": "LOGRAR",
+        "turkishMeaning": "başarmak",
+        "exampleSentence": "Con esfuerzo vas a _____ tus metas.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "RECORDAR",
+        "normalizedGridText": "RECORDAR",
+        "turkishMeaning": "hatırlamak",
+        "exampleSentence": "No puedo _____ su número de teléfono.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "OLVIDAR",
+        "normalizedGridText": "OLVIDAR",
+        "turkishMeaning": "unutmak",
+        "exampleSentence": "Intenta no _____ las llaves en casa.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PREFERIR",
+        "normalizedGridText": "PREFERIR",
+        "turkishMeaning": "tercih etmek",
+        "exampleSentence": "Suelo _____ el té al café por la noche.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "COMPARTIR",
+        "normalizedGridText": "COMPARTIR",
+        "turkishMeaning": "paylaşmak",
+        "exampleSentence": "Es bonito _____ tiempo con amigos.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "AYUDAR",
+        "normalizedGridText": "AYUDAR",
+        "turkishMeaning": "yardım etmek",
+        "exampleSentence": "Me gusta _____ a mis compañeros.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONFIANZA",
+        "normalizedGridText": "CONFIANZA",
+        "turkishMeaning": "güven",
+        "exampleSentence": "La _____ es clave en una amistad.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "RESPETO",
+        "normalizedGridText": "RESPETO",
+        "turkishMeaning": "saygı",
+        "exampleSentence": "Trata a todos con educación y _____.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "PACIENCIA",
+        "normalizedGridText": "PACIENCIA",
+        "turkishMeaning": "sabır",
+        "exampleSentence": "Aprender un idioma requiere _____.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "CARÁCTER",
+        "normalizedGridText": "CARACTER",
+        "turkishMeaning": "karakter",
+        "exampleSentence": "Tiene un _____ muy tranquilo y amable.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ALEGRÍA",
+        "normalizedGridText": "ALEGRIA",
+        "turkishMeaning": "neşe",
+        "exampleSentence": "Qué _____ verte después de tanto tiempo.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "SORPRESA",
+        "normalizedGridText": "SORPRESA",
+        "turkishMeaning": "sürpriz",
+        "exampleSentence": "Preparamos una fiesta _____ para ella.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ORGULLO",
+        "normalizedGridText": "ORGULLO",
+        "turkishMeaning": "gurur",
+        "exampleSentence": "Siente mucho _____ por su trabajo.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "CULPA",
+        "normalizedGridText": "CULPA",
+        "turkishMeaning": "suç",
+        "exampleSentence": "No fue tu _____ llegar tarde hoy.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "RAZÓN",
+        "normalizedGridText": "RAZON",
+        "turkishMeaning": "sebep",
+        "exampleSentence": "Explícame la _____ de tu retraso.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "DUDA",
+        "normalizedGridText": "DUDA",
+        "turkishMeaning": "şüphe",
+        "exampleSentence": "Si tienes alguna _____, pregúntame.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "EJEMPLO",
+        "normalizedGridText": "EJEMPLO",
+        "turkishMeaning": "örnek",
+        "exampleSentence": "Dame un _____ para entender mejor.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRUEBA",
+        "normalizedGridText": "PRUEBA",
+        "turkishMeaning": "kanıt",
+        "exampleSentence": "Esta foto es la _____ del viaje.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "DETALLE",
+        "normalizedGridText": "DETALLE",
+        "turkishMeaning": "detay",
+        "exampleSentence": "Cuidó cada _____ de la presentación.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "VENTAJA",
+        "normalizedGridText": "VENTAJA",
+        "turkishMeaning": "avantaj",
+        "exampleSentence": "Una _____ es trabajar desde casa.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "RIESGO",
+        "normalizedGridText": "RIESGO",
+        "turkishMeaning": "risk",
+        "exampleSentence": "Invertir sin estudiar tiene mucho _____.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "SITUACIÓN",
+        "normalizedGridText": "SITUACION",
+        "turkishMeaning": "durum",
+        "exampleSentence": "La _____ mejoró después de hablar.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "OPORTUNIDAD",
+        "normalizedGridText": "OPORTUNIDAD",
+        "turkishMeaning": "fırsat",
+        "exampleSentence": "Es una gran _____ para aprender.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "DIFERENCIA",
+        "normalizedGridText": "DIFERENCIA",
+        "turkishMeaning": "fark",
+        "exampleSentence": "Hay una gran _____ entre ambas ideas.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "IMPORTANCIA",
+        "normalizedGridText": "IMPORTANCIA",
+        "turkishMeaning": "önem",
+        "exampleSentence": "Comprendo la _____ de dormir bien.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "ATENCIÓN",
+        "normalizedGridText": "ATENCION",
+        "turkishMeaning": "dikkat",
+        "exampleSentence": "Presta _____ a las instrucciones.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "INTERÉS",
+        "normalizedGridText": "INTERES",
+        "turkishMeaning": "ilgi",
+        "exampleSentence": "Tiene mucho _____ en la historia.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "ORDEN",
+        "normalizedGridText": "ORDEN",
+        "turkishMeaning": "düzen",
+        "exampleSentence": "Me gusta mantener todo en _____.",
+        "level": "B1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "MANTENER",
+        "normalizedGridText": "MANTENER",
+        "turkishMeaning": "korumak",
+        "exampleSentence": "Es fácil _____ esta rutina diaria.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CRECER",
+        "normalizedGridText": "CRECER",
+        "turkishMeaning": "büyümek",
+        "exampleSentence": "Las plantas necesitan sol para _____.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "PROTEGER",
+        "normalizedGridText": "PROTEGER",
+        "turkishMeaning": "korumak",
+        "exampleSentence": "Debemos _____ los bosques naturales.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "DISFRUTAR",
+        "normalizedGridText": "DISFRUTAR",
+        "turkishMeaning": "keyif almak",
+        "exampleSentence": "Espero _____ mucho mis vacaciones.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "EQUILIBRIO",
+        "normalizedGridText": "EQUILIBRIO",
+        "turkishMeaning": "denge",
+        "exampleSentence": "Mantener un _____ entre trabajo y descanso es clave.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "BENEFICIO",
+        "normalizedGridText": "BENEFICIO",
+        "turkishMeaning": "fayda",
+        "exampleSentence": "El teletrabajo ofrece el _____ de ahorrar tiempo.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "PLAZO",
+        "normalizedGridText": "PLAZO",
+        "turkishMeaning": "son tarih",
+        "exampleSentence": "Entregamos el informe antes del _____ fijado.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "TALENTO",
+        "normalizedGridText": "TALENTO",
+        "turkishMeaning": "yetenek",
+        "exampleSentence": "Ella tiene un _____ natural para enseñar.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "RENDIMIENTO",
+        "normalizedGridText": "RENDIMIENTO",
+        "turkishMeaning": "performans",
+        "exampleSentence": "Dormir bien mejora el _____ en la oficina.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "TAREA",
+        "normalizedGridText": "TAREA",
+        "turkishMeaning": "görev",
+        "exampleSentence": "Cada miembro asumió una _____ distinta.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "INFORME",
+        "normalizedGridText": "INFORME",
+        "turkishMeaning": "rapor",
+        "exampleSentence": "Redactó un _____ detallado sobre las ventas.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONTRATO",
+        "normalizedGridText": "CONTRATO",
+        "turkishMeaning": "sözleşme",
+        "exampleSentence": "Lee el _____ con calma antes de firmar.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "ASCENSO",
+        "normalizedGridText": "ASCENSO",
+        "turkishMeaning": "terfi",
+        "exampleSentence": "Consiguió un _____ tras dos años de esfuerzo.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "ENTREVISTA",
+        "normalizedGridText": "ENTREVISTA",
+        "turkishMeaning": "mülakat",
+        "exampleSentence": "Mañana tengo una _____ para el puesto.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "DEMANDA",
+        "normalizedGridText": "DEMANDA",
+        "turkishMeaning": "talep",
+        "exampleSentence": "Hay una fuerte _____ de energía solar.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "GANANCIA",
+        "normalizedGridText": "GANANCIA",
+        "turkishMeaning": "kâr",
+        "exampleSentence": "La tienda obtuvo una buena _____ anual.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "INVERSIÓN",
+        "normalizedGridText": "INVERSION",
+        "turkishMeaning": "yatırım",
+        "exampleSentence": "La educación siempre es la mejor _____.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "IMPUESTO",
+        "normalizedGridText": "IMPUESTO",
+        "turkishMeaning": "vergi",
+        "exampleSentence": "El gobierno redujo ese _____ temporal.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "CRÉDITO",
+        "normalizedGridText": "CREDITO",
+        "turkishMeaning": "kredi",
+        "exampleSentence": "Solicitó un _____ para renovar su casa.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "MERCADO",
+        "normalizedGridText": "MERCADO",
+        "turkishMeaning": "piyasa",
+        "exampleSentence": "Los precios cambiaron rápido en el _____.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "FACTURA",
+        "normalizedGridText": "FACTURA",
+        "turkishMeaning": "fatura",
+        "exampleSentence": "La _____ de la luz llegó ayer.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "AHORRO",
+        "normalizedGridText": "AHORRO",
+        "turkishMeaning": "tasarruf",
+        "exampleSentence": "Apagar las luces supone un gran _____.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "DEBATE",
+        "normalizedGridText": "DEBATE",
+        "turkishMeaning": "tartışma",
+        "exampleSentence": "Los alumnos tuvieron un _____ interesante.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "POLÍTICA",
+        "normalizedGridText": "POLITICA",
+        "turkishMeaning": "politika",
+        "exampleSentence": "La empresa actualizó su _____ de privacidad.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "IMPACTO",
+        "normalizedGridText": "IMPACTO",
+        "turkishMeaning": "etki",
+        "exampleSentence": "El reciclaje tiene un _____ muy positivo.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "LIBERTAD",
+        "normalizedGridText": "LIBERTAD",
+        "turkishMeaning": "özgürlük",
+        "exampleSentence": "Todos valoramos la _____ de expresión.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "IGUALDAD",
+        "normalizedGridText": "IGUALDAD",
+        "turkishMeaning": "eşitlik",
+        "exampleSentence": "La _____ de oportunidades es fundamental.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "JUSTICIA",
+        "normalizedGridText": "JUSTICIA",
+        "turkishMeaning": "adalet",
+        "exampleSentence": "El pueblo exige _____ y transparencia.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "CIUDADANO",
+        "normalizedGridText": "CIUDADANO",
+        "turkishMeaning": "vatandaş",
+        "exampleSentence": "Cada _____ tiene derechos y deberes.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "POBLACIÓN",
+        "normalizedGridText": "POBLACION",
+        "turkishMeaning": "nüfus",
+        "exampleSentence": "La _____ de esta ciudad creció mucho.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "COMUNIDAD",
+        "normalizedGridText": "COMUNIDAD",
+        "turkishMeaning": "topluluk",
+        "exampleSentence": "La _____ local organizó la limpieza.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "TRADICIÓN",
+        "normalizedGridText": "TRADICION",
+        "turkishMeaning": "gelenek",
+        "exampleSentence": "Preparar ese plato es una _____ familiar.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "EVIDENCIA",
+        "normalizedGridText": "EVIDENCIA",
+        "turkishMeaning": "kanıt",
+        "exampleSentence": "El estudio muestra _____ clara del cambio.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "TEORÍA",
+        "normalizedGridText": "TEORIA",
+        "turkishMeaning": "teori",
+        "exampleSentence": "Probaron la _____ en el laboratorio.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "MÉTODO",
+        "normalizedGridText": "METODO",
+        "turkishMeaning": "yöntem",
+        "exampleSentence": "Este _____ práctico acelera el aprendizaje.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONCEPTO",
+        "normalizedGridText": "CONCEPTO",
+        "turkishMeaning": "kavram",
+        "exampleSentence": "Explicó el _____ con un ejemplo simple.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "ANÁLISIS",
+        "normalizedGridText": "ANALISIS",
+        "turkishMeaning": "analiz",
+        "exampleSentence": "Un buen _____ detecta el origen del fallo.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "CRITERIO",
+        "normalizedGridText": "CRITERIO",
+        "turkishMeaning": "ölçüt",
+        "exampleSentence": "Evaluaron los trabajos con el mismo _____.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "BECAS",
+        "normalizedGridText": "BECAS",
+        "turkishMeaning": "burslar",
+        "exampleSentence": "La universidad ofrece _____ para extranjeros.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONOCIMIENTO",
+        "normalizedGridText": "CONOCIMIENTO",
+        "turkishMeaning": "bilgi",
+        "exampleSentence": "Leer amplía nuestro _____ del mundo.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "FUNCIÓN",
+        "normalizedGridText": "FUNCION",
+        "turkishMeaning": "işlev",
+        "exampleSentence": "El modo sin conexión es una _____ muy útil.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "RED",
+        "normalizedGridText": "RED",
+        "turkishMeaning": "ağ",
+        "exampleSentence": "Comprueba primero la conexión a la _____.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "RESPALDO",
+        "normalizedGridText": "RESPALDO",
+        "turkishMeaning": "yedek",
+        "exampleSentence": "Haz siempre una copia de _____ segura.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRIVACIDAD",
+        "normalizedGridText": "PRIVACIDAD",
+        "turkishMeaning": "gizlilik",
+        "exampleSentence": "Revisa los ajustes de _____ de tu cuenta.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "DATOS",
+        "normalizedGridText": "DATOS",
+        "turkishMeaning": "veriler",
+        "exampleSentence": "Protegemos los _____ personales del usuario.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "USUARIO",
+        "normalizedGridText": "USUARIO",
+        "turkishMeaning": "kullanıcı",
+        "exampleSentence": "Cada _____ puede elegir su idioma.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOFTWARE",
+        "normalizedGridText": "SOFTWARE",
+        "turkishMeaning": "yazılım",
+        "exampleSentence": "Actualizamos el _____ a la última versión.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "SERVIDOR",
+        "normalizedGridText": "SERVIDOR",
+        "turkishMeaning": "sunucu",
+        "exampleSentence": "El _____ respondió en pocos milisegundos.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONTEXTO",
+        "normalizedGridText": "CONTEXTO",
+        "turkishMeaning": "bağlam",
+        "exampleSentence": "Mira el _____ para entender la frase.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "RESUMEN",
+        "normalizedGridText": "RESUMEN",
+        "turkishMeaning": "özet",
+        "exampleSentence": "Escribe un breve _____ al final.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "ACUERDO",
+        "normalizedGridText": "ACUERDO",
+        "turkishMeaning": "anlaşma",
+        "exampleSentence": "Ambos grupos llegaron a un _____ justo.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "ARGUMENTO",
+        "normalizedGridText": "ARGUMENTO",
+        "turkishMeaning": "argüman",
+        "exampleSentence": "Presentó un _____ sólido y claro.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "DIÁLOGO",
+        "normalizedGridText": "DIALOGO",
+        "turkishMeaning": "diyalog",
+        "exampleSentence": "El _____ abierto evita muchos conflictos.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "QUEJA",
+        "normalizedGridText": "QUEJA",
+        "turkishMeaning": "şikayet",
+        "exampleSentence": "Envió una _____ por el servicio lento.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "MALENTENDIDO",
+        "normalizedGridText": "MALENTENDIDO",
+        "turkishMeaning": "yanlış anlama",
+        "exampleSentence": "Todo fue un simple _____ entre amigos.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "BIENESTAR",
+        "normalizedGridText": "BIENESTAR",
+        "turkishMeaning": "esenlik",
+        "exampleSentence": "La calma diaria mejora tu _____ general.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "MENTAL",
+        "normalizedGridText": "MENTAL",
+        "turkishMeaning": "zihinsel",
+        "exampleSentence": "Los crucigramas ejercitan la agilidad _____.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "RESISTENCIA",
+        "normalizedGridText": "RESISTENCIA",
+        "turkishMeaning": "dayanıklılık",
+        "exampleSentence": "Nadar aumenta la _____ del cuerpo.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "LESIÓN",
+        "normalizedGridText": "LESION",
+        "turkishMeaning": "yaralanma",
+        "exampleSentence": "Descansó dos semanas tras la _____.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "NUTRICIÓN",
+        "normalizedGridText": "NUTRICION",
+        "turkishMeaning": "beslenme",
+        "exampleSentence": "La buena _____ previene muchas enfermedades.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "TRATAMIENTO",
+        "normalizedGridText": "TRATAMIENTO",
+        "turkishMeaning": "tedavi",
+        "exampleSentence": "El _____ duró solamente diez días.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "PREVENIR",
+        "normalizedGridText": "PREVENIR",
+        "turkishMeaning": "önlemek",
+        "exampleSentence": "Lavarse las manos ayuda a _____ contagios.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESPECIE",
+        "normalizedGridText": "ESPECIE",
+        "turkishMeaning": "tür",
+        "exampleSentence": "Protegen una _____ rara de aves marinas.",
+        "level": "B2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "SEQUÍA",
+        "normalizedGridText": "SEQUIA",
+        "turkishMeaning": "kuraklık",
+        "exampleSentence": "La larga _____ afectó a los cultivos.",
+        "level": "B2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "ENERGÍA",
+        "normalizedGridText": "ENERGIA",
+        "turkishMeaning": "yakıt",
+        "exampleSentence": "El país invierte en _____ renovable.",
+        "level": "B2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "BASURA",
+        "normalizedGridText": "BASURA",
+        "turkishMeaning": "çöp",
+        "exampleSentence": "Separa el plástico antes de tirar la _____.",
+        "level": "B2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "RECICLAJE",
+        "normalizedGridText": "RECICLAJE",
+        "turkishMeaning": "geri dönüşüm",
+        "exampleSentence": "El _____ reduce la contaminación urbana.",
+        "level": "B2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "TERREMOTO",
+        "normalizedGridText": "TERREMOTO",
+        "turkishMeaning": "deprem",
+        "exampleSentence": "El edificio resistió bien el _____.",
+        "level": "B2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "RUTINA",
+        "normalizedGridText": "RUTINA",
+        "turkishMeaning": "rutin",
+        "exampleSentence": "Una _____ tranquila empieza con café.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "OBSTÁCULO",
+        "normalizedGridText": "OBSTACULO",
+        "turkishMeaning": "engel",
+        "exampleSentence": "Superaron cada _____ trabajando juntos.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "DESAFÍO",
+        "normalizedGridText": "DESAFIO",
+        "turkishMeaning": "meydan okuma",
+        "exampleSentence": "Aprender alemán es un gran _____.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "META",
+        "normalizedGridText": "META",
+        "turkishMeaning": "amaç",
+        "exampleSentence": "Cumplir tu _____ diaria da mucha satisfacción.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "RECUERDO",
+        "normalizedGridText": "RECUERDO",
+        "turkishMeaning": "anı",
+        "exampleSentence": "Guardo un hermoso _____ de ese viaje.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "ACTITUD",
+        "normalizedGridText": "ACTITUD",
+        "turkishMeaning": "tutum",
+        "exampleSentence": "Su _____ positiva animó a todo el equipo.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONDUCTA",
+        "normalizedGridText": "CONDUCTA",
+        "turkishMeaning": "davranış",
+        "exampleSentence": "Su _____ en clase siempre es ejemplar.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "VIRTUD",
+        "normalizedGridText": "VIRTUD",
+        "turkishMeaning": "erdem",
+        "exampleSentence": "La honestidad es una gran _____.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "DEFECTO",
+        "normalizedGridText": "DEFECTO",
+        "turkishMeaning": "kusur",
+        "exampleSentence": "Todos tenemos algún pequeño _____.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "INFLUENCIA",
+        "normalizedGridText": "INFLUENCIA",
+        "turkishMeaning": "tesir",
+        "exampleSentence": "Sus padres tuvieron una gran _____ en él.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "EMPATÍA",
+        "normalizedGridText": "EMPATIA",
+        "turkishMeaning": "empati",
+        "exampleSentence": "Escuchar con _____ fortalece las relaciones.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOLEDAD",
+        "normalizedGridText": "SOLEDAD",
+        "turkishMeaning": "yalnızlık",
+        "exampleSentence": "A veces disfruta de la _____ para leer.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ALIVIO",
+        "normalizedGridText": "ALIVIO",
+        "turkishMeaning": "rahatlama",
+        "exampleSentence": "Sentí un gran _____ al aprobar el examen.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ASOMBRO",
+        "normalizedGridText": "ASOMBRO",
+        "turkishMeaning": "şaşkınlık",
+        "exampleSentence": "Miró el paisaje con total _____.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ADAPTACIÓN",
+        "normalizedGridText": "ADAPTACION",
+        "turkishMeaning": "uyum",
+        "exampleSentence": "La _____ a una nueva ciudad toma tiempo.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESTRUCTURA",
+        "normalizedGridText": "ESTRUCTURA",
+        "turkishMeaning": "yapı",
+        "exampleSentence": "El texto tiene una _____ muy lógica.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PROCESO",
+        "normalizedGridText": "PROCESO",
+        "turkishMeaning": "süreç",
+        "exampleSentence": "Aprender un idioma es un _____ continuo.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "EFICACIA",
+        "normalizedGridText": "EFICACIA",
+        "turkishMeaning": "etkinlik",
+        "exampleSentence": "Comprobaron la _____ del nuevo método.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRIORIDAD",
+        "normalizedGridText": "PRIORIDAD",
+        "turkishMeaning": "öncelik",
+        "exampleSentence": "La seguridad es siempre nuestra primera _____.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "CALIDAD",
+        "normalizedGridText": "CALIDAD",
+        "turkishMeaning": "kalite",
+        "exampleSentence": "Preferimos la _____ antes que la cantidad.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "COMPROMISO",
+        "normalizedGridText": "COMPROMISO",
+        "turkishMeaning": "bağlılık",
+        "exampleSentence": "Mostró un fuerte _____ con el proyecto.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "EXIGENCIA",
+        "normalizedGridText": "EXIGENCIA",
+        "turkishMeaning": "gereklilik",
+        "exampleSentence": "El inglés es una _____ en muchos puestos.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "AUTONOMÍA",
+        "normalizedGridText": "AUTONOMIA",
+        "turkishMeaning": "özerklik",
+        "exampleSentence": "Trabajar con _____ aumenta la motivación.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "INICIATIVA",
+        "normalizedGridText": "INICIATIVA",
+        "turkishMeaning": "girişim",
+        "exampleSentence": "Agradecieron su _____ durante la reunión.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "COOPERACIÓN",
+        "normalizedGridText": "COOPERACION",
+        "turkishMeaning": "iş birliği",
+        "exampleSentence": "La _____ entre equipos agilizó todo.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOSTENIBLE",
+        "normalizedGridText": "SOSTENIBLE",
+        "turkishMeaning": "sürdürülebilir",
+        "exampleSentence": "Buscamos un crecimiento más _____.",
+        "level": "B2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "ACTUALIDAD",
+        "normalizedGridText": "ACTUALIDAD",
+        "turkishMeaning": "gündem",
+        "exampleSentence": "Lee las noticias para seguir la _____.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "TENDENCIA",
+        "normalizedGridText": "TENDENCIA",
+        "turkishMeaning": "eğilim",
+        "exampleSentence": "El trabajo remoto es una clara _____.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONSECUENCIA",
+        "normalizedGridText": "CONSECUENCIA",
+        "turkishMeaning": "sonuç",
+        "exampleSentence": "Toda decisión trae una _____.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CIRCUNSTANCIA",
+        "normalizedGridText": "CIRCUNSTANCIA",
+        "turkishMeaning": "koşul",
+        "exampleSentence": "En esta _____ conviene esperar un día.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "ALTERNATIVA",
+        "normalizedGridText": "ALTERNATIVA",
+        "turkishMeaning": "alternatif",
+        "exampleSentence": "El tren es una buena _____ al avión.",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "ALOJAMIENTO",
+        "normalizedGridText": "ALOJAMIENTO",
+        "turkishMeaning": "konaklama",
+        "exampleSentence": "Reservamos un _____ céntrico y cómodo.",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "EXCURSIÓN",
+        "normalizedGridText": "EXCURSION",
+        "turkishMeaning": "gezi",
+        "exampleSentence": "El sábado hicimos una _____ al lago.",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "ITINERARIO",
+        "normalizedGridText": "ITINERARIO",
+        "turkishMeaning": "gezi planı",
+        "exampleSentence": "Preparamos el _____ de las vacaciones.",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "SUGERENCIA",
+        "normalizedGridText": "SUGERENCIA",
+        "turkishMeaning": "öneri",
+        "exampleSentence": "Acepto cualquier _____ para mejorar.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "EVALUACIÓN",
+        "normalizedGridText": "EVALUACION",
+        "turkishMeaning": "değerlendirme",
+        "exampleSentence": "La _____ final será la próxima semana.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESTRATEGIA",
+        "normalizedGridText": "ESTRATEGIA",
+        "turkishMeaning": "strateji",
+        "exampleSentence": "La empresa diseñó una nueva _____ de mercado.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "DESENLACE",
+        "normalizedGridText": "DESENLACE",
+        "turkishMeaning": "nihai sonuç",
+        "exampleSentence": "El _____ de la negociación sorprendió a todos.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "MATIZ",
+        "normalizedGridText": "MATIZ",
+        "turkishMeaning": "nüans",
+        "exampleSentence": "Un buen traductor capta cada _____ del texto.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "CLARIDAD",
+        "normalizedGridText": "CLARIDAD",
+        "turkishMeaning": "netlik",
+        "exampleSentence": "Las frases cortas aportan _____ al discurso.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONSENSO",
+        "normalizedGridText": "CONSENSO",
+        "turkishMeaning": "uzlaşı",
+        "exampleSentence": "Tras horas de debate alcanzaron un _____.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "POSTURA",
+        "normalizedGridText": "POSTURA",
+        "turkishMeaning": "tutum",
+        "exampleSentence": "Mantuvo una _____ serena durante las preguntas.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "ÉTICA",
+        "normalizedGridText": "ETICA",
+        "turkishMeaning": "etik",
+        "exampleSentence": "La investigación sigue normas de _____ estrictas.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "REFORMA",
+        "normalizedGridText": "REFORMA",
+        "turkishMeaning": "reform",
+        "exampleSentence": "Propusieron una _____ urgente del transporte.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "INGRESO",
+        "normalizedGridText": "INGRESO",
+        "turkishMeaning": "gelir",
+        "exampleSentence": "Las entradas generan el principal _____ anual.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "DÉFICIT",
+        "normalizedGridText": "DEFICIT",
+        "turkishMeaning": "bütçe açığı",
+        "exampleSentence": "El aumento de costes provocó un leve _____.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "ACTIVO",
+        "normalizedGridText": "ACTIVO",
+        "turkishMeaning": "varlık",
+        "exampleSentence": "Dominar idiomas es un valioso _____ profesional.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "RESERVA",
+        "normalizedGridText": "RESERVA",
+        "turkishMeaning": "rezerv",
+        "exampleSentence": "Conviene guardar una _____ para imprevistos.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "CAPACIDAD",
+        "normalizedGridText": "CAPACIDAD",
+        "turkishMeaning": "kapasite",
+        "exampleSentence": "El auditorio llenó su _____ antes del inicio.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "SISTÉMICO",
+        "normalizedGridText": "SISTEMICO",
+        "turkishMeaning": "sistematik",
+        "exampleSentence": "La auditoría halló un fallo _____ en el proceso.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "RESILIENTE",
+        "normalizedGridText": "RESILIENTE",
+        "turkishMeaning": "dirençli",
+        "exampleSentence": "La comunidad se mostró _____ tras la tormenta.",
+        "level": "C1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRAGMÁTICO",
+        "normalizedGridText": "PRAGMATICO",
+        "turkishMeaning": "pragmatik",
+        "exampleSentence": "Adoptó un enfoque _____ para resolver el caso.",
+        "level": "C1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOSTENER",
+        "normalizedGridText": "SOSTENER",
+        "turkishMeaning": "sürdürmek",
+        "exampleSentence": "Es vital _____ este ritmo de mejora continua.",
+        "level": "C1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "EROSIÓN",
+        "normalizedGridText": "EROSION",
+        "turkishMeaning": "erozyon",
+        "exampleSentence": "Plantar árboles frena la _____ en las laderas.",
+        "level": "C1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "HÁBITAT",
+        "normalizedGridText": "HABITAT",
+        "turkishMeaning": "yaşam alanı",
+        "exampleSentence": "El humedal es un _____ esencial para las aves.",
+        "level": "C1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "PROTOCOLO",
+        "normalizedGridText": "PROTOCOLO",
+        "turkishMeaning": "protokol",
+        "exampleSentence": "Cada equipo sigue el mismo _____ de seguridad.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "LATENCIA",
+        "normalizedGridText": "LATENCIA",
+        "turkishMeaning": "gecikme",
+        "exampleSentence": "Reducir la _____ mejora las videollamadas.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "RECUPERACIÓN",
+        "normalizedGridText": "RECUPERACION",
+        "turkishMeaning": "iyileşme",
+        "exampleSentence": "El descanso acelera la _____ muscular.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "HIPÓTESIS",
+        "normalizedGridText": "HIPOTESIS",
+        "turkishMeaning": "hipotez",
+        "exampleSentence": "Los datos confirmaron nuestra _____ inicial.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "METODOLOGÍA",
+        "normalizedGridText": "METODOLOGIA",
+        "turkishMeaning": "yöntembilim",
+        "exampleSentence": "El artículo explica la _____ del estudio.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "SÍNTESIS",
+        "normalizedGridText": "SINTESIS",
+        "turkishMeaning": "sentez",
+        "exampleSentence": "El cierre ofrece una breve _____ de ideas.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PERSPECTIVA",
+        "normalizedGridText": "PERSPECTIVA",
+        "turkishMeaning": "bakış açısı",
+        "exampleSentence": "Su aporte ofreció una nueva _____ del problema.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PREMISA",
+        "normalizedGridText": "PREMISA",
+        "turkishMeaning": "öncül",
+        "exampleSentence": "Todo el análisis parte de una _____ equivocada.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "COHERENCIA",
+        "normalizedGridText": "COHERENCIA",
+        "turkishMeaning": "tutarlılık",
+        "exampleSentence": "Las transiciones dan _____ al ensayo.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "ELOCUENCIA",
+        "normalizedGridText": "ELOCUENCIA",
+        "turkishMeaning": "belagat",
+        "exampleSentence": "Defendió su proyecto con gran _____.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "AMBIGÜEDAD",
+        "normalizedGridText": "AMBIGUEDAD",
+        "turkishMeaning": "belirsizlik",
+        "exampleSentence": "Conviene evitar toda _____ en las reglas.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "IMPLICACIÓN",
+        "normalizedGridText": "IMPLICACION",
+        "turkishMeaning": "çıkarım",
+        "exampleSentence": "Analizaron cada _____ legal del acuerdo.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESTIGMA",
+        "normalizedGridText": "ESTIGMA",
+        "turkishMeaning": "damga",
+        "exampleSentence": "La educación ayuda a reducir el _____ social.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "GOBERNANZA",
+        "normalizedGridText": "GOBERNANZA",
+        "turkishMeaning": "yönetişim",
+        "exampleSentence": "La buena _____ exige cuentas claras.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "INTEGRIDAD",
+        "normalizedGridText": "INTEGRIDAD",
+        "turkishMeaning": "dürüstlük",
+        "exampleSentence": "Su _____ profesional es indiscutible.",
+        "level": "C1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "PERSEVERANCIA",
+        "normalizedGridText": "PERSEVERANCIA",
+        "turkishMeaning": "azim",
+        "exampleSentence": "Logró hablar con fluidez gracias a su _____.",
+        "level": "C1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "INSENSATEZ",
+        "normalizedGridText": "INSENSATEZ",
+        "turkishMeaning": "düşüncesizlik",
+        "exampleSentence": "Ignorar los avisos sería una _____.",
+        "level": "C1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "SENSATEZ",
+        "normalizedGridText": "SENSATEZ",
+        "turkishMeaning": "sağduyu",
+        "exampleSentence": "Actuó con _____ ante una situación tensa.",
+        "level": "C1",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRUDENCIA",
+        "normalizedGridText": "PRUDENCIA",
+        "turkishMeaning": "ihtiyat",
+        "exampleSentence": "La _____ financiera protege a las familias.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "VOLATILIDAD",
+        "normalizedGridText": "VOLATILIDAD",
+        "turkishMeaning": "oynaklık",
+        "exampleSentence": "El mercado mostró alta _____ este trimestre.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "LIQUIDEZ",
+        "normalizedGridText": "LIQUIDEZ",
+        "turkishMeaning": "likidite",
+        "exampleSentence": "La empresa mantiene suficiente _____ operativa.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "RENTABILIDAD",
+        "normalizedGridText": "RENTABILIDAD",
+        "turkishMeaning": "kârlılık",
+        "exampleSentence": "Evaluaron la _____ del nuevo producto.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "ARANCEL",
+        "normalizedGridText": "ARANCEL",
+        "turkishMeaning": "gümrük vergisi",
+        "exampleSentence": "El nuevo _____ encareció las importaciones.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "BIODIVERSIDAD",
+        "normalizedGridText": "BIODIVERSIDAD",
+        "turkishMeaning": "biyoçeşitlilik",
+        "exampleSentence": "La selva alberga una enorme _____.",
+        "level": "C1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONTAMINANTE",
+        "normalizedGridText": "CONTAMINANTE",
+        "turkishMeaning": "kirletici",
+        "exampleSentence": "Prohibieron el uso de ese gas _____.",
+        "level": "C1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESTUARIO",
+        "normalizedGridText": "ESTUARIO",
+        "turkishMeaning": "haliç",
+        "exampleSentence": "El río desemboca en un amplio _____.",
+        "level": "C1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "ARQUITECTURA",
+        "normalizedGridText": "ARQUITECTURA",
+        "turkishMeaning": "mimari",
+        "exampleSentence": "La _____ del sistema facilita las pruebas.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "CIFRADO",
+        "normalizedGridText": "CIFRADO",
+        "turkishMeaning": "şifreleme",
+        "exampleSentence": "Los mensajes viajan protegidos con _____.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "ALGORITMO",
+        "normalizedGridText": "ALGORITMO",
+        "turkishMeaning": "algoritma",
+        "exampleSentence": "El _____ ordena los resultados por relevancia.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "PARÁMETRO",
+        "normalizedGridText": "PARAMETRO",
+        "turkishMeaning": "parametre",
+        "exampleSentence": "Ajusta ese _____ antes de ejecutar el código.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESCALABILIDAD",
+        "normalizedGridText": "ESCALABILIDAD",
+        "turkishMeaning": "ölçeklenebilirlik",
+        "exampleSentence": "El diseño garantiza alta _____ futura.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "INTERFAZ",
+        "normalizedGridText": "INTERFAZ",
+        "turkishMeaning": "arayüz",
+        "exampleSentence": "La nueva _____ resulta mucho más intuitiva.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "DIAGNÓSTICO",
+        "normalizedGridText": "DIAGNOSTICO",
+        "turkishMeaning": "teşhis",
+        "exampleSentence": "Un _____ temprano facilita la curación.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "INMUNIDAD",
+        "normalizedGridText": "INMUNIDAD",
+        "turkishMeaning": "bağışıklık",
+        "exampleSentence": "Dormir bien fortalece la _____ natural.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "METABOLISMO",
+        "normalizedGridText": "METABOLISMO",
+        "turkishMeaning": "metabolizma",
+        "exampleSentence": "La actividad física activa el _____.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "CRÓNICO",
+        "normalizedGridText": "CRONICO",
+        "turkishMeaning": "kronik",
+        "exampleSentence": "El estrés _____ afecta la concentración.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "ERGONOMÍA",
+        "normalizedGridText": "ERGONOMIA",
+        "turkishMeaning": "ergonomi",
+        "exampleSentence": "La _____ de la silla evita dolores.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "DELEGACIÓN",
+        "normalizedGridText": "DELEGACION",
+        "turkishMeaning": "heyet",
+        "exampleSentence": "La _____ oficial llegó esta mañana.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "VIABILIDAD",
+        "normalizedGridText": "VIABILIDAD",
+        "turkishMeaning": "uygulanabilirlik",
+        "exampleSentence": "Analizaron la _____ técnica del plan.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "LOGÍSTICA",
+        "normalizedGridText": "LOGISTICA",
+        "turkishMeaning": "lojistik",
+        "exampleSentence": "La _____ del evento funcionó sin fallos.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "DESEMPEÑO",
+        "normalizedGridText": "DESEMPENO",
+        "turkishMeaning": "başarım",
+        "exampleSentence": "Su _____ en el proyecto fue sobresaliente.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "RIGOR",
+        "normalizedGridText": "RIGOR",
+        "turkishMeaning": "titizlik",
+        "exampleSentence": "Trabaja con mucho _____ en cada detalle.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "INCENTIVO",
+        "normalizedGridText": "INCENTIVO",
+        "turkishMeaning": "teşvik",
+        "exampleSentence": "El bono sirvió como _____ para el equipo.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "ADAPTACIÓN",
+        "normalizedGridText": "ADAPTACION",
+        "turkishMeaning": "uyarlama",
+        "exampleSentence": "La _____ del libro al cine fue fiel.",
+        "level": "C1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOBRIEDAD",
+        "normalizedGridText": "SOBRIEDAD",
+        "turkishMeaning": "sadelik",
+        "exampleSentence": "Decoraron la sala con elegancia y _____.",
+        "level": "C1",
+        "category": "Home"
+    },
+    {
+        "languageCode": "es",
+        "text": "PATRIMONIO",
+        "normalizedGridText": "PATRIMONIO",
+        "turkishMeaning": "miras",
+        "exampleSentence": "El centro histórico es _____ de la ciudad.",
+        "level": "C1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "TRÁNSITO",
+        "normalizedGridText": "TRANSITO",
+        "turkishMeaning": "geçiş",
+        "exampleSentence": "La sala de _____ tiene acceso a internet.",
+        "level": "C1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "ANFITRIÓN",
+        "normalizedGridText": "ANFITRION",
+        "turkishMeaning": "ev sahibi",
+        "exampleSentence": "Nuestro _____ nos dio recomendaciones locales.",
+        "level": "C1",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "LEGADO",
+        "normalizedGridText": "LEGADO",
+        "turkishMeaning": "kültürel miras",
+        "exampleSentence": "El escritor dejó un _____ inolvidable.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "PLURALISMO",
+        "normalizedGridText": "PLURALISMO",
+        "turkishMeaning": "çoğulculuk",
+        "exampleSentence": "El _____ enriquece el debate público.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOBERANÍA",
+        "normalizedGridText": "SOBERANIA",
+        "turkishMeaning": "egemenlik",
+        "exampleSentence": "El tratado respeta la _____ de cada país.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "BÚSQUEDA",
+        "normalizedGridText": "BUSQUEDA",
+        "turkishMeaning": "arayış",
+        "exampleSentence": "La _____ de la verdad requiere paciencia.",
+        "level": "C1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CERTIDUMBRE",
+        "normalizedGridText": "CERTIDUMBRE",
+        "turkishMeaning": "kesinlik",
+        "exampleSentence": "Nadie puede hablar con absoluta _____.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONJETURA",
+        "normalizedGridText": "CONJETURA",
+        "turkishMeaning": "tahmin",
+        "exampleSentence": "Sin pruebas, eso es solo una _____.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "REFUTAR",
+        "normalizedGridText": "REFUTAR",
+        "turkishMeaning": "çürütmek",
+        "exampleSentence": "Logró _____ la tesis con datos reales.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "RATIFICAR",
+        "normalizedGridText": "RATIFICAR",
+        "turkishMeaning": "onaylamak",
+        "exampleSentence": "El comité decidió _____ el convenio ayer.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONCISO",
+        "normalizedGridText": "CONCISO",
+        "turkishMeaning": "özlü",
+        "exampleSentence": "Redacta un informe claro y _____.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "SUBYACENTE",
+        "normalizedGridText": "SUBYACENTE",
+        "turkishMeaning": "altta yatan",
+        "exampleSentence": "Detectaron el problema _____ en el código.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PERTINENTE",
+        "normalizedGridText": "PERTINENTE",
+        "turkishMeaning": "yerinde",
+        "exampleSentence": "Hizo una pregunta muy _____ en clase.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "EXHAUSTIVO",
+        "normalizedGridText": "EXHAUSTIVO",
+        "turkishMeaning": "kapsamlı",
+        "exampleSentence": "Hicimos un repaso _____ antes del examen.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "IMPARCIAL",
+        "normalizedGridText": "IMPARCIAL",
+        "turkishMeaning": "tarafsız",
+        "exampleSentence": "El juez mantuvo una actitud _____.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "TRANSITORIO",
+        "normalizedGridText": "TRANSITORIO",
+        "turkishMeaning": "geçici",
+        "exampleSentence": "El cierre de la calle es solo _____.",
+        "level": "C1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "INEVITABLE",
+        "normalizedGridText": "INEVITABLE",
+        "turkishMeaning": "kaçınılmaz",
+        "exampleSentence": "El avance tecnológico resulta _____.",
+        "level": "C1",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRECISIÓN",
+        "normalizedGridText": "PRECISION",
+        "turkishMeaning": "hassasiyet",
+        "exampleSentence": "La medición exige máxima _____.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "EQUIVALENCIA",
+        "normalizedGridText": "EQUIVALENCIA",
+        "turkishMeaning": "denklik",
+        "exampleSentence": "Explicó la _____ entre ambas medidas.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PROPORCIÓN",
+        "normalizedGridText": "PROPORCION",
+        "turkishMeaning": "oran",
+        "exampleSentence": "La _____ de agua debe ser exacta.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONTINGENCIA",
+        "normalizedGridText": "CONTINGENCIA",
+        "turkishMeaning": "beklenmedik durum",
+        "exampleSentence": "Preparamos un plan de _____ completo.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "DIVERGENCIA",
+        "normalizedGridText": "DIVERGENCIA",
+        "turkishMeaning": "ayrışma",
+        "exampleSentence": "Existe una _____ de criterios en el grupo.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONVERGENCIA",
+        "normalizedGridText": "CONVERGENCIA",
+        "turkishMeaning": "yakınsama",
+        "exampleSentence": "La _____ de ideas facilitó el acuerdo.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "EMERGENTE",
+        "normalizedGridText": "EMERGENTE",
+        "turkishMeaning": "yükselen",
+        "exampleSentence": "Invierten en una tecnología _____.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "OBSOLESCENCIA",
+        "normalizedGridText": "OBSOLESCENCIA",
+        "turkishMeaning": "eskime",
+        "exampleSentence": "El reciclaje frena la _____ de equipos.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "SINCRONÍA",
+        "normalizedGridText": "SINCRONIA",
+        "turkishMeaning": "eşzamanlılık",
+        "exampleSentence": "Ambos sistemas operan en perfecta _____.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "VIGENCIA",
+        "normalizedGridText": "VIGENCIA",
+        "turkishMeaning": "yürürlük",
+        "exampleSentence": "La norma mantiene su _____ actual.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "DISCERNIR",
+        "normalizedGridText": "DISCERNIR",
+        "turkishMeaning": "ayırt etmek",
+        "exampleSentence": "Conviene _____ entre hechos y opiniones.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "OMITIR",
+        "normalizedGridText": "OMITIR",
+        "turkishMeaning": "atlamak",
+        "exampleSentence": "No debes _____ ese paso del proceso.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "MITIGAR",
+        "normalizedGridText": "MITIGAR",
+        "turkishMeaning": "hafifletmek",
+        "exampleSentence": "Estas medidas ayudan a _____ el impacto.",
+        "level": "C1",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "REPERCUSIÓN",
+        "normalizedGridText": "REPERCUSION",
+        "turkishMeaning": "yankı",
+        "exampleSentence": "La noticia tuvo gran _____ internacional.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "CORRELACIÓN",
+        "normalizedGridText": "CORRELACION",
+        "turkishMeaning": "ilişki",
+        "exampleSentence": "Hallaron una clara _____ entre sueño y ánimo.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONSOLIDAR",
+        "normalizedGridText": "CONSOLIDAR",
+        "turkishMeaning": "pekiştirmek",
+        "exampleSentence": "La práctica diaria ayuda a _____ lo aprendido.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "REIVINDICAR",
+        "normalizedGridText": "REIVINDICAR",
+        "turkishMeaning": "talep etmek",
+        "exampleSentence": "Salieron a _____ mejores condiciones laborales.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "ABORDAR",
+        "normalizedGridText": "ABORDAR",
+        "turkishMeaning": "ele almak",
+        "exampleSentence": "Debemos _____ el asunto con serenidad.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "PARADIGMA",
+        "normalizedGridText": "PARADIGMA",
+        "turkishMeaning": "paradigma",
+        "exampleSentence": "La imprenta provocó un cambio de _____ histórico.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "BREVEDAD",
+        "normalizedGridText": "BREVEDAD",
+        "turkishMeaning": "özlülük",
+        "exampleSentence": "El discurso destacó por su ingenio y _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "RETÓRICA",
+        "normalizedGridText": "RETORICA",
+        "turkishMeaning": "hitabet",
+        "exampleSentence": "El público prefirió datos concretos frente a la _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "FRANQUEZA",
+        "normalizedGridText": "FRANQUEZA",
+        "turkishMeaning": "açıksözlülük",
+        "exampleSentence": "Aprecié su total _____ durante la evaluación.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "ENTEREZA",
+        "normalizedGridText": "ENTEREZA",
+        "turkishMeaning": "metanet",
+        "exampleSentence": "Afrontó el largo proceso con admirable _____.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "EQUIDAD",
+        "normalizedGridText": "EQUIDAD",
+        "turkishMeaning": "hakkaniyet",
+        "exampleSentence": "Las políticas justas promueven la _____ laboral.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "DISCURSO",
+        "normalizedGridText": "DISCURSO",
+        "turkishMeaning": "söylem",
+        "exampleSentence": "El _____ público respetuoso fortalece la convivencia.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "MANDATO",
+        "normalizedGridText": "MANDATO",
+        "turkishMeaning": "görev süresi",
+        "exampleSentence": "Durante su _____, el museo duplicó las visitas.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "SINERGIA",
+        "normalizedGridText": "SINERGIA",
+        "turkishMeaning": "sinerji",
+        "exampleSentence": "La _____ entre equipos aceleró la entrega.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "APALANCAMIENTO",
+        "normalizedGridText": "APALANCAMIENTO",
+        "turkishMeaning": "kaldıraç",
+        "exampleSentence": "Un alto _____ aumenta el riesgo financiero.",
+        "level": "C2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOLVENCIA",
+        "normalizedGridText": "SOLVENCIA",
+        "turkishMeaning": "ödeme gücü",
+        "exampleSentence": "Los auditores confirmaron la _____ del banco.",
+        "level": "C2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "AUSTERIDAD",
+        "normalizedGridText": "AUSTERIDAD",
+        "turkishMeaning": "kemer sıkma",
+        "exampleSentence": "Años de _____ redujeron el gasto público.",
+        "level": "C2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESCASEZ",
+        "normalizedGridText": "ESCASEZ",
+        "turkishMeaning": "kıtlık",
+        "exampleSentence": "La sequía prolongada causó _____ de agua.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "DOSEL",
+        "normalizedGridText": "DOSEL",
+        "turkishMeaning": "ağaç tacı",
+        "exampleSentence": "La luz apenas atravesaba el _____ forestal.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "GLACIAR",
+        "normalizedGridText": "GLACIAR",
+        "turkishMeaning": "buzul",
+        "exampleSentence": "El antiguo _____ excavó un valle profundo.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "SÍSMICO",
+        "normalizedGridText": "SISMICO",
+        "turkishMeaning": "sismik",
+        "exampleSentence": "Los sensores miden el movimiento _____ regional.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "COGNITIVO",
+        "normalizedGridText": "COGNITIVO",
+        "turkishMeaning": "bilişsel",
+        "exampleSentence": "Leer a diario protege el rendimiento _____.",
+        "level": "C2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "VITALIDAD",
+        "normalizedGridText": "VITALIDAD",
+        "turkishMeaning": "dinçlik",
+        "exampleSentence": "Los paseos matutinos le devolvieron la _____.",
+        "level": "C2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "SINTAXIS",
+        "normalizedGridText": "SINTAXIS",
+        "turkishMeaning": "sözdizimi",
+        "exampleSentence": "Una coma omitida causó un error de _____.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "CRIPTADO",
+        "normalizedGridText": "CRIPTADO",
+        "turkishMeaning": "şifreli",
+        "exampleSentence": "El archivo se almacenó en formato _____.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "FALACIA",
+        "normalizedGridText": "FALACIA",
+        "turkishMeaning": "safsata",
+        "exampleSentence": "Confundir azar con causa es una _____ común.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "AXIOMA",
+        "normalizedGridText": "AXIOMA",
+        "turkishMeaning": "aksiyom",
+        "exampleSentence": "Toda demostración parte de un _____ básico.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "NEXO",
+        "normalizedGridText": "NEXO",
+        "turkishMeaning": "bağlantı noktası",
+        "exampleSentence": "El puerto fue un _____ comercial decisivo.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "CENIT",
+        "normalizedGridText": "CENIT",
+        "turkishMeaning": "zirve",
+        "exampleSentence": "Su carrera alcanzó el _____ en esa década.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "EFÍMERO",
+        "normalizedGridText": "EFIMERO",
+        "turkishMeaning": "geçici / uçucu",
+        "exampleSentence": "La fama repentina suele ser algo _____.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "UBICUO",
+        "normalizedGridText": "UBICUO",
+        "turkishMeaning": "her yerde bulunan",
+        "exampleSentence": "El acceso móvil se ha vuelto _____ hoy.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "PERSPICAZ",
+        "normalizedGridText": "PERSPICAZ",
+        "turkishMeaning": "ferasetli",
+        "exampleSentence": "Hizo una observación muy _____ en la junta.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "IDIOSINCRASIA",
+        "normalizedGridText": "IDIOSINCRASIA",
+        "turkishMeaning": "özgün yapı",
+        "exampleSentence": "Cada región conserva su propia _____ cultural.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "VEROSÍMIL",
+        "normalizedGridText": "VEROSIMIL",
+        "turkishMeaning": "gerçeğe yakın",
+        "exampleSentence": "El relato resultó completamente _____ y creíble.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "INEXORABLE",
+        "normalizedGridText": "INEXORABLE",
+        "turkishMeaning": "önlenemez",
+        "exampleSentence": "El paso del tiempo es siempre _____.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "CONCILIAR",
+        "normalizedGridText": "CONCILIAR",
+        "turkishMeaning": "uzlaştırmak",
+        "exampleSentence": "Intentaron _____ posturas muy opuestas.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "DILUCIDAR",
+        "normalizedGridText": "DILUCIDAR",
+        "turkishMeaning": "aydınlatmak",
+        "exampleSentence": "El informe busca _____ el origen del fallo.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESCRUTINIO",
+        "normalizedGridText": "ESCRUTINIO",
+        "turkishMeaning": "inceleme",
+        "exampleSentence": "El presupuesto pasó un riguroso _____.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "HEGEMONÍA",
+        "normalizedGridText": "HEGEMONIA",
+        "turkishMeaning": "hegemonya",
+        "exampleSentence": "Analizaron la _____ económica de esa época.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "INTRÍNSECO",
+        "normalizedGridText": "INTRINSECO",
+        "turkishMeaning": "özünde var olan",
+        "exampleSentence": "La curiosidad es un valor _____ del estudio.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "MESURA",
+        "normalizedGridText": "MESURA",
+        "turkishMeaning": "ölçülülük",
+        "exampleSentence": "Respondió con _____ ante la dura crítica.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "PARADOJA",
+        "normalizedGridText": "PARADOJA",
+        "turkishMeaning": "paradoks",
+        "exampleSentence": "Es una _____ tener tanta información y dudas.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "PERMANENCIA",
+        "normalizedGridText": "PERMANENCIA",
+        "turkishMeaning": "kalıcılık",
+        "exampleSentence": "Las normas aseguran la _____ del proyecto.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRERROGATIVA",
+        "normalizedGridText": "PRERROGATIVA",
+        "turkishMeaning": "imtiyaz",
+        "exampleSentence": "El veto era una _____ exclusiva del comité.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "RECIPROCIDAD",
+        "normalizedGridText": "RECIPROCIDAD",
+        "turkishMeaning": "karşılıklılık",
+        "exampleSentence": "La confianza se basa en la _____ mutua.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOLILOQUIO",
+        "normalizedGridText": "SOLILOQUIO",
+        "turkishMeaning": "kendi kendine konuşma",
+        "exampleSentence": "La obra comienza con un breve _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "TÁCITO",
+        "normalizedGridText": "TACITO",
+        "turkishMeaning": "zımni / örtük",
+        "exampleSentence": "Existía un acuerdo _____ entre las partes.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "UNÍVOCO",
+        "normalizedGridText": "UNIVOCO",
+        "turkishMeaning": "tek anlamlı",
+        "exampleSentence": "La ley exige un término claro y _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "VORÁGINE",
+        "normalizedGridText": "VORAGINE",
+        "turkishMeaning": "girdap",
+        "exampleSentence": "Buscaba calma fuera de la _____ urbana.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "ABSTRUSO",
+        "normalizedGridText": "ABSTRUSO",
+        "turkishMeaning": "anlaşılması güç",
+        "exampleSentence": "Simplificaron el capítulo más _____ del manual.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "ACUÑAR",
+        "normalizedGridText": "ACUNAR",
+        "turkishMeaning": "terim türetmek",
+        "exampleSentence": "El autor logró _____ una expresión célebre.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "ALEGATO",
+        "normalizedGridText": "ALEGATO",
+        "turkishMeaning": "savunma",
+        "exampleSentence": "Su _____ final convenció a toda la sala.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "ANÁLOGO",
+        "normalizedGridText": "ANALOGO",
+        "turkishMeaning": "benzer / eşdeğer",
+        "exampleSentence": "Aplicaron un criterio _____ en ambos casos.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "APÓCRIFO",
+        "normalizedGridText": "APOCRIFO",
+        "turkishMeaning": "uydurma / sahte",
+        "exampleSentence": "Demostraron que aquel manuscrito era _____.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "ARQUETIPO",
+        "normalizedGridText": "ARQUETIPO",
+        "turkishMeaning": "arketip",
+        "exampleSentence": "Ese personaje encarna el _____ del viajero.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ASERTIVIDAD",
+        "normalizedGridText": "ASERTIVIDAD",
+        "turkishMeaning": "özgüvenli ifade",
+        "exampleSentence": "La _____ evita malentendidos en el trabajo.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "ATAVISMO",
+        "normalizedGridText": "ATAVISMO",
+        "turkishMeaning": "kalıtsal eğilim",
+        "exampleSentence": "Criticó aquel prejuicio como un mero _____.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "BALUARTE",
+        "normalizedGridText": "BALUARTE",
+        "turkishMeaning": "kale / dayanak",
+        "exampleSentence": "La biblioteca es un _____ del saber local.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "CATEGORÍA",
+        "normalizedGridText": "CATEGORIA",
+        "turkishMeaning": "sınıf / mertebe",
+        "exampleSentence": "El estudio alcanzó la máxima _____ académica.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "COROLARIO",
+        "normalizedGridText": "COROLARIO",
+        "turkishMeaning": "doğal sonuç",
+        "exampleSentence": "Ese cambio fue el _____ lógico del plan.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "DEFERENCIA",
+        "normalizedGridText": "DEFERENCIA",
+        "turkishMeaning": "nezaket / saygı",
+        "exampleSentence": "Los recibieron con suma _____ y calma.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "DICOTOMÍA",
+        "normalizedGridText": "DICOTOMIA",
+        "turkishMeaning": "ikilik",
+        "exampleSentence": "Superó la _____ entre teoría y práctica.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "DISCERNIMIENTO",
+        "normalizedGridText": "DISCERNIMIENTO",
+        "turkishMeaning": "ayırt etme gücü",
+        "exampleSentence": "La decisión exigía madurez y _____.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "DOGMA",
+        "normalizedGridText": "DOGMA",
+        "turkishMeaning": "dogma",
+        "exampleSentence": "La ciencia cuestiona cualquier _____ rígido.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "ECUANIMIDAD",
+        "normalizedGridText": "ECUANIMIDAD",
+        "turkishMeaning": "tarafsızlık / soğukkanlılık",
+        "exampleSentence": "Moderó el debate con absoluta _____.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ELUCUBRAR",
+        "normalizedGridText": "ELUCUBRAR",
+        "turkishMeaning": "kafa yormak",
+        "exampleSentence": "Evitó _____ sin contar con datos firmes.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "ENCOMIABLE",
+        "normalizedGridText": "ENCOMIABLE",
+        "turkishMeaning": "takdire şayan",
+        "exampleSentence": "Su dedicación al equipo fue _____.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "EPIFANÍA",
+        "normalizedGridText": "EPIFANIA",
+        "turkishMeaning": "ani aydınlanma",
+        "exampleSentence": "Tuvo una _____ mientras leía el ensayo.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ESTOICISMO",
+        "normalizedGridText": "ESTOICISMO",
+        "turkishMeaning": "stoacılık",
+        "exampleSentence": "Soportó la espera con sereno _____.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "EXEGESIS",
+        "normalizedGridText": "EXEGESIS",
+        "turkishMeaning": "yorumlama / şerh",
+        "exampleSentence": "Publicó una _____ rigurosa del poema.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "FIDEDIGNO",
+        "normalizedGridText": "FIDEDIGNO",
+        "turkishMeaning": "güvenilir",
+        "exampleSentence": "Consultaron un archivo histórico _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "HEURÍSTICA",
+        "normalizedGridText": "HEURISTICA",
+        "turkishMeaning": "sezgisel yöntem",
+        "exampleSentence": "El programa emplea una _____ rápida.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "IDÍLICO",
+        "normalizedGridText": "IDILICO",
+        "turkishMeaning": "huzur dolu",
+        "exampleSentence": "Pasaron el fin de semana en un valle _____.",
+        "level": "C2",
+        "category": "Travel"
+    },
+    {
+        "languageCode": "es",
+        "text": "INCOLUME",
+        "normalizedGridText": "INCOLUME",
+        "turkishMeaning": "sapasağlam",
+        "exampleSentence": "El puente antiguo permaneció _____.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "INEFABLE",
+        "normalizedGridText": "INEFABLE",
+        "turkishMeaning": "tarifsiz",
+        "exampleSentence": "Sintió una alegría _____ al volver a casa.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "INMUTABLE",
+        "normalizedGridText": "INMUTABLE",
+        "turkishMeaning": "değişmez",
+        "exampleSentence": "La regla básica sigue siendo _____.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "INOCUO",
+        "normalizedGridText": "INOCUO",
+        "turkishMeaning": "zararsız",
+        "exampleSentence": "El compuesto resultó totalmente _____.",
+        "level": "C2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "LACÓNICO",
+        "normalizedGridText": "LACONICO",
+        "turkishMeaning": "kısa ve öz",
+        "exampleSentence": "Respondió con un mensaje muy _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "LÚCIDO",
+        "normalizedGridText": "LUCIDO",
+        "turkishMeaning": "berrak zihinli",
+        "exampleSentence": "Ofreció un análisis _____ del problema.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "MAGNÁNIMO",
+        "normalizedGridText": "MAGNANIMO",
+        "turkishMeaning": "yüce gönüllü",
+        "exampleSentence": "Fue un gesto _____ hacia sus rivales.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "MORDACIDAD",
+        "normalizedGridText": "MORDACIDAD",
+        "turkishMeaning": "iğneleyicilik",
+        "exampleSentence": "Su crítica evitó cualquier tono de _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "OBCECAR",
+        "normalizedGridText": "OBCECAR",
+        "turkishMeaning": "körleştirmek",
+        "exampleSentence": "No dejes que la prisa te llegue a _____.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "ONEROSO",
+        "normalizedGridText": "ONEROSO",
+        "turkishMeaning": "külfetli",
+        "exampleSentence": "El contrato imponía un coste muy _____.",
+        "level": "C2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "OSTENSIBLE",
+        "normalizedGridText": "OSTENSIBLE",
+        "turkishMeaning": "apaçık",
+        "exampleSentence": "La mejora del servicio fue _____.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "PALIATIVO",
+        "normalizedGridText": "PALIATIVO",
+        "turkishMeaning": "geçici hafifletici",
+        "exampleSentence": "Aplicaron un remedio _____ provisional.",
+        "level": "C2",
+        "category": "Health"
+    },
+    {
+        "languageCode": "es",
+        "text": "PANACEA",
+        "normalizedGridText": "PANACEA",
+        "turkishMeaning": "her derde deva",
+        "exampleSentence": "Ninguna herramienta es una _____ universal.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "PERENTORIO",
+        "normalizedGridText": "PERENTORIO",
+        "turkishMeaning": "aciliyetli / kesin",
+        "exampleSentence": "Fijaron un plazo _____ de dos días.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "PLACIDEZ",
+        "normalizedGridText": "PLACIDEZ",
+        "turkishMeaning": "dinginlik",
+        "exampleSentence": "La _____ del lago invitaba a descansar.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "PONDERAR",
+        "normalizedGridText": "PONDERAR",
+        "turkishMeaning": "tartmak / değerlendirmek",
+        "exampleSentence": "Conviene _____ cada riesgo antes de actuar.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "PRÍSTINO",
+        "normalizedGridText": "PRISTINO",
+        "turkishMeaning": "bozulmamış / saf",
+        "exampleSentence": "Exploraron un bosque _____ en el norte.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "languageCode": "es",
+        "text": "PROLÍFICO",
+        "normalizedGridText": "PROLIFICO",
+        "turkishMeaning": "üretken",
+        "exampleSentence": "Fue el escritor más _____ de su generación.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "REACIO",
+        "normalizedGridText": "REACIO",
+        "turkishMeaning": "isteksiz / dirençli",
+        "exampleSentence": "Al inicio se mostró _____ al cambio.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "RESARCIR",
+        "normalizedGridText": "RESARCIR",
+        "turkishMeaning": "tazmin etmek",
+        "exampleSentence": "El seguro promete _____ todos los daños.",
+        "level": "C2",
+        "category": "Finance"
+    },
+    {
+        "languageCode": "es",
+        "text": "SAGACIDAD",
+        "normalizedGridText": "SAGACIDAD",
+        "turkishMeaning": "kıvrak zekâ",
+        "exampleSentence": "Resolvió el enigma con notable _____.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "SEMÁNTICA",
+        "normalizedGridText": "SEMANTICA",
+        "turkishMeaning": "anlambilim",
+        "exampleSentence": "La _____ estudia el significado de las palabras.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "languageCode": "es",
+        "text": "SOSLAYAR",
+        "normalizedGridText": "SOSLAYAR",
+        "turkishMeaning": "görmezden gelmek",
+        "exampleSentence": "No podemos _____ este detalle técnico.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "languageCode": "es",
+        "text": "SUBTERFUGIO",
+        "normalizedGridText": "SUBTERFUGIO",
+        "turkishMeaning": "bahane / kaçamak",
+        "exampleSentence": "Aceptó el error sin ningún _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "SUTIL",
+        "normalizedGridText": "SUTIL",
+        "turkishMeaning": "ince / zarif",
+        "exampleSentence": "Hay una diferencia _____ entre ambos tonos.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "TEMPLANZA",
+        "normalizedGridText": "TEMPLANZA",
+        "turkishMeaning": "ölçülülük / sabır",
+        "exampleSentence": "La _____ guía sus decisiones difíciles.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "TENACIDAD",
+        "normalizedGridText": "TENACIDAD",
+        "turkishMeaning": "azim / kararlılık",
+        "exampleSentence": "Su _____ le permitió concluir la obra.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "languageCode": "es",
+        "text": "TRIVIAL",
+        "normalizedGridText": "TRIVIAL",
+        "turkishMeaning": "önemsiz",
+        "exampleSentence": "No pierdas tiempo en un asunto _____.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "languageCode": "es",
+        "text": "UTÓPICO",
+        "normalizedGridText": "UTOPICO",
+        "turkishMeaning": "ütopik",
+        "exampleSentence": "Ese plan parecía demasiado _____ al inicio.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "languageCode": "es",
+        "text": "VEHEMENCIA",
+        "normalizedGridText": "VEHEMENCIA",
+        "turkishMeaning": "coşku / hararet",
+        "exampleSentence": "Defendió su postura con gran _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "languageCode": "es",
+        "text": "VERSATILIDAD",
+        "normalizedGridText": "VERSATILIDAD",
+        "turkishMeaning": "çok yönlülük",
+        "exampleSentence": "La _____ de la app facilita el estudio.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "languageCode": "es",
+        "text": "VISCERAL",
+        "normalizedGridText": "VISCERAL",
+        "turkishMeaning": "içgüdüsel",
+        "exampleSentence": "Evitó dar una respuesta puramente _____.",
+        "level": "C2",
+        "category": "People"
+    }
+]

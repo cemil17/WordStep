@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\WordStep.Application\WordStep.Application.csproj" />
+    <ProjectReference Include="..\WordStep.Domain\WordStep.Domain.csproj" />
+  </ItemGroup>
+
+<ItemGroup>
+  <PackageReference Include="Microsoft.Maui.Essentials" Version="10.0.51" />
+  <PackageReference Include="sqlite-net-pcl" Version="1.11.285" />
+  <PackageReference Include="SQLitePCLRaw.bundle_green" Version="2.1.11" />
+  <PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="2.1.14" ExcludeAssets="runtime;native" />
+</ItemGroup>
+
+
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Data\seed_*.json" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,2942 @@
+[
+    {
+        "text": "TEA",
+        "turkishMeaning": "çay",
+        "exampleSentence": "Would you like a cup of hot _____?",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "EGG",
+        "turkishMeaning": "yumurta",
+        "exampleSentence": "He cooked a boiled _____ for breakfast.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "RICE",
+        "turkishMeaning": "pirinç",
+        "exampleSentence": "We eat _____ with chicken for dinner.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "SOUP",
+        "turkishMeaning": "çorba",
+        "exampleSentence": "Hot _____ tastes great on winter days.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "MEAT",
+        "turkishMeaning": "et",
+        "exampleSentence": "She does not eat red _____.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "FISH",
+        "turkishMeaning": "balık",
+        "exampleSentence": "We had fresh grilled _____ by the sea.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "SALT",
+        "turkishMeaning": "tuz",
+        "exampleSentence": "Please pass me the _____ from the table.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "FRUIT",
+        "turkishMeaning": "meyve",
+        "exampleSentence": "Eating fresh _____ is good for you.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "JUICE",
+        "turkishMeaning": "meyve suyu",
+        "exampleSentence": "I drink a glass of apple _____ every morning.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "CAKE",
+        "turkishMeaning": "pasta / kek",
+        "exampleSentence": "They made a chocolate _____ for her birthday.",
+        "level": "A1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "BED",
+        "turkishMeaning": "yatak",
+        "exampleSentence": "I am tired and going to _____ early.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "ROOM",
+        "turkishMeaning": "oda",
+        "exampleSentence": "This _____ has a big sunny window.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "SOFA",
+        "turkishMeaning": "kanepe",
+        "exampleSentence": "The cat is sleeping on the soft _____.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "LAMP",
+        "turkishMeaning": "lamba",
+        "exampleSentence": "Turn on the _____ so you can read.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "KEY",
+        "turkishMeaning": "anahtar",
+        "exampleSentence": "I cannot find my house _____ today.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "WALL",
+        "turkishMeaning": "duvar",
+        "exampleSentence": "She hung a nice picture on the _____.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "FLOOR",
+        "turkishMeaning": "zemin",
+        "exampleSentence": "Your bag is sitting on the _____.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "CUP",
+        "turkishMeaning": "fincan",
+        "exampleSentence": "He poured hot coffee into a white _____.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "PLATE",
+        "turkishMeaning": "tabak",
+        "exampleSentence": "Put the warm bread on this _____.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "CLOCK",
+        "turkishMeaning": "duvar saati",
+        "exampleSentence": "Look at the _____ on the kitchen wall.",
+        "level": "A1",
+        "category": "Home"
+    },
+    {
+        "text": "CLASS",
+        "turkishMeaning": "sınıf / ders",
+        "exampleSentence": "Our English _____ starts at nine o'clock.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "text": "DESK",
+        "turkishMeaning": "çalışma masası",
+        "exampleSentence": "Keep your notebook on your _____.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "text": "WORD",
+        "turkishMeaning": "kelime",
+        "exampleSentence": "Learn one new _____ every day.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "text": "PAGE",
+        "turkishMeaning": "sayfa",
+        "exampleSentence": "Please open your book to _____ ten.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "text": "TEST",
+        "turkishMeaning": "test / sınav",
+        "exampleSentence": "We have a short _____ on Friday.",
+        "level": "A1",
+        "category": "Education"
+    },
+    {
+        "text": "CAR",
+        "turkishMeaning": "araba",
+        "exampleSentence": "He drives his blue _____ to the office.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "text": "ROAD",
+        "turkishMeaning": "yol",
+        "exampleSentence": "This quiet _____ leads to the lake.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "text": "CITY",
+        "turkishMeaning": "şehir",
+        "exampleSentence": "Ankara is a calm and organized _____.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "text": "TOWN",
+        "turkishMeaning": "kasaba",
+        "exampleSentence": "They live in a small _____ near the coast.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "text": "PARK",
+        "turkishMeaning": "park",
+        "exampleSentence": "We walk in the green _____ every evening.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "text": "BOAT",
+        "turkishMeaning": "tekne",
+        "exampleSentence": "A small _____ crossed the blue river.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "text": "PLANE",
+        "turkishMeaning": "uçak",
+        "exampleSentence": "The _____ lands at three in the afternoon.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "text": "TAXI",
+        "turkishMeaning": "taksi",
+        "exampleSentence": "Let us take a _____ to the station.",
+        "level": "A1",
+        "category": "Travel"
+    },
+    {
+        "text": "SEA",
+        "turkishMeaning": "deniz",
+        "exampleSentence": "We love swimming in the warm _____.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "LAKE",
+        "turkishMeaning": "göl",
+        "exampleSentence": "Ducks swim calmly on the quiet _____.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "SKY",
+        "turkishMeaning": "gökyüzü",
+        "exampleSentence": "The _____ is clear and bright blue today.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "WIND",
+        "turkishMeaning": "rüzgar",
+        "exampleSentence": "A cool _____ blew through the open window.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "SNOW",
+        "turkishMeaning": "kar",
+        "exampleSentence": "White _____ covered the streets overnight.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "STAR",
+        "turkishMeaning": "yıldız",
+        "exampleSentence": "A bright _____ shone in the night sky.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "MOON",
+        "turkishMeaning": "ay",
+        "exampleSentence": "The full _____ lit up the dark garden.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "CAT",
+        "turkishMeaning": "kedi",
+        "exampleSentence": "Her little _____ likes drinking fresh milk.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "DOG",
+        "turkishMeaning": "köpek",
+        "exampleSentence": "He walks his friendly _____ after work.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "BIRD",
+        "turkishMeaning": "kuş",
+        "exampleSentence": "A small _____ sang outside my window.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "FLOWER",
+        "turkishMeaning": "çiçek",
+        "exampleSentence": "She gave a red _____ to her mother.",
+        "level": "A1",
+        "category": "Nature"
+    },
+    {
+        "text": "FATHER",
+        "turkishMeaning": "baba",
+        "exampleSentence": "My _____ wakes up early every weekday.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "text": "SISTER",
+        "turkishMeaning": "kız kardeş",
+        "exampleSentence": "My _____ studies medicine at university.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "text": "BROTHER",
+        "turkishMeaning": "erkek kardeş",
+        "exampleSentence": "My _____ plays football on Saturdays.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "text": "CHILD",
+        "turkishMeaning": "çocuk",
+        "exampleSentence": "The happy _____ is playing in the yard.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "text": "BABY",
+        "turkishMeaning": "bebek",
+        "exampleSentence": "The _____ is sleeping quietly in the room.",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "text": "NAME",
+        "turkishMeaning": "isim",
+        "exampleSentence": "What is your first _____?",
+        "level": "A1",
+        "category": "People"
+    },
+    {
+        "text": "DAY",
+        "turkishMeaning": "gün",
+        "exampleSentence": "Have a nice _____ at work today.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "NIGHT",
+        "turkishMeaning": "gece",
+        "exampleSentence": "Good _____, see you tomorrow morning.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "WEEK",
+        "turkishMeaning": "hafta",
+        "exampleSentence": "I study English three days every _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "MONTH",
+        "turkishMeaning": "ay",
+        "exampleSentence": "July is a very warm _____ here.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "YEAR",
+        "turkishMeaning": "yıl",
+        "exampleSentence": "Next _____ we plan to travel abroad.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "TODAY",
+        "turkishMeaning": "bugün",
+        "exampleSentence": "It is sunny and warm _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "BAG",
+        "turkishMeaning": "çanta",
+        "exampleSentence": "Put your keys inside the small _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "SHIRT",
+        "turkishMeaning": "gömlek",
+        "exampleSentence": "He wears a clean white _____ to work.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "SHOE",
+        "turkishMeaning": "ayakkabı",
+        "exampleSentence": "My left _____ is near the front door.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "COAT",
+        "turkishMeaning": "palto / mont",
+        "exampleSentence": "Wear your warm _____ in the winter.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "HAT",
+        "turkishMeaning": "şapka",
+        "exampleSentence": "She wore a sun _____ on the beach.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "MUSIC",
+        "turkishMeaning": "müzik",
+        "exampleSentence": "I listen to soft _____ in the evening.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "GAME",
+        "turkishMeaning": "oyun",
+        "exampleSentence": "This word _____ is fun and easy.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "PHOTO",
+        "turkishMeaning": "fotoğraf",
+        "exampleSentence": "We took a nice _____ by the bridge.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "COLOR",
+        "turkishMeaning": "renk",
+        "exampleSentence": "Blue is my favorite _____.",
+        "level": "A1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "HAND",
+        "turkishMeaning": "el",
+        "exampleSentence": "Wash your _____ before eating dinner.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "text": "HEAD",
+        "turkishMeaning": "baş",
+        "exampleSentence": "Put a warm hat on your _____.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "text": "EYE",
+        "turkishMeaning": "göz",
+        "exampleSentence": "My right _____ feels tired from screens.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "text": "FACE",
+        "turkishMeaning": "yüz",
+        "exampleSentence": "She washed her _____ with cold water.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "text": "FOOT",
+        "turkishMeaning": "ayak",
+        "exampleSentence": "He hurt his left _____ while running.",
+        "level": "A1",
+        "category": "Health"
+    },
+    {
+        "text": "BREAKFAST",
+        "turkishMeaning": "kahvaltı",
+        "exampleSentence": "We usually have eggs and toast for _____.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "LUNCH",
+        "turkishMeaning": "öğle yemeği",
+        "exampleSentence": "I eat _____ with my colleagues at noon.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "TOMATO",
+        "turkishMeaning": "domates",
+        "exampleSentence": "Add a fresh _____ to the green salad.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "POTATO",
+        "turkishMeaning": "patates",
+        "exampleSentence": "Baked _____ tastes delicious with butter.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "ONION",
+        "turkishMeaning": "soğan",
+        "exampleSentence": "Slice the _____ finely for the soup.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "BANANA",
+        "turkishMeaning": "muz",
+        "exampleSentence": "He packed a yellow _____ in his lunchbox.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "CHICKEN",
+        "turkishMeaning": "tavuk",
+        "exampleSentence": "They cooked roasted _____ with rice.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "PEPPER",
+        "turkishMeaning": "biber",
+        "exampleSentence": "Add a little salt and black _____.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "HONEY",
+        "turkishMeaning": "bal",
+        "exampleSentence": "She mixes _____ into her warm tea.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "SALAD",
+        "turkishMeaning": "salata",
+        "exampleSentence": "A fresh _____ is a healthy side dish.",
+        "level": "A2",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "BEDROOM",
+        "turkishMeaning": "yatak odası",
+        "exampleSentence": "The _____ gets plenty of morning light.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "BATHROOM",
+        "turkishMeaning": "banyo",
+        "exampleSentence": "The _____ is just down the hallway.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "SHOWER",
+        "turkishMeaning": "duş",
+        "exampleSentence": "I take a quick _____ before work.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "TOWEL",
+        "turkishMeaning": "havlu",
+        "exampleSentence": "Hang the wet _____ on the rack.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "BLANKET",
+        "turkishMeaning": "battaniye",
+        "exampleSentence": "Pull the warm _____ over your shoulders.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "CARPET",
+        "turkishMeaning": "halı",
+        "exampleSentence": "They bought a soft blue _____ for the lounge.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "CURTAIN",
+        "turkishMeaning": "perde",
+        "exampleSentence": "Close the _____ to block the bright sun.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "FRIDGE",
+        "turkishMeaning": "buzdolabı",
+        "exampleSentence": "Keep the fresh milk inside the _____.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "OVEN",
+        "turkishMeaning": "fırın",
+        "exampleSentence": "The bread is baking in the hot _____.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "STAIRS",
+        "turkishMeaning": "merdiven",
+        "exampleSentence": "Walk carefully down the wooden _____.",
+        "level": "A2",
+        "category": "Home"
+    },
+    {
+        "text": "PASSPORT",
+        "turkishMeaning": "pasaport",
+        "exampleSentence": "Do not forget your _____ before flying.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "SUITCASE",
+        "turkishMeaning": "bavul",
+        "exampleSentence": "My _____ is packed and ready by the door.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "MUSEUM",
+        "turkishMeaning": "müze",
+        "exampleSentence": "We spent two hours at the history _____.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "SQUARE",
+        "turkishMeaning": "meydan",
+        "exampleSentence": "The café sits right on the main _____.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "CORNER",
+        "turkishMeaning": "köşe",
+        "exampleSentence": "Turn left at the next street _____.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "VILLAGE",
+        "turkishMeaning": "köy",
+        "exampleSentence": "My grandparents live in a quiet _____.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "SUBWAY",
+        "turkishMeaning": "metro",
+        "exampleSentence": "Taking the _____ avoids heavy traffic.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "GUIDE",
+        "turkishMeaning": "rehber",
+        "exampleSentence": "Our tour _____ knew every local story.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "COAST",
+        "turkishMeaning": "kıyı",
+        "exampleSentence": "We drove along the sunny southern _____.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "HARBOR",
+        "turkishMeaning": "liman",
+        "exampleSentence": "Small fishing boats filled the calm _____.",
+        "level": "A2",
+        "category": "Travel"
+    },
+    {
+        "text": "NURSE",
+        "turkishMeaning": "hemşire",
+        "exampleSentence": "The kind _____ checked my temperature.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "HOSPITAL",
+        "turkishMeaning": "hastane",
+        "exampleSentence": "The new _____ opened near the station.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "PHARMACY",
+        "turkishMeaning": "eczane",
+        "exampleSentence": "Buy the vitamins at the corner _____.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "FEVER",
+        "turkishMeaning": "ateş",
+        "exampleSentence": "Drink plenty of water if you have a _____.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "COUGH",
+        "turkishMeaning": "öksürük",
+        "exampleSentence": "Honey tea helped soothe her dry _____.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "HEART",
+        "turkishMeaning": "kalp",
+        "exampleSentence": "Regular walking keeps your _____ strong.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "STOMACH",
+        "turkishMeaning": "mide",
+        "exampleSentence": "My _____ hurts after eating too fast.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "TOOTH",
+        "turkishMeaning": "diş",
+        "exampleSentence": "He visited the dentist for a sore _____.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "SPORT",
+        "turkishMeaning": "spor",
+        "exampleSentence": "Swimming is my favorite summer _____.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "BODY",
+        "turkishMeaning": "vücut",
+        "exampleSentence": "Stretching keeps your whole _____ flexible.",
+        "level": "A2",
+        "category": "Health"
+    },
+    {
+        "text": "MOUNTAIN",
+        "turkishMeaning": "dağ",
+        "exampleSentence": "Snow stayed on top of the high _____.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "VALLEY",
+        "turkishMeaning": "vadi",
+        "exampleSentence": "A small stream runs through the green _____.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "DESERT",
+        "turkishMeaning": "çöl",
+        "exampleSentence": "It rarely rains in the dry _____.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "GRASS",
+        "turkishMeaning": "çimen",
+        "exampleSentence": "We sat on the soft green _____ to rest.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "LEAF",
+        "turkishMeaning": "yaprak",
+        "exampleSentence": "A yellow autumn _____ landed on my shoe.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "STONE",
+        "turkishMeaning": "taş",
+        "exampleSentence": "She skipped a flat _____ across the lake.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "SPRING",
+        "turkishMeaning": "ilkbahar",
+        "exampleSentence": "Trees bloom beautifully every _____.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "SUMMER",
+        "turkishMeaning": "yaz",
+        "exampleSentence": "Days are long and warm in _____.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "AUTUMN",
+        "turkishMeaning": "sonbahar",
+        "exampleSentence": "Leaves turn orange and red in _____.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "WINTER",
+        "turkishMeaning": "kış",
+        "exampleSentence": "Wear thick gloves during cold _____ mornings.",
+        "level": "A2",
+        "category": "Nature"
+    },
+    {
+        "text": "EMAIL",
+        "turkishMeaning": "e-posta",
+        "exampleSentence": "I sent you an _____ with the details.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "text": "QUESTION",
+        "turkishMeaning": "soru",
+        "exampleSentence": "Raise your hand if you have a _____.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "text": "STORY",
+        "turkishMeaning": "hikaye",
+        "exampleSentence": "She told a funny _____ about her trip.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "text": "LANGUAGE",
+        "turkishMeaning": "dil",
+        "exampleSentence": "Practice speaking a new _____ every day.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "text": "NEWS",
+        "turkishMeaning": "haberler",
+        "exampleSentence": "He checks the morning _____ with coffee.",
+        "level": "A2",
+        "category": "Communication"
+    },
+    {
+        "text": "MANAGER",
+        "turkishMeaning": "yönetici",
+        "exampleSentence": "Our _____ scheduled a quick team call.",
+        "level": "A2",
+        "category": "Work"
+    },
+    {
+        "text": "TEAM",
+        "turkishMeaning": "ekip",
+        "exampleSentence": "Our _____ works well under tight schedules.",
+        "level": "A2",
+        "category": "Work"
+    },
+    {
+        "text": "COMPANY",
+        "turkishMeaning": "şirket",
+        "exampleSentence": "She started at a software _____ last year.",
+        "level": "A2",
+        "category": "Work"
+    },
+    {
+        "text": "BANK",
+        "turkishMeaning": "banka",
+        "exampleSentence": "The local _____ closes at five o'clock.",
+        "level": "A2",
+        "category": "Finance"
+    },
+    {
+        "text": "BILL",
+        "turkishMeaning": "hesap / fatura",
+        "exampleSentence": "Could we please have the _____ now?",
+        "level": "A2",
+        "category": "Finance"
+    },
+    {
+        "text": "COIN",
+        "turkishMeaning": "madeni para",
+        "exampleSentence": "He dropped a small _____ into the jar.",
+        "level": "A2",
+        "category": "Finance"
+    },
+    {
+        "text": "DISCOUNT",
+        "turkishMeaning": "indirim",
+        "exampleSentence": "Students get a ten percent _____ here.",
+        "level": "A2",
+        "category": "Finance"
+    },
+    {
+        "text": "MARKET",
+        "turkishMeaning": "pazar",
+        "exampleSentence": "We buy fresh vegetables at the street _____.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "UMBRELLA",
+        "turkishMeaning": "şemsiye",
+        "exampleSentence": "Bring an _____ because it might rain.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "GLASSES",
+        "turkishMeaning": "gözlük",
+        "exampleSentence": "I need my reading _____ to see small text.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "WATCH",
+        "turkishMeaning": "kol saati",
+        "exampleSentence": "He checked his _____ and hurried outside.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "NEIGHBOR",
+        "turkishMeaning": "komşu",
+        "exampleSentence": "Our friendly _____ watered our plants.",
+        "level": "A2",
+        "category": "People"
+    },
+    {
+        "text": "COUSIN",
+        "turkishMeaning": "kuzen",
+        "exampleSentence": "My _____ is visiting us this weekend.",
+        "level": "A2",
+        "category": "People"
+    },
+    {
+        "text": "GUEST",
+        "turkishMeaning": "misafir",
+        "exampleSentence": "Every _____ enjoyed the homemade soup.",
+        "level": "A2",
+        "category": "People"
+    },
+    {
+        "text": "GIFT",
+        "turkishMeaning": "hediye",
+        "exampleSentence": "They wrapped a small _____ for her birthday.",
+        "level": "A2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "GOAL",
+        "turkishMeaning": "hedef",
+        "exampleSentence": "My main _____ is to speak fluently.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "SUCCESS",
+        "turkishMeaning": "başarı",
+        "exampleSentence": "Teamwork is the secret to lasting _____.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "text": "FAILURE",
+        "turkishMeaning": "başarısızlık",
+        "exampleSentence": "Every _____ teaches us a valuable lesson.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "REASON",
+        "turkishMeaning": "sebep",
+        "exampleSentence": "Tell me the real _____ for your delay.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "text": "DECISION",
+        "turkishMeaning": "karar",
+        "exampleSentence": "Moving abroad was a big _____ for them.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "CHANCE",
+        "turkishMeaning": "fırsat",
+        "exampleSentence": "This trip is a great _____ to relax.",
+        "level": "B1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "SUPPORT",
+        "turkishMeaning": "destek",
+        "exampleSentence": "Thank you for your kind _____ this week.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "text": "RESPECT",
+        "turkishMeaning": "saygı",
+        "exampleSentence": "Treat every colleague with fairness and _____.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "text": "PATIENCE",
+        "turkishMeaning": "sabır",
+        "exampleSentence": "Learning a language takes time and _____.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "text": "HONEST",
+        "turkishMeaning": "dürüst",
+        "exampleSentence": "Give me your _____ opinion about the plan.",
+        "level": "B1",
+        "category": "People"
+    },
+    {
+        "text": "MEMORY",
+        "turkishMeaning": "hafıza",
+        "exampleSentence": "Crosswords help keep your _____ sharp.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "text": "INJURY",
+        "turkishMeaning": "yaralanma",
+        "exampleSentence": "He rested after a minor knee _____.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "text": "VITAMIN",
+        "turkishMeaning": "vitamin",
+        "exampleSentence": "Oranges are rich in _____ C.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "text": "TREATMENT",
+        "turkishMeaning": "tedavi",
+        "exampleSentence": "The new _____ helped her recover quickly.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "text": "DIET",
+        "turkishMeaning": "beslenme",
+        "exampleSentence": "A balanced _____ includes fruit and vegetables.",
+        "level": "B1",
+        "category": "Health"
+    },
+    {
+        "text": "HABITAT",
+        "turkishMeaning": "yaşam alanı",
+        "exampleSentence": "Protecting forests saves wildlife _____.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "text": "POLLUTION",
+        "turkishMeaning": "kirlilik",
+        "exampleSentence": "Public transit helps reduce air _____.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "text": "ENERGY",
+        "turkishMeaning": "enerji",
+        "exampleSentence": "Solar panels turn sunlight into clean _____.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "text": "RECYCLE",
+        "turkishMeaning": "geri dönüştürmek",
+        "exampleSentence": "Always _____ glass bottles and paper.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "text": "DISASTER",
+        "turkishMeaning": "felaket",
+        "exampleSentence": "Emergency teams responded quickly to the _____.",
+        "level": "B1",
+        "category": "Nature"
+    },
+    {
+        "text": "DEVICE",
+        "turkishMeaning": "cihaz",
+        "exampleSentence": "Charge your _____ before the long flight.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "SOFTWARE",
+        "turkishMeaning": "yazılım",
+        "exampleSentence": "Update the _____ to fix security bugs.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "PASSWORD",
+        "turkishMeaning": "şifre",
+        "exampleSentence": "Choose a strong _____ for your account.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "DOWNLOAD",
+        "turkishMeaning": "indirmek",
+        "exampleSentence": "You can _____ the offline map now.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "KEYBOARD",
+        "turkishMeaning": "klavye",
+        "exampleSentence": "He typed fast on his wireless _____.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "BATTERY",
+        "turkishMeaning": "pil",
+        "exampleSentence": "My phone _____ only lasted four hours.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "FOLDER",
+        "turkishMeaning": "klasör",
+        "exampleSentence": "Save all project files in one _____.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "CONNECT",
+        "turkishMeaning": "bağlanmak",
+        "exampleSentence": "Tap here to _____ to the Wi-Fi.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "SYSTEM",
+        "turkishMeaning": "sistem",
+        "exampleSentence": "The new _____ runs much faster now.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "WEBSITE",
+        "turkishMeaning": "web sitesi",
+        "exampleSentence": "Visit our _____ for the latest schedule.",
+        "level": "B1",
+        "category": "Technology"
+    },
+    {
+        "text": "TAX",
+        "turkishMeaning": "vergi",
+        "exampleSentence": "Sales _____ is included in the price.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "text": "LOAN",
+        "turkishMeaning": "kredi",
+        "exampleSentence": "She took a bank _____ to buy a car.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "text": "RENT",
+        "turkishMeaning": "kira",
+        "exampleSentence": "We pay _____ on the first of each month.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "text": "CREDIT",
+        "turkishMeaning": "kredi",
+        "exampleSentence": "He paid for the hotel with a _____ card.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "text": "SAVINGS",
+        "turkishMeaning": "birikim",
+        "exampleSentence": "Keep some _____ for unexpected bills.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "text": "INCOME",
+        "turkishMeaning": "gelir",
+        "exampleSentence": "Freelancing gave him extra _____.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "text": "WEALTH",
+        "turkishMeaning": "servet",
+        "exampleSentence": "Good health is greater than any _____.",
+        "level": "B1",
+        "category": "Finance"
+    },
+    {
+        "text": "SKILL",
+        "turkishMeaning": "beceri",
+        "exampleSentence": "Coding is a very useful modern _____.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "text": "REPORT",
+        "turkishMeaning": "rapor",
+        "exampleSentence": "Please send the weekly _____ by Friday.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "text": "CLIENT",
+        "turkishMeaning": "müşteri",
+        "exampleSentence": "Our _____ loved the updated design.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "text": "STAFF",
+        "turkishMeaning": "personel",
+        "exampleSentence": "The hotel _____ was polite and helpful.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "text": "SERVICE",
+        "turkishMeaning": "hizmet",
+        "exampleSentence": "Customer _____ answered my call quickly.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "text": "TASK",
+        "turkishMeaning": "görev",
+        "exampleSentence": "Finish the most important _____ first.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "text": "CONTRACT",
+        "turkishMeaning": "sözleşme",
+        "exampleSentence": "Read the _____ carefully before signing.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "text": "LEADER",
+        "turkishMeaning": "lider",
+        "exampleSentence": "A good _____ listens to every team member.",
+        "level": "B1",
+        "category": "Work"
+    },
+    {
+        "text": "SUBJECT",
+        "turkishMeaning": "ders / konu",
+        "exampleSentence": "History is my favorite school _____.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "text": "LIBRARY",
+        "turkishMeaning": "kütüphane",
+        "exampleSentence": "I borrowed three novels from the _____.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "text": "EXAM",
+        "turkishMeaning": "sınav",
+        "exampleSentence": "She passed the driving _____ on her first try.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "text": "GRADE",
+        "turkishMeaning": "not",
+        "exampleSentence": "He earned a high _____ in mathematics.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "text": "LECTURE",
+        "turkishMeaning": "konferans / ders",
+        "exampleSentence": "The professor gave an inspiring _____.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "text": "TOPIC",
+        "turkishMeaning": "konu",
+        "exampleSentence": "We chose an easy _____ for the essay.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "text": "MISTAKE",
+        "turkishMeaning": "hata",
+        "exampleSentence": "Fix the small _____ in the second line.",
+        "level": "B1",
+        "category": "Education"
+    },
+    {
+        "text": "COMMENT",
+        "turkishMeaning": "yorum",
+        "exampleSentence": "Leave a short _____ below the article.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "text": "SPEECH",
+        "turkishMeaning": "konuşma",
+        "exampleSentence": "He gave a short _____ at the wedding.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "text": "ACCENT",
+        "turkishMeaning": "aksan",
+        "exampleSentence": "She speaks English with a clear _____.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "text": "PHRASE",
+        "turkishMeaning": "ifade",
+        "exampleSentence": "That is a useful _____ for travelers.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "text": "SIGNAL",
+        "turkishMeaning": "sinyal",
+        "exampleSentence": "The phone _____ is weak in the tunnel.",
+        "level": "B1",
+        "category": "Communication"
+    },
+    {
+        "text": "EVENT",
+        "turkishMeaning": "etkinlik",
+        "exampleSentence": "Hundreds joined the outdoor music _____.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "text": "LAW",
+        "turkishMeaning": "yasa",
+        "exampleSentence": "Every citizen must follow the _____.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "text": "RIGHT",
+        "turkishMeaning": "hak",
+        "exampleSentence": "Everyone has the _____ to clean water.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "text": "VOTE",
+        "turkishMeaning": "oy",
+        "exampleSentence": "Adults can _____ in the local election.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "text": "PEACE",
+        "turkishMeaning": "barış",
+        "exampleSentence": "People everywhere hope for lasting _____.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "text": "CITIZEN",
+        "turkishMeaning": "vatandaş",
+        "exampleSentence": "He became a _____ after five years.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "text": "CRIME",
+        "turkishMeaning": "suç",
+        "exampleSentence": "Better lighting helps lower street _____.",
+        "level": "B1",
+        "category": "Society"
+    },
+    {
+        "text": "TOURIST",
+        "turkishMeaning": "turist",
+        "exampleSentence": "Many _____ visit the old castle in summer.",
+        "level": "B1",
+        "category": "Travel"
+    },
+    {
+        "text": "CUSTOMS",
+        "turkishMeaning": "gümrük",
+        "exampleSentence": "We passed through _____ in ten minutes.",
+        "level": "B1",
+        "category": "Travel"
+    },
+    {
+        "text": "ARRIVAL",
+        "turkishMeaning": "varış",
+        "exampleSentence": "Check the _____ board for your gate.",
+        "level": "B1",
+        "category": "Travel"
+    },
+    {
+        "text": "MEAL",
+        "turkishMeaning": "öğün",
+        "exampleSentence": "Dinner is my favorite _____ of the day.",
+        "level": "B1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "FLAVOR",
+        "turkishMeaning": "lezzet",
+        "exampleSentence": "Fresh mint adds a nice _____ to tea.",
+        "level": "B1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "SPICE",
+        "turkishMeaning": "baharat",
+        "exampleSentence": "Cinnamon is a warm, sweet _____.",
+        "level": "B1",
+        "category": "Food & Drink"
+    },
+    {
+        "text": "ACCESS",
+        "turkishMeaning": "erişim",
+        "exampleSentence": "All users need secure _____ to their files.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "ACCURATE",
+        "turkishMeaning": "doğru / keskin",
+        "exampleSentence": "Double-check the figures to keep the report _____.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "ACHIEVE",
+        "turkishMeaning": "başarmak",
+        "exampleSentence": "Steady daily practice helps you _____ your goals.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "ACQUIRE",
+        "turkishMeaning": "edinmek",
+        "exampleSentence": "It takes time to _____ a natural accent.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "text": "ADJUST",
+        "turkishMeaning": "ayarlamak",
+        "exampleSentence": "You can _____ the screen brightness in settings.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "AFFECT",
+        "turkishMeaning": "etkilemek",
+        "exampleSentence": "Poor sleep can strongly _____ your mood.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "text": "AGENDA",
+        "turkishMeaning": "gündem",
+        "exampleSentence": "Let us review the meeting _____ before we start.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "ANALYZE",
+        "turkishMeaning": "analiz etmek",
+        "exampleSentence": "We need to _____ the test results carefully.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "text": "ANXIETY",
+        "turkishMeaning": "kaygı",
+        "exampleSentence": "Deep breathing helps calm sudden _____.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "text": "APPROACH",
+        "turkishMeaning": "yaklaşım",
+        "exampleSentence": "We tried a simpler _____ to fix the bug.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "ASSESS",
+        "turkishMeaning": "değerlendirmek",
+        "exampleSentence": "Teachers _____ progress through short quizzes.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "text": "ATTITUDE",
+        "turkishMeaning": "tutum",
+        "exampleSentence": "A positive _____ makes teamwork much easier.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "text": "AWARE",
+        "turkishMeaning": "farkında",
+        "exampleSentence": "Are you _____ of the new schedule change?",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "BARRIER",
+        "turkishMeaning": "engel",
+        "exampleSentence": "Language should never be a _____ to friendship.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "text": "BEHAVIOR",
+        "turkishMeaning": "davranış",
+        "exampleSentence": "His calm _____ reassured everyone in the room.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "text": "CAPABLE",
+        "turkishMeaning": "yetenekli / muktedir",
+        "exampleSentence": "She is fully _____ of leading the project.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "CHALLENGE",
+        "turkishMeaning": "zorluk",
+        "exampleSentence": "Learning a new framework is an exciting _____.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "CLARIFY",
+        "turkishMeaning": "açıklığa kavuşturmak",
+        "exampleSentence": "Could you _____ what you meant in that email?",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "text": "COLLAPSE",
+        "turkishMeaning": "çökmek",
+        "exampleSentence": "Heavy snow caused the old roof to _____.",
+        "level": "B2",
+        "category": "Nature"
+    },
+    {
+        "text": "COMBINE",
+        "turkishMeaning": "birleştirmek",
+        "exampleSentence": "We can _____ both lists into one database.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "COMMIT",
+        "turkishMeaning": "söz vermek / adamak",
+        "exampleSentence": "They decided to _____ three hours a week to study.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "COMPARE",
+        "turkishMeaning": "karşılaştırmak",
+        "exampleSentence": "Always _____ prices before booking a flight.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "text": "COMPLEX",
+        "turkishMeaning": "karmaşık",
+        "exampleSentence": "Break a _____ task into smaller steps.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "CONCERN",
+        "turkishMeaning": "endişe",
+        "exampleSentence": "Data privacy is a major _____ for users today.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "text": "CONCLUDE",
+        "turkishMeaning": "sonuçlandırmak",
+        "exampleSentence": "We will _____ the presentation with a quick Q&A.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "text": "CONFLICT",
+        "turkishMeaning": "çatışma / uyuşmazlık",
+        "exampleSentence": "Open dialogue helps resolve a _____ peacefully.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "text": "CONSUME",
+        "turkishMeaning": "tüketmek",
+        "exampleSentence": "Older laptops _____ much more battery power.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "CONTAIN",
+        "turkishMeaning": "içermek",
+        "exampleSentence": "These notes _____ everything needed for the exam.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "text": "CONTRIBUTE",
+        "turkishMeaning": "katkıda bulunmak",
+        "exampleSentence": "Everyone can _____ ideas during the workshop.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "CONVINCE",
+        "turkishMeaning": "ikna etmek",
+        "exampleSentence": "Clear data helped _____ the team to switch.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "text": "CRITICAL",
+        "turkishMeaning": "kritik / önemli",
+        "exampleSentence": "Testing is a _____ step before every release.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "CURIOUS",
+        "turkishMeaning": "meraklı",
+        "exampleSentence": "Stay _____ and keep asking good questions.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "text": "DECLINE",
+        "turkishMeaning": "düşüş / reddetmek",
+        "exampleSentence": "There was a sharp _____ in plastic bag use.",
+        "level": "B2",
+        "category": "Society"
+    },
+    {
+        "text": "DEFINE",
+        "turkishMeaning": "tanımlamak",
+        "exampleSentence": "First, _____ the scope of the new feature.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "DELAY",
+        "turkishMeaning": "gecikme",
+        "exampleSentence": "Bad weather caused a two-hour _____ at the port.",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "text": "DELIVER",
+        "turkishMeaning": "teslim etmek",
+        "exampleSentence": "Our goal is to _____ clean code on time.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "DEPOSIT",
+        "turkishMeaning": "depozito / yatırmak",
+        "exampleSentence": "Renting the apartment requires a one-month _____.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "text": "DESERVE",
+        "turkishMeaning": "hak etmek",
+        "exampleSentence": "After a busy week, you _____ a quiet evening.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "DISPLAY",
+        "turkishMeaning": "ekran / sergilemek",
+        "exampleSentence": "The monitor offers a bright, sharp _____.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "DROUGHT",
+        "turkishMeaning": "kuraklık",
+        "exampleSentence": "A long summer _____ dried up the fields.",
+        "level": "B2",
+        "category": "Nature"
+    },
+    {
+        "text": "ECONOMY",
+        "turkishMeaning": "ekonomi",
+        "exampleSentence": "Tourism plays a big role in the local _____.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "text": "EFFICIENT",
+        "turkishMeaning": "verimli",
+        "exampleSentence": "Indexing makes database queries much more _____.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "ELEMENT",
+        "turkishMeaning": "unsur / öğe",
+        "exampleSentence": "Trust is the core _____ of a strong team.",
+        "level": "B2",
+        "category": "People"
+    },
+    {
+        "text": "ENABLE",
+        "turkishMeaning": "olanak sağlamak",
+        "exampleSentence": "Local files _____ the app to work offline.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "ENSURE",
+        "turkishMeaning": "garanti etmek",
+        "exampleSentence": "Please _____ the door is locked when you leave.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "ESTABLISH",
+        "turkishMeaning": "kurmak / oluşturmak",
+        "exampleSentence": "We want to _____ a clear evening routine.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "ESTIMATE",
+        "turkishMeaning": "tahmin etmek",
+        "exampleSentence": "Can you _____ the travel time to the airport?",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "text": "EVALUATE",
+        "turkishMeaning": "değerlendirmek",
+        "exampleSentence": "Take a moment to _____ both options carefully.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "text": "EXPAND",
+        "turkishMeaning": "genişletmek",
+        "exampleSentence": "We plan to _____ the word list to five languages.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "EXPORT",
+        "turkishMeaning": "ihraç etmek / dışa aktarmak",
+        "exampleSentence": "You can _____ the table as a JSON file.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "FACTOR",
+        "turkishMeaning": "etken",
+        "exampleSentence": "Price is not the only _____ to consider.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "text": "FLEXIBLE",
+        "turkishMeaning": "esnek",
+        "exampleSentence": "Remote work gives employees a _____ schedule.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "FOCUS",
+        "turkishMeaning": "odaklanmak",
+        "exampleSentence": "Turn off notifications to _____ on your reading.",
+        "level": "B2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "FUNCTION",
+        "turkishMeaning": "işlev",
+        "exampleSentence": "Each button has a clear and simple _____.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "FUND",
+        "turkishMeaning": "fon / finanse etmek",
+        "exampleSentence": "The city raised money to _____ the new library.",
+        "level": "B2",
+        "category": "Finance"
+    },
+    {
+        "text": "GENERATE",
+        "turkishMeaning": "üretmek",
+        "exampleSentence": "The engine can _____ a new puzzle in milliseconds.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "GRADUAL",
+        "turkishMeaning": "kademeli",
+        "exampleSentence": "Language fluency comes from _____ daily progress.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "text": "HANDLE",
+        "turkishMeaning": "ele almak / başa çıkmak",
+        "exampleSentence": "She stayed calm and knew how to _____ the issue.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "IGNORE",
+        "turkishMeaning": "görmezden gelmek",
+        "exampleSentence": "Do not _____ warning signs on the dashboard.",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "text": "ILLUSTRATE",
+        "turkishMeaning": "örneklemek",
+        "exampleSentence": "Use a real sentence to _____ each new word.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "text": "IMPROVE",
+        "turkishMeaning": "geliştirmek",
+        "exampleSentence": "Speaking clubs help _____ your confidence fast.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "text": "INCLUDE",
+        "turkishMeaning": "dahil etmek",
+        "exampleSentence": "Does the ticket _____ a checked suitcase?",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "text": "INCREASE",
+        "turkishMeaning": "artırmak",
+        "exampleSentence": "Walking daily can _____ your energy levels.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "text": "INDICATE",
+        "turkishMeaning": "göstermek",
+        "exampleSentence": "Green tiles _____ that the letter is correct.",
+        "level": "B2",
+        "category": "Communication"
+    },
+    {
+        "text": "INVOLVE",
+        "turkishMeaning": "içermek / kapsamak",
+        "exampleSentence": "The role will _____ both coding and code reviews.",
+        "level": "B2",
+        "category": "Work"
+    },
+    {
+        "text": "MAINTAIN",
+        "turkishMeaning": "sürdürmek / korumak",
+        "exampleSentence": "Clean code is much easier to _____ over time.",
+        "level": "B2",
+        "category": "Technology"
+    },
+    {
+        "text": "MEASURE",
+        "turkishMeaning": "ölçmek",
+        "exampleSentence": "We use unit tests to _____ reliability.",
+        "level": "B2",
+        "category": "Education"
+    },
+    {
+        "text": "MONITOR",
+        "turkishMeaning": "izlemek",
+        "exampleSentence": "Doctors _____ patients closely during recovery.",
+        "level": "B2",
+        "category": "Health"
+    },
+    {
+        "text": "OBTAIN",
+        "turkishMeaning": "elde etmek",
+        "exampleSentence": "Visitors must _____ a visa before traveling.",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "text": "OPERATE",
+        "turkishMeaning": "çalıştırmak / işlemek",
+        "exampleSentence": "The metro trains _____ until midnight.",
+        "level": "B2",
+        "category": "Travel"
+    },
+    {
+        "text": "ALLOCATE",
+        "turkishMeaning": "tahsis etmek",
+        "exampleSentence": "We need to _____ more budget to testing.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "AMBIGUITY",
+        "turkishMeaning": "belirsizlik",
+        "exampleSentence": "Clear rules remove any _____ in the process.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "text": "AMENDMENT",
+        "turkishMeaning": "değişiklik",
+        "exampleSentence": "The board approved a minor _____ to the draft.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "ANOMALY",
+        "turkishMeaning": "anormallik",
+        "exampleSentence": "Analysts flagged an _____ in the monthly data.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "APPARENT",
+        "turkishMeaning": "açık / belirgin",
+        "exampleSentence": "The benefit became _____ after the first week.",
+        "level": "C1",
+        "category": "Daily Life"
+    },
+    {
+        "text": "ARBITRARY",
+        "turkishMeaning": "keyfi",
+        "exampleSentence": "Selection should rely on facts, not _____ rules.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "ARTICULATE",
+        "turkishMeaning": "akıcı ifade etmek",
+        "exampleSentence": "She can _____ complex ideas in simple words.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "text": "ASSUMPTION",
+        "turkishMeaning": "varsayım",
+        "exampleSentence": "Always test your main _____ before launching.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "text": "AUDIT",
+        "turkishMeaning": "denetim",
+        "exampleSentence": "An external _____ confirmed the financial records.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "text": "BENCHMARK",
+        "turkishMeaning": "ölçüt / kıyaslama",
+        "exampleSentence": "Last year's score serves as our _____.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "BIAS",
+        "turkishMeaning": "önyargı",
+        "exampleSentence": "Blind reviews help reduce unconscious _____.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "BOTTLENECK",
+        "turkishMeaning": "darboğaz",
+        "exampleSentence": "Manual approval created a _____ in delivery.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "CATALYST",
+        "turkishMeaning": "katalizör",
+        "exampleSentence": "The new train line was a _____ for growth.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "COHESION",
+        "turkishMeaning": "uyum / bütünlük",
+        "exampleSentence": "Trust builds strong _____ across remote teams.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "COLLATERAL",
+        "turkishMeaning": "teminat",
+        "exampleSentence": "The bank requested _____ before approving the loan.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "text": "COMPLIANT",
+        "turkishMeaning": "uyumlu",
+        "exampleSentence": "Every module must be _____ with privacy laws.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "CONCEIVE",
+        "turkishMeaning": "tasarlamak",
+        "exampleSentence": "They helped _____ the initial app layout.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "CONCISE",
+        "turkishMeaning": "özlü",
+        "exampleSentence": "Keep the status update clear and _____.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "text": "CONSTRAINT",
+        "turkishMeaning": "kısıt",
+        "exampleSentence": "Time was the biggest _____ on the project.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "CONTINGENT",
+        "turkishMeaning": "bağlı",
+        "exampleSentence": "The bonus is _____ on meeting quarterly goals.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "text": "CREDIBLE",
+        "turkishMeaning": "güvenilir",
+        "exampleSentence": "Always verify claims with a _____ source.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "text": "CURB",
+        "turkishMeaning": "dizginlemek",
+        "exampleSentence": "New fares aim to _____ peak-hour congestion.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "CURRENCY",
+        "turkishMeaning": "geçerlilik",
+        "exampleSentence": "The argument lost _____ as new facts arrived.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "text": "DEDUCE",
+        "turkishMeaning": "sonuç çıkarmak",
+        "exampleSentence": "From the logs, we can _____ where it failed.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "text": "DELEGATE",
+        "turkishMeaning": "devretmek",
+        "exampleSentence": "Good managers _____ tasks rather than micromanage.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "DEPLETE",
+        "turkishMeaning": "tüketmek",
+        "exampleSentence": "Long droughts quickly _____ local reservoirs.",
+        "level": "C1",
+        "category": "Nature"
+    },
+    {
+        "text": "DERIVE",
+        "turkishMeaning": "türetmek",
+        "exampleSentence": "Many English words _____ from Latin roots.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "text": "DETER",
+        "turkishMeaning": "caydırmak",
+        "exampleSentence": "Strong encryption helps _____ unauthorized access.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "DEVIATE",
+        "turkishMeaning": "sapmak",
+        "exampleSentence": "Do not _____ from the safety checklist.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "DIAGNOSIS",
+        "turkishMeaning": "teşhis",
+        "exampleSentence": "An early _____ leads to faster recovery.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "text": "DIMINISH",
+        "turkishMeaning": "azaltmak",
+        "exampleSentence": "Poor sleep can _____ focus during meetings.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "text": "DISCERN",
+        "turkishMeaning": "ayırt etmek",
+        "exampleSentence": "It is hard to _____ the exact cause right now.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "text": "DISPATCH",
+        "turkishMeaning": "sevk etmek",
+        "exampleSentence": "They will _____ the replacement unit tomorrow.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "DIVERSE",
+        "turkishMeaning": "çeşitli",
+        "exampleSentence": "A _____ team brings fresh perspectives.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "DORMANT",
+        "turkishMeaning": "uykuda / pasif",
+        "exampleSentence": "The old volcano has been _____ for centuries.",
+        "level": "C1",
+        "category": "Nature"
+    },
+    {
+        "text": "ELOQUENT",
+        "turkishMeaning": "etkili konuşan",
+        "exampleSentence": "She delivered an _____ summary of the findings.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "text": "EMBED",
+        "turkishMeaning": "gömmek",
+        "exampleSentence": "You can _____ JSON files directly in the app.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "ENDORSE",
+        "turkishMeaning": "desteklemek",
+        "exampleSentence": "Several experts _____ the updated guideline.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "ENFORCE",
+        "turkishMeaning": "uygulamak",
+        "exampleSentence": "The gateway must _____ strict token checks.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "ENHANCE",
+        "turkishMeaning": "geliştirmek",
+        "exampleSentence": "Simple visuals _____ comprehension for learners.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "text": "FEASIBLE",
+        "turkishMeaning": "uygulanabilir",
+        "exampleSentence": "Completing the migration by Friday is _____.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "FLUCTUATE",
+        "turkishMeaning": "dalgalanmak",
+        "exampleSentence": "Electricity prices _____ throughout the season.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "text": "FORECAST",
+        "turkishMeaning": "tahmin",
+        "exampleSentence": "The revenue _____ looks steady for next year.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "text": "FOSTER",
+        "turkishMeaning": "teşvik etmek",
+        "exampleSentence": "Open feedback helps _____ continuous improvement.",
+        "level": "C1",
+        "category": "People"
+    },
+    {
+        "text": "HIERARCHY",
+        "turkishMeaning": "hiyerarşi",
+        "exampleSentence": "The startup keeps a flat team _____.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "HYPOTHESIS",
+        "turkishMeaning": "hipotez",
+        "exampleSentence": "Experiment results supported the initial _____.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "text": "IMMINENT",
+        "turkishMeaning": "eli kulağında",
+        "exampleSentence": "A major software release is _____.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "IMPARTIAL",
+        "turkishMeaning": "tarafsız",
+        "exampleSentence": "The moderator remained _____ during the debate.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "INCENTIVE",
+        "turkishMeaning": "teşvik",
+        "exampleSentence": "Flexible hours are a strong _____ for applicants.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "INCIDENCE",
+        "turkishMeaning": "görülme sıklığı",
+        "exampleSentence": "Vaccinations lowered the _____ of seasonal flu.",
+        "level": "C1",
+        "category": "Health"
+    },
+    {
+        "text": "INHERENT",
+        "turkishMeaning": "doğasında olan",
+        "exampleSentence": "Every investment carries some _____ risk.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "text": "INTEGRITY",
+        "turkishMeaning": "bütünlük / dürüstlük",
+        "exampleSentence": "Checksums verify data _____ after transfer.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "ITERATE",
+        "turkishMeaning": "yinelemek",
+        "exampleSentence": "Teams _____ quickly based on user feedback.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "LIQUIDITY",
+        "turkishMeaning": "likidite",
+        "exampleSentence": "Healthy _____ helps a firm cover short-term bills.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "text": "MANDATE",
+        "turkishMeaning": "yetki / zorunluluk",
+        "exampleSentence": "The council issued a clear _____ for reform.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "MITIGATE",
+        "turkishMeaning": "hafifletmek",
+        "exampleSentence": "Backups help _____ the impact of hardware failure.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "OPTIMAL",
+        "turkishMeaning": "en uygun",
+        "exampleSentence": "Find the _____ balance between speed and cost.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "OUTLINE",
+        "turkishMeaning": "taslak / özetlemek",
+        "exampleSentence": "Please _____ the main goals before the call.",
+        "level": "C1",
+        "category": "Communication"
+    },
+    {
+        "text": "PARADOX",
+        "turkishMeaning": "paradoks",
+        "exampleSentence": "It is a _____ that more choice can slow decisions.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "text": "PERVASIVE",
+        "turkishMeaning": "yaygın",
+        "exampleSentence": "Cloud tools are now _____ across industries.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "PRECEDENT",
+        "turkishMeaning": "emsal",
+        "exampleSentence": "That ruling set an important legal _____.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "PRECISE",
+        "turkishMeaning": "kesin / net",
+        "exampleSentence": "Give the _____ version number in your ticket.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "PREMISE",
+        "turkishMeaning": "öncül",
+        "exampleSentence": "The whole plan rests on one simple _____.",
+        "level": "C1",
+        "category": "Education"
+    },
+    {
+        "text": "PROACTIVE",
+        "turkishMeaning": "proaktif",
+        "exampleSentence": "A _____ check catches issues before users notice.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "RATIONALE",
+        "turkishMeaning": "gerekçe",
+        "exampleSentence": "Explain the _____ behind the schema change.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "RECONCILE",
+        "turkishMeaning": "uzlaştırmak",
+        "exampleSentence": "Auditors helped _____ the two quarterly reports.",
+        "level": "C1",
+        "category": "Finance"
+    },
+    {
+        "text": "REDUNDANT",
+        "turkishMeaning": "gereksiz / yedekli",
+        "exampleSentence": "Remove _____ code to keep the project clean.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "RIGOROUS",
+        "turkishMeaning": "titiz",
+        "exampleSentence": "The release passed a _____ set of unit tests.",
+        "level": "C1",
+        "category": "Work"
+    },
+    {
+        "text": "SCALABLE",
+        "turkishMeaning": "ölçeklenebilir",
+        "exampleSentence": "We designed a _____ offline database structure.",
+        "level": "C1",
+        "category": "Technology"
+    },
+    {
+        "text": "SCRUTINY",
+        "turkishMeaning": "inceleme",
+        "exampleSentence": "Public budgets face close _____ every year.",
+        "level": "C1",
+        "category": "Society"
+    },
+    {
+        "text": "ABSTRUSE",
+        "turkishMeaning": "anlaşılması güç",
+        "exampleSentence": "The manual simplified the most _____ technical rules.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "text": "ACUMEN",
+        "turkishMeaning": "keskin zekâ / sezgi",
+        "exampleSentence": "Her financial _____ saved the company from losses.",
+        "level": "C2",
+        "category": "Finance"
+    },
+    {
+        "text": "ALACRITY",
+        "turkishMeaning": "isteklilik / şevk",
+        "exampleSentence": "They accepted the new challenge with remarkable _____.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "ALTRUISM",
+        "turkishMeaning": "diğerkâmlık / özveri",
+        "exampleSentence": "His quiet _____ inspired the whole neighborhood.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "text": "ANALOGOUS",
+        "turkishMeaning": "benzer / eşdeğer",
+        "exampleSentence": "The new layout is _____ to a classic newspaper grid.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "text": "ANTITHESIS",
+        "turkishMeaning": "karşıt / zıt",
+        "exampleSentence": "His calm reply was the _____ of panic.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "text": "APHORISM",
+        "turkishMeaning": "özdeyiş",
+        "exampleSentence": "That short _____ captures years of practical wisdom.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "text": "ARCHETYPE",
+        "turkishMeaning": "arketip",
+        "exampleSentence": "The mentor is a familiar _____ in travel literature.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "text": "ASCERTAIN",
+        "turkishMeaning": "kesinleştirmek",
+        "exampleSentence": "Logs help engineers _____ the exact root cause.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "text": "ASTUTE",
+        "turkishMeaning": "ferasetli / uyanık",
+        "exampleSentence": "An _____ reviewer caught the edge case immediately.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "text": "AUGMENT",
+        "turkishMeaning": "artırmak / desteklemek",
+        "exampleSentence": "Audio hints _____ the visual crossword clues.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "text": "BENIGN",
+        "turkishMeaning": "iyi huylu / zararsız",
+        "exampleSentence": "The warning turned out to be completely _____.",
+        "level": "C2",
+        "category": "Health"
+    },
+    {
+        "text": "BOLSTER",
+        "turkishMeaning": "güçlendirmek",
+        "exampleSentence": "Daily repetition helps _____ long-term memory.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "text": "CALUMNY",
+        "turkishMeaning": "iftira",
+        "exampleSentence": "He refused to respond to petty rumors and _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "text": "CAPRICIOUS",
+        "turkishMeaning": "değişken / kaprisli",
+        "exampleSentence": "Mountain weather can be sudden and _____.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "text": "CASTIGATE",
+        "turkishMeaning": "sert eleştirmek",
+        "exampleSentence": "The audit did not _____ minor formatting slips.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "text": "CEREBRAL",
+        "turkishMeaning": "zihinsel / entelektüel",
+        "exampleSentence": "She prefers quiet, _____ games like chess.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "CHICANERY",
+        "turkishMeaning": "hile / kurnazlık",
+        "exampleSentence": "Clear contracts leave no room for legal _____.",
+        "level": "C2",
+        "category": "Finance"
+    },
+    {
+        "text": "CIRCUITOUS",
+        "turkishMeaning": "dolambaçlı",
+        "exampleSentence": "We took a _____ coastal road for the views.",
+        "level": "C2",
+        "category": "Travel"
+    },
+    {
+        "text": "CLANDESTINE",
+        "turkishMeaning": "gizli / örtülü",
+        "exampleSentence": "The archive revealed a _____ diplomatic note.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "text": "COGENT",
+        "turkishMeaning": "ikna edici / mantıklı",
+        "exampleSentence": "She presented a _____ case for the migration.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "text": "COMMENSURATE",
+        "turkishMeaning": "orantılı",
+        "exampleSentence": "Rewards should be _____ with steady effort.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "text": "CONCOMITANT",
+        "turkishMeaning": "eşlik eden",
+        "exampleSentence": "Growth often brings _____ administrative duties.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "text": "CONUNDRUM",
+        "turkishMeaning": "çetrefilli bilmece",
+        "exampleSentence": "Balancing grid density posed a tricky _____.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "COROLLARY",
+        "turkishMeaning": "doğal sonuç",
+        "exampleSentence": "Simpler code has speed as a natural _____.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "text": "CORROBORATE",
+        "turkishMeaning": "doğrulamak",
+        "exampleSentence": "Independent tests _____ the initial benchmark.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "text": "DEFERENCE",
+        "turkishMeaning": "saygı / hürmet",
+        "exampleSentence": "They listened with quiet _____ to the elder.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "DELINEATE",
+        "turkishMeaning": "sınırlarını çizmek",
+        "exampleSentence": "The spec clearly _____ each layer's role.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "text": "DENIGRATE",
+        "turkishMeaning": "küçümsemek",
+        "exampleSentence": "Constructive reviews never _____ a colleague's work.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "DERIDE",
+        "turkishMeaning": "alay etmek",
+        "exampleSentence": "Critics were quick to _____ the early prototype.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "text": "DIAPHANOUS",
+        "turkishMeaning": "şeffaf / ince",
+        "exampleSentence": "Morning light filtered through _____ curtains.",
+        "level": "C2",
+        "category": "Home"
+    },
+    {
+        "text": "DICHOTOMY",
+        "turkishMeaning": "ikilik",
+        "exampleSentence": "The book bridges the _____ between theory and habit.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "text": "DISPARATE",
+        "turkishMeaning": "birbirinden farklı",
+        "exampleSentence": "The seeder merges _____ language JSON files.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "text": "DISSEMINATE",
+        "turkishMeaning": "yaymak",
+        "exampleSentence": "Public libraries _____ reliable knowledge freely.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "text": "DOGMATIC",
+        "turkishMeaning": "dogmatik / katı",
+        "exampleSentence": "Avoid a _____ approach when tools evolve.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "text": "EBULLIENT",
+        "turkishMeaning": "coşkulu",
+        "exampleSentence": "The team was _____ after passing every test.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "ECLECTIC",
+        "turkishMeaning": "seçmeci / çeşitli",
+        "exampleSentence": "His bookshelf holds an _____ mix of histories.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "EDIFY",
+        "turkishMeaning": "aydınlatmak / eğitmek",
+        "exampleSentence": "Well-written essays aim to inform and _____.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "text": "EFFICACY",
+        "turkishMeaning": "etkililik",
+        "exampleSentence": "Clinical trials measure a vaccine's _____.",
+        "level": "C2",
+        "category": "Health"
+    },
+    {
+        "text": "ELUCIDATE",
+        "turkishMeaning": "açıklığa kavuşturmak",
+        "exampleSentence": "Examples help _____ abstract grammar rules.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "text": "ENERVATE",
+        "turkishMeaning": "güçten düşürmek",
+        "exampleSentence": "Prolonged humidity can _____ even fit runners.",
+        "level": "C2",
+        "category": "Health"
+    },
+    {
+        "text": "EPHEMERAL",
+        "turkishMeaning": "geçici / uçucu",
+        "exampleSentence": "Online trends are often bright but _____.",
+        "level": "C2",
+        "category": "Daily Life"
+    },
+    {
+        "text": "EQUANIMITY",
+        "turkishMeaning": "soğukkanlılık",
+        "exampleSentence": "She handled the tight deadline with _____.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "EQUIVOCAL",
+        "turkishMeaning": "muğlak / belirsiz",
+        "exampleSentence": "Avoid _____ wording in security guidelines.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "text": "ERUDITE",
+        "turkishMeaning": "bilgin / kültürlü",
+        "exampleSentence": "The lecture was accessible yet deeply _____.",
+        "level": "C2",
+        "category": "Education"
+    },
+    {
+        "text": "ESOTERIC",
+        "turkishMeaning": "gizemli / dar çevreye özgü",
+        "exampleSentence": "Compiler flags can feel _____ to beginners.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "text": "EXACERBATE",
+        "turkishMeaning": "kötüleştirmek",
+        "exampleSentence": "Missing sleep can _____ daytime stress.",
+        "level": "C2",
+        "category": "Health"
+    },
+    {
+        "text": "EXONERATE",
+        "turkishMeaning": "aklamak",
+        "exampleSentence": "Audit logs can _____ an innocent user quickly.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "text": "EXTRAPOLATE",
+        "turkishMeaning": "çıkarım yapmak",
+        "exampleSentence": "Do not _____ annual growth from one busy week.",
+        "level": "C2",
+        "category": "Finance"
+    },
+    {
+        "text": "FASTIDIOUS",
+        "turkishMeaning": "titiz / seçici",
+        "exampleSentence": "He is _____ about keeping clean formatting.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "GARRULOUS",
+        "turkishMeaning": "geveze / çok konuşan",
+        "exampleSentence": "A _____ host kept the dinner lively.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "GREGARIOUS",
+        "turkishMeaning": "sosyal / cana yakın",
+        "exampleSentence": "Her _____ nature helped her lead the club.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "HEGEMONY",
+        "turkishMeaning": "hegemonya / üstünlük",
+        "exampleSentence": "Historians studied the trade _____ of the port.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "text": "ICONOCLAST",
+        "turkishMeaning": "kalıp kıran",
+        "exampleSentence": "The designer was an _____ who favored simplicity.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "text": "IDIOSYNCRASY",
+        "turkishMeaning": "kendine özgü huy",
+        "exampleSentence": "Every language has its own charming _____.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "text": "IMPERVIOUS",
+        "turkishMeaning": "geçirmez / etkilenmez",
+        "exampleSentence": "The casing is _____ to dust and light rain.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "text": "IMPLACABLE",
+        "turkishMeaning": "amansız / yumuşamaz",
+        "exampleSentence": "The northern wind felt cold and _____.",
+        "level": "C2",
+        "category": "Nature"
+    },
+    {
+        "text": "INCHOATE",
+        "turkishMeaning": "ham / henüz oluşmamış",
+        "exampleSentence": "They sketched the _____ idea on a whiteboard.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "text": "INDEFATIGABLE",
+        "turkishMeaning": "yorulmak bilmez",
+        "exampleSentence": "Her _____ focus carried the team across the line.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "INEXTRICABLE",
+        "turkishMeaning": "ayrılmaz",
+        "exampleSentence": "Language and culture are _____ companions.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "text": "INNOCUOUS",
+        "turkishMeaning": "zararsız",
+        "exampleSentence": "An _____ typo broke the JSON parser.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "text": "INSCRUTABLE",
+        "turkishMeaning": "anlaşılmaz / esrarengiz",
+        "exampleSentence": "He wore an _____ smile before the reveal.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "INTRANSIGENT",
+        "turkishMeaning": "uzlaşmaz",
+        "exampleSentence": "An _____ stance slowed the final agreement.",
+        "level": "C2",
+        "category": "Society"
+    },
+    {
+        "text": "LACONIC",
+        "turkishMeaning": "kısa ve öz",
+        "exampleSentence": "His _____ email confirmed approval in three words.",
+        "level": "C2",
+        "category": "Communication"
+    },
+    {
+        "text": "LOQUACIOUS",
+        "turkishMeaning": "konuşkan",
+        "exampleSentence": "The _____ guide shared stories at every bridge.",
+        "level": "C2",
+        "category": "Travel"
+    },
+    {
+        "text": "MAGNANIMOUS",
+        "turkishMeaning": "yüce gönüllü",
+        "exampleSentence": "It was a _____ gesture after a close match.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "OBFUSCATE",
+        "turkishMeaning": "karmaşıklaştırmak",
+        "exampleSentence": "Poor naming can _____ simple business logic.",
+        "level": "C2",
+        "category": "Technology"
+    },
+    {
+        "text": "OBSEQUIOUS",
+        "turkishMeaning": "aşırı boyun eğen",
+        "exampleSentence": "Real respect never sounds forced or _____.",
+        "level": "C2",
+        "category": "People"
+    },
+    {
+        "text": "ONEROUS",
+        "turkishMeaning": "külfetli / ağır",
+        "exampleSentence": "Automation removes _____ manual copying.",
+        "level": "C2",
+        "category": "Work"
+    },
+    {
+        "text": "PERSPICACIOUS",
+        "turkishMeaning": "kavrayışı güçlü",
+        "exampleSentence": "A _____ reader notices subtle narrative clues.",
+        "level": "C2",
+        "category": "Education"
+    }
+]

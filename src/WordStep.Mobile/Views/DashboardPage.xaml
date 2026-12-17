@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="WordStep.Mobile.Views.DashboardPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:converters="clr-namespace:WordStep.Mobile.Converters"
+    xmlns:vm="clr-namespace:WordStep.Mobile.ViewModels"
+    x:DataType="vm:DashboardViewModel"
+    BackgroundColor="#F8F9FA"
+    Shell.NavBarIsVisible="False">
+
+    <ContentPage.Resources>
+        <converters:InvertedBoolConverter x:Key="InvertedBoolConverter" />
+    </ContentPage.Resources>
+
+    <Grid>
+        <ScrollView IsVisible="{Binding IsInitializing, Converter={StaticResource InvertedBoolConverter}}">
+            <VerticalStackLayout
+                MaximumWidthRequest="480"
+                HorizontalOptions="Center"
+                Padding="16,12"
+                Spacing="12">
+
+                <!-- Top Header -->
+                <VerticalStackLayout Spacing="6">
+                    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="8">
+                        <HorizontalStackLayout Grid.Column="0" Spacing="8" VerticalOptions="Center">
+                            <Border
+                                WidthRequest="32"
+                                HeightRequest="32"
+                                StrokeShape="RoundRectangle 8"
+                                StrokeThickness="0"
+                                BackgroundColor="Transparent"
+                                Padding="0">
+                                <Image
+                                    Source="wordstep_logo.png"
+                                    WidthRequest="32"
+                                    HeightRequest="32"
+                                    Aspect="AspectFill" />
+                            </Border>
+
+                            <Label
+                                Text="WordStep"
+                                Style="{StaticResource TitleMd}"
+                                VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Grid.Column="2" Spacing="6" VerticalOptions="Center">
+                            <Border
+                                Style="{StaticResource PillBadgeBorder}"
+                                BackgroundColor="{StaticResource AccentContainer}">
+                                <HorizontalStackLayout Spacing="4">
+                                    <Label Text="🔥" FontSize="11" VerticalOptions="Center" />
+                                    <Label
+                                        Text="{Binding StreakDays, StringFormat='{0} Days'}"
+                                        Style="{StaticResource LabelSm}"
+                                        TextColor="{StaticResource OnAccentContainer}"
+                                        VerticalOptions="Center" />
+                                </HorizontalStackLayout>
+                            </Border>
+
+                            <Border
+                                Style="{StaticResource PillBadgeBorder}"
+                                BackgroundColor="{StaticResource PrimarySoft}">
+                                <HorizontalStackLayout Spacing="4">
+                                    <Label Text="📘" FontSize="11" VerticalOptions="Center" />
+                                    <Label
+                                        Text="{Binding LearnedWordsCount, StringFormat='{0} Words'}"
+                                        Style="{StaticResource LabelSm}"
+                                        TextColor="{StaticResource OnPrimaryContainer}"
+                                        VerticalOptions="Center" />
+                                </HorizontalStackLayout>
+                            </Border>
+                        </HorizontalStackLayout>
+                    </Grid>
+
+                    <VerticalStackLayout Spacing="2">
+                        <Label Text="{Binding GreetingTitle}" Style="{StaticResource HeadlineMd}" />
+                        <Label Text="{Binding GreetingSubtitle}" Style="{StaticResource BodySm}" />
+                    </VerticalStackLayout>
+
+                    <!-- Language Selector Chips (3x2 Grid: EN / ES / DE / IT / FR / PT) -->
+                    <Grid
+                        RowDefinitions="Auto,Auto"
+                        ColumnDefinitions="*,*,*"
+                        RowSpacing="8"
+                        ColumnSpacing="8"
+                        Margin="0,4,0,0">
+
+                        <!-- EN -->
+                        <Border
+                            Grid.Row="0" Grid.Column="0"
+                            StrokeShape="RoundRectangle 14"
+                            StrokeThickness="1"
+                            Padding="8,5"
+                            BackgroundColor="{StaticResource SurfaceCard}"
+                            Stroke="{StaticResource PrimaryContainer}">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer
+                                    Command="{Binding SelectLanguageCommand}"
+                                    CommandParameter="en" />
+                            </Border.GestureRecognizers>
+                            <Border.Triggers>
+                                <DataTrigger
+                                    TargetType="Border"
+                                    Binding="{Binding IsEnglishSelected}"
+                                    Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                </DataTrigger>
+                            </Border.Triggers>
+                            <HorizontalStackLayout Spacing="5" HorizontalOptions="Center" VerticalOptions="Center">
+                                <Image
+                                    Source="flag_gb.png"
+                                    WidthRequest="16"
+                                    HeightRequest="11"
+                                    Aspect="AspectFill"
+                                    VerticalOptions="Center" />
+                                <Label
+                                    Text="EN • English"
+                                    Style="{StaticResource LabelSm}"
+                                    TextColor="{StaticResource Primary}"
+                                    VerticalOptions="Center">
+                                    <Label.Triggers>
+                                        <DataTrigger
+                                            TargetType="Label"
+                                            Binding="{Binding IsEnglishSelected}"
+                                            Value="True">
+                                            <Setter Property="TextColor" Value="{StaticResource OnPrimary}" />
+                                        </DataTrigger>
+                                    </Label.Triggers>
+                                </Label>
+                            </HorizontalStackLayout>
+                        </Border>
+
+                        <!-- ES -->
+                        <Border
+                            Grid.Row="0" Grid.Column="1"
+                            StrokeShape="RoundRectangle 14"
+                            StrokeThickness="1"
+                            Padding="8,5"
+                            BackgroundColor="{StaticResource SurfaceCard}"
+                            Stroke="{StaticResource PrimaryContainer}">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer
+                                    Command="{Binding SelectLanguageCommand}"
+                                    CommandParameter="es" />
+                            </Border.GestureRecognizers>
+                            <Border.Triggers>
+                                <DataTrigger
+                                    TargetType="Border"
+                                    Binding="{Binding IsSpanishSelected}"
+                                    Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                </DataTrigger>
+                            </Border.Triggers>
+                            <HorizontalStackLayout Spacing="5" HorizontalOptions="Center" VerticalOptions="Center">
+                                <Image
+                                    Source="flag_es.png"
+                                    WidthRequest="16"
+                                    HeightRequest="11"
+                                    Aspect="AspectFill"
+                                    VerticalOptions="Center" />
+                                <Label
+                                    Text="ES • Español"
+                                    Style="{StaticResource LabelSm}"
+                                    TextColor="{StaticResource Primary}"
+                                    VerticalOptions="Center">
+                                    <Label.Triggers>
+                                        <DataTrigger
+                                            TargetType="Label"
+                                            Binding="{Binding IsSpanishSelected}"
+                                            Value="True">
+                                            <Setter Property="TextColor" Value="{StaticResource OnPrimary}" />
+                                        </DataTrigger>
+                                    </Label.Triggers>
+                                </Label>
+                            </HorizontalStackLayout>
+                        </Border>
+
+                        <!-- DE -->
+                        <Border
+                            Grid.Row="0" Grid.Column="2"
+                            StrokeShape="RoundRectangle 14"
+                            StrokeThickness="1"
+                            Padding="8,5"
+                            BackgroundColor="{StaticResource SurfaceCard}"
+                            Stroke="{StaticResource PrimaryContainer}">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer
+                                    Command="{Binding SelectLanguageCommand}"
+                                    CommandParameter="de" />
+                            </Border.GestureRecognizers>
+                            <Border.Triggers>
+                                <DataTrigger
+                                    TargetType="Border"
+                                    Binding="{Binding IsGermanSelected}"
+                                    Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                </DataTrigger>
+                            </Border.Triggers>
+                            <HorizontalStackLayout Spacing="5" HorizontalOptions="Center" VerticalOptions="Center">
+                                <Image
+                                    Source="flag_de.png"
+                                    WidthRequest="16"
+                                    HeightRequest="11"
+                                    Aspect="AspectFill"
+                                    VerticalOptions="Center" />
+                                <Label
+                                    Text="DE • Deutsch"
+                                    Style="{StaticResource LabelSm}"
+                                    TextColor="{StaticResource Primary}"
+                                    VerticalOptions="Center">
+                                    <Label.Triggers>
+                                        <DataTrigger
+                                            TargetType="Label"
+                                            Binding="{Binding IsGermanSelected}"
+                                            Value="True">
+                                            <Setter Property="TextColor" Value="{StaticResource OnPrimary}" />
+                                        </DataTrigger>
+                                    </Label.Triggers>
+                                </Label>
+                            </HorizontalStackLayout>
+                        </Border>
+
+                        <!-- IT -->
+                        <Border
+                            Grid.Row="1" Grid.Column="0"
+                            StrokeShape="RoundRectangle 14"
+                            StrokeThickness="1"
+                            Padding="8,5"
+                            BackgroundColor="{StaticResource SurfaceCard}"
+                            Stroke="{StaticResource PrimaryContainer}">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer
+                                    Command="{Binding SelectLanguageCommand}"
+                                    CommandParameter="it" />
+                            </Border.GestureRecognizers>
+                            <Border.Triggers>
+                                <DataTrigger
+                                    TargetType="Border"
+                                    Binding="{Binding IsItalianSelected}"
+                                    Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                </DataTrigger>
+                            </Border.Triggers>
+                            <HorizontalStackLayout Spacing="5" HorizontalOptions="Center" VerticalOptions="Center">
+                                <Image
+                                    Source="flag_it.png"
+                                    WidthRequest="16"
+                                    HeightRequest="11"
+                                    Aspect="AspectFill"
+                                    VerticalOptions="Center" />
+                                <Label
+                                    Text="IT • Italiano"
+                                    Style="{StaticResource LabelSm}"
+                                    TextColor="{StaticResource Primary}"
+                                    VerticalOptions="Center">
+                                    <Label.Triggers>
+                                        <DataTrigger
+                                            TargetType="Label"
+                                            Binding="{Binding IsItalianSelected}"
+                                            Value="True">
+                                            <Setter Property="TextColor" Value="{StaticResource OnPrimary}" />
+                                        </DataTrigger>
+                                    </Label.Triggers>
+                                </Label>
+                            </HorizontalStackLayout>
+                        </Border>
+
+                        <!-- FR -->
+                        <Border
+                            Grid.Row="1" Grid.Column="1"
+                            StrokeShape="RoundRectangle 14"
+                            StrokeThickness="1"
+                            Padding="8,5"
+                            BackgroundColor="{StaticResource SurfaceCard}"
+                            Stroke="{StaticResource PrimaryContainer}">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer
+                                    Command="{Binding SelectLanguageCommand}"
+                                    CommandParameter="fr" />
+                            </Border.GestureRecognizers>
+                            <Border.Triggers>
+                                <DataTrigger
+                                    TargetType="Border"
+                                    Binding="{Binding IsFrenchSelected}"
+                                    Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                </DataTrigger>
+                            </Border.Triggers>
+                            <HorizontalStackLayout Spacing="5" HorizontalOptions="Center" VerticalOptions="Center">
+                                <Image
+                                    Source="flag_fr.png"
+                                    WidthRequest="16"
+                                    HeightRequest="11"
+                                    Aspect="AspectFill"
+                                    VerticalOptions="Center" />
+                                <Label
+                                    Text="FR • Français"
+                                    Style="{StaticResource LabelSm}"
+                                    TextColor="{StaticResource Primary}"
+                                    VerticalOptions="Center">
+                                    <Label.Triggers>
+                                        <DataTrigger
+                                            TargetType="Label"
+                                            Binding="{Binding IsFrenchSelected}"
+                                            Value="True">
+                                            <Setter Property="TextColor" Value="{StaticResource OnPrimary}" />
+                                        </DataTrigger>
+                                    </Label.Triggers>
+                                </Label>
+                            </HorizontalStackLayout>
+                        </Border>
+
+                        <!-- PT -->
+                        <Border
+                            Grid.Row="1" Grid.Column="2"
+                            StrokeShape="RoundRectangle 14"
+                            StrokeThickness="1"
+                            Padding="8,5"
+                            BackgroundColor="{StaticResource SurfaceCard}"
+                            Stroke="{StaticResource PrimaryContainer}">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer
+                                    Command="{Binding SelectLanguageCommand}"
+                                    CommandParameter="pt" />
+                            </Border.GestureRecognizers>
+                            <Border.Triggers>
+                                <DataTrigger
+                                    TargetType="Border"
+                                    Binding="{Binding IsPortugueseSelected}"
+                                    Value="True">
+                                    <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                                    <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                </DataTrigger>
+                            </Border.Triggers>
+                            <HorizontalStackLayout Spacing="5" HorizontalOptions="Center" VerticalOptions="Center">
+                                <Image
+                                    Source="flag_pt.png"
+                                    WidthRequest="16"
+                                    HeightRequest="11"
+                                    Aspect="AspectFill"
+                                    VerticalOptions="Center" />
+                                <Label
+                                    Text="PT • Português"
+                                    Style="{StaticResource LabelSm}"
+                                    TextColor="{StaticResource Primary}"
+                                    VerticalOptions="Center">
+                                    <Label.Triggers>
+                                        <DataTrigger
+                                            TargetType="Label"
+                                            Binding="{Binding IsPortugueseSelected}"
+                                            Value="True">
+                                            <Setter Property="TextColor" Value="{StaticResource OnPrimary}" />
+                                        </DataTrigger>
+                                    </Label.Triggers>
+                                </Label>
+                            </HorizontalStackLayout>
+                        </Border>
+                    </Grid>
+                </VerticalStackLayout>
+
+                <!-- Compact Resume Saved Puzzle Banner -->
+                <Border
+                    IsVisible="{Binding HasSavedPuzzle}"
+                    Style="{StaticResource ElevatedCardBorder}"
+                    Padding="12,8"
+                    BackgroundColor="{StaticResource PrimarySoft}"
+                    Stroke="{StaticResource PrimaryContainer}"
+                    StrokeThickness="1">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <Label
+                            Grid.Column="0"
+                            Text="{Binding SavedPuzzleSummaryText}"
+                            Style="{StaticResource BodySm}"
+                            FontAttributes="Bold"
+                            TextColor="{StaticResource Primary}"
+                            VerticalOptions="Center"
+                            LineBreakMode="TailTruncation" />
+                        <Button
+                            Grid.Column="1"
+                            Text="Resume"
+                            Style="{StaticResource PrimaryButtonStyle}"
+                            HeightRequest="34"
+                            Padding="14,0"
+                            FontSize="12"
+                            Command="{Binding ResumeSavedPuzzleCommand}" />
+                    </Grid>
+                </Border>
+
+                <!-- Hero Card: Daily Puzzle -->
+                <Border Style="{StaticResource HeroCardBorder}" Padding="14,12">
+                    <VerticalStackLayout Spacing="10">
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                            <VerticalStackLayout Grid.Column="0" Spacing="4" VerticalOptions="Center">
+                                <HorizontalStackLayout Spacing="6" VerticalOptions="Center">
+                                    <BoxView
+                                        WidthRequest="7"
+                                        HeightRequest="7"
+                                        CornerRadius="3.5"
+                                        Color="{StaticResource WarmAmber}"
+                                        VerticalOptions="Center" />
+                                    <Label
+                                        Text="TODAY'S PICK"
+                                        Style="{StaticResource LabelSm}"
+                                        TextColor="{StaticResource Primary}" />
+                                </HorizontalStackLayout>
+
+                                <Label
+                                    Text="Daily Coffee Break Puzzle"
+                                    Style="{StaticResource TitleMd}" />
+
+                                <Label
+                                    Text="9×9 dynamic grid • SRS curated clues"
+                                    Style="{StaticResource BodySm}" />
+                            </VerticalStackLayout>
+
+                            <!-- Compact 5x5 Decorative Mini Grid Preview -->
+                            <Border
+                                Grid.Column="1"
+                                WidthRequest="64"
+                                HeightRequest="64"
+                                Padding="4"
+                                StrokeShape="RoundRectangle 10"
+                                BackgroundColor="{StaticResource PrimarySoft}"
+                                VerticalOptions="Center">
+                                <Grid
+                                    RowDefinitions="*,*,*,*,*"
+                                    ColumnDefinitions="*,*,*,*,*"
+                                    RowSpacing="2"
+                                    ColumnSpacing="2">
+                                    <Border Grid.Row="0" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}">
+                                        <Label Text="W" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource Primary}" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="0" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}">
+                                        <Label Text="O" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource Primary}" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="0" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}">
+                                        <Label Text="R" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource Primary}" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="0" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}">
+                                        <Label Text="D" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource Primary}" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="0" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
+
+                                    <Border Grid.Row="1" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="1" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
+                                    <Border Grid.Row="1" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="1" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
+                                    <Border Grid.Row="1" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+
+                                    <Border Grid.Row="2" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource WarmAmber}">
+                                        <Label Text="S" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource OnAccent}" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="2" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="2" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="2" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="2" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+
+                                    <Border Grid.Row="3" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="3" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
+                                    <Border Grid.Row="3" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="3" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
+                                    <Border Grid.Row="3" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+
+                                    <Border Grid.Row="4" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
+                                    <Border Grid.Row="4" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="4" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="4" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="4" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                </Grid>
+                            </Border>
+                        </Grid>
+
+                        <!-- Category Filter + Play CTA -->
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                            <Picker
+                                Grid.Column="0"
+                                Title="Category"
+                                ItemsSource="{Binding Categories}"
+                                SelectedItem="{Binding SelectedCategory}"
+                                VerticalOptions="Center" />
+
+                            <Button
+                                Grid.Column="1"
+                                Text="▶  Play Now"
+                                HeightRequest="38"
+                                Padding="16,0"
+                                Style="{StaticResource PrimaryButtonStyle}"
+                                Command="{Binding PlayDailyPuzzleCommand}" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- 2-Column CEFR Levels Grid -->
+                <VerticalStackLayout Spacing="6">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Grid.Column="0" Text="CEFR Levels" Style="{StaticResource TitleMd}" />
+                        <Label Grid.Column="1" Text="6 tracks" Style="{StaticResource BodySm}" VerticalOptions="Center" />
+                    </Grid>
+
+                    <CollectionView
+                        ItemsSource="{Binding LevelCards}"
+                        SelectionMode="None">
+                        <CollectionView.ItemsLayout>
+                            <GridItemsLayout Orientation="Vertical" Span="2" HorizontalItemSpacing="10" VerticalItemSpacing="8" />
+                        </CollectionView.ItemsLayout>
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate x:DataType="vm:CefrLevelCardItem">
+                                <Border Style="{StaticResource ElevatedCardBorder}" Padding="12,10">
+                                    <Border.GestureRecognizers>
+                                        <TapGestureRecognizer
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type vm:DashboardViewModel}}, Path=PlayLevelCommand}"
+                                            CommandParameter="{Binding .}" />
+                                    </Border.GestureRecognizers>
+                                    <VerticalStackLayout Spacing="6">
+                                        <VerticalStackLayout Spacing="0">
+                                            <Grid ColumnDefinitions="*,Auto">
+                                                <Label
+                                                    Grid.Column="0"
+                                                    Text="{Binding Code}"
+                                                    Style="{StaticResource TitleMd}"
+                                                    TextColor="{StaticResource Primary}" />
+                                                <Label
+                                                    Grid.Column="1"
+                                                    Text="{Binding ProgressPercent, StringFormat='{0}%'}"
+                                                    Style="{StaticResource BodySm}"
+                                                    FontAttributes="Bold"
+                                                    VerticalOptions="Center" />
+                                            </Grid>
+                                            <Label Text="{Binding Subtitle}" Style="{StaticResource BodySm}" />
+                                        </VerticalStackLayout>
+
+                                        <ProgressBar
+                                            Progress="{Binding ProgressRatio}"
+                                            HeightRequest="6">
+                                            <ProgressBar.Triggers>
+                                                <DataTrigger TargetType="ProgressBar" Binding="{Binding IsCompleted}" Value="True">
+                                                    <Setter Property="ProgressColor" Value="{StaticResource WarmAmber}" />
+                                                </DataTrigger>
+                                            </ProgressBar.Triggers>
+                                        </ProgressBar>
+                                    </VerticalStackLayout>
+                                </Border>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+
+                <!-- Bottom Compact Review Weak Words Card -->
+                <Border Style="{StaticResource ElevatedCardBorder}" Padding="12,10">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding PlayWeakWordsCommand}" />
+                    </Border.GestureRecognizers>
+                    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
+                        <Border
+                            Grid.Column="0"
+                            WidthRequest="36"
+                            HeightRequest="36"
+                            StrokeShape="RoundRectangle 10"
+                            BackgroundColor="{StaticResource AccentContainer}">
+                            <Label
+                                Text="⚡"
+                                FontSize="16"
+                                TextColor="{StaticResource WarmAmber}"
+                                HorizontalOptions="Center"
+                                VerticalOptions="Center" />
+                        </Border>
+
+                        <VerticalStackLayout Grid.Column="1" Spacing="0" VerticalOptions="Center">
+                            <Label
+                                Text="{Binding WeakWordsCount, StringFormat='Review Weak Words ({0})'}"
+                                Style="{StaticResource TitleMd}" />
+                            <Label
+                                Text="Quick 2-minute SRS refresher"
+                                Style="{StaticResource BodySm}" />
+                        </VerticalStackLayout>
+
+                        <Border
+                            Grid.Column="2"
+                            WidthRequest="32"
+                            HeightRequest="32"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="{StaticResource PrimarySoft}"
+                            VerticalOptions="Center">
+                            <Label
+                                Text="→"
+                                FontSize="15"
+                                FontAttributes="Bold"
+                                TextColor="{StaticResource Primary}"
+                                HorizontalOptions="Center"
+                                VerticalOptions="Center" />
+                        </Border>
+                    </Grid>
+                </Border>
+
+                <Label
+                    IsVisible="{Binding IsBusy}"
+                    Text="{Binding StatusMessage}"
+                    Style="{StaticResource BodySm}"
+                    HorizontalOptions="Center" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Splash / Database Seeding Loading Overlay -->
+        <Grid
+            IsVisible="{Binding IsInitializing}"
+            BackgroundColor="{AppThemeBinding Light={StaticResource Surface}, Dark={StaticResource DarkSurface}}">
+            <VerticalStackLayout
+                HorizontalOptions="Center"
+                VerticalOptions="Center"
+                Spacing="14"
+                Padding="32">
+                <Border
+                    WidthRequest="72"
+                    HeightRequest="72"
+                    StrokeShape="RoundRectangle 18"
+                    StrokeThickness="0"
+                    BackgroundColor="Transparent"
+                    HorizontalOptions="Center">
+                    <Image
+                        Source="wordstep_logo.png"
+                        WidthRequest="72"
+                        HeightRequest="72"
+                        Aspect="AspectFill" />
+                </Border>
+
+                <Label
+                    Text="WordStep"
+                    Style="{StaticResource HeadlineLg}"
+                    HorizontalOptions="Center" />
+                <ActivityIndicator IsRunning="{Binding IsInitializing}" HorizontalOptions="Center" />
+                <Label
+                    Text="{Binding StatusMessage}"
+                    Style="{StaticResource BodySm}"
+                    TextColor="{StaticResource Primary}"
+                    HorizontalOptions="Center">
+                    <Label.Triggers>
+                        <DataTrigger TargetType="Label" Binding="{Binding StatusMessage}" Value="">
+                            <Setter Property="IsVisible" Value="False" />
+                        </DataTrigger>
+                    </Label.Triggers>
+                </Label>
+            </VerticalStackLayout>
+        </Grid>
+    </Grid>
+</ContentPage>

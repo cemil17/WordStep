@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="WordStep.Mobile.Views.GamePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:WordStep.Mobile.ViewModels"
+    x:DataType="vm:GameViewModel"
+    Shell.NavBarIsVisible="False">
+
+    <ContentPage.Resources>
+        <DataTemplate x:Key="CellTemplate" x:DataType="vm:GridCellViewModel">
+            <Border
+                StrokeShape="RoundRectangle 6"
+                StrokeThickness="1"
+                Stroke="{Binding TileBorderColor}"
+                BackgroundColor="{Binding TileBackgroundColor}"
+                Padding="0">
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer
+                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:GameViewModel}}, Path=SelectCellCommand}"
+                        CommandParameter="{Binding .}" />
+                </Border.GestureRecognizers>
+                <Grid IsVisible="{Binding IsPlayable}">
+                    <Label
+                        Text="{Binding ClueNumberText}"
+                        FontSize="9"
+                        FontAttributes="Bold"
+                        TextColor="{Binding ClueNumberColor}"
+                        Margin="3,1,0,0"
+                        HorizontalOptions="Start"
+                        VerticalOptions="Start"
+                        InputTransparent="True" />
+                    <Label
+                        Text="{Binding Letter}"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        TextColor="{Binding TileTextColor}"
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center"
+                        InputTransparent="True" />
+                </Grid>
+            </Border>
+        </DataTemplate>
+    </ContentPage.Resources>
+
+    <Grid
+        RowDefinitions="Auto,*,Auto,Auto"
+        MaximumWidthRequest="480"
+        HorizontalOptions="Center"
+        RowSpacing="10"
+        Padding="0,12,0,0">
+
+        <!-- Top Bar -->
+        <Grid
+            Grid.Row="0"
+            ColumnDefinitions="Auto,Auto,*,Auto,Auto"
+            ColumnSpacing="8"
+            Padding="16,0">
+            <Button
+                Grid.Column="0"
+                Text="←"
+                FontSize="18"
+                FontAttributes="Bold"
+                WidthRequest="40"
+                HeightRequest="40"
+                MinimumWidthRequest="40"
+                MinimumHeightRequest="40"
+                CornerRadius="20"
+                Padding="0"
+                BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceCard}, Dark={StaticResource DarkSurfaceCard}}"
+                TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
+                Command="{Binding GoBackCommand}" />
+
+            <Border
+                Grid.Column="1"
+                Style="{StaticResource PillBadgeBorder}"
+                BackgroundColor="{StaticResource PrimarySoft}"
+                VerticalOptions="Center">
+                <Label
+                    Text="{Binding LevelBadgeText}"
+                    Style="{StaticResource LabelSm}"
+                    TextColor="{StaticResource OnPrimaryContainer}" />
+            </Border>
+
+            <Border
+                Grid.Column="3"
+                Style="{StaticResource PillBadgeBorder}"
+                BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceCard}, Dark={StaticResource DarkSurfaceCard}}"
+                VerticalOptions="Center">
+                <HorizontalStackLayout Spacing="4">
+                    <Label
+                        Text="{Binding ProgressText}"
+                        Style="{StaticResource MetricMd}"
+                        TextColor="{StaticResource Primary}" />
+                    <Label
+                        Text="•"
+                        Style="{StaticResource BodySm}" />
+                    <Label
+                        Text="{Binding FormattedTimer}"
+                        Style="{StaticResource MetricMd}" />
+                </HorizontalStackLayout>
+            </Border>
+
+            <Button
+                Grid.Column="4"
+                Text="{Binding HintButtonText, StringFormat='💡 {0}'}"
+                Style="{StaticResource HintAmberButtonStyle}"
+                Command="{Binding UseHintCommand}"
+                VerticalOptions="Center" />
+        </Grid>
+
+        <!-- Center: Dynamic 9x9 / 10x10 Crossword Grid -->
+        <Grid
+            Grid.Row="1"
+            x:Name="GridViewport"
+            Padding="16,4">
+            <Border
+                x:Name="CrosswordGridContainer"
+                StrokeShape="RoundRectangle 16"
+                StrokeThickness="0"
+                BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceContainer}, Dark={StaticResource DarkSurfaceContainer}}"
+                Padding="8"
+                HorizontalOptions="Center"
+                VerticalOptions="Center">
+                <Grid
+                    x:Name="CrosswordGrid"
+                    RowSpacing="4"
+                    ColumnSpacing="4" />
+            </Border>
+        </Grid>
+
+        <!-- Active Clue Banner (+ Hint Stage 1 Contextual Sentence) -->
+        <Border
+            Grid.Row="2"
+            Margin="16,0"
+            Style="{StaticResource CompactCardBorder}">
+            <VerticalStackLayout Spacing="6">
+                <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="8">
+                    <Button
+                        Grid.Column="0"
+                        Text="‹"
+                        FontSize="18"
+                        WidthRequest="36"
+                        HeightRequest="36"
+                        MinimumWidthRequest="36"
+                        MinimumHeightRequest="36"
+                        CornerRadius="18"
+                        Padding="0"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Surface}, Dark={StaticResource DarkSurface}}"
+                        TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
+                        Command="{Binding PreviousClueCommand}" />
+
+                    <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" Spacing="2">
+    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="6" HorizontalOptions="Center">
+        <Label
+            Grid.Column="0"
+            Text="{Binding ActiveClueHeader}"
+            Style="{StaticResource LabelLg}"
+            TextColor="{StaticResource Primary}"
+            VerticalOptions="Start" />
+        <Label
+            Grid.Column="1"
+            Text="{Binding ActiveClueMeaning}"
+            Style="{StaticResource BodySm}"
+            TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
+            LineBreakMode="WordWrap"
+            MaxLines="3"
+            VerticalOptions="Start" />
+    </Grid>
+</VerticalStackLayout>
+
+
+                    <Button
+                        Grid.Column="2"
+                        Text="›"
+                        FontSize="18"
+                        WidthRequest="36"
+                        HeightRequest="36"
+                        MinimumWidthRequest="36"
+                        MinimumHeightRequest="36"
+                        CornerRadius="18"
+                        Padding="0"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource Surface}, Dark={StaticResource DarkSurface}}"
+                        TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
+                        Command="{Binding NextClueCommand}" />
+                </Grid>
+
+                <Border
+                    IsVisible="{Binding HasActiveHintSentence}"
+                    BackgroundColor="{StaticResource AccentContainer}"
+                    StrokeShape="RoundRectangle 8"
+                    Padding="10,6">
+                    <Label
+                        Text="{Binding ActiveHintSentence}"
+                        Style="{StaticResource BodySm}"
+                        TextColor="{StaticResource OnAccentContainer}"
+                        HorizontalTextAlignment="Center" />
+                </Border>
+            </VerticalStackLayout>
+        </Border>
+
+        <!-- Custom English-Only QWERTY Keyboard -->
+        <Border
+            Grid.Row="3"
+            StrokeShape="RoundRectangle 20,20,0,0"
+            StrokeThickness="0"
+            BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceContainer}, Dark={StaticResource DarkSurfaceContainer}}"
+            Padding="8,12,8,16">
+            <VerticalStackLayout Spacing="6">
+
+                <!-- Row 1: Q W E R T Y U I O P -->
+                <Grid ColumnDefinitions="*,*,*,*,*,*,*,*,*,*" ColumnSpacing="4">
+                    <Button Grid.Column="0" Text="Q" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="Q" />
+                    <Button Grid.Column="1" Text="W" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="W" />
+                    <Button Grid.Column="2" Text="E" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="E" />
+                    <Button Grid.Column="3" Text="R" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="R" />
+                    <Button Grid.Column="4" Text="T" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="T" />
+                    <Button Grid.Column="5" Text="Y" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="Y" />
+                    <Button Grid.Column="6" Text="U" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="U" />
+                    <Button Grid.Column="7" Text="I" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="I" />
+                    <Button Grid.Column="8" Text="O" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="O" />
+                    <Button Grid.Column="9" Text="P" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="P" />
+                </Grid>
+
+                <!-- Row 2: A S D F G H J K L -->
+                <Grid ColumnDefinitions="*,*,*,*,*,*,*,*,*" ColumnSpacing="4" Padding="14,0">
+                    <Button Grid.Column="0" Text="A" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="A" />
+                    <Button Grid.Column="1" Text="S" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="S" />
+                    <Button Grid.Column="2" Text="D" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="D" />
+                    <Button Grid.Column="3" Text="F" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="F" />
+                    <Button Grid.Column="4" Text="G" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="G" />
+                    <Button Grid.Column="5" Text="H" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="H" />
+                    <Button Grid.Column="6" Text="J" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="J" />
+                    <Button Grid.Column="7" Text="K" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="K" />
+                    <Button Grid.Column="8" Text="L" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="L" />
+                </Grid>
+
+                <!-- Row 3: Z X C V B N M + Backspace -->
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="6">
+                    <Grid Grid.Column="0" ColumnDefinitions="*,*,*,*,*,*,*" ColumnSpacing="4">
+                        <Button Grid.Column="0" Text="Z" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="Z" />
+                        <Button Grid.Column="1" Text="X" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="X" />
+                        <Button Grid.Column="2" Text="C" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="C" />
+                        <Button Grid.Column="3" Text="V" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="V" />
+                        <Button Grid.Column="4" Text="B" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="B" />
+                        <Button Grid.Column="5" Text="N" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="N" />
+                        <Button Grid.Column="6" Text="M" Style="{StaticResource QwertyKeyButtonStyle}" Command="{Binding PressKeyCommand}" CommandParameter="M" />
+                    </Grid>
+                    <Button
+                        Grid.Column="1"
+                        Text="⌫"
+                        WidthRequest="56"
+                        Style="{StaticResource QwertyKeyButtonStyle}"
+                        Command="{Binding BackspaceCommand}" />
+                </Grid>
+
+                <!-- Row 4: Dedicated Next Word Button -->
+                <Button
+                    Margin="0,4,0,0"
+                    Text="Next Word  →"
+                    Style="{StaticResource PrimaryButtonStyle}"
+                    HeightRequest="44"
+                    Command="{Binding NextWordCommand}" />
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+</ContentPage>
