@@ -66,7 +66,23 @@ public sealed partial class SavedWordsViewModel : ObservableObject
     [ObservableProperty]
     public partial string SelectedLanguage { get; set; }
 
-    public string? InitialLanguage { get; set; }
+    [ObservableProperty]
+    public partial string? InitialLanguage { get; set; }
+
+    partial void OnInitialLanguageChanged(string? value)
+    {
+        if (string.IsNullOrWhiteSpace(value))
+        {
+            return;
+        }
+
+        string upper = value.Trim().ToUpperInvariant();
+        if (LanguageOptions.Contains(upper, StringComparer.OrdinalIgnoreCase) &&
+            !string.Equals(SelectedLanguage, upper, StringComparison.OrdinalIgnoreCase))
+        {
+            SelectedLanguage = upper;
+        }
+    }
 
     [ObservableProperty]
     public partial string SelectedLevel { get; set; }
