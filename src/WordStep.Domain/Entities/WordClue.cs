@@ -29,6 +29,8 @@ public sealed class WordClue
     /// </summary>
     public string? TargetClue { get; set; }
 
+    public string BridgeClue { get; set; } = string.Empty;
+
     /// <summary>
     /// Native-language (Turkish) meaning kept for A1-A2 support and optional lookup.
     /// </summary>

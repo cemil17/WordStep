@@ -18,24 +18,24 @@
             <VerticalStackLayout
                 MaximumWidthRequest="480"
                 HorizontalOptions="Center"
-                Padding="16,12"
-                Spacing="12">
+                Padding="16,14"
+                Spacing="14">
 
                 <!-- Top Header -->
                 <VerticalStackLayout Spacing="6">
                     <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="8">
                         <HorizontalStackLayout Grid.Column="0" Spacing="8" VerticalOptions="Center">
                             <Border
-                                WidthRequest="32"
-                                HeightRequest="32"
+                                WidthRequest="34"
+                                HeightRequest="34"
                                 StrokeShape="RoundRectangle 8"
                                 StrokeThickness="0"
                                 BackgroundColor="Transparent"
                                 Padding="0">
                                 <Image
                                     x:Name="LogoImage"
-                                    WidthRequest="32"
-                                    HeightRequest="32"
+                                    WidthRequest="34"
+                                    HeightRequest="34"
                                     Aspect="AspectFit" />
                             </Border>
 
@@ -48,13 +48,13 @@
                         <HorizontalStackLayout Grid.Column="2" Spacing="6" VerticalOptions="Center">
                             <Border
                                 Style="{StaticResource PillBadgeBorder}"
-                                BackgroundColor="{StaticResource AccentContainer}">
+                                BackgroundColor="#FFF3D1">
                                 <HorizontalStackLayout Spacing="4">
                                     <Label Text="🔥" FontSize="11" VerticalOptions="Center" />
                                     <Label
                                         Text="{Binding StreakDays, StringFormat='{0} Days'}"
                                         Style="{StaticResource LabelSm}"
-                                        TextColor="{StaticResource OnAccentContainer}"
+                                        TextColor="#684800"
                                         VerticalOptions="Center" />
                                 </HorizontalStackLayout>
                             </Border>
@@ -67,284 +67,288 @@
                     </VerticalStackLayout>
                 </VerticalStackLayout>
 
-                <!-- 1) 7-Language Honeycomb Selector (Dil seçilene kadar görünür) -->
-                <VerticalStackLayout
+                <!-- 1) 7-Language Honeycomb Selector (image_eac9d0.png) -->
+                <Border
                     IsVisible="{Binding IsLanguageHubVisible}"
-                    Spacing="14"
-                    Margin="0,32,0,16"
-                    HorizontalOptions="Center">
+                    Style="{StaticResource ElevatedCardBorder}"
+                    Padding="16,22"
+                    Margin="0,8,0,12">
+                    <VerticalStackLayout Spacing="14" HorizontalOptions="Center">
+                        <Label
+                            Text="Choose your language"
+                            FontSize="20"
+                            FontAttributes="Bold"
+                            TextColor="#1D2140"
+                            HorizontalOptions="Center" />
 
-                    <Grid
-                        WidthRequest="320"
-                        HeightRequest="330"
-                        HorizontalOptions="Center"
-                        VerticalOptions="Center">
+                        <Grid
+                            WidthRequest="304"
+                            HeightRequest="330"
+                            HorizontalOptions="Center"
+                            VerticalOptions="Center">
 
-                        <!-- TOP: ES -->
-                        <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="Center" VerticalOptions="Start">
-                            <Grid.GestureRecognizers>
-                                <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="es" />
-                            </Grid.GestureRecognizers>
-                            <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#CBD5E1" StrokeThickness="2">
-                                <Polygon.Triggers>
-                                    <DataTrigger TargetType="Polygon" Binding="{Binding IsSpanishSelected}" Value="True">
-                                        <Setter Property="Fill" Value="#3F51B5" />
-                                        <Setter Property="Stroke" Value="#283593" />
-                                    </DataTrigger>
-                                </Polygon.Triggers>
-                            </Polygon>
-                            <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
-                                <Image x:Name="FlagEsImage" Source="flag_es" WidthRequest="26" HeightRequest="18" Aspect="AspectFill" HorizontalOptions="Center" />
-                                <Label Text="ES" FontSize="15" FontAttributes="Bold" TextColor="#1E293B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsSpanishSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="White" />
+                            <!-- TOP: ES -->
+                            <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="Center" VerticalOptions="Start">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="es" />
+                                </Grid.GestureRecognizers>
+                                <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#DFE2F2" StrokeThickness="1.5">
+                                    <Polygon.Triggers>
+                                        <DataTrigger TargetType="Polygon" Binding="{Binding IsSpanishSelected}" Value="True">
+                                            <Setter Property="Fill" Value="#3F51B5" />
+                                            <Setter Property="Stroke" Value="#283593" />
+                                            <Setter Property="StrokeThickness" Value="3" />
                                         </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                                <Label Text="Español" FontSize="10.5" TextColor="#64748B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsSpanishSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="#E0E7FF" />
+                                    </Polygon.Triggers>
+                                </Polygon>
+                                <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
+                                    <Image x:Name="FlagEsImage" Source="flag_es" WidthRequest="28" HeightRequest="19" Aspect="AspectFill" HorizontalOptions="Center" />
+                                    <Label Text="ES" FontSize="15" FontAttributes="Bold" TextColor="#1D2140" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsSpanishSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="White" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                    <Label Text="Español" FontSize="10.5" TextColor="#626780" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsSpanishSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="#E8ECFF" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                </VerticalStackLayout>
+                            </Grid>
+
+                            <!-- TOP-LEFT: FR -->
+                            <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="Start" VerticalOptions="Start" Margin="4,56,0,0">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="fr" />
+                                </Grid.GestureRecognizers>
+                                <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#DFE2F2" StrokeThickness="1.5">
+                                    <Polygon.Triggers>
+                                        <DataTrigger TargetType="Polygon" Binding="{Binding IsFrenchSelected}" Value="True">
+                                            <Setter Property="Fill" Value="#3F51B5" />
+                                            <Setter Property="Stroke" Value="#283593" />
+                                            <Setter Property="StrokeThickness" Value="3" />
                                         </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                            </VerticalStackLayout>
+                                    </Polygon.Triggers>
+                                </Polygon>
+                                <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
+                                    <Image x:Name="FlagFrImage" Source="flag_fr" WidthRequest="28" HeightRequest="19" Aspect="AspectFill" HorizontalOptions="Center" />
+                                    <Label Text="FR" FontSize="15" FontAttributes="Bold" TextColor="#1D2140" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsFrenchSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="White" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                    <Label Text="Français" FontSize="10.5" TextColor="#626780" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsFrenchSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="#E8ECFF" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                </VerticalStackLayout>
+                            </Grid>
+
+                            <!-- TOP-RIGHT: DE -->
+                            <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="End" VerticalOptions="Start" Margin="0,56,4,0">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="de" />
+                                </Grid.GestureRecognizers>
+                                <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#DFE2F2" StrokeThickness="1.5">
+                                    <Polygon.Triggers>
+                                        <DataTrigger TargetType="Polygon" Binding="{Binding IsGermanSelected}" Value="True">
+                                            <Setter Property="Fill" Value="#3F51B5" />
+                                            <Setter Property="Stroke" Value="#283593" />
+                                            <Setter Property="StrokeThickness" Value="3" />
+                                        </DataTrigger>
+                                    </Polygon.Triggers>
+                                </Polygon>
+                                <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
+                                    <Image x:Name="FlagDeImage" Source="flag_de" WidthRequest="28" HeightRequest="19" Aspect="AspectFill" HorizontalOptions="Center" />
+                                    <Label Text="DE" FontSize="15" FontAttributes="Bold" TextColor="#1D2140" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsGermanSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="White" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                    <Label Text="Deutsch" FontSize="10.5" TextColor="#626780" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsGermanSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="#E8ECFF" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                </VerticalStackLayout>
+                            </Grid>
+
+                            <!-- CENTER: EN -->
+                            <Grid WidthRequest="100" HeightRequest="108" HorizontalOptions="Center" VerticalOptions="Center">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="en" />
+                                </Grid.GestureRecognizers>
+                                <Polygon Points="50,0 100,27 100,81 50,108 0,81 0,27" Fill="White" Stroke="#DFE2F2" StrokeThickness="1.5">
+                                    <Polygon.Triggers>
+                                        <DataTrigger TargetType="Polygon" Binding="{Binding IsEnglishSelected}" Value="True">
+                                            <Setter Property="Fill" Value="#3F51B5" />
+                                            <Setter Property="Stroke" Value="#283593" />
+                                            <Setter Property="StrokeThickness" Value="3" />
+                                        </DataTrigger>
+                                    </Polygon.Triggers>
+                                </Polygon>
+                                <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
+                                    <Image x:Name="FlagGbImage" Source="flag_gb" WidthRequest="28" HeightRequest="19" Aspect="AspectFill" HorizontalOptions="Center" />
+                                    <Label Text="EN" FontSize="16" FontAttributes="Bold" TextColor="#1D2140" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsEnglishSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="White" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                    <Label Text="English" FontSize="11" TextColor="#626780" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsEnglishSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="#E8ECFF" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                </VerticalStackLayout>
+                            </Grid>
+
+                            <!-- BOTTOM-LEFT: PT -->
+                            <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="Start" VerticalOptions="End" Margin="4,0,0,56">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="pt" />
+                                </Grid.GestureRecognizers>
+                                <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#DFE2F2" StrokeThickness="1.5">
+                                    <Polygon.Triggers>
+                                        <DataTrigger TargetType="Polygon" Binding="{Binding IsPortugueseSelected}" Value="True">
+                                            <Setter Property="Fill" Value="#3F51B5" />
+                                            <Setter Property="Stroke" Value="#283593" />
+                                            <Setter Property="StrokeThickness" Value="3" />
+                                        </DataTrigger>
+                                    </Polygon.Triggers>
+                                </Polygon>
+                                <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
+                                    <Image x:Name="FlagPtImage" Source="flag_pt" WidthRequest="28" HeightRequest="19" Aspect="AspectFill" HorizontalOptions="Center" />
+                                    <Label Text="PT" FontSize="15" FontAttributes="Bold" TextColor="#1D2140" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsPortugueseSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="White" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                    <Label Text="Português" FontSize="10.5" TextColor="#626780" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsPortugueseSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="#E8ECFF" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                </VerticalStackLayout>
+                            </Grid>
+
+                            <!-- BOTTOM-RIGHT: IT -->
+                            <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="End" VerticalOptions="End" Margin="0,0,4,56">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="it" />
+                                </Grid.GestureRecognizers>
+                                <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#DFE2F2" StrokeThickness="1.5">
+                                    <Polygon.Triggers>
+                                        <DataTrigger TargetType="Polygon" Binding="{Binding IsItalianSelected}" Value="True">
+                                            <Setter Property="Fill" Value="#3F51B5" />
+                                            <Setter Property="Stroke" Value="#283593" />
+                                            <Setter Property="StrokeThickness" Value="3" />
+                                        </DataTrigger>
+                                    </Polygon.Triggers>
+                                </Polygon>
+                                <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
+                                    <Image x:Name="FlagItImage" Source="flag_it" WidthRequest="28" HeightRequest="19" Aspect="AspectFill" HorizontalOptions="Center" />
+                                    <Label Text="IT" FontSize="15" FontAttributes="Bold" TextColor="#1D2140" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsItalianSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="White" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                    <Label Text="Italiano" FontSize="10.5" TextColor="#626780" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsItalianSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="#E8ECFF" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                </VerticalStackLayout>
+                            </Grid>
+
+                            <!-- BOTTOM: TR -->
+                            <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="Center" VerticalOptions="End">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="tr" />
+                                </Grid.GestureRecognizers>
+                                <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#DFE2F2" StrokeThickness="1.5">
+                                    <Polygon.Triggers>
+                                        <DataTrigger TargetType="Polygon" Binding="{Binding IsTurkishSelected}" Value="True">
+                                            <Setter Property="Fill" Value="#3F51B5" />
+                                            <Setter Property="Stroke" Value="#283593" />
+                                            <Setter Property="StrokeThickness" Value="3" />
+                                        </DataTrigger>
+                                    </Polygon.Triggers>
+                                </Polygon>
+                                <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
+                                    <Image x:Name="FlagTrImage" Source="flag_tr" WidthRequest="28" HeightRequest="19" Aspect="AspectFill" HorizontalOptions="Center" />
+                                    <Label Text="TR" FontSize="15" FontAttributes="Bold" TextColor="#1D2140" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsTurkishSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="White" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                    <Label Text="Türkçe" FontSize="10.5" TextColor="#626780" HorizontalTextAlignment="Center">
+                                        <Label.Triggers>
+                                            <DataTrigger TargetType="Label" Binding="{Binding IsTurkishSelected}" Value="True">
+                                                <Setter Property="TextColor" Value="#E8ECFF" />
+                                            </DataTrigger>
+                                        </Label.Triggers>
+                                    </Label>
+                                </VerticalStackLayout>
+                            </Grid>
                         </Grid>
+                    </VerticalStackLayout>
+                </Border>
 
-                        <!-- TOP-LEFT: FR -->
-                        <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="Start" VerticalOptions="Start" Margin="14,58,0,0">
-                            <Grid.GestureRecognizers>
-                                <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="fr" />
-                            </Grid.GestureRecognizers>
-                            <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#E2E8F0" StrokeThickness="1.5">
-                                <Polygon.Triggers>
-                                    <DataTrigger TargetType="Polygon" Binding="{Binding IsFrenchSelected}" Value="True">
-                                        <Setter Property="Fill" Value="#3F51B5" />
-                                        <Setter Property="Stroke" Value="#283593" />
-                                    </DataTrigger>
-                                </Polygon.Triggers>
-                            </Polygon>
-                            <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
-                                <Image x:Name="FlagFrImage" Source="flag_fr" WidthRequest="26" HeightRequest="18" Aspect="AspectFill" HorizontalOptions="Center" />
-                                <Label Text="FR" FontSize="15" FontAttributes="Bold" TextColor="#1E293B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsFrenchSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="White" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                                <Label Text="Français" FontSize="10.5" TextColor="#64748B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsFrenchSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="#E0E7FF" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                            </VerticalStackLayout>
-                        </Grid>
-
-                        <!-- TOP-RIGHT: DE -->
-                        <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="End" VerticalOptions="Start" Margin="0,58,14,0">
-                            <Grid.GestureRecognizers>
-                                <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="de" />
-                            </Grid.GestureRecognizers>
-                            <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#E2E8F0" StrokeThickness="1.5">
-                                <Polygon.Triggers>
-                                    <DataTrigger TargetType="Polygon" Binding="{Binding IsGermanSelected}" Value="True">
-                                        <Setter Property="Fill" Value="#3F51B5" />
-                                        <Setter Property="Stroke" Value="#283593" />
-                                    </DataTrigger>
-                                </Polygon.Triggers>
-                            </Polygon>
-                            <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
-                                <Image x:Name="FlagDeImage" Source="flag_de" WidthRequest="26" HeightRequest="18" Aspect="AspectFill" HorizontalOptions="Center" />
-                                <Label Text="DE" FontSize="15" FontAttributes="Bold" TextColor="#1E293B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsGermanSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="White" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                                <Label Text="Deutsch" FontSize="10.5" TextColor="#64748B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsGermanSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="#E0E7FF" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                            </VerticalStackLayout>
-                        </Grid>
-
-                        <!-- CENTER: EN -->
-                        <Grid WidthRequest="100" HeightRequest="108" HorizontalOptions="Center" VerticalOptions="Center">
-                            <Grid.GestureRecognizers>
-                                <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="en" />
-                            </Grid.GestureRecognizers>
-                            <Polygon Points="50,0 100,27 100,81 50,108 0,81 0,27" Fill="White" Stroke="#E2E8F0" StrokeThickness="2">
-                                <Polygon.Triggers>
-                                    <DataTrigger TargetType="Polygon" Binding="{Binding IsEnglishSelected}" Value="True">
-                                        <Setter Property="Fill" Value="#3F51B5" />
-                                        <Setter Property="Stroke" Value="#283593" />
-                                    </DataTrigger>
-                                </Polygon.Triggers>
-                            </Polygon>
-                            <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
-                                <Image x:Name="FlagGbImage" Source="flag_gb" WidthRequest="28" HeightRequest="19" Aspect="AspectFill" HorizontalOptions="Center" />
-                                <Label Text="EN" FontSize="16" FontAttributes="Bold" TextColor="#1E293B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsEnglishSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="White" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                                <Label Text="English" FontSize="11" TextColor="#64748B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsEnglishSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="#E0E7FF" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                            </VerticalStackLayout>
-                        </Grid>
-
-                        <!-- BOTTOM-LEFT: PT -->
-                        <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="Start" VerticalOptions="End" Margin="14,0,0,58">
-                            <Grid.GestureRecognizers>
-                                <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="pt" />
-                            </Grid.GestureRecognizers>
-                            <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#E2E8F0" StrokeThickness="1.5">
-                                <Polygon.Triggers>
-                                    <DataTrigger TargetType="Polygon" Binding="{Binding IsPortugueseSelected}" Value="True">
-                                        <Setter Property="Fill" Value="#3F51B5" />
-                                        <Setter Property="Stroke" Value="#283593" />
-                                    </DataTrigger>
-                                </Polygon.Triggers>
-                            </Polygon>
-                            <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
-                                <Image x:Name="FlagPtImage" Source="flag_pt" WidthRequest="26" HeightRequest="18" Aspect="AspectFill" HorizontalOptions="Center" />
-                                <Label Text="PT" FontSize="15" FontAttributes="Bold" TextColor="#1E293B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsPortugueseSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="White" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                                <Label Text="Português" FontSize="10.5" TextColor="#64748B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsPortugueseSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="#E0E7FF" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                            </VerticalStackLayout>
-                        </Grid>
-
-                        <!-- BOTTOM-RIGHT: IT -->
-                        <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="End" VerticalOptions="End" Margin="0,0,14,58">
-                            <Grid.GestureRecognizers>
-                                <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="it" />
-                            </Grid.GestureRecognizers>
-                            <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#E2E8F0" StrokeThickness="1.5">
-                                <Polygon.Triggers>
-                                    <DataTrigger TargetType="Polygon" Binding="{Binding IsItalianSelected}" Value="True">
-                                        <Setter Property="Fill" Value="#3F51B5" />
-                                        <Setter Property="Stroke" Value="#283593" />
-                                    </DataTrigger>
-                                </Polygon.Triggers>
-                            </Polygon>
-                            <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
-                                <Image x:Name="FlagItImage" Source="flag_it" WidthRequest="26" HeightRequest="18" Aspect="AspectFill" HorizontalOptions="Center" />
-                                <Label Text="IT" FontSize="15" FontAttributes="Bold" TextColor="#1E293B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsItalianSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="White" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                                <Label Text="Italiano" FontSize="10.5" TextColor="#64748B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsItalianSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="#E0E7FF" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                            </VerticalStackLayout>
-                        </Grid>
-
-                        <!-- BOTTOM: TR -->
-                        <Grid WidthRequest="96" HeightRequest="104" HorizontalOptions="Center" VerticalOptions="End">
-                            <Grid.GestureRecognizers>
-                                <TapGestureRecognizer Command="{Binding SelectLanguageCommand}" CommandParameter="tr" />
-                            </Grid.GestureRecognizers>
-                            <Polygon Points="48,0 96,26 96,78 48,104 0,78 0,26" Fill="White" Stroke="#E2E8F0" StrokeThickness="1.5">
-                                <Polygon.Triggers>
-                                    <DataTrigger TargetType="Polygon" Binding="{Binding IsTurkishSelected}" Value="True">
-                                        <Setter Property="Fill" Value="#3F51B5" />
-                                        <Setter Property="Stroke" Value="#283593" />
-                                    </DataTrigger>
-                                </Polygon.Triggers>
-                            </Polygon>
-                            <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
-                                <Image x:Name="FlagTrImage" Source="flag_tr" WidthRequest="26" HeightRequest="18" Aspect="AspectFill" HorizontalOptions="Center" />
-                                <Label Text="TR" FontSize="15" FontAttributes="Bold" TextColor="#1E293B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsTurkishSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="White" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                                <Label Text="Türkçe" FontSize="10.5" TextColor="#64748B" HorizontalTextAlignment="Center">
-                                    <Label.Triggers>
-                                        <DataTrigger TargetType="Label" Binding="{Binding IsTurkishSelected}" Value="True">
-                                            <Setter Property="TextColor" Value="#E0E7FF" />
-                                        </DataTrigger>
-                                    </Label.Triggers>
-                                </Label>
-                            </VerticalStackLayout>
-                        </Grid>
-                    </Grid>
-
-                    <Label
-                        Text="Select a language"
-                        HorizontalOptions="Center"
-                        Style="{StaticResource BodySm}" />
-                </VerticalStackLayout>
-
-                <!-- 2) Kırmızı Alan: Dil seçilince açılır -->
+                <!-- 2) Dashboard (image_eb84c0.png) -->
                 <VerticalStackLayout
                     IsVisible="{Binding HasSelectedLanguage}"
-                    Spacing="12">
+                    Spacing="14">
 
-                    <!-- Seçili dili değiştirme kısayolu (bayrak butonun içinde) -->
+                    <!-- Language Switcher Pill -->
                     <Border
-                        StrokeShape="RoundRectangle 16"
-                        StrokeThickness="0"
-                        BackgroundColor="#3F51B5"
-                        HeightRequest="34"
-                        Padding="12,0"
+                        StrokeShape="RoundRectangle 20"
+                        Stroke="#FFB300"
+                        StrokeThickness="2"
+                        BackgroundColor="White"
+                        HeightRequest="40"
+                        Padding="14,0"
                         HorizontalOptions="Start">
                         <Border.GestureRecognizers>
                             <TapGestureRecognizer Command="{Binding OpenLanguageHubCommand}" />
                         </Border.GestureRecognizers>
                         <HorizontalStackLayout Spacing="8" VerticalOptions="Center">
-                            <Border
-                                WidthRequest="22"
-                                HeightRequest="15"
-                                StrokeShape="RoundRectangle 2"
-                                StrokeThickness="0"
-                                BackgroundColor="Transparent"
-                                VerticalOptions="Center">
-                                <Image
-                                    x:Name="SelectedLanguageFlagImage"
-                                    WidthRequest="22"
-                                    HeightRequest="15"
-                                    Aspect="AspectFill" />
-                            </Border>
+                            <Image
+                                x:Name="SelectedLanguageFlagImage"
+                                WidthRequest="24"
+                                HeightRequest="16"
+                                Aspect="AspectFill"
+                                VerticalOptions="Center" />
                             <Label
                                 Text="{Binding SelectedLanguageCode, StringFormat='{0} • Change'}"
-                                TextColor="White"
-                                FontSize="12"
+                                TextColor="#1D2140"
+                                FontSize="13.5"
                                 FontAttributes="Bold"
                                 VerticalOptions="Center" />
                         </HorizontalStackLayout>
@@ -354,179 +358,177 @@
                     <Border
                         IsVisible="{Binding HasSavedPuzzle}"
                         Style="{StaticResource ElevatedCardBorder}"
-                        Padding="12,8"
-                        BackgroundColor="{StaticResource PrimarySoft}"
-                        Stroke="{StaticResource PrimaryContainer}"
-                        StrokeThickness="1">
+                        Padding="14,10"
+                        BackgroundColor="#FFF3D1"
+                        StrokeThickness="0">
                         <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
-                            <Label
-                                Grid.Column="0"
-                                Text="{Binding SavedPuzzleSummaryText}"
-                                Style="{StaticResource BodySm}"
-                                FontAttributes="Bold"
-                                TextColor="{StaticResource Primary}"
-                                VerticalOptions="Center"
-                                LineBreakMode="TailTruncation" />
+                            <VerticalStackLayout Grid.Column="0" Spacing="1" VerticalOptions="Center">
+                                <Label
+                                    Text="Puzzle in progress"
+                                    FontSize="13"
+                                    FontAttributes="Bold"
+                                    TextColor="#1D2140" />
+                                <Label
+                                    Text="{Binding SavedPuzzleSummaryText}"
+                                    Style="{StaticResource BodySm}"
+                                    TextColor="#684800"
+                                    LineBreakMode="TailTruncation" />
+                            </VerticalStackLayout>
                             <Button
                                 Grid.Column="1"
                                 Text="Resume"
                                 Style="{StaticResource PrimaryButtonStyle}"
-                                HeightRequest="34"
-                                Padding="14,0"
-                                FontSize="12"
+                                HeightRequest="36"
+                                Padding="16,0"
+                                FontSize="12.5"
                                 Command="{Binding ResumeSavedPuzzleCommand}" />
                         </Grid>
                     </Border>
 
-                    <!-- Hero Card: Daily Puzzle -->
-                    <Border Style="{StaticResource HeroCardBorder}" Padding="14,12">
-                        <VerticalStackLayout Spacing="10">
+                    <!-- Hero Card: Daily Coffee Break Puzzle -->
+                    <Border Style="{StaticResource HeroCardBorder}" Padding="18,16">
+                        <VerticalStackLayout Spacing="12">
                             <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
                                 <VerticalStackLayout Grid.Column="0" Spacing="4" VerticalOptions="Center">
-                                    <HorizontalStackLayout Spacing="6" VerticalOptions="Center">
-                                        <BoxView
-                                            WidthRequest="7"
-                                            HeightRequest="7"
-                                            CornerRadius="3.5"
-                                            Color="{StaticResource WarmAmber}"
-                                            VerticalOptions="Center" />
-                                        <Label
-                                            Text="TODAY'S PICK"
-                                            Style="{StaticResource LabelSm}"
-                                            TextColor="{StaticResource Primary}" />
-                                    </HorizontalStackLayout>
+                                    <Label
+                                        Text="TODAY'S PICK"
+                                        FontSize="11.5"
+                                        FontAttributes="Bold"
+                                        CharacterSpacing="0.8"
+                                        TextColor="#3F51B5" />
 
                                     <Label
                                         Text="Daily Coffee Break Puzzle"
-                                        Style="{StaticResource TitleMd}" />
+                                        FontSize="19"
+                                        FontAttributes="Bold"
+                                        TextColor="#1D2140" />
 
                                     <Label
                                         Text="9×9 dynamic grid • SRS curated clues"
                                         Style="{StaticResource BodySm}" />
                                 </VerticalStackLayout>
 
-                                <!-- Compact 5x5 Decorative Mini Grid Preview -->
-                                <Border
+                                <!-- Cross-shaped Mini Grid Preview (WORDS) -->
+                                <Grid
                                     Grid.Column="1"
-                                    WidthRequest="64"
-                                    HeightRequest="64"
-                                    Padding="4"
-                                    StrokeShape="RoundRectangle 10"
-                                    BackgroundColor="{StaticResource PrimarySoft}"
+                                    RowDefinitions="20,20,20,20,20"
+                                    ColumnDefinitions="20,20,20,20,20"
+                                    RowSpacing="3"
+                                    ColumnSpacing="3"
                                     VerticalOptions="Center">
-                                    <Grid
-                                        RowDefinitions="*,*,*,*,*"
-                                        ColumnDefinitions="*,*,*,*,*"
-                                        RowSpacing="2"
-                                        ColumnSpacing="2">
-                                        <Border Grid.Row="0" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}">
-                                            <Label Text="W" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource Primary}" HorizontalOptions="Center" VerticalOptions="Center" />
-                                        </Border>
-                                        <Border Grid.Row="0" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}">
-                                            <Label Text="O" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource Primary}" HorizontalOptions="Center" VerticalOptions="Center" />
-                                        </Border>
-                                        <Border Grid.Row="0" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}">
-                                            <Label Text="R" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource Primary}" HorizontalOptions="Center" VerticalOptions="Center" />
-                                        </Border>
-                                        <Border Grid.Row="0" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}">
-                                            <Label Text="D" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource Primary}" HorizontalOptions="Center" VerticalOptions="Center" />
-                                        </Border>
-                                        <Border Grid.Row="0" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
+                                    <Border Grid.Row="0" Grid.Column="2" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#ECEEF8">
+                                        <Label Text="W" FontSize="10.5" FontAttributes="Bold" TextColor="#1D2140" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
 
-                                        <Border Grid.Row="1" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="1" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
-                                        <Border Grid.Row="1" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="1" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
-                                        <Border Grid.Row="1" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="1" Grid.Column="1" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#FFB300" />
+                                    <Border Grid.Row="1" Grid.Column="2" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#FFF3D1">
+                                        <Label Text="O" FontSize="10.5" FontAttributes="Bold" TextColor="#1D2140" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="1" Grid.Column="3" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#3F51B5" />
+                                    <Border Grid.Row="1" Grid.Column="4" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#3F51B5" />
 
-                                        <Border Grid.Row="2" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource WarmAmber}">
-                                            <Label Text="S" FontSize="7" FontAttributes="Bold" TextColor="{StaticResource OnAccent}" HorizontalOptions="Center" VerticalOptions="Center" />
-                                        </Border>
-                                        <Border Grid.Row="2" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="2" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="2" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="2" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="2" Grid.Column="0" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#FFF3D1">
+                                        <Label Text="W" FontSize="10.5" FontAttributes="Bold" TextColor="#1D2140" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="2" Grid.Column="1" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#FFF3D1">
+                                        <Label Text="O" FontSize="10.5" FontAttributes="Bold" TextColor="#1D2140" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="2" Grid.Column="2" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#FFF3D1">
+                                        <Label Text="R" FontSize="10.5" FontAttributes="Bold" TextColor="#1D2140" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="2" Grid.Column="3" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#FFF3D1">
+                                        <Label Text="D" FontSize="10.5" FontAttributes="Bold" TextColor="#1D2140" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="2" Grid.Column="4" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#FFF3D1">
+                                        <Label Text="S" FontSize="10.5" FontAttributes="Bold" TextColor="#1D2140" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
 
-                                        <Border Grid.Row="3" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="3" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
-                                        <Border Grid.Row="3" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="3" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
-                                        <Border Grid.Row="3" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
+                                    <Border Grid.Row="3" Grid.Column="1" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#3F51B5" />
+                                    <Border Grid.Row="3" Grid.Column="2" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#ECEEF8">
+                                        <Label Text="D" FontSize="10.5" FontAttributes="Bold" TextColor="#1D2140" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                    <Border Grid.Row="3" Grid.Column="3" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#FFB300" />
 
-                                        <Border Grid.Row="4" Grid.Column="0" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource Primary}" />
-                                        <Border Grid.Row="4" Grid.Column="1" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="4" Grid.Column="2" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="4" Grid.Column="3" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                        <Border Grid.Row="4" Grid.Column="4" StrokeShape="RoundRectangle 2" BackgroundColor="{StaticResource SurfaceCard}" />
-                                    </Grid>
-                                </Border>
+                                    <Border Grid.Row="4" Grid.Column="2" StrokeShape="RoundRectangle 4" StrokeThickness="0" BackgroundColor="#ECEEF8">
+                                        <Label Text="S" FontSize="10.5" FontAttributes="Bold" TextColor="#1D2140" HorizontalOptions="Center" VerticalOptions="Center" />
+                                    </Border>
+                                </Grid>
                             </Grid>
 
-                            <!-- Category Filter + Play CTA -->
-                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                            <Border StrokeShape="RoundRectangle 12" Stroke="#D9DBEA" StrokeThickness="1" BackgroundColor="White" Padding="10,2">
                                 <Picker
-                                    Grid.Column="0"
                                     Title="Category"
                                     ItemsSource="{Binding Categories}"
                                     SelectedItem="{Binding SelectedCategory}"
-                                    VerticalOptions="Center" />
+                                    TextColor="#1D2140" />
+                            </Border>
 
-                                <Button
-                                    Grid.Column="1"
-                                    Text="▶  Play Now"
-                                    HeightRequest="38"
-                                    Padding="16,0"
-                                    Style="{StaticResource PrimaryButtonStyle}"
-                                    Command="{Binding PlayDailyPuzzleCommand}" />
-                            </Grid>
+                            <Button
+                                Text="▶  Play Now"
+                                HeightRequest="46"
+                                CornerRadius="14"
+                                BackgroundColor="#3F51B5"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                Command="{Binding PlayDailyPuzzleCommand}" />
                         </VerticalStackLayout>
                     </Border>
 
                     <!-- 2-Column CEFR Levels Grid -->
-                    <VerticalStackLayout Spacing="6">
-                        <Grid ColumnDefinitions="*,Auto">
-                            <Label Grid.Column="0" Text="CEFR Levels" Style="{StaticResource TitleMd}" />
-                            <Label Grid.Column="1" Text="6 tracks" Style="{StaticResource BodySm}" VerticalOptions="Center" />
-                        </Grid>
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="CEFR Levels" FontSize="17" FontAttributes="Bold" TextColor="#1D2140" />
 
                         <CollectionView
                             ItemsSource="{Binding LevelCards}"
                             SelectionMode="None">
                             <CollectionView.ItemsLayout>
-                                <GridItemsLayout Orientation="Vertical" Span="2" HorizontalItemSpacing="10" VerticalItemSpacing="8" />
+                                <GridItemsLayout Orientation="Vertical" Span="2" HorizontalItemSpacing="12" VerticalItemSpacing="12" />
                             </CollectionView.ItemsLayout>
                             <CollectionView.ItemTemplate>
                                 <DataTemplate x:DataType="vm:CefrLevelCardItem">
-                                    <Border Style="{StaticResource ElevatedCardBorder}" Padding="12,10">
+                                    <Border Style="{StaticResource ElevatedCardBorder}" Padding="14,12">
+                                        <Border.Triggers>
+                                            <DataTrigger TargetType="Border" Binding="{Binding IsCompleted}" Value="True">
+                                                <Setter Property="BackgroundColor" Value="#FFF3D1" />
+                                            </DataTrigger>
+                                        </Border.Triggers>
                                         <Border.GestureRecognizers>
                                             <TapGestureRecognizer
                                                 Command="{Binding Source={RelativeSource AncestorType={x:Type vm:DashboardViewModel}}, Path=PlayLevelCommand}"
                                                 CommandParameter="{Binding .}" />
                                         </Border.GestureRecognizers>
-                                        <VerticalStackLayout Spacing="6">
-                                            <VerticalStackLayout Spacing="0">
+                                        <VerticalStackLayout Spacing="8">
+                                            <VerticalStackLayout Spacing="1">
                                                 <Grid ColumnDefinitions="*,Auto">
                                                     <Label
                                                         Grid.Column="0"
                                                         Text="{Binding Code}"
-                                                        Style="{StaticResource TitleMd}"
-                                                        TextColor="{StaticResource Primary}" />
-                                                    <Label
-                                                        Grid.Column="1"
-                                                        Text="{Binding ProgressPercent, StringFormat='{0}%'}"
-                                                        Style="{StaticResource BodySm}"
+                                                        FontSize="19"
                                                         FontAttributes="Bold"
-                                                        VerticalOptions="Center" />
+                                                        TextColor="#1D2140" />
+                                                    <HorizontalStackLayout Grid.Column="1" Spacing="3" VerticalOptions="Center">
+                                                        <Label
+                                                            IsVisible="{Binding IsCompleted}"
+                                                            Text="✓"
+                                                            FontSize="13"
+                                                            FontAttributes="Bold"
+                                                            TextColor="#4CAF50" />
+                                                        <Label
+                                                            Text="{Binding ProgressPercent, StringFormat='{0}%'}"
+                                                            Style="{StaticResource BodySm}"
+                                                            TextColor="#626780" />
+                                                    </HorizontalStackLayout>
                                                 </Grid>
                                                 <Label Text="{Binding Subtitle}" Style="{StaticResource BodySm}" />
                                             </VerticalStackLayout>
 
                                             <ProgressBar
                                                 Progress="{Binding ProgressRatio}"
+                                                ProgressColor="#3F51B5"
                                                 HeightRequest="6">
                                                 <ProgressBar.Triggers>
                                                     <DataTrigger TargetType="ProgressBar" Binding="{Binding IsCompleted}" Value="True">
-                                                        <Setter Property="ProgressColor" Value="{StaticResource WarmAmber}" />
+                                                        <Setter Property="ProgressColor" Value="#FFB300" />
                                                     </DataTrigger>
                                                 </ProgressBar.Triggers>
                                             </ProgressBar>
@@ -537,44 +539,91 @@
                         </CollectionView>
                     </VerticalStackLayout>
 
-                  <!-- Saved Words / Favorites Card -->
-<Border Style="{StaticResource ElevatedCardBorder}" Padding="12,10">
-    <Border.GestureRecognizers>
-        <TapGestureRecognizer Command="{Binding OpenSavedWordsCommand}" />
-    </Border.GestureRecognizers>
-    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
-        <Border
-            Grid.Column="0"
-            WidthRequest="36"
-            HeightRequest="36"
-            StrokeShape="RoundRectangle 10"
-            BackgroundColor="{StaticResource AccentContainer}">
-            <Label
-                Text="★"
-                FontSize="16"
-                TextColor="{StaticResource WarmAmber}"
-                HorizontalOptions="Center"
-                VerticalOptions="Center" />
-        </Border>
+                    <!-- Saved Words / Favorites Card -->
+                    <Border Style="{StaticResource ElevatedCardBorder}" Padding="14,12">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding OpenSavedWordsCommand}" />
+                        </Border.GestureRecognizers>
+                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="12">
+                            <Border
+                                Grid.Column="0"
+                                WidthRequest="44"
+                                HeightRequest="44"
+                                StrokeShape="RoundRectangle 14"
+                                StrokeThickness="0"
+                                BackgroundColor="#FFF3D1">
+                                <Label
+                                    Text="★"
+                                    FontSize="20"
+                                    TextColor="#A66F00"
+                                    HorizontalOptions="Center"
+                                    VerticalOptions="Center" />
+                            </Border>
 
-        <VerticalStackLayout Grid.Column="1" Spacing="0" VerticalOptions="Center">
-            <Label
-                Text="{Binding SavedWordsCount, StringFormat='Saved Words / Favorites ({0})'}"
-                Style="{StaticResource TitleMd}" />
-            <Label
-                Text="Bookmarked vocabulary from summaries"
-                Style="{StaticResource BodySm}" />
-        </VerticalStackLayout>
+                            <VerticalStackLayout Grid.Column="1" Spacing="1" VerticalOptions="Center">
+                                <Label
+                                    Text="{Binding SavedWordsCount, StringFormat='Saved Words / Favorites ({0})'}"
+                                    FontSize="15"
+                                    FontAttributes="Bold"
+                                    TextColor="#1D2140" />
+                                <Label
+                                    Text="Bookmarked vocabulary from summaries"
+                                    Style="{StaticResource BodySm}" />
+                            </VerticalStackLayout>
 
-        <Label
-            Grid.Column="2"
-            Text="→"
-            FontSize="18"
-            FontAttributes="Bold"
-            TextColor="{StaticResource Primary}"
-            VerticalOptions="Center" />
-    </Grid>
-</Border>
+                            <Label
+                                Grid.Column="2"
+                                Text="→"
+                                FontSize="20"
+                                TextColor="#1D2140"
+                                VerticalOptions="Center" />
+                        </Grid>
+                    </Border>
+
+                    <!-- Diagnostics / Logs Card -->
+                    <Border Style="{StaticResource ElevatedCardBorder}" Padding="16,12" Margin="0,4,0,0">
+                        <VerticalStackLayout Spacing="8">
+                            <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8" VerticalOptions="Center">
+                                <Label
+                                    Grid.Column="0"
+                                    Text="Diagnostics / Logs"
+                                    Style="{StaticResource TitleMd}"
+                                    VerticalOptions="Center" />
+                                <Button
+                                    Grid.Column="1"
+                                    Text="Refresh"
+                                    FontSize="12"
+                                    Padding="10,4"
+                                    HeightRequest="32"
+                                    MinimumHeightRequest="32"
+                                    CornerRadius="8"
+                                    BackgroundColor="{StaticResource PrimaryContainer}"
+                                    TextColor="{StaticResource OnPrimaryContainer}"
+                                    Command="{Binding RefreshLogsCommand}" />
+                                <Button
+                                    Grid.Column="2"
+                                    Text="Export"
+                                    FontSize="12"
+                                    Padding="10,4"
+                                    HeightRequest="32"
+                                    MinimumHeightRequest="32"
+                                    CornerRadius="8"
+                                    BackgroundColor="{StaticResource AccentContainer}"
+                                    TextColor="{StaticResource OnAccentContainer}"
+                                    Command="{Binding ExportLogsCommand}" />
+                            </Grid>
+                            <Label
+                                Text="{Binding LogStatusText}"
+                                Style="{StaticResource BodySm}"
+                                TextColor="{AppThemeBinding Light={StaticResource OnSurfaceVariant}, Dark={StaticResource DarkOnSurfaceVariant}}" />
+                            <Editor
+                                Text="{Binding RecentLogsText}"
+                                IsReadOnly="True"
+                                HeightRequest="120"
+                                FontSize="11"
+                                AutoSize="Disabled" />
+                        </VerticalStackLayout>
+                    </Border>
 
                 </VerticalStackLayout>
 
@@ -615,4 +664,3 @@
         </Grid>
     </Grid>
 </ContentPage>
-

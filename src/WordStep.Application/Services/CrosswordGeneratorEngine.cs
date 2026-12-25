@@ -426,6 +426,7 @@ string primaryClue = !string.IsNullOrWhiteSpace(targetClue)
                 Answer = GetGridText(item.Word),
                 ClueText = primaryClue,
                 TargetClue = string.IsNullOrWhiteSpace(targetClue) ? null : targetClue,
+                BridgeClue = item.Word.BridgeClue?.Trim() ?? string.Empty,
                 Meaning = meaning,
                 ExampleSentence = item.Word.ExampleSentence,
                 Level = item.Word.Level,

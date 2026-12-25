@@ -15,6 +15,8 @@ internal sealed class WordRecord
 
     public string TargetClue { get; set; } = string.Empty;
 
+    public string BridgeClue { get; set; } = string.Empty;
+
     public string ExampleSentence { get; set; } = string.Empty;
 
     [Indexed]

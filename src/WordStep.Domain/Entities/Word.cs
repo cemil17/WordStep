@@ -54,6 +54,8 @@ public sealed class Word
     /// </summary>
     public string TargetClue { get; set; } = string.Empty;
 
+    public string BridgeClue { get; set; } = string.Empty;
+
     public string ExampleSentence { get; set; } = string.Empty;
 
     public CefrLevel Level { get; set; } = CefrLevel.A1;

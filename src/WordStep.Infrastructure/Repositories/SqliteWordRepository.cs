@@ -127,6 +127,7 @@ public sealed class SqliteWordRepository(WordStepDbContext dbContext) : IWordRep
                     existing.NormalizedGridText = normalizedGridText;
                     existing.Meaning = word.Meaning;
                     existing.TargetClue = word.TargetClue;
+                existing.BridgeClue = word.BridgeClue;
                     existing.ExampleSentence = word.ExampleSentence;
                     existing.Level = (int)word.Level;
                     existing.Category = word.Category;
@@ -142,6 +143,7 @@ public sealed class SqliteWordRepository(WordStepDbContext dbContext) : IWordRep
                         NormalizedGridText = normalizedGridText,
                         Meaning = word.Meaning,
                         TargetClue = word.TargetClue,
+                    BridgeClue = word.BridgeClue,
                         ExampleSentence = word.ExampleSentence,
                         Level = (int)word.Level,
                         Category = word.Category,
@@ -169,6 +171,7 @@ public sealed class SqliteWordRepository(WordStepDbContext dbContext) : IWordRep
         NormalizedGridText = string.IsNullOrWhiteSpace(record.NormalizedGridText) ? record.Text : record.NormalizedGridText,
         Meaning = record.Meaning,
         TargetClue = record.TargetClue,
+        BridgeClue = record.BridgeClue,
         ExampleSentence = record.ExampleSentence,
         Level = (CefrLevel)record.Level,
         Category = record.Category,

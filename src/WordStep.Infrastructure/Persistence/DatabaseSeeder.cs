@@ -127,6 +127,8 @@ public sealed class DatabaseSeeder(IWordRepository wordRepository)
                 $"{(w.NormalizedGridText ?? string.Empty).Trim().ToUpperInvariant()}|" +
                 $"{(w.Meaning ?? string.Empty).Trim()}|" +
                 $"{(w.TargetClue ?? string.Empty).Trim()}|" +
+                $"{(w.BridgeClue ?? string.Empty).Trim()}|" +
+                $"{(w.Meaning ?? string.Empty).Trim()}|" +
                 $"{(w.ExampleSentence ?? string.Empty).Trim()}|" +
                 $"{(int)w.Level}|" +
                 $"{(w.Category ?? string.Empty).Trim()}");

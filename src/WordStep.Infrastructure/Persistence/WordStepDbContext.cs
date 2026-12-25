@@ -51,6 +51,12 @@ public sealed class WordStepDbContext : IAsyncDisposable
             if (!_tablesCreated)
             {
                 await _connection.CreateTableAsync<WordRecord>().ConfigureAwait(false);
+                List<SQLiteConnection.ColumnInfo> columns = await _connection.GetTableInfoAsync("Words").ConfigureAwait(false);
+                if (!columns.Any(static c => string.Equals(c.Name, "BridgeClue", StringComparison.OrdinalIgnoreCase)))
+                {
+                    await _connection.ExecuteAsync("ALTER TABLE Words ADD COLUMN BridgeClue TEXT NOT NULL DEFAULT ''").ConfigureAwait(false);
+                }
+
                 await _connection.CreateTableAsync<UserProgressRecord>().ConfigureAwait(false);
                 await _connection.CreateTableAsync<SavedPuzzleRecord>().ConfigureAwait(false);
                 _tablesCreated = true;

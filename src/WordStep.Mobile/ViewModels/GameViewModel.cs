@@ -18,13 +18,13 @@ namespace WordStep.Mobile.ViewModels;
 public sealed partial class GameViewModel : ObservableObject
 {
     private const string SelectedLanguagePreferenceKey = "wordstep_selected_language";
-    private const string ClueModePreferenceKey = "wordstep_clue_mode";
 
     private readonly BoardValidator _boardValidator;
     private readonly IProgressRepository _progressRepository;
     private readonly IPuzzleStateRepository _puzzleStateRepository;
     private readonly IHapticService _hapticService;
     private readonly PuzzleSessionService _sessionService;
+    private readonly IWordRepository? _wordRepository;
 
     private List<WordClue> _clues = [];
     private int _activeClueIndex;
@@ -36,19 +36,23 @@ public sealed partial class GameViewModel : ObservableObject
     private string _category = "All";
     private string _languageCode = "en";
     private bool _isCompleting;
+    private string? _hydratedSessionKey;
+    private bool _isHydratingClues;
 
     public GameViewModel(
         BoardValidator boardValidator,
         IProgressRepository progressRepository,
         IPuzzleStateRepository puzzleStateRepository,
         IHapticService hapticService,
-        PuzzleSessionService sessionService)
+        PuzzleSessionService sessionService,
+        IWordRepository? wordRepository = null)
     {
         _boardValidator = boardValidator;
         _progressRepository = progressRepository;
         _puzzleStateRepository = puzzleStateRepository;
         _hapticService = hapticService;
         _sessionService = sessionService;
+        _wordRepository = wordRepository;
 
         GridSize = CrosswordGeneratorEngine.DefaultGridSize;
         LevelBadgeText = "EN • A1 • All";
@@ -57,7 +61,6 @@ public sealed partial class GameViewModel : ObservableObject
         ActiveClueMeaning = string.Empty;
         ActiveHintSentence = string.Empty;
         HintButtonText = "Hint";
-        ClueModeLabel = GetClueModeLabel(GetClueMode());
         ProgressText = "0/0";
         Cells = [];
     }
@@ -91,14 +94,17 @@ public sealed partial class GameViewModel : ObservableObject
     public partial string HintButtonText { get; set; }
 
     [ObservableProperty]
-    public partial string ClueModeLabel { get; set; }
-
-    [ObservableProperty]
     public partial string ProgressText { get; set; }
+
+
+[ObservableProperty]
+public partial string ClueModeLabel { get; set; } = "Native";
+
 
     public void InitializeFromSession()
     {
         _isCompleting = false;
+        _hydratedSessionKey = null;
 
         if (_sessionService.PendingSavedState is SavedPuzzleState saved)
         {
@@ -109,6 +115,9 @@ public sealed partial class GameViewModel : ObservableObject
             LoadFromGeneratedPuzzle(puzzle);
             _ = SaveCurrentStateAsync();
         }
+
+        _hydratedSessionKey = BuildCurrentSessionKey();
+        _ = HydrateActiveCluesAsync();
     }
 
     public void TickTimer()
@@ -145,13 +154,14 @@ public sealed partial class GameViewModel : ObservableObject
 
         if (cell.Row == _activeRow && cell.Col == _activeCol && matchingClueIndices.Count > 1)
         {
+            // Tapping the same intersection cell toggles Across <-> Down.
             int nextIdx = matchingClueIndices.FirstOrDefault(i => i != _activeClueIndex);
             _activeClueIndex = nextIdx;
         }
         else if (!matchingClueIndices.Contains(_activeClueIndex))
         {
             int preferred = matchingClueIndices.FirstOrDefault(i => !_clues[i].IsSolved);
-            _activeClueIndex = matchingClueIndices.Contains(preferred)
+            _activeClueIndex = _clues.ElementAtOrDefault(preferred) is not null && matchingClueIndices.Contains(preferred)
                 ? preferred
                 : matchingClueIndices[0];
         }
@@ -159,6 +169,13 @@ public sealed partial class GameViewModel : ObservableObject
         _activeRow = cell.Row;
         _activeCol = cell.Col;
         RefreshBoardPresentation();
+
+        string sessionKey = BuildCurrentSessionKey();
+        if (!string.IsNullOrEmpty(sessionKey) && _hydratedSessionKey != sessionKey)
+        {
+            _hydratedSessionKey = sessionKey;
+            _ = HydrateActiveCluesAsync();
+        }
     }
 
     [RelayCommand]
@@ -197,6 +214,7 @@ public sealed partial class GameViewModel : ObservableObject
             return;
         }
 
+        // Yeni kelimeye geçildiyse ActivateClue'nun belirlediği hücrede (ilk kutu boşsa 1. kutuda) kal.
         if (!movedToNextWord && !_clues[_activeClueIndex].IsSolved)
         {
             AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
@@ -276,6 +294,19 @@ public sealed partial class GameViewModel : ObservableObject
         ActivateClue((_activeClueIndex - 1 + _clues.Count) % _clues.Count);
     }
 
+        [RelayCommand]
+    private void CycleClueMode()
+    {
+        ClueModeLabel = ClueModeLabel switch
+        {
+            "Native" => "Bridge",
+            "Bridge" => "Target",
+            _ => "Native"
+        };
+        RefreshBoardPresentation();
+    }
+
+
     [RelayCommand]
     private async Task UseHintAsync()
     {
@@ -291,7 +322,7 @@ public sealed partial class GameViewModel : ObservableObject
             return;
         }
 
-        // Stage 1: Show contextual fill-in-the-blank example sentence only in the hint box.
+        // Stage 1: Show contextual fill-in-the-blank example sentence.
         if (!clue.HintSentenceUsed && !string.IsNullOrWhiteSpace(clue.ExampleSentence))
         {
             clue.HintSentenceUsed = true;
@@ -302,39 +333,40 @@ public sealed partial class GameViewModel : ObservableObject
             return;
         }
 
-        // Stage 2: Reveal one letter at a time until no editable cells remain.
-        GridCellViewModel? targetCell = GetTargetRevealCell(clue);
-        if (targetCell is not null && !clue.IsSolved)
+        // Stage 2: Reveal a single cell (active cell if empty/unlocked, otherwise first unlocked cell).
+        if (clue.RevealedCellCount == 0)
         {
-            int offset = clue.Direction == WordDirection.Across
-                ? targetCell.Col - clue.StartCol
-                : targetCell.Row - clue.StartRow;
-
-            targetCell.Letter = clue.Answer[offset].ToString();
-            targetCell.IsLocked = true;
-            targetCell.IsError = false;
-            clue.RevealedCellCount++;
-            _hintsUsedCount++;
-            _hapticService.Trigger(HapticFeedbackKind.Light);
-
-            bool movedToNextWord = await EvaluateAffectedCluesAsync(targetCell.Row, targetCell.Col).ConfigureAwait(true);
-            if (!_isCompleting)
+            GridCellViewModel? targetCell = GetTargetRevealCell(clue);
+            if (targetCell is not null)
             {
-                if (!movedToNextWord && !clue.IsSolved)
+                int offset = clue.Direction == WordDirection.Across
+                    ? targetCell.Col - clue.StartCol
+                    : targetCell.Row - clue.StartRow;
+
+                targetCell.Letter = clue.Answer[offset].ToString();
+                targetCell.IsLocked = true;
+                targetCell.IsError = false;
+                clue.RevealedCellCount++;
+                _hintsUsedCount++;
+                _hapticService.Trigger(HapticFeedbackKind.Light);
+
+                await EvaluateAffectedCluesAsync(targetCell.Row, targetCell.Col).ConfigureAwait(true);
+                if (!_isCompleting)
                 {
-                    _activeRow = targetCell.Row;
-                    _activeCol = targetCell.Col;
-                    AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
+                    if (!clue.IsSolved)
+                    {
+                        AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
+                    }
+
+                    RefreshBoardPresentation();
+                    await SaveCurrentStateAsync().ConfigureAwait(true);
                 }
 
-                RefreshBoardPresentation();
-                await SaveCurrentStateAsync().ConfigureAwait(true);
+                return;
             }
-
-            return;
         }
 
-        // Stage 3: Solve entire active word and record attempt in UserProgress.
+        // Stage 3: Solve entire active word and record MistakeCount++ in UserProgress.
         _hintsUsedCount++;
         LockAndSolveClue(clue);
         _hapticService.Trigger(HapticFeedbackKind.Error);
@@ -349,89 +381,6 @@ public sealed partial class GameViewModel : ObservableObject
         NextWord();
         RefreshBoardPresentation();
         await SaveCurrentStateAsync().ConfigureAwait(true);
-    }
-
-    [RelayCommand]
-    private void CycleClueMode()
-    {
-        ClueMode next = GetClueMode() switch
-        {
-            ClueMode.Native => ClueMode.Bridge,
-            ClueMode.Bridge => ClueMode.Target,
-            _ => ClueMode.Native
-        };
-
-        try
-        {
-            Preferences.Set(ClueModePreferenceKey, next.ToString().ToLowerInvariant());
-        }
-        catch (NotImplementedException)
-        {
-        }
-
-        ClueModeLabel = GetClueModeLabel(next);
-        RefreshBoardPresentation();
-    }
-
-    private string ResolveClueText(WordClue clue)
-    {
-        string targetText = !string.IsNullOrWhiteSpace(clue.TargetClue)
-            ? clue.TargetClue.Trim()
-            : string.Empty;
-        string nativeText = clue.Meaning?.Trim() ?? string.Empty;
-
-        bool isEnglish = string.Equals(_languageCode, "en", StringComparison.OrdinalIgnoreCase);
-
-        return GetClueMode() switch
-        {
-            ClueMode.Native => FirstNonEmpty(nativeText, targetText),
-            ClueMode.Bridge => isEnglish
-                ? FirstNonEmpty(targetText, nativeText)
-                : FirstNonEmpty(nativeText, targetText),
-            _ => FirstNonEmpty(targetText, clue.ExampleSentence, nativeText, $"({clue.Length} letters)")
-        };
-    }
-
-    private static string FirstNonEmpty(params string?[] candidates)
-    {
-        foreach (string? value in candidates)
-        {
-            if (!string.IsNullOrWhiteSpace(value))
-            {
-                return value.Trim();
-            }
-        }
-
-        return string.Empty;
-    }
-
-    private static ClueMode GetClueMode()
-    {
-        return TryGetClueModePreference() switch
-        {
-            "native" or "tr" => ClueMode.Native,
-            "bridge" => ClueMode.Bridge,
-            _ => ClueMode.Target
-        };
-    }
-
-    private static string GetClueModeLabel(ClueMode mode) => mode switch
-    {
-        ClueMode.Native => "Native",
-        ClueMode.Bridge => "Bridge",
-        _ => "Target"
-    };
-
-    private static string TryGetClueModePreference()
-    {
-        try
-        {
-            return Preferences.Get(ClueModePreferenceKey, "auto").Trim().ToLowerInvariant();
-        }
-        catch (NotImplementedException)
-        {
-            return "auto";
-        }
     }
 
     public async Task SaveCurrentStateAsync()
@@ -482,13 +431,66 @@ public sealed partial class GameViewModel : ObservableObject
         await _puzzleStateRepository.SaveActivePuzzleAsync(state).ConfigureAwait(true);
     }
 
+    private string BuildCurrentSessionKey()
+    {
+        if (_clues.Count == 0)
+        {
+            return string.Empty;
+        }
+
+        string signature = string.Join("|", _clues.Select(static c => $"{c.Number}:{c.Direction}:{c.Answer}"));
+        return $"{_languageCode}:{_targetLevel}:{_category}:{GridSize}:{signature}";
+    }
+
+    private async Task HydrateActiveCluesAsync()
+    {
+        if (_wordRepository is null || _clues.Count == 0 || _isHydratingClues)
+        {
+            return;
+        }
+
+        bool hasMissingClues = _clues.Any(static c =>
+            string.IsNullOrWhiteSpace(c.ClueText) &&
+            string.IsNullOrWhiteSpace(c.Meaning) &&
+            string.IsNullOrWhiteSpace(c.BridgeClue) &&
+            string.IsNullOrWhiteSpace(c.TargetClue));
+
+        if (!hasMissingClues)
+        {
+            return;
+        }
+
+        _isHydratingClues = true;
+        try
+        {
+            SavedPuzzleState tempState = new()
+            {
+                LanguageCode = _languageCode,
+                TargetLevel = _targetLevel,
+                Category = _category,
+                GridSize = GridSize,
+                Clues = _clues,
+                ActiveRow = _activeRow,
+                ActiveCol = _activeCol,
+                ActiveDirection = _clues[_activeClueIndex].Direction,
+                ElapsedSeconds = _elapsedSeconds,
+                HintsUsedCount = _hintsUsedCount
+            };
+
+            await SavedPuzzleHydrator.HydrateAsync(tempState, _wordRepository).ConfigureAwait(true);
+            RefreshBoardPresentation();
+        }
+        finally
+        {
+            _isHydratingClues = false;
+        }
+    }
+
     private void LoadFromGeneratedPuzzle(GeneratedPuzzle puzzle)
     {
         _targetLevel = puzzle.TargetLevel;
         _category = puzzle.Category;
-        _languageCode = !string.IsNullOrWhiteSpace(_sessionService.PendingLanguageCode)
-            ? _sessionService.PendingLanguageCode
-            : TryGetSelectedLanguagePreference();
+        _languageCode = Preferences.Get(SelectedLanguagePreferenceKey, "en");
         _clues = puzzle.Clues.Select(CloneClue).ToList();
         _elapsedSeconds = 0;
         _hintsUsedCount = 0;
@@ -501,19 +503,6 @@ public sealed partial class GameViewModel : ObservableObject
 
         ActivateClue(0);
         UpdateFormattedTimer();
-    }
-
-    private static string TryGetSelectedLanguagePreference()
-    {
-        try
-        {
-            string value = Preferences.Get(SelectedLanguagePreferenceKey, "en").Trim().ToLowerInvariant();
-            return string.IsNullOrWhiteSpace(value) ? "en" : value;
-        }
-        catch (NotImplementedException)
-        {
-            return "en";
-        }
     }
 
     private void LoadFromSavedState(SavedPuzzleState saved)
@@ -664,7 +653,7 @@ public sealed partial class GameViewModel : ObservableObject
             if (_clues.All(static c => c.IsSolved))
             {
                 await CompletePuzzleAsync().ConfigureAwait(true);
-                return true;
+                return false;
             }
 
             if (_clues[_activeClueIndex].IsSolved)
@@ -702,11 +691,10 @@ public sealed partial class GameViewModel : ObservableObject
     {
         _isCompleting = true;
         RefreshBoardPresentation();
-        Services.SeenPoolHelper.MarkSeen(_languageCode, _targetLevel, _clues.Select(static c => c.WordId), totalWordsInLevel: 0);
         await _puzzleStateRepository.ClearActivePuzzleAsync().ConfigureAwait(true);
 
         int xp = Math.Max(5, (_clues.Count * 5) - (_hintsUsedCount * 2));
-        _sessionService.SetCompletedSummary(new PuzzleSummaryPayload(
+                _sessionService.SetCompletedSummary(new PuzzleSummaryPayload(
             _languageCode,
             _targetLevel,
             _category,
@@ -749,10 +737,12 @@ public sealed partial class GameViewModel : ObservableObject
         GridCellViewModel? firstCell = GetCell(clue.StartRow, clue.StartCol);
         if (firstCell is not null && !firstCell.IsLocked && string.IsNullOrEmpty(firstCell.Letter))
         {
+            // İlk kutu boşsa doğrudan 1. kutudan başla, 2. kutuya atlama.
             RefreshBoardPresentation();
             return;
         }
 
+        // İlk kutuda harf varsa veya kilitliyse ilk boş/kilitli olmayan kutuya geç.
         for (int i = 1; i < clue.Length; i++)
         {
             GridCellViewModel? cell = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -779,6 +769,7 @@ public sealed partial class GameViewModel : ObservableObject
 
         int startOffset = fromCurrent ? currentOffset + 1 : 0;
 
+        // First look for an empty, unlocked cell ahead.
         for (int i = Math.Max(0, startOffset); i < clue.Length; i++)
         {
             GridCellViewModel? candidate = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -790,6 +781,7 @@ public sealed partial class GameViewModel : ObservableObject
             }
         }
 
+        // Wrap around to earlier empty unlocked cell in the same clue.
         for (int i = 0; i < Math.Min(clue.Length, Math.Max(0, currentOffset)); i++)
         {
             GridCellViewModel? candidate = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -801,6 +793,7 @@ public sealed partial class GameViewModel : ObservableObject
             }
         }
 
+        // Otherwise move to next unlocked cell even if filled.
         for (int i = Math.Max(0, startOffset); i < clue.Length; i++)
         {
             GridCellViewModel? candidate = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -877,17 +870,17 @@ public sealed partial class GameViewModel : ObservableObject
         string dirLabel = activeClue.Direction == WordDirection.Across ? "ACROSS" : "DOWN";
         ActiveClueHeader = $"{activeClue.Number} {dirLabel}:";
 
-        ActiveClueMeaning = ResolveClueText(activeClue);
+        HasActiveHintSentence = activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence);
+        ActiveHintSentence = HasActiveHintSentence ? activeClue.ExampleSentence ?? string.Empty : string.Empty;
 
-        string hintSentence = activeClue.ExampleSentence?.Trim() ?? string.Empty;
-        HasActiveHintSentence = activeClue.HintSentenceUsed
-            && !string.IsNullOrWhiteSpace(hintSentence)
-            && !string.Equals(hintSentence, ActiveClueMeaning, StringComparison.OrdinalIgnoreCase);
-        ActiveHintSentence = HasActiveHintSentence ? hintSentence : string.Empty;
+        // İpucu açıldığında kullanıcı baktığı ana satırda değişimi anında görsün
+        ActiveClueMeaning = HasActiveHintSentence
+            ? $"{activeClue.ClueText}  •  {activeClue.ExampleSentence}"
+            : activeClue.ClueText;
 
         HintButtonText = !activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence)
             ? "Hint"
-            : !activeClue.IsSolved
+            : activeClue.RevealedCellCount == 0
                 ? "Reveal"
                 : "Solve";
 
@@ -951,8 +944,6 @@ public sealed partial class GameViewModel : ObservableObject
         Number = source.Number,
         Answer = source.Answer,
         ClueText = source.ClueText,
-        TargetClue = source.TargetClue,
-        Meaning = source.Meaning,
         ExampleSentence = source.ExampleSentence,
         Level = source.Level,
         Category = source.Category,

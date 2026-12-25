@@ -26,6 +26,7 @@ public sealed partial class DashboardViewModel : ObservableObject
     private readonly IPuzzleStateRepository _puzzleStateRepository;
     private readonly CrosswordGeneratorEngine _generatorEngine;
     private readonly PuzzleSessionService _sessionService;
+    private readonly IAppLogger? _appLogger;
 
     public DashboardViewModel(
         DatabaseSeeder databaseSeeder,
@@ -33,7 +34,8 @@ public sealed partial class DashboardViewModel : ObservableObject
         IProgressRepository progressRepository,
         IPuzzleStateRepository puzzleStateRepository,
         CrosswordGeneratorEngine generatorEngine,
-        PuzzleSessionService sessionService)
+        PuzzleSessionService sessionService,
+        IAppLogger? appLogger = null)
     {
         _databaseSeeder = databaseSeeder;
         _wordRepository = wordRepository;
@@ -41,6 +43,7 @@ public sealed partial class DashboardViewModel : ObservableObject
         _puzzleStateRepository = puzzleStateRepository;
         _generatorEngine = generatorEngine;
         _sessionService = sessionService;
+        _appLogger = appLogger;
 
         IsInitializing = true;
         IsBusy = false;
@@ -243,6 +246,70 @@ public sealed partial class DashboardViewModel : ObservableObject
         await LaunchPuzzleAsync(CefrLevel.A2, useWeakFocus: true).ConfigureAwait(true);
     }
 
+    [ObservableProperty]
+    public partial string RecentLogsText { get; set; } = string.Empty;
+
+    [ObservableProperty]
+    public partial string LogStatusText { get; set; } = string.Empty;
+
+    [RelayCommand]
+    private void RefreshLogs()
+    {
+        try
+        {
+            if (_appLogger is null)
+            {
+                LogStatusText = "Logger unavailable.";
+                return;
+            }
+
+            IReadOnlyList<string> lines = _appLogger.GetRecentLines(100);
+            RecentLogsText = string.Join(Environment.NewLine, lines);
+            LogStatusText = $"{lines.Count} log lines loaded.";
+        }
+        catch (Exception ex)
+        {
+            _appLogger?.Log(AppLogLevel.Error, "DashboardViewModel", "RefreshLogs failed", ex);
+            LogStatusText = $"Log refresh failed: {ex.Message}";
+        }
+    }
+
+    [RelayCommand]
+    private async Task ExportLogsAsync()
+    {
+        try
+        {
+            if (_appLogger is null)
+            {
+                LogStatusText = "Logger unavailable.";
+                return;
+            }
+
+            string? path = await _appLogger.ExportLogFileAsync().ConfigureAwait(true);
+            if (string.IsNullOrWhiteSpace(path) || !File.Exists(path))
+            {
+                LogStatusText = "No log file available to export.";
+                return;
+            }
+
+            await Share.Default.RequestAsync(new ShareFileRequest
+            {
+                Title = "WordStep Logs",
+                File = new ShareFile(path)
+            }).ConfigureAwait(true);
+            LogStatusText = "Logs exported.";
+        }
+        catch (Exception ex)
+        {
+            _appLogger?.Log(AppLogLevel.Error, "DashboardViewModel", "ExportLogs failed", ex);
+            LogStatusText = $"Export failed: {ex.Message}";
+            if (Shell.Current is not null)
+            {
+                await Shell.Current.DisplayAlertAsync("Log Export Error", ex.Message, "OK").ConfigureAwait(true);
+            }
+        }
+    }
+
     [RelayCommand]
     private async Task OpenSavedWordsAsync()
     {
@@ -276,6 +343,7 @@ public sealed partial class DashboardViewModel : ObservableObject
         }
 
         SavedPuzzleState? saved = await _puzzleStateRepository.GetActivePuzzleAsync().ConfigureAwait(true);
+        await SavedPuzzleHydrator.HydrateAsync(saved, _wordRepository).ConfigureAwait(true);
         if (saved is null ||
             !string.Equals(saved.LanguageCode, SelectedLanguageCode, StringComparison.OrdinalIgnoreCase))
         {
