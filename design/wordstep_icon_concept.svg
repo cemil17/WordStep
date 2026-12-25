@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <rect width="512" height="512" rx="112" fill="#F8F9FA"/>
+  <!-- İndigo Çapraz Bulmaca Izgarası ve Basamaklı Yol -->
+  <path d="M120 384h80V304h80V224h80V144" stroke="#3F51B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Yeşil İlerleme Vurgusu -->
+  <path d="M280 224h80V144" stroke="#4CAF50" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Amber Yıldız / Rozet (Zirve) -->
+  <circle cx="360" cy="144" r="28" fill="#FFB300"/>
+  <!-- Kırmızı Kontrol/Hata Detayı -->
+  <rect x="170" y="324" width="40" height="40" rx="8" fill="#E53935"/>
+  <!-- 7 Dili Simgeleyen Çevresel Geometrik Noktalar -->
+  <circle cx="256" cy="64" r="8" fill="#3F51B5"/>
+  <circle cx="388" cy="100" r="8" fill="#3F51B5"/>
+  <circle cx="448" cy="220" r="8" fill="#3F51B5"/>
+  <circle cx="412" cy="352" r="8" fill="#3F51B5"/>
+  <circle cx="280" cy="448" r="8" fill="#3F51B5"/>
+  <circle cx="144" cy="412" r="8" fill="#3F51B5"/>
+  <circle cx="64" cy="280" r="8" fill="#3F51B5"/>
+</svg>

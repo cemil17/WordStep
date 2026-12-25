@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 850" width="400" height="850">
+  <!-- WordStep DashboardPage UI/UX Redesign (3x2 Grid & Language Hub) -->
+  <defs>
+    <style>
+      .bg { fill: #0F172A; }
+      .card { fill: #1E293B; rx: 16px; }
+      .card-accent { fill: #3B82F6; rx: 12px; }
+      .text-main { fill: #F8F9FA; font-family: system-ui, sans-serif; font-weight: 700; }
+      .text-sub { fill: #94A3B8; font-family: system-ui, sans-serif; font-weight: 400; }
+      .badge { fill: #334155; rx: 20px; }
+    </style>
+  </defs>
+  <!-- Phone Frame Background -->
+  <rect width="400" height="850" class="bg" />
+  
+  <!-- Top Bar -->
+  <text x="24" y="50" class="text-main" font-size="22">WordStep</text>
+  <!-- SelectedLanguageFlagImage Pill Button -->
+  <rect x="300" y="30" width="76" height="36" class="badge" />
+  <text x="325" y="53" class="text-main" font-size="14">🇪🇸 ES</text>
+
+  <!-- Main Body: 3x2 Language Grid (EN, ES, DE, IT, FR, PT) -->
+  <text x="24" y="100" class="text-main" font-size="16">Learning Languages</text>
+  
+  <!-- Row 1 -->
+  <rect x="24" y="120" width="112" height="90" class="card" />
+  <text x="40" y="155" class="text-main" font-size="16">English</text>
+  <text x="40" y="180" class="text-sub" font-size="12">Level B2</text>
+  
+  <rect x="144" y="120" width="112" height="90" class="card" />
+  <text x="160" y="155" class="text-main" font-size="16">Español</text>
+  <text x="160" y="180" class="text-sub" font-size="12">Level A2</text>
+
+  <rect x="264" y="120" width="112" height="90" class="card" />
+  <text x="280" y="155" class="text-main" font-size="16">Deutsch</text>
+  <text x="280" y="180" class="text-sub" font-size="12">Level B1</text>
+
+  <!-- Row 2 -->
+  <rect x="24" y="226" width="112" height="90" class="card" />
+  <text x="40" y="261" class="text-main" font-size="16">Italiano</text>
+  <text x="40" y="286" class="text-sub" font-size="12">Level A1</text>
+
+  <rect x="144" y="226" width="112" height="90" class="card" />
+  <text x="160" y="261" class="text-main" font-size="16">Français</text>
+  <text x="160" y="286" class="text-sub" font-size="12">Level B2</text>
+
+  <rect x="264" y="226" width="112" height="90" class="card" />
+  <text x="280" y="261" class="text-main" font-size="16">Português</text>
+  <text x="280" y="286" class="text-sub" font-size="12">Level A2</text>
+
+  <!-- LanguageHubPage Navigation Pill -->
+  <rect x="24" y="332" width="352" height="48" class="badge" />
+  <text x="135" y="361" class="text-main" font-size="14">🌐 7-Dilli Language Hub'a Git</text>
+
+  <!-- Alt Kartlar: Review Weak Words & Saved Words / Favorites -->
+  <rect x="24" y="404" width="352" height="120" class="card" />
+  <text x="48" y="440" class="text-main" font-size="18">Review Weak Words</text>
+  <text x="48" y="468" class="text-sub" font-size="13">14 kelime tekrar bekliyor (TTS aktif)</text>
+  <rect x="280" y="432" width="72" height="36" class="card-accent" />
+  <text x="295" y="455" class="text-main" font-size="13">Başla</text>
+
+  <!-- Saved Words / Favorites Card -->
+  <rect x="24" y="540" width="352" height="100" class="card" />
+  <text x="48" y="576" class="text-main" font-size="16">⭐ Saved Words &amp; Favorites</text>
+  <text x="48" y="600" class="text-sub" font-size="13">Yıldızlı kelimelerin listesi ve sesli telaffuz</text>
+
+  <!-- Alt CTA: 7 Günlük Reverse Trial / Pro Pratik -->
+  <rect x="24" y="664" width="352" height="120" class="card-accent" />
+  <text x="48" y="704" class="text-main" font-size="18">7 Günlük Pro Denemesi</text>
+  <text x="48" y="732" class="text-main" font-size="13" opacity="0.9">Sınırsız Pro Pratik ve Gelişmiş AI Asistan</text>
+</svg>

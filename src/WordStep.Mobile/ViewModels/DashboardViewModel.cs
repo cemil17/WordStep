@@ -51,6 +51,7 @@ public sealed partial class DashboardViewModel : ObservableObject
         SelectedLanguageCode = NormalizeLanguageCode(TryGetSavedLanguagePreference());
         SelectedCategory = AllCategoriesOption;
         SavedPuzzleSummaryText = string.Empty;
+        StreakDays = 1;
         LevelCards = [];
         Categories = [AllCategoriesOption];
     }
@@ -80,6 +81,9 @@ public sealed partial class DashboardViewModel : ObservableObject
 
     [ObservableProperty]
     public partial int WeakWordsCount { get; set; }
+
+    [ObservableProperty]
+    public partial int SavedWordsCount { get; set; }
 
     [ObservableProperty]
     public partial int StreakDays { get; set; }
@@ -144,8 +148,18 @@ public sealed partial class DashboardViewModel : ObservableObject
         try
         {
             IsBusy = true;
-            StatusMessage = "Loading curated CEFR vocabulary...";
+            if (IsInitializing)
+            {
+                StatusMessage = "Loading curated CEFR vocabulary...";
+            }
+
             await _databaseSeeder.SeedIfEmptyAsync().ConfigureAwait(true);
+
+            string savedLanguage = NormalizeLanguageCode(TryGetSavedLanguagePreference());
+            if (string.IsNullOrWhiteSpace(_sessionService.PendingLanguageCode))
+            {
+                SelectedLanguageCode = savedLanguage;
+            }
 
             _sessionService.SetPendingLanguage(SelectedLanguageCode);
             await RefreshDashboardMetricsAsync().ConfigureAwait(true);
@@ -230,6 +244,30 @@ public sealed partial class DashboardViewModel : ObservableObject
     }
 
     [RelayCommand]
+    private async Task OpenSavedWordsAsync()
+    {
+        try
+        {
+            await Shell.Current.GoToAsync($"{nameof(SavedWordsPage)}?lang={Uri.EscapeDataString(SelectedLanguageCode)}").ConfigureAwait(true);
+        }
+        catch (Exception ex)
+        {
+            string msg = $"[{DateTimeOffset.Now:O}] OpenSavedWordsAsync: {ex}";
+            System.Diagnostics.Debug.WriteLine(msg);
+            try
+            {
+                File.AppendAllText(Path.Combine(Path.GetTempPath(), "wordstep_crash.log"), msg + Environment.NewLine);
+            }
+            catch { }
+
+            if (Shell.Current is not null)
+            {
+                await Shell.Current.DisplayAlertAsync("Navigation Error", ex.Message, "OK").ConfigureAwait(true);
+            }
+        }
+    }
+
+    [RelayCommand]
     private async Task ResumeSavedPuzzleAsync()
     {
         if (IsBusy || IsInitializing)
@@ -259,7 +297,10 @@ public sealed partial class DashboardViewModel : ObservableObject
         try
         {
             IsBusy = true;
-            StatusMessage = "Generating crossword puzzle...";
+            if (!HasSavedPuzzle)
+            {
+                StatusMessage = "Generating crossword puzzle...";
+            }
 
             CefrLevel targetLevel = requestedLevel;
             if (useWeakFocus)
@@ -343,7 +384,10 @@ public sealed partial class DashboardViewModel : ObservableObject
 
         LearnedWordsCount = langProgress.Count(static p => p.CorrectCount > 0);
         WeakWordsCount = langProgress.Count(static p => p.MistakeCount > 0);
-        StreakDays = Math.Max(1, Math.Min(30, allProgress.Count(static p => p.SeenCount > 0) > 0 ? 7 : 1));
+        SavedWordsCount = langProgress.Count(static p => p.NextReviewAtUtc is not null);
+
+        int computedStreak = allProgress.Any(static p => p.SeenCount > 0) ? 7 : 1;
+        StreakDays = Math.Max(StreakDays, computedStreak);
 
         HasSavedPuzzle = activeSaved is not null
             && activeSaved.Clues.Count > 0
@@ -375,12 +419,14 @@ public sealed partial class DashboardViewModel : ObservableObject
         foreach (CefrLevel level in Enum.GetValues<CefrLevel>())
         {
             List<Word> levelWords = langWords.Where(w => w.Level == level).ToList();
-            int masteredCount = levelWords.Count(w =>
-                progressByWordId.TryGetValue(w.Id, out UserProgress? p) && p.MasteryLevel >= 1);
+            HashSet<int> seenIds = Services.SeenPoolHelper.GetSeenIds(SelectedLanguageCode, level);
+            int seenCount = Math.Clamp(levelWords.Count(w => seenIds.Contains(w.Id)), 0, levelWords.Count);
 
             int percent = levelWords.Count == 0
                 ? 0
-                : (int)Math.Round(masteredCount * 100.0 / levelWords.Count, MidpointRounding.AwayFromZero);
+                : seenCount == levelWords.Count
+                    ? 100
+                    : Math.Min(99, (int)Math.Round(seenCount * 100.0 / levelWords.Count, MidpointRounding.AwayFromZero));
 
             LevelCards.Add(new CefrLevelCardItem(
                 level,

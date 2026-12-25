@@ -2,7 +2,7 @@
 
 **AI-Powered Language Learning & Crossword Mobile Application**
 
-WordStep, 6 dilde (EN, ES, DE, IT, FR, PT) ve CEFR seviyelerinde (A1–C2) çalışan, çapraz bulmaca tabanlı bir mobil kelime öğrenme uygulamasıdır.
+WordStep, 7 dilde (EN, ES, DE, IT, FR, PT, TR) ve CEFR seviyelerinde (A1–C2) çalışan, çapraz bulmaca tabanlı bir mobil kelime öğrenme uygulamasıdır.
 
 ## 1. Technology Stack
 

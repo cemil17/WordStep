@@ -39,6 +39,8 @@ public static class MauiProgram
         builder.Services.AddTransient<DashboardPage>();
         builder.Services.AddTransient<GamePage>();
         builder.Services.AddTransient<SummaryPage>();
+        builder.Services.AddTransient<SavedWordsViewModel>();
+        builder.Services.AddTransient<SavedWordsPage>();
 
         return builder.Build();
     }

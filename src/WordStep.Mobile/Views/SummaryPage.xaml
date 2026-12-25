@@ -14,11 +14,11 @@
             <VerticalStackLayout
                 MaximumWidthRequest="480"
                 HorizontalOptions="Center"
-                Padding="16,20"
-                Spacing="20">
+                Padding="16,16"
+                Spacing="14">
 
                 <!-- Minimalist Celebration Header -->
-                <VerticalStackLayout HorizontalOptions="Center" Spacing="10">
+                <VerticalStackLayout HorizontalOptions="Center" Spacing="8">
                     <Border
                         WidthRequest="52"
                         HeightRequest="52"
@@ -73,7 +73,7 @@
                 </VerticalStackLayout>
 
                 <!-- Words Learned List -->
-                <VerticalStackLayout Spacing="10" HorizontalOptions="Fill">
+                <VerticalStackLayout Spacing="8" HorizontalOptions="Fill">
                     <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
                         <Label
                             Grid.Column="0"
@@ -87,26 +87,26 @@
                             VerticalOptions="Center" />
                     </Grid>
 
-                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding Words}" Spacing="8">
+                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding Words}" Spacing="6">
                         <BindableLayout.ItemTemplate>
                             <DataTemplate x:DataType="vm:SummaryWordItemViewModel">
-                                                                <Border Style="{StaticResource ElevatedCardBorder}" Padding="14,10">
+                                <Border Style="{StaticResource ElevatedCardBorder}" Padding="12,8">
                                     <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
-                                        <VerticalStackLayout Grid.Column="0" Spacing="3" VerticalOptions="Center">
+                                        <VerticalStackLayout Grid.Column="0" Spacing="2" VerticalOptions="Center">
                                             <HorizontalStackLayout Spacing="6" VerticalOptions="Center">
                                                 <Label
                                                     Text="{Binding WordText}"
                                                     Style="{StaticResource TitleMd}"
                                                     TextColor="{StaticResource Primary}" />
                                                 <Border
-                                                    IsVisible="{Binding UsedAssistance}"
+                                                    IsVisible="{Binding HasAssistanceBadge}"
                                                     Padding="6,1"
                                                     StrokeShape="RoundRectangle 6"
                                                     StrokeThickness="0"
                                                     BackgroundColor="{StaticResource AccentContainer}"
                                                     VerticalOptions="Center">
                                                     <Label
-                                                        Text="Review"
+                                                        Text="{Binding AssistanceBadgeText}"
                                                         FontSize="10"
                                                         FontAttributes="Bold"
                                                         TextColor="{StaticResource OnAccentContainer}" />
@@ -159,7 +159,6 @@
                                         </HorizontalStackLayout>
                                     </Grid>
                                 </Border>
-
                             </DataTemplate>
                         </BindableLayout.ItemTemplate>
                     </VerticalStackLayout>

@@ -81,7 +81,17 @@ public partial class LanguageHubPage : ContentPage
 
     private async void OnContinueClicked(object? sender, EventArgs e)
     {
-        _sessionService?.SetPendingLanguage(_drawable.SelectedCode);
-        await Shell.Current.GoToAsync(nameof(DashboardPage)).ConfigureAwait(true);
+        string code = _drawable.SelectedCode.Trim().ToLowerInvariant();
+        try
+        {
+            Preferences.Set(SelectedLanguagePreferenceKey, code);
+        }
+        catch (NotImplementedException)
+        {
+            // Headless / test environments.
+        }
+
+        _sessionService?.SetPendingLanguage(code);
+        await Shell.Current.GoToAsync($"//{nameof(DashboardPage)}").ConfigureAwait(true);
     }
 }

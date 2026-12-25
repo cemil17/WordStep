@@ -342,7 +342,7 @@
                                     Aspect="AspectFill" />
                             </Border>
                             <Label
-                                Text="{Binding SelectedLanguageCode, StringFormat='{0} • Değiştir'}"
+                                Text="{Binding SelectedLanguageCode, StringFormat='{0} • Change'}"
                                 TextColor="White"
                                 FontSize="12"
                                 FontAttributes="Bold"
@@ -537,44 +537,45 @@
                         </CollectionView>
                     </VerticalStackLayout>
 
-                    <!-- Bottom Compact Review Weak Words Card -->
-                    <Border Style="{StaticResource ElevatedCardBorder}" Padding="12,10">
-                        <Border.GestureRecognizers>
-                            <TapGestureRecognizer Command="{Binding PlayWeakWordsCommand}" />
-                        </Border.GestureRecognizers>
-                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
-                            <Border
-                                Grid.Column="0"
-                                WidthRequest="36"
-                                HeightRequest="36"
-                                StrokeShape="RoundRectangle 10"
-                                BackgroundColor="{StaticResource AccentContainer}">
-                                <Label
-                                    Text="⚡"
-                                    FontSize="16"
-                                    TextColor="{StaticResource WarmAmber}"
-                                    HorizontalOptions="Center"
-                                    VerticalOptions="Center" />
-                            </Border>
+                  <!-- Saved Words / Favorites Card -->
+<Border Style="{StaticResource ElevatedCardBorder}" Padding="12,10">
+    <Border.GestureRecognizers>
+        <TapGestureRecognizer Command="{Binding OpenSavedWordsCommand}" />
+    </Border.GestureRecognizers>
+    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
+        <Border
+            Grid.Column="0"
+            WidthRequest="36"
+            HeightRequest="36"
+            StrokeShape="RoundRectangle 10"
+            BackgroundColor="{StaticResource AccentContainer}">
+            <Label
+                Text="★"
+                FontSize="16"
+                TextColor="{StaticResource WarmAmber}"
+                HorizontalOptions="Center"
+                VerticalOptions="Center" />
+        </Border>
 
-                            <VerticalStackLayout Grid.Column="1" Spacing="0" VerticalOptions="Center">
-                                <Label
-                                    Text="{Binding WeakWordsCount, StringFormat='Review Weak Words ({0})'}"
-                                    Style="{StaticResource TitleMd}" />
-                                <Label
-                                    Text="Quick 2-minute SRS refresher"
-                                    Style="{StaticResource BodySm}" />
-                            </VerticalStackLayout>
+        <VerticalStackLayout Grid.Column="1" Spacing="0" VerticalOptions="Center">
+            <Label
+                Text="{Binding SavedWordsCount, StringFormat='Saved Words / Favorites ({0})'}"
+                Style="{StaticResource TitleMd}" />
+            <Label
+                Text="Bookmarked vocabulary from summaries"
+                Style="{StaticResource BodySm}" />
+        </VerticalStackLayout>
 
-                            <Label
-                                Grid.Column="2"
-                                Text="→"
-                                FontSize="18"
-                                FontAttributes="Bold"
-                                TextColor="{StaticResource Primary}"
-                                VerticalOptions="Center" />
-                        </Grid>
-                    </Border>
+        <Label
+            Grid.Column="2"
+            Text="→"
+            FontSize="18"
+            FontAttributes="Bold"
+            TextColor="{StaticResource Primary}"
+            VerticalOptions="Center" />
+    </Grid>
+</Border>
+
                 </VerticalStackLayout>
 
                 <Label

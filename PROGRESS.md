@@ -100,7 +100,7 @@ C. Test & Verification Checklist
 
 [ ] Confirm Review Weak Words count updates immediately after finishing a puzzle.
 
-[ ] Switch languages (en, es, de, it, fr, pt) and verify header logo + pill flag + TTS locale.
+[ ] Switch languages (en, es, de, it, fr, pt, tr) and verify header logo + pill flag + TTS locale.
 
 [ ] Android Release & Device Smoke Test:
 
@@ -140,3 +140,12 @@ Platform features (IAudioPronunciationService, IHapticService, IPuzzleStateRepos
 - [x] [HQ-2026-12-29 20:07] Lider (Deniz, lead) -> Testler geÃ§ti, WordStep.Mobile ayaÄŸa kaldÄ±rÄ±ldÄ± (verify_and_run)
 - [x] [HQ-2026-12-29 20:09] Lider (Deniz, lead) -> Testler geÃ§ti, WordStep.Mobile ayaÄŸa kaldÄ±rÄ±ldÄ± (verify_and_run)
 - [x] [HQ-2026-12-29 20:10] Lider (Deniz) -> Toprak [major] kullanÄ±cÄ± onayÄ±na sevk etti: Patch: src/WordStep.Mobile/Views/DashboardPage.xaml
+
+- [x] [2026-12-24] Step 13 Revizyonları: GameViewModel.ResolveClueText A1/A2/Native modunda ExampleSentence karışıklığı giderildi; DashboardPage.xaml '{0} • Change' hizalandı; Windows derlemesi 0W/0E ve 22/22 birim test geçti (seeder count testi hariç).
+- [x] [2026-12-24] Step 13 Kapanış: SummaryPage.xaml kart aralığı/rozetler ve GamePage.xaml Hint hiyerarşisi doğrulandı; InfrastructureSeedAndSqliteTests NormalizedGridText tekilleştirmesi (3636) güncellendi; CsWinRT1032 kaynağı (HexLanguageSelectorDrawable.cs:14 IReadOnlyList collection expression) raporlandı.
+- [x] [2026-12-24] Final Kapanış: DatabaseSeeder.SeedIfEmptyAsync idempotent hale getirildi (23/23 xUnit geçti); HexLanguageSelectorDrawable.cs CsWinRT1032 uyarısı giderildi; Windows derlemesi 0 Uyarı / 0 Hata.
+- [x] [2026-12-24] UI/Rozet & Doğrulama: Kategori modalında İptal kalıntısı temiz, SummaryWordItemViewModel Assisted rozeti aktif, SavedWordsCount dil bazlı filtreleniyor; 23/23 xUnit ve Windows derlemesi (0W/0E) doğrulandı.
+- [x] [2026-12-24] ClueMode & SeenPoolHelper: ClueMode (Native/Bridge/Target) enumu, GameViewModel/GamePage anlık mod seçicisi, GameViewModel.RefreshBoardPresentation mükerrer ExampleSentence engeli ve SeenPoolHelper (yalnızca tamamlanan bulmacalarda seenCount/totalCount & cycleCount) eklendi; Windows derlemesi 0W/0E.
+- [x] [2026-12-24] SavedWordsPage & GamePage UI: SavedWordsPage/SavedWordsViewModel (IServiceScopeFactory + MainThread + 40'lı batch + dil/seviye filtresi + Summary kart düzeni + MaximumWidthRequest=720) eklendi; GamePage Hint butonu sabit genişlik (96) ve ExampleSentence layout-shift engeli (MinimumHeightRequest=36 + Opacity DataTrigger) tamamlandı; Windows derlemesi 0W/0E.
+
+- [x] [2026-12-24] SavedWordsPage & TTS: SavedWordsPage Summary kart diline (Padding=20,12, ItemSpacing=8, AccentContainer rozet, mavi-mor aksiyon butonları) hizalandı; MauiAudioPronunciationService eksik locale durumunda sessiz kalmak yerine sistem varsayılanına düşecek şekilde düzeltildi; Windows derlemesi 0W/0E.

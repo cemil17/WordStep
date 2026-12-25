@@ -85,20 +85,23 @@ public sealed class BoardValidator
             return false;
         }
 
-        // Head and tail boundary caps: cell immediately before start and after end must be empty.
+              // Head and tail boundary caps: cell immediately before start and after end must be empty.
         int headRow = startRow - dRow;
         int headCol = startCol - dCol;
-        if (headRow >= 0 && headCol >= 0 && !IsEmptyCell(grid[(headRow * gridSize) + headCol]))
+        if (headRow >= 0 && headCol >= 0 && headRow < gridSize && headCol < gridSize &&
+            !IsEmptyCell(grid[(headRow * gridSize) + headCol]))
         {
             return false;
         }
 
         int tailRow = startRow + (dRow * word.Length);
         int tailCol = startCol + (dCol * word.Length);
-        if (tailRow < gridSize && tailCol < gridSize && !IsEmptyCell(grid[(tailRow * gridSize) + tailCol]))
+        if (tailRow >= 0 && tailCol >= 0 && tailRow < gridSize && tailCol < gridSize &&
+            !IsEmptyCell(grid[(tailRow * gridSize) + tailCol]))
         {
             return false;
         }
+
 
         int newCellCount = 0;
         bool prevOccupied = false;

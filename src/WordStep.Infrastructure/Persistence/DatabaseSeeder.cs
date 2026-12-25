@@ -1,12 +1,13 @@
 using System.Reflection;
+using System.Security.Cryptography;
+using System.Text;
 using System.Text.Json;
+using Microsoft.Maui.Storage;
 using WordStep.Domain.Entities;
 using WordStep.Domain.Interfaces;
 using WordStep.Infrastructure.Serialization;
-using Microsoft.Maui.Storage;
 
 namespace WordStep.Infrastructure.Persistence;
-
 
 /// <summary>
 /// Seeds the local SQLite database asynchronously from all embedded AOT-serializable seed_*.json resources.
@@ -32,28 +33,29 @@ public sealed class DatabaseSeeder(IWordRepository wordRepository)
             }
 
             List<Word> uniqueSeedWords = seedWords
+                .OrderBy(static w => (w.LanguageCode ?? "en").Trim(), StringComparer.OrdinalIgnoreCase)
+                .ThenBy(static w => (w.NormalizedGridText ?? w.Text ?? string.Empty).Trim(), StringComparer.OrdinalIgnoreCase)
                 .DistinctBy(static w => (
                     Lang: (w.LanguageCode ?? "en").Trim().ToLowerInvariant(),
-                    Text: (w.Text ?? string.Empty).Trim().ToUpperInvariant()))
+                    Key: !string.IsNullOrWhiteSpace(w.NormalizedGridText)
+                        ? w.NormalizedGridText.Trim().ToUpperInvariant()
+                        : (w.Text ?? string.Empty).Trim().ToUpperInvariant()))
                 .ToList();
 
-            string currentSignature = string.Join('|', uniqueSeedWords
-                .GroupBy(static w => (w.LanguageCode ?? "en").Trim().ToLowerInvariant())
-                .OrderBy(static g => g.Key, StringComparer.OrdinalIgnoreCase)
-                .Select(static g => $"{g.Key}:{g.Count()}"));
-
+            string currentSignature = ComputeSeedSignature(uniqueSeedWords);
             string lastSignature = TryGetPreference(SeedSignaturePreferenceKey);
             int existingCount = await wordRepository.GetCountAsync(cancellationToken).ConfigureAwait(false);
 
-            if (existingCount >= uniqueSeedWords.Count &&
-                string.Equals(lastSignature, currentSignature, StringComparison.OrdinalIgnoreCase))
+            if (existingCount > 0 &&
+                string.Equals(lastSignature, currentSignature, StringComparison.Ordinal))
             {
                 return 0;
             }
 
             await wordRepository.UpsertRangeAsync(uniqueSeedWords, cancellationToken).ConfigureAwait(false);
             TrySetPreference(SeedSignaturePreferenceKey, currentSignature);
-            return Math.Max(0, uniqueSeedWords.Count - existingCount);
+            int afterCount = await wordRepository.GetCountAsync(cancellationToken).ConfigureAwait(false);
+            return Math.Max(0, afterCount - existingCount);
         }
         finally
         {
@@ -101,7 +103,8 @@ public sealed class DatabaseSeeder(IWordRepository wordRepository)
                 {
                     word.LanguageCode = inferredLang;
                 }
-                else if (word.LanguageCode == "en" && inferredLang != "en")
+                else if (string.Equals(word.LanguageCode, "en", StringComparison.OrdinalIgnoreCase) &&
+                         !string.Equals(inferredLang, "en", StringComparison.OrdinalIgnoreCase))
                 {
                     word.LanguageCode = inferredLang;
                 }
@@ -111,6 +114,26 @@ public sealed class DatabaseSeeder(IWordRepository wordRepository)
         }
 
         return allWords;
+    }
+
+    private static string ComputeSeedSignature(IReadOnlyList<Word> words)
+    {
+        IEnumerable<string> lines = words
+            .OrderBy(static w => (w.LanguageCode ?? "en").Trim(), StringComparer.OrdinalIgnoreCase)
+            .ThenBy(static w => (w.Text ?? string.Empty).Trim(), StringComparer.OrdinalIgnoreCase)
+            .Select(static w =>
+                $"{(w.LanguageCode ?? "en").Trim().ToLowerInvariant()}|" +
+                $"{(w.Text ?? string.Empty).Trim().ToUpperInvariant()}|" +
+                $"{(w.NormalizedGridText ?? string.Empty).Trim().ToUpperInvariant()}|" +
+                $"{(w.Meaning ?? string.Empty).Trim()}|" +
+                $"{(w.TargetClue ?? string.Empty).Trim()}|" +
+                $"{(w.ExampleSentence ?? string.Empty).Trim()}|" +
+                $"{(int)w.Level}|" +
+                $"{(w.Category ?? string.Empty).Trim()}");
+
+        byte[] bytes = Encoding.UTF8.GetBytes(string.Join('\n', lines));
+        byte[] hash = SHA256.HashData(bytes);
+        return $"{words.Count}:{Convert.ToHexString(hash)[..16]}";
     }
 
     private static string InferLanguageCodeFromResourceName(string resourceName)

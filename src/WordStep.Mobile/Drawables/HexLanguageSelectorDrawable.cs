@@ -10,7 +10,7 @@ public sealed record HexLanguageItem(
 
 public sealed class HexLanguageSelectorDrawable : IDrawable
 {
-    public static readonly IReadOnlyList<HexLanguageItem> DefaultLanguages =
+    public static readonly IReadOnlyList<HexLanguageItem> DefaultLanguages = (HexLanguageItem[])
     [
         new("en", "EN", "English", "flag_gb.svg"),
         new("es", "ES", "Español", "flag_es.svg"),

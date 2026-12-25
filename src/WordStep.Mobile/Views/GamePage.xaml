@@ -5,6 +5,7 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:vm="clr-namespace:WordStep.Mobile.ViewModels"
     x:DataType="vm:GameViewModel"
+    BackgroundColor="#F8F9FA"
     Shell.NavBarIsVisible="False">
 
     <ContentPage.Resources>
@@ -105,6 +106,8 @@
                 Grid.Column="4"
                 Text="{Binding HintButtonText, StringFormat='💡 {0}'}"
                 Style="{StaticResource HintAmberButtonStyle}"
+                WidthRequest="96"
+                MinimumWidthRequest="96"
                 Command="{Binding UseHintCommand}"
                 VerticalOptions="Center" />
         </Grid>
@@ -151,24 +154,36 @@
                         Command="{Binding PreviousClueCommand}" />
 
                     <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" Spacing="2">
-    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="6" HorizontalOptions="Center">
-        <Label
-            Grid.Column="0"
-            Text="{Binding ActiveClueHeader}"
-            Style="{StaticResource LabelLg}"
-            TextColor="{StaticResource Primary}"
-            VerticalOptions="Start" />
-        <Label
-            Grid.Column="1"
-            Text="{Binding ActiveClueMeaning}"
-            Style="{StaticResource BodySm}"
-            TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
-            LineBreakMode="WordWrap"
-            MaxLines="3"
-            VerticalOptions="Start" />
-    </Grid>
-</VerticalStackLayout>
-
+                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="6" HorizontalOptions="Center">
+                            <Label
+                                Grid.Column="0"
+                                Text="{Binding ActiveClueHeader}"
+                                Style="{StaticResource LabelLg}"
+                                TextColor="{StaticResource Primary}"
+                                VerticalOptions="Start" />
+                            <Label
+                                Grid.Column="1"
+                                Text="{Binding ActiveClueMeaning}"
+                                Style="{StaticResource BodySm}"
+                                TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
+                                LineBreakMode="WordWrap"
+                                MaxLines="3"
+                                VerticalOptions="Start" />
+                            <Button
+                                Grid.Column="2"
+                                Text="{Binding ClueModeLabel}"
+                                FontSize="10"
+                                FontAttributes="Bold"
+                                Padding="8,2"
+                                HeightRequest="24"
+                                MinimumHeightRequest="24"
+                                CornerRadius="12"
+                                BackgroundColor="{StaticResource PrimaryContainer}"
+                                TextColor="{StaticResource OnPrimaryContainer}"
+                                Command="{Binding CycleClueModeCommand}"
+                                VerticalOptions="Start" />
+                        </Grid>
+                    </VerticalStackLayout>
 
                     <Button
                         Grid.Column="2"
@@ -186,10 +201,16 @@
                 </Grid>
 
                 <Border
-                    IsVisible="{Binding HasActiveHintSentence}"
+                    MinimumHeightRequest="36"
+                    Opacity="0"
                     BackgroundColor="{StaticResource AccentContainer}"
                     StrokeShape="RoundRectangle 8"
                     Padding="10,6">
+                    <Border.Triggers>
+                        <DataTrigger TargetType="Border" Binding="{Binding HasActiveHintSentence}" Value="True">
+                            <Setter Property="Opacity" Value="1" />
+                        </DataTrigger>
+                    </Border.Triggers>
                     <Label
                         Text="{Binding ActiveHintSentence}"
                         Style="{StaticResource BodySm}"

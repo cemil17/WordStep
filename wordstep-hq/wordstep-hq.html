@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="tr">
 
 <head>
@@ -561,6 +561,7 @@
         const $ = id => document.getElementById(id), V = (x, y, z) => new THREE.Vector3(x, y, z), rnd = (a, b) => a + Math.random() * (b - a), sec_ = a => a[Math.random() * a.length | 0];
 
         let BRIDGE_URL = 'http://127.0.0.1:5579/';
+        window.__skipNextBridgeContext = false;
 
         async function resolveBridgeUrl() {
             try {
@@ -822,6 +823,7 @@
                 log(p.ad + { work: ' masasında çalışmaya başladı', meet: ' toplantıya katıldı', break: ' mola verdi', stroll: ' yürüyüş yapıyor' }[p.mode]);
             }
             function update(p, dt, t) {
+                if (p === sel) return;
                 const g = p.g, walk = p.mode === 'walk';
                 if (walk) {
                     const h = p.path[0], d = h.v.clone().sub(g.position), l = d.length(), step = 4 * dt;
@@ -847,7 +849,7 @@
             function fly(pos, target) { tween = { p: camera.position.clone(), t: controls.target.clone(), pos, target, k: 0 } }
             function select(p) {
                 sel = p; follow = true; last.copy(p.g.position); $('sag').style.display = 'block'; $('gorev').value = ''; $('aiCevap').style.display = 'none'; $('sil').textContent = 'Çalışanı Sil';
-                const tg = p.g.position.clone().setY(1.5); fly(tg.clone().add(polar(Math.atan2(-tg.x, -tg.z) + .35, 11, 8)), tg); ui();
+                const tg = p.g.position.clone().setY(1.5); fly(tg.clone().add(polar(Math.atan2(-tg.x, -tg.z) + .35, 11, 8)), tg); ui(); renderApprovals();
             }
             function close() { sel = null; follow = false; $('sag').style.display = 'none'; ui() }
             function ui() {
@@ -1083,15 +1085,15 @@
                 security: 'security',
                 design: 'design',
                 radar: 'radar',
-                publish: 'lead'
+                publish: 'design'
             };
 
             const ROLE_CAPABILITIES = {
-                lead: ['assign_tasks', 'sync_state', 'append_note', 'apply_patch', 'run_tests', 'verify_and_run'],
-                frontend: ['assign_tasks', 'append_note', 'apply_patch', 'add_button'],
+                lead: ['assign_tasks', 'sync_state', 'append_note', 'apply_patch', 'create_file', 'run_tests', 'verify_and_run'],
+                frontend: ['assign_tasks', 'append_note', 'apply_patch', 'create_file', 'add_button'],
                 qa: ['run_tests', 'append_note', 'apply_patch'],
                 security: ['append_note', 'apply_patch'],
-                design: ['append_note', 'apply_patch', 'add_button'],
+                design: ['append_note', 'apply_patch', 'create_file', 'add_button'],
                 radar: ['append_note']
             };
 
@@ -1102,20 +1104,29 @@
             }
 
             function extractPlanJson(rawText) {
+                const tryParse = (candidate) => {
+                    try { return JSON.parse(candidate); } catch { }
+                    try {
+                        const sanitized = candidate.replace(/[\u0000-\u001F]+/g, ch => ch === '\n' ? '\\n' : ch === '\r' ? '' : ch === '\t' ? '\\t' : '');
+                        return JSON.parse(sanitized);
+                    } catch { return null; }
+                };
+
                 const fenced = rawText.match(/```(?:json)?\s*([\s\S]*?)```/i);
                 if (fenced) {
-                    try { return JSON.parse(fenced[1].trim()); } catch { }
+                    const parsed = tryParse(fenced[1].trim());
+                    if (parsed) return parsed;
                 }
                 const start = rawText.indexOf('{');
                 const end = rawText.lastIndexOf('}');
                 if (start !== -1 && end > start) {
-                    try { return JSON.parse(rawText.slice(start, end + 1)); } catch { }
+                    return tryParse(rawText.slice(start, end + 1));
                 }
                 return null;
             }
 
             function extractTargetFileFromQuestion(text, knownFiles = []) {
-                const match = String(text || '').match(/([a-zA-Z0-9_.-]+\.(?:xaml\.cs|xaml|cs|csproj|json|md|ps1|html))/i);
+                const match = String(text || '').match(/([a-zA-Z0-9_.-]+\.(?:xaml\.cs|xaml|cs|csproj|json|md|ps1|html|svg))/i);
                 if (!match) return '';
                 const name = match[1].toLowerCase();
                 const found = knownFiles.find(f => String(f).toLowerCase().endsWith('\\' + name) || String(f).toLowerCase().endsWith('/' + name) || String(f).toLowerCase() === name);
@@ -1172,7 +1183,6 @@
                         majorBtn.style.cssText = 'padding:4px 8px;font-size:11px;background:#fef3c7;color:#92400e';
                         majorBtn.textContent = 'Lider: major → Kullanıcıya Sun';
                         majorBtn.onclick = () => executeApproval(idx, 'lead_major');
-
                         row.append(minorBtn, majorBtn);
                     } else {
                         const okBtn = document.createElement('button');
@@ -1242,6 +1252,50 @@
                 return true;
             }
 
+            // --- FIFO Kuyruk & Bekleme ---
+            let assignedTaskQueue = Promise.resolve();
+            const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+            const MAX_AUTO_ASSIGNMENTS = 2;
+
+            function enqueueAssignedTask(member, taskText, opts = {}) {
+                assignedTaskQueue = assignedTaskQueue
+                    .catch(() => { })
+                    .then(async () => {
+                        const delayMs = opts.delayMs ?? Math.round(rnd(3000, 5000));
+                        log(`${member.ad} için kuyruk bekleniyor (${(delayMs / 1000).toFixed(1)} sn)...`);
+                        await sleep(delayMs);
+                        await runAssignedTaskForMember(member, taskText, opts);
+                    });
+                return assignedTaskQueue;
+            }
+
+            async function runAssignedTaskForMember(member, taskText, opts = {}) {
+                if (!member || !taskText) return;
+                const apiKey = ($('apiKeyInput').value || '').trim();
+                if (!apiKey) {
+                    log(`${member.ad} için otomatik görev başlatılamadı (API Key yok).`);
+                    return;
+                }
+
+                const prevSel = sel;
+                const prevSkipContext = window.__skipNextBridgeContext;
+                sel = member;
+                window.__skipNextBridgeContext = opts.skipBridgeContext !== false;
+
+                log(`${member.ad} atanan görevi çalıştırıyor: "${taskText}"`);
+                $('aiSoru').value =
+                    `Sana verilen görev: "${taskText}". ` +
+                    `Ekstra MD/repo taraması yapma. Görevi tamamlamak için tek bir somut JSON aksiyonu üret ` +
+                    `(create_file / apply_patch / append_note / run_tests). verifyBuild mutlaka false olsun.`;
+
+                try {
+                    await $('aiForm').onsubmit({ preventDefault: () => { } });
+                } finally {
+                    window.__skipNextBridgeContext = prevSkipContext;
+                    sel = prevSel;
+                }
+            }
+
             async function executeApproval(idx, mode = 'user_approve') {
                 const item = pendingApprovals[idx];
                 if (!item || window.isExecutingApproval) return;
@@ -1272,14 +1326,34 @@
 
                     if (item.kind === 'assignments') {
                         let count = 0;
-                        for (const a of item.assignments) {
-                            if (applyMemberTask(item.sender, a.name, a.task)) count++;
+                        const assignedTargets = [];
+                        const list = (item.assignments || []).slice(0, MAX_AUTO_ASSIGNMENTS);
+                        const skipped = (item.assignments || []).slice(MAX_AUTO_ASSIGNMENTS);
+
+                        for (const a of list) {
+                            if (applyMemberTask(item.sender, a.name, a.task)) {
+                                count++;
+                                const mate = people.find(p => p !== item.sender && p.ad.toLocaleLowerCase('tr').includes(String(a.name || '').toLocaleLowerCase('tr')));
+                                if (mate) assignedTargets.push({ mate, task: a.task });
+                            }
                         }
+
+                        if (skipped.length) {
+                            log(`Kota koruması: ${skipped.length} fazla atama sonraki tura bırakıldı.`);
+                        }
+
                         if (item.taskId) {
                             upsertUserTask({ id: item.taskId, assignee: item.actor, title: item.title, tier: item.tier, status: 'assigned' });
                         }
                         ui(); save();
-                        log(`${count} görev onaylandı ve dağıtıldı`);
+                        log(`${count} görev onaylandı ve seri kuyruğa alındı`);
+
+                        assignedTargets.forEach((t, i) => {
+                            enqueueAssignedTask(t.mate, t.task, {
+                                delayMs: i === 0 ? 3000 : 4500,
+                                skipBridgeContext: true
+                            });
+                        });
                     } else if (item.kind === 'action') {
                         const isLeadMinor = (mode === 'lead_minor');
                         const isUserApprove = (mode === 'user_approve');
@@ -1287,7 +1361,7 @@
                         const reqPayload = {
                             ...item.payload,
                             actor: isLeadMinor ? 'Deniz' : item.actor,
-                            role: isLeadMinor || isUserApprove ? 'lead' : item.role,
+                            role: 'lead',
                             tier: isLeadMinor ? 'minor' : (item.tier || 'major'),
                             approvedByLead: true,
                             approvedByUser: isUserApprove
@@ -1295,6 +1369,8 @@
 
                         if (reqPayload.action === 'apply_patch') {
                             reqPayload.verifyBuild = isLeadMinor ? true : Boolean(item.payload.verifyBuild);
+                        } else if (reqPayload.action === 'create_file') {
+                            reqPayload.verifyBuild = false;
                         }
 
                         const data = await runBridge(reqPayload);
@@ -1350,6 +1426,11 @@
                 const caps = ROLE_CAPABILITIES[role] || ['append_note'];
                 let queued = 0;
 
+                const resolveStage = (tier) => {
+                    if (!isLead) return 'lead_review';
+                    return tier === 'minor' ? 'user_approval' : 'user_approval';
+                };
+
                 const pushCard = (entry) => {
                     const taskId = 'task-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6);
                     entry.taskId = taskId;
@@ -1384,7 +1465,7 @@
                 for (const act of actions) {
                     const type = String(act?.type || '');
                     const tier = String(act?.tier || (isLead ? 'major' : 'minor')).toLowerCase() === 'minor' ? 'minor' : 'major';
-                    const stage = isLead ? (tier === 'minor' ? 'lead_review' : 'user_approval') : 'lead_review';
+                    const stage = resolveStage(tier);
 
                     if (type === 'apply_patch' && caps.includes('apply_patch')) {
                         const file = String(act.file || '');
@@ -1436,9 +1517,9 @@
                     } else if (type === 'sync_state' && caps.includes('sync_state')) {
                         pushCard({
                             kind: 'action',
-                            stage: 'user_approval',
+                            stage: isLead ? 'user_approval' : 'lead_review',
                             tier: 'minor',
-                            approvedByLead: true,
+                            approvedByLead: isLead,
                             actor: sender.ad,
                             role,
                             title: 'MD -> JSON senkronu',
@@ -1459,17 +1540,36 @@
                             payload: { action: 'add_button', actor: sender.ad, file }
                         });
                     } else if (type === 'append_note' && caps.includes('append_note')) {
-                        pushCard({
-                            kind: 'action',
-                            stage,
-                            tier: 'minor',
-                            approvedByLead: isLead,
-                            actor: sender.ad,
-                            role,
-                            title: `${act.file || 'PROGRESS.md'} notu`,
-                            detail: String(act.line || '').slice(0, 80),
-                            payload: { action: 'append_note', file: String(act.file || 'PROGRESS.md'), line: String(act.line || '') }
-                        });
+                        const line = String(act.line || '').trim();
+                        if (line) {
+                            pushCard({
+                                kind: 'action',
+                                stage,
+                                tier: 'minor',
+                                approvedByLead: isLead,
+                                actor: sender.ad,
+                                role,
+                                title: `${act.file || 'PROGRESS.md'} notu`,
+                                detail: line.slice(0, 80),
+                                payload: { action: 'append_note', file: String(act.file || 'PROGRESS.md'), line }
+                            });
+                        }
+                    } else if (type === 'create_file' && caps.includes('create_file')) {
+                        const file = String(act.file || '').trim();
+                        const content = String(act.content || '');
+                        if (file && content.trim()) {
+                            pushCard({
+                                kind: 'action',
+                                stage,
+                                tier: 'major',
+                                approvedByLead: isLead,
+                                actor: sender.ad,
+                                role,
+                                title: `Yeni dosya: ${file}`,
+                                detail: `${role} · ${content.trim().slice(0, 80)}`,
+                                payload: { action: 'create_file', file, content }
+                            });
+                        }
                     }
                 }
 
@@ -1502,46 +1602,53 @@
                 let repoContextText = '';
                 let manifestSummaryText = '';
                 let fileSnippetText = '';
-                let targetFile = '';
+                let targetFile = extractTargetFileFromQuestion(soru, []);
+                const skipContext = Boolean(window.__skipNextBridgeContext) && !targetFile;
 
-                try {
-                    const ctxCtrl = new AbortController();
-                    const ctxTimer = setTimeout(() => ctxCtrl.abort(), 4000);
+                if (!skipContext) {
                     try {
-                        const ctxRes = await fetch(BRIDGE_URL, {
-                            method: 'POST',
-                            headers: { 'Content-Type': 'application/json; charset=utf-8' },
-                            body: JSON.stringify({ action: 'get_context', role }),
-                            signal: ctxCtrl.signal
-                        });
-                        const ctxData = await ctxRes.json().catch(() => ({}));
-                        if (ctxRes.ok && ctxData.ok !== false) {
-                            const files = Array.isArray(ctxData.files) ? ctxData.files : [];
-                            if (files.length) repoContextText = files.slice(0, 40).join('\n');
-                            if (ctxData.manifestSummary) manifestSummaryText = String(ctxData.manifestSummary);
+                        const ctxCtrl = new AbortController();
+                        const ctxTimer = setTimeout(() => ctxCtrl.abort(), 4000);
+                        try {
+                            const ctxRes = await fetch(BRIDGE_URL, {
+                                method: 'POST',
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' },
+                                body: JSON.stringify({ action: 'get_context', role }),
+                                signal: ctxCtrl.signal
+                            });
+                            const ctxData = await ctxRes.json().catch(() => ({}));
+                            if (ctxRes.ok && ctxData.ok !== false) {
+                                const files = Array.isArray(ctxData.files) ? ctxData.files : [];
+                                if (files.length) repoContextText = files.slice(0, 40).join('\n');
+                                if (ctxData.manifestSummary) manifestSummaryText = String(ctxData.manifestSummary);
 
-                            targetFile = extractTargetFileFromQuestion(soru, files);
-                            if (targetFile) {
-                                const snipRes = await fetch(BRIDGE_URL, {
-                                    method: 'POST',
-                                    headers: { 'Content-Type': 'application/json; charset=utf-8' },
-                                    body: JSON.stringify({ action: 'get_context', role, file: targetFile, startLine: 1, lineCount: 220 }),
-                                    signal: ctxCtrl.signal
-                                });
-                                const snipData = await snipRes.json().catch(() => ({}));
-                                if (snipRes.ok && snipData?.snippet) fileSnippetText = String(snipData.snippet);
+                                targetFile = extractTargetFileFromQuestion(soru, files);
+                                if (targetFile) {
+                                    const snipRes = await fetch(BRIDGE_URL, {
+                                        method: 'POST',
+                                        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+                                        body: JSON.stringify({ action: 'get_context', role, file: targetFile, startLine: 1, lineCount: 220 }),
+                                        signal: ctxCtrl.signal
+                                    });
+                                    const snipData = await snipRes.json().catch(() => ({}));
+                                    if (snipRes.ok && snipData?.snippet) fileSnippetText = String(snipData.snippet);
+                                }
                             }
+                        } finally {
+                            clearTimeout(ctxTimer);
                         }
-                    } finally {
-                        clearTimeout(ctxTimer);
+                    } catch (ctxErr) {
+                        console.warn('bridge get_context atlandı:', ctxErr?.message || ctxErr);
                     }
-                } catch (ctxErr) {
-                    console.warn('bridge get_context atlandı:', ctxErr?.message || ctxErr);
                 }
 
                 const gorevOzeti = isLead
-                    ? (depObj?.tasks || []).map(t => `${t.done ? '[x] TAMAMLANDI:' : '[ ] AÇIK:'} ${t.text}`).join('\n')
+                    ? hqState.departments.map(d => {
+                        const open = (d.tasks || []).filter(t => !t.done).map(t => `  - [ ] AÇIK: ${t.text}`).join('\n');
+                        return `### ${d.name} (Lider: ${d.lead})\n${open || '  - Açık görev yok'}`;
+                    }).join('\n\n')
                     : `Aktif görevi: ${sel.task || sel.is}`;
+
                 const tumDepartmanlar = isLead
                     ? hqState.departments.map(d => `- ${d.name}: %${d.progress} (${d.doneCount}/${d.total} tamamlandı, ${d.openCount} açık)`).join('\n')
                     : `- ${depObj?.name || DEPS[sel.dep]}: %${depObj?.progress ?? 0}`;
@@ -1552,10 +1659,15 @@
                     .join('\n');
 
                 const caps = (ROLE_CAPABILITIES[role] || ['append_note']).join(', ');
+
                 const roleRule = isLead
-                    ? 'Ekip lideri (lead) olarak tüm katmanları gözet, alt ajan işlerini minor/major olarak değerlendir; yalnızca minor işlerde kullanıcıya sormadan test+onay+ayağa kaldırma öner.'
-                    : `Rolün "${role}". Kendi klasörlerindeki tüm dosyalara erişebilirsin; ancak projeyi ayağa kaldıramaz ve doğrudan kullanıcıya onay gönderemezsin (verifyBuild=false). İşini lider (Deniz) onayına sun.`;
-                const planInstruction = `\nEğer aksiyon öneriyorsan yanıtın sonuna tek bir JSON blok ekle (yetkilerin: ${caps}, tier: "minor" | "major"):\n\`\`\`json\n{"assignments":[{"name":"KişiAdı","task":"Kısa görev"}],"actions":[{"type":"apply_patch","tier":"minor","file":"...","search":"...","replace":"...","verifyBuild":false}]}\n\`\`\``;
+                    ? `Ekip lideri (Deniz) olarak tüm departmanlardaki açık görevleri ([ ] AÇIK) incele ve kullanıcının doğal dil isteğine göre EN UYGUN ekip arkadaşını kendin seç.
+Yanıtında:
+1) Kimi ve hangi açık görevi neden seçtiğini 1-2 cümleyle açıkla.
+2) JSON bloğunda "assignments" ile o kişiye net bir görev ata; gerekirse "actions" içinde dosya/not aksiyonu öner.`
+                    : `Rolün "${role}". Sana atanan aktif görevi ("${sel.task || sel.is}") yerine getir; ilgili dosyayı okuyup somut bir aksiyon (create_file / apply_patch / append_note / run_tests) öner. verifyBuild her zaman false olmalı; işini Deniz'in onayına sun.`;
+
+                const planInstruction = `\nEğer aksiyon öneriyorsan yanıtın sonuna tek bir JSON blok ekle (yetkilerin: ${caps}, tier: "minor" | "major"):\n\`\`\`json\n{"assignments":[{"name":"KişiAdı","task":"Kısa görev"}],"actions":[{"type":"create_file","tier":"major","file":"docs/design/dashboard-redesign.svg","content":"<svg ...></svg>"}]}\n\`\`\``;
 
                 $('aiBtn').disabled = true;
                 $('aiBtn').textContent = 'Düşünüyor...';
@@ -1566,10 +1678,10 @@
 ${roleRule}
 
 [Repo Klasör Envanteri (repo-manifest.json)]
-${manifestSummaryText || 'Manifest özeti alınamadı.'}
+${manifestSummaryText || (skipContext ? 'Otomatik görev modunda atlandı.' : 'Manifest özeti alınamadı.')}
 
 [Rol Kapsamındaki Dosyalar]
-${repoContextText || 'Köprü bağlamı alınamadı; departman MD özetini kullan.'}
+${repoContextText || (skipContext ? 'Otomatik görev modunda atlandı.' : 'Köprü bağlamı alınamadı; departman MD özetini kullan.')}
 
 ${targetFile && fileSnippetText ? `[Hedef Dosya Kesiti: ${targetFile}]\n${fileSnippetText}\n` : ''}
 [Bağlam]
@@ -1587,10 +1699,10 @@ ${uyarilar || 'Yok'}
 Kullanıcı sorusu: ${soru}${planInstruction}`;
 
                 const models = [
-                    'models/gemini-3.5-flash',
-                    'models/gemini-3.8-flash',
-                    'models/gemini-3.5-flash-lite'
+                    'models/gemini-3.5-flash-lite',
+                    'models/gemini-2.5-flash-lite'
                 ];
+
                 const attemptTimeoutMs = 14000;
 
                 try {
@@ -1603,7 +1715,7 @@ Kullanıcı sorusu: ${soru}${planInstruction}`;
                         for (let attempt = 0; attempt < 2; attempt++) {
                             if (attempt > 0) {
                                 $('aiCevap').textContent = `${sel.ad} yoğunluk nedeniyle tekrar deniyor (${modelLabel}, #${attempt + 1})...`;
-                                await new Promise(r => setTimeout(r, 1500 * attempt));
+                                await sleep(1500 * attempt);
                             } else {
                                 $('aiCevap').textContent = `${sel.ad} (${modelLabel}) yanıt bekliyor...`;
                             }

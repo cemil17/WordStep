@@ -77,7 +77,9 @@ public sealed partial class SummaryViewModel : ObservableObject
 
         _completedLevel = summary.Level;
         _completedCategory = summary.Category;
-        _completedLanguageCode = Preferences.Get(SelectedLanguagePreferenceKey, "en");
+        _completedLanguageCode = string.IsNullOrWhiteSpace(summary.LanguageCode)
+            ? TryGetSavedLanguagePreference()
+            : summary.LanguageCode.Trim().ToLowerInvariant();
 
         string langBadge = string.IsNullOrWhiteSpace(_completedLanguageCode)
             ? "EN"
@@ -145,14 +147,7 @@ public sealed partial class SummaryViewModel : ObservableObject
 
         if (item.IsBookmarked)
         {
-            // Flag saved word for the 20% SRS review pool.
-            progress.MistakeCount = Math.Max(1, progress.MistakeCount);
             progress.NextReviewAtUtc = DateTimeOffset.UtcNow;
-        }
-        else
-        {
-            progress.MistakeCount = 0;
-            progress.MasteryLevel = Math.Max(1, progress.MasteryLevel);
         }
 
         await _progressRepository.SaveAsync(progress).ConfigureAwait(true);
@@ -181,7 +176,7 @@ public sealed partial class SummaryViewModel : ObservableObject
                 LanguageCode = _completedLanguageCode
             }).ConfigureAwait(true);
 
-            _sessionService.StartNewPuzzle(nextPuzzle);
+            _sessionService.StartNewPuzzle(nextPuzzle, _completedLanguageCode);
             await Shell.Current.GoToAsync($"//{nameof(DashboardPage)}/{nameof(GamePage)}").ConfigureAwait(true);
         }
         finally
@@ -195,5 +190,17 @@ public sealed partial class SummaryViewModel : ObservableObject
     {
         await _audioService.StopAsync().ConfigureAwait(true);
         await Shell.Current.GoToAsync($"//{nameof(DashboardPage)}").ConfigureAwait(true);
+    }
+
+    private static string TryGetSavedLanguagePreference()
+    {
+        try
+        {
+            return Preferences.Get(SelectedLanguagePreferenceKey, "en");
+        }
+        catch (NotImplementedException)
+        {
+            return "en";
+        }
     }
 }

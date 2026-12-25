@@ -40,6 +40,9 @@ public sealed class SummaryWordItemViewModel : INotifyPropertyChanged
     public string LanguageBadge { get; init; } = "EN";
     public bool UsedAssistance { get; init; }
 
+    public bool HasAssistanceBadge => UsedAssistance;
+    public string AssistanceBadgeText => UsedAssistance ? "Assisted" : string.Empty;
+
     public bool IsBookmarked
     {
         get => _isBookmarked;

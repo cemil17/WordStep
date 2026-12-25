@@ -39,11 +39,14 @@ public sealed class MauiAudioPronunciationService : IAudioPronunciationService, 
                     string.Equals(l.Language, normalizedLang, StringComparison.OrdinalIgnoreCase) ||
                     l.Language.StartsWith($"{normalizedLang}-", StringComparison.OrdinalIgnoreCase));
 
+            if (selectedLocale is null)
+            {
+                System.Diagnostics.Debug.WriteLine($"[TTS] Locale not installed for '{normalizedLang}' ({preferredTag}); falling back to system default.");
+            }
+
             SpeechOptions options = new()
             {
-                Locale = selectedLocale,
-                Pitch = 1.0f,
-                Volume = 1.0f
+                Locale = selectedLocale
             };
 
             await TextToSpeech.Default

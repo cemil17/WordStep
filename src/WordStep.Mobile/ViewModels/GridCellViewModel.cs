@@ -17,7 +17,7 @@ public sealed partial class GridCellViewModel : ObservableObject
     private static readonly Color ErrorBorder = Color.FromArgb("#E53935");
     private static readonly Color ErrorText = Color.FromArgb("#B71C1C");
     private static readonly Color ActiveRowBg = Color.FromArgb("#E6ECFF");
-    private static readonly Color ActiveRowBorder = Color.FromArgb("#DEE0FF");
+    private static readonly Color ActiveRowBorder = Color.FromArgb("#7986CB");
     private static readonly Color DefaultBg = Colors.White;
     private static readonly Color DefaultBorder = Color.FromArgb("#E2E1F1");
     private static readonly Color DefaultText = Color.FromArgb("#191B26");

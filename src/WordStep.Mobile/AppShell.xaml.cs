@@ -10,5 +10,6 @@ public partial class AppShell : Shell
 
         Routing.RegisterRoute(nameof(GamePage), typeof(GamePage));
         Routing.RegisterRoute(nameof(SummaryPage), typeof(SummaryPage));
+        Routing.RegisterRoute(nameof(SavedWordsPage), typeof(SavedWordsPage));
     }
 }

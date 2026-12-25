@@ -17,7 +17,7 @@ public partial class DashboardPage : ContentPage
         BindingContext = _viewModel;
 
         HookImageDiagnostics();
-        ApplyUnpackagedFlagSources();
+        ApplyFlagSources();
     }
 
     protected override async void OnAppearing()
@@ -27,7 +27,7 @@ public partial class DashboardPage : ContentPage
         _viewModel.PropertyChanged -= OnViewModelPropertyChanged;
         _viewModel.PropertyChanged += OnViewModelPropertyChanged;
 
-        ApplyUnpackagedFlagSources();
+        ApplyFlagSources();
 
         if (_isLoading)
         {
@@ -38,7 +38,7 @@ public partial class DashboardPage : ContentPage
         try
         {
             await _viewModel.InitializeAsync().ConfigureAwait(true);
-            ApplyUnpackagedFlagSources();
+            ApplyFlagSources();
         }
         catch
         {
@@ -58,7 +58,6 @@ public partial class DashboardPage : ContentPage
 
     private void HookImageDiagnostics()
     {
-#if WINDOWS
         Image?[] images =
         [
             LogoImage,
@@ -82,7 +81,6 @@ public partial class DashboardPage : ContentPage
             image.Loaded -= OnImageLoaded;
             image.Loaded += OnImageLoaded;
         }
-#endif
     }
 
     private void OnImageLoaded(object? sender, EventArgs e)
@@ -93,9 +91,8 @@ public partial class DashboardPage : ContentPage
         }
     }
 
-    private void ApplyUnpackagedFlagSources()
+    private void ApplyFlagSources()
     {
-#if WINDOWS
         string baseDir = AppContext.BaseDirectory;
         int[] scaleCandidates = BuildScaleCandidates(DeviceDisplay.Current.MainDisplayInfo.Density);
 
@@ -118,24 +115,15 @@ public partial class DashboardPage : ContentPage
                 continue;
             }
 
-            string? resolvedPath = ResolveRasterizedImagePath(baseDir, baseName, scaleCandidates);
-            if (!string.IsNullOrWhiteSpace(resolvedPath))
-            {
-                ApplyFileSourceIfChanged(control, resolvedPath);
-            }
-            else
-            {
-                Debug.WriteLine($"[WordStep.Image] Missing {baseName} in {baseDir}");
-            }
+            ImageSource source = ResolvePlatformImageSource(baseDir, baseName, scaleCandidates);
+            ApplySourceIfChanged(control, source);
         }
 
         UpdateSelectedLanguageFlag(baseDir, scaleCandidates);
-#endif
     }
 
     private void UpdateSelectedLanguageFlag(string baseDir, int[] scaleCandidates)
     {
-#if WINDOWS
         if (SelectedLanguageFlagImage is null)
         {
             return;
@@ -154,32 +142,37 @@ public partial class DashboardPage : ContentPage
             _ => string.Empty,
         };
 
-        Debug.WriteLine($"[WordStep.Image] SelectedLanguageCode='{code}' -> '{baseName}'");
-
         if (string.IsNullOrEmpty(baseName))
         {
             SelectedLanguageFlagImage.Source = null;
             return;
         }
 
-        string? resolvedPath = ResolveRasterizedImagePath(baseDir, baseName, scaleCandidates);
-        if (!string.IsNullOrWhiteSpace(resolvedPath))
-        {
-            SelectedLanguageFlagImage.Source = null;
-            SelectedLanguageFlagImage.Source = ImageSource.FromFile(resolvedPath);
-        }
-#endif
+        ImageSource source = ResolvePlatformImageSource(baseDir, baseName, scaleCandidates);
+        ApplySourceIfChanged(SelectedLanguageFlagImage, source);
     }
 
-    private static void ApplyFileSourceIfChanged(Image control, string resolvedPath)
+    private static ImageSource ResolvePlatformImageSource(string baseDir, string baseName, int[] scaleCandidates)
+    {
+        string? unpackagedPath = ResolveRasterizedImagePath(baseDir, baseName, scaleCandidates);
+        if (!string.IsNullOrWhiteSpace(unpackagedPath))
+        {
+            return ImageSource.FromFile(unpackagedPath);
+        }
+
+        return ImageSource.FromFile($"{baseName}.png");
+    }
+
+    private static void ApplySourceIfChanged(Image control, ImageSource nextSource)
     {
         if (control.Source is FileImageSource existing &&
-            string.Equals(existing.File, resolvedPath, StringComparison.OrdinalIgnoreCase))
+            nextSource is FileImageSource incoming &&
+            string.Equals(existing.File, incoming.File, StringComparison.OrdinalIgnoreCase))
         {
             return;
         }
 
-        control.Source = ImageSource.FromFile(resolvedPath);
+        control.Source = nextSource;
     }
 
     private void OnViewModelPropertyChanged(object? sender, PropertyChangedEventArgs e)
@@ -188,7 +181,7 @@ public partial class DashboardPage : ContentPage
             or nameof(DashboardViewModel.HasSelectedLanguage)
             or nameof(DashboardViewModel.IsLanguageHubVisible))
         {
-            MainThread.BeginInvokeOnMainThread(ApplyUnpackagedFlagSources);
+            MainThread.BeginInvokeOnMainThread(ApplyFlagSources);
         }
     }
 

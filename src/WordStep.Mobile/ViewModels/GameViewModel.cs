@@ -57,6 +57,7 @@ public sealed partial class GameViewModel : ObservableObject
         ActiveClueMeaning = string.Empty;
         ActiveHintSentence = string.Empty;
         HintButtonText = "Hint";
+        ClueModeLabel = GetClueModeLabel(GetClueMode());
         ProgressText = "0/0";
         Cells = [];
     }
@@ -88,6 +89,9 @@ public sealed partial class GameViewModel : ObservableObject
 
     [ObservableProperty]
     public partial string HintButtonText { get; set; }
+
+    [ObservableProperty]
+    public partial string ClueModeLabel { get; set; }
 
     [ObservableProperty]
     public partial string ProgressText { get; set; }
@@ -141,7 +145,6 @@ public sealed partial class GameViewModel : ObservableObject
 
         if (cell.Row == _activeRow && cell.Col == _activeCol && matchingClueIndices.Count > 1)
         {
-            // Tapping the same intersection cell toggles Across <-> Down.
             int nextIdx = matchingClueIndices.FirstOrDefault(i => i != _activeClueIndex);
             _activeClueIndex = nextIdx;
         }
@@ -321,6 +324,7 @@ public sealed partial class GameViewModel : ObservableObject
                 {
                     _activeRow = targetCell.Row;
                     _activeCol = targetCell.Col;
+                    AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
                 }
 
                 RefreshBoardPresentation();
@@ -347,29 +351,44 @@ public sealed partial class GameViewModel : ObservableObject
         await SaveCurrentStateAsync().ConfigureAwait(true);
     }
 
+    [RelayCommand]
+    private void CycleClueMode()
+    {
+        ClueMode next = GetClueMode() switch
+        {
+            ClueMode.Native => ClueMode.Bridge,
+            ClueMode.Bridge => ClueMode.Target,
+            _ => ClueMode.Native
+        };
+
+        try
+        {
+            Preferences.Set(ClueModePreferenceKey, next.ToString().ToLowerInvariant());
+        }
+        catch (NotImplementedException)
+        {
+        }
+
+        ClueModeLabel = GetClueModeLabel(next);
+        RefreshBoardPresentation();
+    }
+
     private string ResolveClueText(WordClue clue)
     {
-        string mode = TryGetClueModePreference();
         string targetText = !string.IsNullOrWhiteSpace(clue.TargetClue)
             ? clue.TargetClue.Trim()
             : string.Empty;
         string nativeText = clue.Meaning?.Trim() ?? string.Empty;
 
-        bool isLearningTurkish = string.Equals(_languageCode, "tr", StringComparison.OrdinalIgnoreCase);
-        if (isLearningTurkish)
-        {
-            return !string.IsNullOrWhiteSpace(targetText)
-                ? targetText
-                : FirstNonEmpty(clue.ExampleSentence, nativeText);
-        }
+        bool isEnglish = string.Equals(_languageCode, "en", StringComparison.OrdinalIgnoreCase);
 
-        return mode switch
+        return GetClueMode() switch
         {
-            "native" or "tr" => FirstNonEmpty(nativeText, targetText, clue.ExampleSentence),
-            "target" => FirstNonEmpty(targetText, clue.ExampleSentence, nativeText),
-            _ when _targetLevel is CefrLevel.A1 or CefrLevel.A2
-                => FirstNonEmpty(nativeText, targetText, clue.ExampleSentence),
-            _ => FirstNonEmpty(targetText, clue.ExampleSentence, nativeText)
+            ClueMode.Native => FirstNonEmpty(nativeText, targetText),
+            ClueMode.Bridge => isEnglish
+                ? FirstNonEmpty(targetText, nativeText)
+                : FirstNonEmpty(nativeText, targetText),
+            _ => FirstNonEmpty(targetText, clue.ExampleSentence, nativeText, $"({clue.Length} letters)")
         };
     }
 
@@ -385,6 +404,23 @@ public sealed partial class GameViewModel : ObservableObject
 
         return string.Empty;
     }
+
+    private static ClueMode GetClueMode()
+    {
+        return TryGetClueModePreference() switch
+        {
+            "native" or "tr" => ClueMode.Native,
+            "bridge" => ClueMode.Bridge,
+            _ => ClueMode.Target
+        };
+    }
+
+    private static string GetClueModeLabel(ClueMode mode) => mode switch
+    {
+        ClueMode.Native => "Native",
+        ClueMode.Bridge => "Bridge",
+        _ => "Target"
+    };
 
     private static string TryGetClueModePreference()
     {
@@ -628,7 +664,7 @@ public sealed partial class GameViewModel : ObservableObject
             if (_clues.All(static c => c.IsSolved))
             {
                 await CompletePuzzleAsync().ConfigureAwait(true);
-                return false;
+                return true;
             }
 
             if (_clues[_activeClueIndex].IsSolved)
@@ -666,6 +702,7 @@ public sealed partial class GameViewModel : ObservableObject
     {
         _isCompleting = true;
         RefreshBoardPresentation();
+        Services.SeenPoolHelper.MarkSeen(_languageCode, _targetLevel, _clues.Select(static c => c.WordId), totalWordsInLevel: 0);
         await _puzzleStateRepository.ClearActivePuzzleAsync().ConfigureAwait(true);
 
         int xp = Math.Max(5, (_clues.Count * 5) - (_hintsUsedCount * 2));
@@ -840,10 +877,13 @@ public sealed partial class GameViewModel : ObservableObject
         string dirLabel = activeClue.Direction == WordDirection.Across ? "ACROSS" : "DOWN";
         ActiveClueHeader = $"{activeClue.Number} {dirLabel}:";
 
-        HasActiveHintSentence = activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence);
-        ActiveHintSentence = HasActiveHintSentence ? activeClue.ExampleSentence!.Trim() : string.Empty;
-
         ActiveClueMeaning = ResolveClueText(activeClue);
+
+        string hintSentence = activeClue.ExampleSentence?.Trim() ?? string.Empty;
+        HasActiveHintSentence = activeClue.HintSentenceUsed
+            && !string.IsNullOrWhiteSpace(hintSentence)
+            && !string.Equals(hintSentence, ActiveClueMeaning, StringComparison.OrdinalIgnoreCase);
+        ActiveHintSentence = HasActiveHintSentence ? hintSentence : string.Empty;
 
         HintButtonText = !activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence)
             ? "Hint"
