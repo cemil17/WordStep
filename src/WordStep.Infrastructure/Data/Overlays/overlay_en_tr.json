@@ -1,0 +1,3142 @@
+[
+  {
+    "id": "en-a1-apple",
+    "meaning": "elma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-water",
+    "meaning": "su",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-house",
+    "meaning": "ev",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-book",
+    "meaning": "kitap",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-table",
+    "meaning": "masa",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-chair",
+    "meaning": "sandalye",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-bread",
+    "meaning": "ekmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-milk",
+    "meaning": "süt",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-train",
+    "meaning": "tren",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-bus",
+    "meaning": "otobüs",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-car",
+    "meaning": "araba",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-city",
+    "meaning": "şehir",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-hotel",
+    "meaning": "otel",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-ticket",
+    "meaning": "bilet",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-map",
+    "meaning": "harita",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-job",
+    "meaning": "iş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-office",
+    "meaning": "ofis",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-email",
+    "meaning": "e-posta",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-meeting",
+    "meaning": "toplantı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-money",
+    "meaning": "para",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-phone",
+    "meaning": "telefon",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-computer",
+    "meaning": "bilgisayar",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-screen",
+    "meaning": "ekran",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-camera",
+    "meaning": "kamera",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-internet",
+    "meaning": "internet",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-tree",
+    "meaning": "ağaç",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-river",
+    "meaning": "nehir",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-sun",
+    "meaning": "güneş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-rain",
+    "meaning": "yağmur",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-flower",
+    "meaning": "çiçek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-doctor",
+    "meaning": "doktor",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-sleep",
+    "meaning": "uyku",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-happy",
+    "meaning": "mutlu",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-sad",
+    "meaning": "üzgün",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-angry",
+    "meaning": "kızgın",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-tired",
+    "meaning": "yorgun",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-coffee",
+    "meaning": "kahve",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-tea",
+    "meaning": "çay",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-egg",
+    "meaning": "yumurta",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-cheese",
+    "meaning": "peynir",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-fruit",
+    "meaning": "meyve",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-rice",
+    "meaning": "pirinç",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-soup",
+    "meaning": "çorba",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-sugar",
+    "meaning": "şeker",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-salt",
+    "meaning": "tuz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-door",
+    "meaning": "kapı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-window",
+    "meaning": "pencere",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-bed",
+    "meaning": "yatak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-key",
+    "meaning": "anahtar",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-bag",
+    "meaning": "çanta",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-clock",
+    "meaning": "saat",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-street",
+    "meaning": "sokak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-airport",
+    "meaning": "havalimanı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-plane",
+    "meaning": "uçak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-passport",
+    "meaning": "pasaport",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-station",
+    "meaning": "istasyon",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-beach",
+    "meaning": "plaj",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-mountain",
+    "meaning": "dağ",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-sky",
+    "meaning": "gökyüzü",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-wind",
+    "meaning": "rüzgar",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-snow",
+    "meaning": "kar",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-animal",
+    "meaning": "hayvan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-dog",
+    "meaning": "köpek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-cat",
+    "meaning": "kedi",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-bird",
+    "meaning": "kuş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-fish",
+    "meaning": "balık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-hand",
+    "meaning": "el",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-head",
+    "meaning": "kafa",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-eye",
+    "meaning": "göz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-heart",
+    "meaning": "kalp",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-sick",
+    "meaning": "hasta",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-healthy",
+    "meaning": "sağlıklı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-hospital",
+    "meaning": "hastane",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-medicine",
+    "meaning": "ilaç",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-work",
+    "meaning": "çalışmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-boss",
+    "meaning": "patron",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-company",
+    "meaning": "şirket",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-salary",
+    "meaning": "maaş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-desk",
+    "meaning": "çalışma masası",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-project",
+    "meaning": "proje",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-keyboard",
+    "meaning": "klavye",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-mouse",
+    "meaning": "fare",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-website",
+    "meaning": "web sitesi",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-password",
+    "meaning": "şifre",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-video",
+    "meaning": "video",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-photo",
+    "meaning": "fotoğraf",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-love",
+    "meaning": "sevgi",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-afraid",
+    "meaning": "korkmuş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-calm",
+    "meaning": "sakin",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-excited",
+    "meaning": "heyecanlı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-bored",
+    "meaning": "sıkılmış",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-friend",
+    "meaning": "arkadaş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-family",
+    "meaning": "aile",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-morning",
+    "meaning": "sabah",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-evening",
+    "meaning": "akşam",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-night",
+    "meaning": "gece",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-school",
+    "meaning": "okul",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-teacher",
+    "meaning": "öğretmen",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-student",
+    "meaning": "öğrenci",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-name",
+    "meaning": "isim",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-language",
+    "meaning": "dil",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-word",
+    "meaning": "kelime",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-question",
+    "meaning": "soru",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-answer",
+    "meaning": "cevap",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-shop",
+    "meaning": "mağaza",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-price",
+    "meaning": "fiyat",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-menu",
+    "meaning": "menü",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-dinner",
+    "meaning": "akşam yemeği",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-lunch",
+    "meaning": "öğle yemeği",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-breakfast",
+    "meaning": "kahvaltı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-park",
+    "meaning": "park",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-garden",
+    "meaning": "bahçe",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a1-fire",
+    "meaning": "ateş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-advice",
+    "meaning": "tavsiye",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-afford",
+    "meaning": "karşılayabilmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-agree",
+    "meaning": "katılmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-alarm",
+    "meaning": "alarm",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-allow",
+    "meaning": "izin vermek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-alone",
+    "meaning": "yalnız",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-amount",
+    "meaning": "miktar",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-ancient",
+    "meaning": "antik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-announce",
+    "meaning": "duyurmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-anxious",
+    "meaning": "endişeli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-appear",
+    "meaning": "görünmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-appoint",
+    "meaning": "atamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-arrive",
+    "meaning": "varmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-article",
+    "meaning": "makale",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-attack",
+    "meaning": "saldırı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-attend",
+    "meaning": "katılmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-average",
+    "meaning": "ortalama",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-avoid",
+    "meaning": "kaçınmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-awake",
+    "meaning": "uyanık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-backpack",
+    "meaning": "sırt çantası",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-balance",
+    "meaning": "denge",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-balcony",
+    "meaning": "balkon",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-battery",
+    "meaning": "batarya",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-behavior",
+    "meaning": "davranış",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-benefit",
+    "meaning": "fayda",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-blanket",
+    "meaning": "battaniye",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-bleed",
+    "meaning": "kanamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-border",
+    "meaning": "sınır",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-borrow",
+    "meaning": "ödünç almak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-branch",
+    "meaning": "dal",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-brave",
+    "meaning": "cesur",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-bridge",
+    "meaning": "köprü",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-browser",
+    "meaning": "tarayıcı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-budget",
+    "meaning": "bütçe",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-butter",
+    "meaning": "tereyağı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-cancel",
+    "meaning": "iptal etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-carrot",
+    "meaning": "havuç",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-castle",
+    "meaning": "kale",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-celebrate",
+    "meaning": "kutlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-century",
+    "meaning": "yüzyıl",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-certain",
+    "meaning": "emin",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-channel",
+    "meaning": "kanal",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-chicken",
+    "meaning": "tavuk",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-climate",
+    "meaning": "iklim",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-collect",
+    "meaning": "toplamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-comfortable",
+    "meaning": "rahat",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-compare",
+    "meaning": "karşılaştırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-complain",
+    "meaning": "şikayet etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-complete",
+    "meaning": "tamamlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-connect",
+    "meaning": "bağlanmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-contain",
+    "meaning": "içermek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-contract",
+    "meaning": "sözleşme",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-cook",
+    "meaning": "pişirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-corner",
+    "meaning": "köşe",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-cough",
+    "meaning": "öksürük",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-crowd",
+    "meaning": "kalabalık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-curious",
+    "meaning": "meraklı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-customer",
+    "meaning": "müşteri",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-damage",
+    "meaning": "hasar",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-danger",
+    "meaning": "tehlike",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-decide",
+    "meaning": "karar vermek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-degree",
+    "meaning": "derece",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-deliver",
+    "meaning": "teslim etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-desert",
+    "meaning": "çöl",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-detail",
+    "meaning": "detay",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-develop",
+    "meaning": "geliştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-device",
+    "meaning": "cihaz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-diet",
+    "meaning": "diyet",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-discover",
+    "meaning": "keşfetmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-distance",
+    "meaning": "mesafe",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-download",
+    "meaning": "indirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-employ",
+    "meaning": "istihdam etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-energy",
+    "meaning": "enerji",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-enjoy",
+    "meaning": "keyif almak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-environment",
+    "meaning": "çevre",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-equipment",
+    "meaning": "ekipman",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-escape",
+    "meaning": "kaçmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-exercise",
+    "meaning": "egzersiz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-expect",
+    "meaning": "ummak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-explain",
+    "meaning": "açıklamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-explore",
+    "meaning": "keşfetmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-feature",
+    "meaning": "özellik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-fever",
+    "meaning": "ateş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-flavor",
+    "meaning": "lezzet",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-flight",
+    "meaning": "uçuş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-forest",
+    "meaning": "orman",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-freeze",
+    "meaning": "donmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-garlic",
+    "meaning": "sarımsak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-habit",
+    "meaning": "alışkanlık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-harvest",
+    "meaning": "hasat",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-improve",
+    "meaning": "geliştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-include",
+    "meaning": "dahil etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-industry",
+    "meaning": "endüstri",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-injury",
+    "meaning": "yaralanma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-install",
+    "meaning": "kurmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-invite",
+    "meaning": "davet etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-island",
+    "meaning": "ada",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-journey",
+    "meaning": "yolculuk",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-lake",
+    "meaning": "göl",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-license",
+    "meaning": "ehliyet",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-manage",
+    "meaning": "yönetmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-a2-market",
+    "meaning": "pazar",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-abandon",
+    "meaning": "terk etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-ability",
+    "meaning": "yetenek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-absorb",
+    "meaning": "emmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-accept",
+    "meaning": "kabul etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-access",
+    "meaning": "erişim",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-achieve",
+    "meaning": "başarmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-acquire",
+    "meaning": "edinmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-adequate",
+    "meaning": "yeterli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-adjust",
+    "meaning": "ayarlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-admire",
+    "meaning": "hayran olmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-admit",
+    "meaning": "itiraf etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-advance",
+    "meaning": "ilerlemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-affect",
+    "meaning": "etkilemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-agency",
+    "meaning": "ajans",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-alert",
+    "meaning": "uyarı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-ambition",
+    "meaning": "hırs",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-analyze",
+    "meaning": "analiz etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-annual",
+    "meaning": "yıllık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-apology",
+    "meaning": "özür",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-appeal",
+    "meaning": "çekicilik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-appetite",
+    "meaning": "iştah",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-approve",
+    "meaning": "onaylamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-argue",
+    "meaning": "tartışmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-arrange",
+    "meaning": "düzenlemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-aspect",
+    "meaning": "yön",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-assess",
+    "meaning": "değerlendirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-assign",
+    "meaning": "görevlendirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-assist",
+    "meaning": "yardımcı olmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-assume",
+    "meaning": "varsaymak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-attach",
+    "meaning": "eklemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-attempt",
+    "meaning": "girişim",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-attract",
+    "meaning": "çekmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-authority",
+    "meaning": "yetki",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-aware",
+    "meaning": "farkında",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-backup",
+    "meaning": "yedek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-bargain",
+    "meaning": "kelepir",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-barrier",
+    "meaning": "engel",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-behave",
+    "meaning": "davranmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-belief",
+    "meaning": "inanç",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-belong",
+    "meaning": "ait olmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-blame",
+    "meaning": "suçlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-boil",
+    "meaning": "kaynatmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-bother",
+    "meaning": "rahatsız etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-breathe",
+    "meaning": "nefes almak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-broadcast",
+    "meaning": "yayınlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-burden",
+    "meaning": "yük",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-calculate",
+    "meaning": "hesaplamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-calmness",
+    "meaning": "sakinlik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-campaign",
+    "meaning": "kampanya",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-capacity",
+    "meaning": "kapasite",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-capture",
+    "meaning": "yakalamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-category",
+    "meaning": "kategori",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-caution",
+    "meaning": "dikkat",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-challenge",
+    "meaning": "meydan okuma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-chapter",
+    "meaning": "bölüm",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-charity",
+    "meaning": "hayır kurumu",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-client",
+    "meaning": "müşteri",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-cliff",
+    "meaning": "uçurum",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-collapse",
+    "meaning": "çökmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-combine",
+    "meaning": "birleştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-comfort",
+    "meaning": "konfor",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-command",
+    "meaning": "komut",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-commit",
+    "meaning": "taahhüt etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-compare",
+    "meaning": "özgüvenli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-confirm",
+    "meaning": "doğrulamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-conflict",
+    "meaning": "çatışma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-consent",
+    "meaning": "onay",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-consider",
+    "meaning": "düşünmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-consume",
+    "meaning": "tüketmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-contact",
+    "meaning": "iletişim",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-content",
+    "meaning": "içerik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-context",
+    "meaning": "bağlam",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-contrast",
+    "meaning": "karşıtlık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-contribute",
+    "meaning": "katkı sağlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-convert",
+    "meaning": "dönüştürmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-convince",
+    "meaning": "ikna etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-cope",
+    "meaning": "başa çıkmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-cottage",
+    "meaning": "kır evi",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-courage",
+    "meaning": "cesaret",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-create",
+    "meaning": "oluşturmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-crisis",
+    "meaning": "kriz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-crop",
+    "meaning": "ürün",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-crucial",
+    "meaning": "hayati",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-custom",
+    "meaning": "gelenek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-deadline",
+    "meaning": "son tarih",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-debate",
+    "meaning": "tartışma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-decline",
+    "meaning": "reddetmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-default",
+    "meaning": "varsayılan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-delay",
+    "meaning": "gecikme",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-demand",
+    "meaning": "talep",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-depart",
+    "meaning": "ayrılmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-depend",
+    "meaning": "bağlı olmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-deposit",
+    "meaning": "depozito",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-deserve",
+    "meaning": "hak etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-despite",
+    "meaning": "rağmen",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-destroy",
+    "meaning": "yok etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-detect",
+    "meaning": "tespit etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-digest",
+    "meaning": "sindirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-disaster",
+    "meaning": "felaket",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b1-discount",
+    "meaning": "indirim",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-abstract",
+    "meaning": "soyut",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-accelerate",
+    "meaning": "hızlandırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-accomplish",
+    "meaning": "başarmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-accumulate",
+    "meaning": "birikmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-accurate",
+    "meaning": "doğru",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-adapt",
+    "meaning": "uyum sağlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-addiction",
+    "meaning": "bağımlılık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-adjacent",
+    "meaning": "bitişik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-administer",
+    "meaning": "yönetmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-adversity",
+    "meaning": "zorluk",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-advocate",
+    "meaning": "savunmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-allocate",
+    "meaning": "tahsis etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-alternative",
+    "meaning": "alternatif",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-ambiguous",
+    "meaning": "muğlak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-amplify",
+    "meaning": "güçlendirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-analogy",
+    "meaning": "benzetme",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-anticipate",
+    "meaning": "öngörmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-anxiety",
+    "meaning": "kaygı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-apparent",
+    "meaning": "açık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-appreciate",
+    "meaning": "takdir etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-arbitrary",
+    "meaning": "keyfi",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-archive",
+    "meaning": "arşiv",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-articulate",
+    "meaning": "akıcı ifade etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-assemble",
+    "meaning": "bir araya getirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-assert",
+    "meaning": "iddia etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-asset",
+    "meaning": "varlık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-attribute",
+    "meaning": "nitelik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-audit",
+    "meaning": "denetim",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-authentic",
+    "meaning": "özgün",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-autonomous",
+    "meaning": "özerk",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-aversion",
+    "meaning": "tiksinti",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-bandwidth",
+    "meaning": "bant genişliği",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-benchmark",
+    "meaning": "kıyaslama",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-beverage",
+    "meaning": "içecek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-bias",
+    "meaning": "önyargı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-biodiversity",
+    "meaning": "biyoçeşitlilik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-blueprint",
+    "meaning": "taslak plan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-bottleneck",
+    "meaning": "darboğaz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-breach",
+    "meaning": "ihlal",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-calibrate",
+    "meaning": "kalibre etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-catalyst",
+    "meaning": "katalizör",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-chronic",
+    "meaning": "kronik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-clarify",
+    "meaning": "netleştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-coherent",
+    "meaning": "tutarlı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-collaborate",
+    "meaning": "iş birliği yapmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-compel",
+    "meaning": "zorlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-compensate",
+    "meaning": "telafi etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-compile",
+    "meaning": "derlemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-complicate",
+    "meaning": "karmaşıklaştırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-comply",
+    "meaning": "uymak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-comprehensive",
+    "meaning": "kapsamlı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-concede",
+    "meaning": "kabul etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-conceive",
+    "meaning": "tasarlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-concise",
+    "meaning": "özlü",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-concur",
+    "meaning": "hemfikir olmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-condense",
+    "meaning": "yoğunlaştırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-conduit",
+    "meaning": "kanal",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-confer",
+    "meaning": "danışmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-configure",
+    "meaning": "yapılandırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-confront",
+    "meaning": "yüzleşmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-consequence",
+    "meaning": "sonuç",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-conserve",
+    "meaning": "korumak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-consolidate",
+    "meaning": "birleştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-constrain",
+    "meaning": "kısıtlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-contemplate",
+    "meaning": "düşünmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-contend",
+    "meaning": "ileri sürmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-contagious",
+    "meaning": "bulaşıcı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-contradict",
+    "meaning": "çelişmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-converge",
+    "meaning": "yakınsamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-correlate",
+    "meaning": "ilişkilendirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-credibility",
+    "meaning": "güvenilirlik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-criteria",
+    "meaning": "kriterler",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-culinary",
+    "meaning": "mutfakla ilgili",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-curtail",
+    "meaning": "kısaltmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-debris",
+    "meaning": "enkaz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-decent",
+    "meaning": "makul",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-dedicate",
+    "meaning": "adamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-deficiency",
+    "meaning": "eksiklik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-delegate",
+    "meaning": "devretmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-deliberate",
+    "meaning": "kasıtlı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-denote",
+    "meaning": "belirtmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-deploy",
+    "meaning": "yayınlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-deplete",
+    "meaning": "tüketmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-deprive",
+    "meaning": "mahrum bırakmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-derive",
+    "meaning": "türetmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-deteriorate",
+    "meaning": "kötüleşmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-deviate",
+    "meaning": "sapmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-diagnose",
+    "meaning": "teşhis etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-diminish",
+    "meaning": "azalmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-discrepancy",
+    "meaning": "uyumsuzluk",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-disperse",
+    "meaning": "dağılmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-disrupt",
+    "meaning": "aksatmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-dissipate",
+    "meaning": "dağılmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-distinct",
+    "meaning": "belirgin",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-distort",
+    "meaning": "çarpıtmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-diverse",
+    "meaning": "çeşitli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-divert",
+    "meaning": "yönlendirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-domain",
+    "meaning": "alan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-dormant",
+    "meaning": "uykuda",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-drastic",
+    "meaning": "köklü",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-duplicate",
+    "meaning": "yinelenen",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-duration",
+    "meaning": "süre",
+    "nativeClue": null
+  },
+  {
+    "id": "en-b2-dynamic",
+    "meaning": "dinamik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-aberration",
+    "meaning": "sapma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-abstain",
+    "meaning": "kaçınmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-acumen",
+    "meaning": "keskin zeka",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-adhere",
+    "meaning": "bağlı kalmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-adjourn",
+    "meaning": "ertelemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-admonish",
+    "meaning": "uyarmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-affluent",
+    "meaning": "varlıklı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-aggregate",
+    "meaning": "toplamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-alleviate",
+    "meaning": "hafifletmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-aloof",
+    "meaning": "mesafeli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-altruism",
+    "meaning": "özgecilik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-amalgamate",
+    "meaning": "birleştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-ambivalent",
+    "meaning": "kararsız",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-ameliorate",
+    "meaning": "iyileştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-anomaly",
+    "meaning": "anormallik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-antagonize",
+    "meaning": "düşman etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-apathetic",
+    "meaning": "kayıtsız",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-appease",
+    "meaning": "yatıştırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-apprehensive",
+    "meaning": "çekingen",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-arduous",
+    "meaning": "zahmetli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-articulation",
+    "meaning": "eklemlenme",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-ascend",
+    "meaning": "yükselmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-ascertain",
+    "meaning": "saptamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-assimilate",
+    "meaning": "özümsemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-astute",
+    "meaning": "kurnaz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-attenuate",
+    "meaning": "zayıflatmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-augment",
+    "meaning": "artırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-austere",
+    "meaning": "sade",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-authoritarian",
+    "meaning": "otoriter",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-avarice",
+    "meaning": "açgözlülük",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-avert",
+    "meaning": "önlemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-balk",
+    "meaning": "yan çizmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-banal",
+    "meaning": "sıradan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-belligerent",
+    "meaning": "saldırgan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-benevolent",
+    "meaning": "hayırsever",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-benign",
+    "meaning": "zararsız",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-bolster",
+    "meaning": "desteklemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-brevity",
+    "meaning": "kısalık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-candor",
+    "meaning": "açık sözlülük",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-capricious",
+    "meaning": "kaprisli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-coalesce",
+    "meaning": "birleşmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-cogent",
+    "meaning": "ikna edici",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-commensurate",
+    "meaning": "orantılı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-compelling",
+    "meaning": "sürükleyici",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-complicity",
+    "meaning": "suç ortaklığı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-conciliatory",
+    "meaning": "uzlaştırıcı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-concurrence",
+    "meaning": "mutabakat",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-conducive",
+    "meaning": "elverişli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-conflagration",
+    "meaning": "büyük yangın",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-congruent",
+    "meaning": "uyumlu",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-consensus",
+    "meaning": "uzlaşı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-conspicuous",
+    "meaning": "göze çarpan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-constituent",
+    "meaning": "kurucu unsur",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-contentious",
+    "meaning": "tartışmalı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-contingent",
+    "meaning": "bağlı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-convoluted",
+    "meaning": "karmaşık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-corroborate",
+    "meaning": "doğrulamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-counterpart",
+    "meaning": "muadil",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-culminate",
+    "meaning": "sonuçlanmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-cumbersome",
+    "meaning": "hantal",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-curtailment",
+    "meaning": "kısıtlama",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-cynical",
+    "meaning": "alaycı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-dearth",
+    "meaning": "kıtlık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-debilitate",
+    "meaning": "güçsüzleştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-decipher",
+    "meaning": "çözümlemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-deference",
+    "meaning": "saygı gösterme",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-definitive",
+    "meaning": "kesin",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-deft",
+    "meaning": "ustaca",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-delegate",
+    "meaning": "sınır çizmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-demise",
+    "meaning": "çöküş",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-denigrate",
+    "meaning": "kötülemek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-deplete",
+    "meaning": "kullanımdan kaldırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-desolate",
+    "meaning": "ıssız",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-detrimental",
+    "meaning": "zararlı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-dichotomy",
+    "meaning": "ikilik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-diffident",
+    "meaning": "çekingen",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-diligent",
+    "meaning": "çalışkan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-discerning",
+    "meaning": "seçici",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-discrepancy",
+    "meaning": "eşitsizlik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-disseminate",
+    "meaning": "yaymak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-dissonance",
+    "meaning": "uyumsuzluk",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-divulge",
+    "meaning": "ifşa etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-docile",
+    "meaning": "uysal",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-dogmatic",
+    "meaning": "dogmatik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-dubious",
+    "meaning": "şüpheli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-ebullient",
+    "meaning": "coşkulu",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-eclectic",
+    "meaning": "seçmeci",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-effusive",
+    "meaning": "taşkın",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-egregious",
+    "meaning": "vahim",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-elicit",
+    "meaning": "ortaya çıkarmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-eloquent",
+    "meaning": "etkileyici konuşan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-elusive",
+    "meaning": "ele avuca sığmaz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-embark",
+    "meaning": "yola çıkmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-embezzle",
+    "meaning": "zimmetine geçirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-embody",
+    "meaning": "somutlaştırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-empirical",
+    "meaning": "deneysel",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-emulate",
+    "meaning": "öykünmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-endemic",
+    "meaning": "endemik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-enervate",
+    "meaning": "halsiz bırakmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-engender",
+    "meaning": "yol açmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-enhance",
+    "meaning": "geliştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-enigma",
+    "meaning": "muamma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c1-ephemeral",
+    "meaning": "geçici",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-abjure",
+    "meaning": "vazgeçmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-abnegate",
+    "meaning": "reddetmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-abrogate",
+    "meaning": "yürürlükten kaldırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-abscond",
+    "meaning": "sıvışmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-abstruse",
+    "meaning": "anlaşılması güç",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-accolade",
+    "meaning": "övgü",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-acerbic",
+    "meaning": "iğneleyici",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-acquiesce",
+    "meaning": "boyun eğmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-acrimony",
+    "meaning": "sertlik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-adulation",
+    "meaning": "aşırı övgü",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-aesthetic",
+    "meaning": "estetik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-affable",
+    "meaning": "canayakın",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-aggrandize",
+    "meaning": "büyütmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-alacrity",
+    "meaning": "isteklilik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-alchemy",
+    "meaning": "simya",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-alloy",
+    "meaning": "alaşım",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-amenable",
+    "meaning": "uyumlu",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-anachronism",
+    "meaning": "anakronizm",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-anathema",
+    "meaning": "lanetli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-ancillary",
+    "meaning": "yardımcı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-antipathy",
+    "meaning": "antipati",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-apocryphal",
+    "meaning": "uydurma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-apotheosis",
+    "meaning": "zirve",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-approbation",
+    "meaning": "onaylama",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-arcane",
+    "meaning": "gizemli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-archipelago",
+    "meaning": "takımada",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-ardor",
+    "meaning": "tutku",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-arraign",
+    "meaning": "suçlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-ascetic",
+    "meaning": "çileci",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-asperity",
+    "meaning": "sertlik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-assiduous",
+    "meaning": "azimli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-assuage",
+    "meaning": "yatıştırmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-atrophy",
+    "meaning": "körelme",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-attrition",
+    "meaning": "yıpranma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-audacious",
+    "meaning": "cüretkar",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-auspicious",
+    "meaning": "umut verici",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-autarky",
+    "meaning": "kendi kendine yeterlilik",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-avaricious",
+    "meaning": "açgözlü",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-axiomatic",
+    "meaning": "apaçık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-baleful",
+    "meaning": "uğursuz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-banality",
+    "meaning": "bayağılık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-bastion",
+    "meaning": "kale",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-bedlam",
+    "meaning": "karmaşa",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-behemoth",
+    "meaning": "dev yapı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-belie",
+    "meaning": "yalanlamak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-bellicose",
+    "meaning": "kavgacı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-beneficent",
+    "meaning": "iyiliksever",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-beseech",
+    "meaning": "yalvarmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-bilateral",
+    "meaning": "ikili",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-blasphemy",
+    "meaning": "küfür",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-boisterous",
+    "meaning": "gürültülü",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-bombastic",
+    "meaning": "şatafatlı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-boon",
+    "meaning": "büyük fayda",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-bravado",
+    "meaning": "çalımlılık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-bucolic",
+    "meaning": "kırsal",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-burnish",
+    "meaning": "parlatmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-cacophony",
+    "meaning": "kakofoni",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-cajole",
+    "meaning": "ikna etmeye çalışmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-calumny",
+    "meaning": "iftira",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-cantankerous",
+    "meaning": "huysuz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-capitulate",
+    "meaning": "teslim olmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-catharsis",
+    "meaning": "arınma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-caustic",
+    "meaning": "yakıcı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-caveat",
+    "meaning": "şerh",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-celerity",
+    "meaning": "çabukluk",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-censure",
+    "meaning": "kınama",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-chagrin",
+    "meaning": "hüsran",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-charlatan",
+    "meaning": "şarlatan",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-chicanery",
+    "meaning": "hilekarlık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-chimerical",
+    "meaning": "hayali",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-circumlocution",
+    "meaning": "dolambaçlı anlatım",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-circumspect",
+    "meaning": "ihtiyatlı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-clandestine",
+    "meaning": "gizli",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-clemency",
+    "meaning": "merhamet",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-coercion",
+    "meaning": "zorlama",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-cogitation",
+    "meaning": "derin düşünme",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-colloquial",
+    "meaning": "konuşma diline ait",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-commiserate",
+    "meaning": "acısını paylaşmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-compendium",
+    "meaning": "özet derleme",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-complacency",
+    "meaning": "rehavet",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-concord",
+    "meaning": "uyum",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-confluence",
+    "meaning": "kavşak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-conjecture",
+    "meaning": "varsayım",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-connivance",
+    "meaning": "göz yumma",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-consummate",
+    "meaning": "kusursuz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-contention",
+    "meaning": "iddia",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-contrite",
+    "meaning": "pişman",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-conundrum",
+    "meaning": "çıkmaz",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-corporeal",
+    "meaning": "fiziksel",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-corroboration",
+    "meaning": "doğrulama",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-cosmopolitan",
+    "meaning": "kozmopolit",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-coterie",
+    "meaning": "dar çevre",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-cupidity",
+    "meaning": "tamahkarlık",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-curmudgeon",
+    "meaning": "huysuz ihtiyar",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-debacle",
+    "meaning": "fiyasko",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-dearth",
+    "meaning": "çöküş dönemi",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-decorum",
+    "meaning": "adab",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-deleterious",
+    "meaning": "zararlı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-delineate",
+    "meaning": "ana hatlarıyla çizmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-demagogue",
+    "meaning": "demagog",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-denouement",
+    "meaning": "çözüm anı",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-deride",
+    "meaning": "alay etmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-desiccate",
+    "meaning": "kurutmak",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-despotism",
+    "meaning": "despotluk",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-diatribe",
+    "meaning": "veriştirmek",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-didactic",
+    "meaning": "öğretici",
+    "nativeClue": null
+  },
+  {
+    "id": "en-c2-diffidence",
+    "meaning": "çekingenlik",
+    "nativeClue": null
+  }
+]

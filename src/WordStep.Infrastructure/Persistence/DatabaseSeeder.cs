@@ -37,9 +37,7 @@ public sealed class DatabaseSeeder(IWordRepository wordRepository)
                 .ThenBy(static w => (w.NormalizedGridText ?? w.Text ?? string.Empty).Trim(), StringComparer.OrdinalIgnoreCase)
                 .DistinctBy(static w => (
                     Lang: (w.LanguageCode ?? "en").Trim().ToLowerInvariant(),
-                    Key: !string.IsNullOrWhiteSpace(w.NormalizedGridText)
-                        ? w.NormalizedGridText.Trim().ToUpperInvariant()
-                        : (w.Text ?? string.Empty).Trim().ToUpperInvariant()))
+                    Key: (w.Text ?? string.Empty).Trim().ToUpperInvariant()))
                 .ToList();
 
             string currentSignature = ComputeSeedSignature(uniqueSeedWords);

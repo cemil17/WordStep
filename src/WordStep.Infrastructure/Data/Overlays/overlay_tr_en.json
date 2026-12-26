@@ -1,0 +1,2662 @@
+[
+  {
+    "id": "tr-a1-anne",
+    "meaning": "mother",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-baba",
+    "meaning": "father",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ekmek",
+    "meaning": "bread",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-cay",
+    "meaning": "tea",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-kahve",
+    "meaning": "coffee",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-sut",
+    "meaning": "milk",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-elma",
+    "meaning": "apple",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-masa",
+    "meaning": "table",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-sandalye",
+    "meaning": "chair",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-kap",
+    "meaning": "door",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-pencere",
+    "meaning": "window",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-kitap",
+    "meaning": "book",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-kalem",
+    "meaning": "pen",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-okul",
+    "meaning": "school",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ogrenci",
+    "meaning": "student",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ogretmen",
+    "meaning": "teacher",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-sehir",
+    "meaning": "city",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-yol",
+    "meaning": "road",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-araba",
+    "meaning": "car",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-otobus",
+    "meaning": "bus",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-tren",
+    "meaning": "train",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ucak",
+    "meaning": "airplane",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-otel",
+    "meaning": "hotel",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-bilet",
+    "meaning": "ticket",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-canta",
+    "meaning": "bag",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-telefon",
+    "meaning": "phone",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-bilgisayar",
+    "meaning": "computer",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ekran",
+    "meaning": "screen",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-gunes",
+    "meaning": "sun",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-deniz",
+    "meaning": "sea",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-dag",
+    "meaning": "mountain",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-agac",
+    "meaning": "tree",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-cicek",
+    "meaning": "flower",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-yagmur",
+    "meaning": "rain",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ruzgar",
+    "meaning": "wind",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-kedi",
+    "meaning": "cat",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-kopek",
+    "meaning": "dog",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-goz",
+    "meaning": "eye",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-bas",
+    "meaning": "head",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-doktor",
+    "meaning": "doctor",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-hastane",
+    "meaning": "hospital",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ilac",
+    "meaning": "medicine",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ofis",
+    "meaning": "office",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-para",
+    "meaning": "money",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-toplant",
+    "meaning": "meeting",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-mutlu",
+    "meaning": "happy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-uzgun",
+    "meaning": "sad",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-sevgi",
+    "meaning": "love",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-korku",
+    "meaning": "fear",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-sabah",
+    "meaning": "morning",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-aksam",
+    "meaning": "evening",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-gece",
+    "meaning": "night",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-gun",
+    "meaning": "day",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-hafta",
+    "meaning": "week",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-y-l",
+    "meaning": "year",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-saat",
+    "meaning": "clock",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-yemek",
+    "meaning": "meal",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-corba",
+    "meaning": "soup",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-peynir",
+    "meaning": "cheese",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-yumurta",
+    "meaning": "egg",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-meyve",
+    "meaning": "fruit",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-sebze",
+    "meaning": "vegetable",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-tuz",
+    "meaning": "salt",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-seker",
+    "meaning": "sugar",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-arkadas",
+    "meaning": "friend",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-aile",
+    "meaning": "family",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-isim",
+    "meaning": "name",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-dil",
+    "meaning": "language",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-kelime",
+    "meaning": "word",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-soru",
+    "meaning": "question",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-cevap",
+    "meaning": "answer",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-haber",
+    "meaning": "news",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-mesaj",
+    "meaning": "message",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-internet",
+    "meaning": "internet",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-uygulama",
+    "meaning": "app",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-fotograf",
+    "meaning": "photo",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-muzik",
+    "meaning": "music",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-film",
+    "meaning": "movie",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-oyun",
+    "meaning": "game",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-park",
+    "meaning": "park",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-sokak",
+    "meaning": "street",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-market",
+    "meaning": "grocery store",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-dukkan",
+    "meaning": "shop",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-harita",
+    "meaning": "map",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-adres",
+    "meaning": "address",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-oda",
+    "meaning": "room",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-yatak",
+    "meaning": "bed",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ayna",
+    "meaning": "mirror",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-anahtar",
+    "meaning": "key",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-giysi",
+    "meaning": "clothing",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-ayakkab",
+    "meaning": "shoe",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-sapka",
+    "meaning": "hat",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-renk",
+    "meaning": "color",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-say",
+    "meaning": "number",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-harf",
+    "meaning": "letter",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-liste",
+    "meaning": "list",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-plan",
+    "meaning": "plan",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-baslang-c",
+    "meaning": "start",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-son",
+    "meaning": "end",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-yard-m",
+    "meaning": "help",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a1-selam",
+    "meaning": "hello",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-komsu",
+    "meaning": "neighbor",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-misafir",
+    "meaning": "guest",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-randevu",
+    "meaning": "appointment",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-fatura",
+    "meaning": "bill",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kira",
+    "meaning": "rent",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-maas",
+    "meaning": "salary",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-izin",
+    "meaning": "leave",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-s-nav",
+    "meaning": "exam",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-odev",
+    "meaning": "homework",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kural",
+    "meaning": "rule",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-sebep",
+    "meaning": "reason",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-sonuc",
+    "meaning": "result",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-karar",
+    "meaning": "decision",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-oneri",
+    "meaning": "suggestion",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-davet",
+    "meaning": "invitation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-hediye",
+    "meaning": "gift",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-fiyat",
+    "meaning": "price",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-indirim",
+    "meaning": "discount",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-fis",
+    "meaning": "receipt",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kasa",
+    "meaning": "checkout",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-s-ra",
+    "meaning": "line",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-durak",
+    "meaning": "stop",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-bagaj",
+    "meaning": "luggage",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-pasaport",
+    "meaning": "passport",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-rezervasyon",
+    "meaning": "booking",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-rehber",
+    "meaning": "guide",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-k-y",
+    "meaning": "coast",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-orman",
+    "meaning": "forest",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-nehir",
+    "meaning": "river",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-bulut",
+    "meaning": "cloud",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-sis",
+    "meaning": "fog",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kar",
+    "meaning": "snow",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-toprak",
+    "meaning": "soil",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-tohum",
+    "meaning": "seed",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kus",
+    "meaning": "bird",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-bal-k",
+    "meaning": "fish",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-zeytin",
+    "meaning": "olive",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-limon",
+    "meaning": "lemon",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-pirinc",
+    "meaning": "rice",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-tatl",
+    "meaning": "dessert",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-tarif",
+    "meaning": "recipe",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kas-k",
+    "meaning": "spoon",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-tabak",
+    "meaning": "plate",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-bardak",
+    "meaning": "glass",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-susamak",
+    "meaning": "thirsty",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-uyku",
+    "meaning": "sleep",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-ates",
+    "meaning": "fever",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-eczane",
+    "meaning": "pharmacy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-nefes",
+    "meaning": "breath",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kalp",
+    "meaning": "heart",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kas",
+    "meaning": "muscle",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-dis",
+    "meaning": "tooth",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kulak",
+    "meaning": "ear",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-burun",
+    "meaning": "nose",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-sifre",
+    "meaning": "password",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-dosya",
+    "meaning": "file",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-klasor",
+    "meaning": "folder",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-yedek",
+    "meaning": "backup",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-baglant",
+    "meaning": "connection",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-bildirim",
+    "meaning": "notification",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-ayar",
+    "meaning": "setting",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-tus",
+    "meaning": "key",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-klavye",
+    "meaning": "keyboard",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-ses",
+    "meaning": "sound",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-merak",
+    "meaning": "curiosity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-umut",
+    "meaning": "hope",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-heyecan",
+    "meaning": "excitement",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-sakin",
+    "meaning": "calm",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-ofke",
+    "meaning": "anger",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-gurur",
+    "meaning": "pride",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-utanc",
+    "meaning": "shame",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-suphe",
+    "meaning": "doubt",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-guven",
+    "meaning": "trust",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-sayg",
+    "meaning": "respect",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-sab-r",
+    "meaning": "patience",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-ozlem",
+    "meaning": "longing",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-nese",
+    "meaning": "cheer",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-huzur",
+    "meaning": "peace",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-bolum",
+    "meaning": "chapter",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-sayfa",
+    "meaning": "page",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-cumle",
+    "meaning": "sentence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-anlam",
+    "meaning": "meaning",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-ornek",
+    "meaning": "example",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-gorev",
+    "meaning": "task",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-proje",
+    "meaning": "project",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-ekip",
+    "meaning": "team",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-rapor",
+    "meaning": "report",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-not",
+    "meaning": "note",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-sure",
+    "meaning": "duration",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-h-z",
+    "meaning": "speed",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-mesafe",
+    "meaning": "distance",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-yon",
+    "meaning": "direction",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-meydan",
+    "meaning": "square",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kopru",
+    "meaning": "bridge",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-c-k-s",
+    "meaning": "exit",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-giris",
+    "meaning": "entrance",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-kat",
+    "meaning": "floor",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-asansor",
+    "meaning": "elevator",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-bahce",
+    "meaning": "garden",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-cat",
+    "meaning": "roof",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-duvar",
+    "meaning": "wall",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-zemin",
+    "meaning": "flooring",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-s-k",
+    "meaning": "light",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-golge",
+    "meaning": "shade",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-s-cakl-k",
+    "meaning": "temperature",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-mevsim",
+    "meaning": "season",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-a2-tatil",
+    "meaning": "holiday",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-surec",
+    "meaning": "process",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-yontem",
+    "meaning": "method",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-amac",
+    "meaning": "goal",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kosul",
+    "meaning": "condition",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-etki",
+    "meaning": "impact",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-katk",
+    "meaning": "contribution",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-engel",
+    "meaning": "obstacle",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-sorumlu",
+    "meaning": "responsible",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-gumruk",
+    "meaning": "customs",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-risk",
+    "meaning": "risk",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-surekli",
+    "meaning": "continuous",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-tepe",
+    "meaning": "summit",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-butce",
+    "meaning": "budget",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-anlasma",
+    "meaning": "agreement",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-sozlesme",
+    "meaning": "contract",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-talep",
+    "meaning": "demand",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kaynak",
+    "meaning": "resource",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-veri",
+    "meaning": "data",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-guvenlik",
+    "meaning": "security",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-erisim",
+    "meaning": "access",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-surum",
+    "meaning": "version",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-bak-m",
+    "meaning": "maintenance",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-performans",
+    "meaning": "performance",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-deneme",
+    "meaning": "trial",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-deneyim",
+    "meaning": "experience",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-beceri",
+    "meaning": "skill",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-al-skanl-k",
+    "meaning": "habit",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-caba",
+    "meaning": "effort",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-basar",
+    "meaning": "success",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kay-p",
+    "meaning": "loss",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-f-rsat",
+    "meaning": "opportunity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-avantaj",
+    "meaning": "advantage",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-dezavantaj",
+    "meaning": "disadvantage",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-secenek",
+    "meaning": "option",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-tercih",
+    "meaning": "preference",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ihtiyac",
+    "meaning": "need",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-destek",
+    "meaning": "support",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-onay",
+    "meaning": "approval",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-red",
+    "meaning": "rejection",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-sikayet",
+    "meaning": "complaint",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-memnuniyet",
+    "meaning": "satisfaction",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-iletisim",
+    "meaning": "communication",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-tart-sma",
+    "meaning": "discussion",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-uzlas",
+    "meaning": "consensus",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-isbirligi",
+    "meaning": "collaboration",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-rekabet",
+    "meaning": "competition",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-toplum",
+    "meaning": "society",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kultur",
+    "meaning": "culture",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-gelenek",
+    "meaning": "tradition",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-miras",
+    "meaning": "heritage",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-tarih",
+    "meaning": "history",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-cografya",
+    "meaning": "geography",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-iklim",
+    "meaning": "climate",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-cevre",
+    "meaning": "environment",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-enerji",
+    "meaning": "energy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-at-k",
+    "meaning": "waste",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-verim",
+    "meaning": "yield",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kalite",
+    "meaning": "quality",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-standart",
+    "meaning": "standard",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kuralc",
+    "meaning": "strict",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-esnek",
+    "meaning": "flexible",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ac-k",
+    "meaning": "transparent",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-dogruluk",
+    "meaning": "accuracy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-tutarl",
+    "meaning": "consistent",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-celiski",
+    "meaning": "contradiction",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-varsay-m",
+    "meaning": "assumption",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kan-t",
+    "meaning": "evidence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-gozlem",
+    "meaning": "observation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-tahmin",
+    "meaning": "estimate",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-beklenti",
+    "meaning": "expectation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ayr-nt",
+    "meaning": "detail",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ozet",
+    "meaning": "summary",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-baglam",
+    "meaning": "context",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ifade",
+    "meaning": "expression",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-vurgu",
+    "meaning": "emphasis",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ton",
+    "meaning": "tone",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-uslup",
+    "meaning": "style",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ak-c-l-k",
+    "meaning": "fluency",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-telaffuz",
+    "meaning": "pronunciation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ceviri",
+    "meaning": "translation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-uyum",
+    "meaning": "harmony",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-denge",
+    "meaning": "balance",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-s-n-r",
+    "meaning": "limit",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kapsam",
+    "meaning": "scope",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-oncelik",
+    "meaning": "priority",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-acil",
+    "meaning": "urgent",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-gecikme",
+    "meaning": "delay",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kesinti",
+    "meaning": "outage",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-cozum",
+    "meaning": "solution",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ar-za",
+    "meaning": "malfunction",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-onar-m",
+    "meaning": "repair",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-koruma",
+    "meaning": "protection",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-onlem",
+    "meaning": "precaution",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-belirti",
+    "meaning": "symptom",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-iyilesme",
+    "meaning": "recovery",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-beslenme",
+    "meaning": "nutrition",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-egzersiz",
+    "meaning": "exercise",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-stres",
+    "meaning": "stress",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-rahatlama",
+    "meaning": "relaxation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-motivasyon",
+    "meaning": "motivation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-kararl-l-k",
+    "meaning": "determination",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-ozguven",
+    "meaning": "confidence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-empati",
+    "meaning": "empathy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-samimiyet",
+    "meaning": "sincerity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-misafirperver",
+    "meaning": "hospitable",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-manzara",
+    "meaning": "scenery",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-rota",
+    "meaning": "route",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-konaklama",
+    "meaning": "lodging",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b1-lezzet",
+    "meaning": "flavor",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-mesru",
+    "meaning": "legitimate",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-duzenleyici",
+    "meaning": "regulatory",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-besin",
+    "meaning": "nutrient",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-fermente",
+    "meaning": "fermented",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-olceklenebilir",
+    "meaning": "scalable",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-mudahale",
+    "meaning": "intervention",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-ongoru",
+    "meaning": "foresight",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-sapma",
+    "meaning": "deviation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-uyumluluk",
+    "meaning": "compliance",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-dogrulama",
+    "meaning": "verification",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-seffafl-k",
+    "meaning": "transparency",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-sorumluluk",
+    "meaning": "accountability",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-yetki",
+    "meaning": "authority",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-devir",
+    "meaning": "handover",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-k-s-tlama",
+    "meaning": "constraint",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-darbogaz",
+    "meaning": "bottleneck",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kurtarma",
+    "meaning": "failover",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-cak-sma",
+    "meaning": "conflict",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-oncul",
+    "meaning": "precursor",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-emsal",
+    "meaning": "precedent",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kriter",
+    "meaning": "criterion",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-gerekce",
+    "meaning": "rationale",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-etkinlik",
+    "meaning": "efficacy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-verimlilik",
+    "meaning": "productivity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-sureklilik",
+    "meaning": "continuity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-donusum",
+    "meaning": "transformation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-uyarlama",
+    "meaning": "adaptation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-butunluk",
+    "meaning": "integrity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-ayr-sma",
+    "meaning": "divergence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-yak-nsama",
+    "meaning": "convergence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kutuplasma",
+    "meaning": "polarization",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-temsil",
+    "meaning": "representation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-alg",
+    "meaning": "perception",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-sezgi",
+    "meaning": "intuition",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-onyarg",
+    "meaning": "prejudice",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-ikna",
+    "meaning": "persuasion",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-muzakere",
+    "meaning": "negotiation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-taviz",
+    "meaning": "concession",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-ozerklik",
+    "meaning": "autonomy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kapsay-c",
+    "meaning": "inclusive",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-surdurulebilir",
+    "meaning": "sustainable",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-yenilenebilir",
+    "meaning": "renewable",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-ekolojik",
+    "meaning": "ecological",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-biyolojik",
+    "meaning": "biological",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-bag-s-kl-k",
+    "meaning": "immunity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kronik",
+    "meaning": "chronic",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-teshis",
+    "meaning": "diagnosis",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-rehabilitasyon",
+    "meaning": "rehabilitation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kulturel",
+    "meaning": "cultural",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-cografi",
+    "meaning": "geographic",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kentsel",
+    "meaning": "urban",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-altyap",
+    "meaning": "infrastructure",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-entegrasyon",
+    "meaning": "integration",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-otomasyon",
+    "meaning": "automation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-telemetri",
+    "meaning": "telemetry",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-sifreleme",
+    "meaning": "encryption",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kimlik",
+    "meaning": "identity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-oturum",
+    "meaning": "session",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-onbellek",
+    "meaning": "cache",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-senkron",
+    "meaning": "synchronous",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-asenkron",
+    "meaning": "asynchronous",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-maliyet",
+    "meaning": "cost",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-getiri",
+    "meaning": "return",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-tasarruf",
+    "meaning": "savings",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-sozcuk",
+    "meaning": "lexeme",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-sozdizim",
+    "meaning": "syntax",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-anlambilim",
+    "meaning": "semantics",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-edimbilim",
+    "meaning": "pragmatics",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-retorik",
+    "meaning": "rhetoric",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-elestiri",
+    "meaning": "critique",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-sentez",
+    "meaning": "synthesis",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-analiz",
+    "meaning": "analysis",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-hipotez",
+    "meaning": "hypothesis",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-deneysel",
+    "meaning": "experimental",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-nicelik",
+    "meaning": "quantity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-nitelik",
+    "meaning": "attribute",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-korelasyon",
+    "meaning": "correlation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-nedensellik",
+    "meaning": "causality",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-olas-l-k",
+    "meaning": "probability",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-belirsizlik",
+    "meaning": "uncertainty",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-ihtiyat",
+    "meaning": "caution",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-feragat",
+    "meaning": "waiver",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-muktesebat",
+    "meaning": "acquis",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-mevzuat",
+    "meaning": "legislation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-denetim",
+    "meaning": "audit",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-yapt-r-m",
+    "meaning": "sanction",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-temsiliyet",
+    "meaning": "mandate",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-ittifak",
+    "meaning": "alliance",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-egemenlik",
+    "meaning": "sovereignty",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kuresellesme",
+    "meaning": "globalization",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-yerellestirme",
+    "meaning": "localization",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-erisilebilirlik",
+    "meaning": "accessibility",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-sezinleme",
+    "meaning": "anticipation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-metanet",
+    "meaning": "fortitude",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-tevekkul",
+    "meaning": "composure",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-ferahl-k",
+    "meaning": "relief",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-mahcubiyet",
+    "meaning": "bashfulness",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-husnukabul",
+    "meaning": "reception",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-musamaha",
+    "meaning": "tolerance",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-b2-kulturlenme",
+    "meaning": "acculturation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-katmanl",
+    "meaning": "layered",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-kavram",
+    "meaning": "concept",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-k-r-lgan",
+    "meaning": "fragile",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-kisisel",
+    "meaning": "personal",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-kurumsal",
+    "meaning": "institutional",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-paradigma",
+    "meaning": "paradigm",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-mutekabiliyet",
+    "meaning": "reciprocity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-sorgulama",
+    "meaning": "inquiry",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-muglakl-k",
+    "meaning": "ambiguity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-icsellestirme",
+    "meaning": "internalization",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-mesruiyet",
+    "meaning": "legitimacy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-tahakkum",
+    "meaning": "hegemony",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-mudahil",
+    "meaning": "involved",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-feraset",
+    "meaning": "discernment",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-basiret",
+    "meaning": "prudence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-ihtilaf",
+    "meaning": "dispute",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-mutabakat",
+    "meaning": "accord",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-tedarik",
+    "meaning": "procurement",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-sarfiyat",
+    "meaning": "consumption",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-tahsisi",
+    "meaning": "allocation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-suzgec",
+    "meaning": "filter",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-yans-tma",
+    "meaning": "projection",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-soyutlama",
+    "meaning": "abstraction",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-ayr-st-rma",
+    "meaning": "parsing",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-cozumleme",
+    "meaning": "deconstruction",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-s-n-fland-rma",
+    "meaning": "taxonomy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-izlenebilirlik",
+    "meaning": "observability",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-dayan-kl-l-k",
+    "meaning": "resilience",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-yedeklilik",
+    "meaning": "redundancy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-k-s-t",
+    "meaning": "bound",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-tutarl-l-k",
+    "meaning": "coherence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-carp-tma",
+    "meaning": "distortion",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-yan-lsama",
+    "meaning": "illusion",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-kestirim",
+    "meaning": "inference",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-onceliklendirme",
+    "meaning": "prioritization",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-sadelestirme",
+    "meaning": "simplification",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-derinlesme",
+    "meaning": "elaboration",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-cerceve",
+    "meaning": "framework",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-kapsay-c-l-k",
+    "meaning": "inclusiveness",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-surdurulebilirlik",
+    "meaning": "sustainability",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-uyarlanabilirlik",
+    "meaning": "adaptability",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-butuncul",
+    "meaning": "holistic",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-indirgemeci",
+    "meaning": "reductionist",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-goreli",
+    "meaning": "relative",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-mutlak",
+    "meaning": "absolute",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-ozgunluk",
+    "meaning": "originality",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-sahicilik",
+    "meaning": "authenticity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-itidal",
+    "meaning": "moderation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-dirayet",
+    "meaning": "stamina",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-tefekkur",
+    "meaning": "contemplation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-mulahaza",
+    "meaning": "consideration",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-istisna",
+    "meaning": "exception",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-munhas-r",
+    "meaning": "exclusive",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-musterek",
+    "meaning": "shared",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-mutemmim",
+    "meaning": "complementary",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-ikame",
+    "meaning": "substitution",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-telafi",
+    "meaning": "compensation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-tashih",
+    "meaning": "rectification",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-tasfiye",
+    "meaning": "liquidation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-konsolidasyon",
+    "meaning": "consolidation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-senkronizasyon",
+    "meaning": "synchronization",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-sartname",
+    "meaning": "specification",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-mufredat",
+    "meaning": "curriculum",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-soylem",
+    "meaning": "discourse",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-anlat",
+    "meaning": "narrative",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-temellendirme",
+    "meaning": "grounding",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-s-nama",
+    "meaning": "validation",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-saglaml-k",
+    "meaning": "robustness",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-mudahalecilik",
+    "meaning": "interventionism",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-istikrar",
+    "meaning": "stability",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-bolgesellik",
+    "meaning": "regionalism",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-sifa",
+    "meaning": "healing",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-tahammul",
+    "meaning": "endurance",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-vakar",
+    "meaning": "dignity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-tecessus",
+    "meaning": "inquisitiveness",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c1-intibak",
+    "meaning": "adjustment",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-yeknesakl-k",
+    "meaning": "monotony",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-mutekabiliyet",
+    "meaning": "reciprocity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-epistemoloji",
+    "meaning": "epistemology",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-ontoloji",
+    "meaning": "ontology",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-hermeneutik",
+    "meaning": "hermeneutics",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-diyalektik",
+    "meaning": "dialectics",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-muammal",
+    "meaning": "enigmatic",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-mustakil",
+    "meaning": "autonomous",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-mutecanis",
+    "meaning": "homogeneous",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-heterojen",
+    "meaning": "heterogeneous",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-mutemadiyen",
+    "meaning": "incessantly",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-muspet",
+    "meaning": "affirmative",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-menfi",
+    "meaning": "adverse",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-tezat",
+    "meaning": "antithesis",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-paradoks",
+    "meaning": "paradox",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-mustehzi",
+    "meaning": "ironic",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-belagat",
+    "meaning": "eloquence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-vecize",
+    "meaning": "aphorism",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-kinaye",
+    "meaning": "allusion",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-istinbat",
+    "meaning": "deduction",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-ictihat",
+    "meaning": "jurisprudence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-tahkim",
+    "meaning": "arbitration",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-mueyyide",
+    "meaning": "enforcement",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-vazifesinas",
+    "meaning": "dutiful",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-haysiyet",
+    "meaning": "probity",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-nezaket",
+    "meaning": "courtesy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-melankoli",
+    "meaning": "melancholy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-efor",
+    "meaning": "exertion",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-homeostazi",
+    "meaning": "homeostasis",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-metabolik",
+    "meaning": "metabolic",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-gastronomi",
+    "meaning": "gastronomy",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-teruar",
+    "meaning": "terroir",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-idempotans",
+    "meaning": "idempotence",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-determinizm",
+    "meaning": "determinism",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-stokastik",
+    "meaning": "stochastic",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-algoritmik",
+    "meaning": "algorithmic",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-mulkiyet",
+    "meaning": "proprietorship",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-jeopolitik",
+    "meaning": "geopolitical",
+    "nativeClue": null
+  },
+  {
+    "id": "tr-c2-kozmos",
+    "meaning": "cosmos",
+    "nativeClue": null
+  }
+]

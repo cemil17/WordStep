@@ -1,0 +1,6918 @@
+[
+  {
+    "id": "tr-a1-anne",
+    "text": "anne",
+    "normalizedGridText": "ANNE",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/anˈnɛ/",
+    "exampleSentence": "Sabah kahvaltısını _____ hazırladı.",
+    "clues": {
+      "target": "Çocuğa bakan kadın ebeveyn",
+      "bridge": "Female parent in a family"
+    }
+  },
+  {
+    "id": "tr-a1-baba",
+    "text": "baba",
+    "normalizedGridText": "BABA",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/baˈba/",
+    "exampleSentence": "Hafta sonu _____ ile bahçeyi topladık.",
+    "clues": {
+      "target": "Ailedeki erkek ebeveyn",
+      "bridge": "Male parent in a family"
+    }
+  },
+  {
+    "id": "tr-a1-ekmek",
+    "text": "ekmek",
+    "normalizedGridText": "EKMEK",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/ecˈmec/",
+    "exampleSentence": "Fırından taze sıcak _____ aldım.",
+    "clues": {
+      "target": "Undan yapılan temel fırın gıdası",
+      "bridge": "Baked food made from flour"
+    }
+  },
+  {
+    "id": "tr-a1-cay",
+    "text": "çay",
+    "normalizedGridText": "CAY",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/tʃaj/",
+    "exampleSentence": "Kahvaltıda iki bardak _____ içtim.",
+    "clues": {
+      "target": "Yapraklardan demlenen sıcak içecek",
+      "bridge": "Hot drink brewed from leaves"
+    }
+  },
+  {
+    "id": "tr-a1-kahve",
+    "text": "kahve",
+    "normalizedGridText": "KAHVE",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/kahˈvɛ/",
+    "exampleSentence": "Saat dokuzda masama bir _____ geldi.",
+    "clues": {
+      "target": "Kavrulmuş çekirdekten yapılan içecek",
+      "bridge": "Dark drink from roasted beans"
+    }
+  },
+  {
+    "id": "tr-a1-sut",
+    "text": "süt",
+    "normalizedGridText": "SUT",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/syt/",
+    "exampleSentence": "Yatmadan önce bir bardak _____ içti.",
+    "clues": {
+      "target": "Beyaz ve besleyici içecek",
+      "bridge": "White drink from cows or goats"
+    }
+  },
+  {
+    "id": "tr-a1-elma",
+    "text": "elma",
+    "normalizedGridText": "ELMA",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/elˈma/",
+    "exampleSentence": "Çantama yıkadığım bir _____ koydum.",
+    "clues": {
+      "target": "Kırmızı veya yeşil sert meyve",
+      "bridge": "Round red or green fruit"
+    }
+  },
+  {
+    "id": "tr-a1-masa",
+    "text": "masa",
+    "normalizedGridText": "MASA",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/maˈsa/",
+    "exampleSentence": "Defteri _____ üzerine bıraktım.",
+    "clues": {
+      "target": "Üzerine eşya konulan ayaklı yüzey",
+      "bridge": "Flat furniture for meals or work"
+    }
+  },
+  {
+    "id": "tr-a1-sandalye",
+    "text": "sandalye",
+    "normalizedGridText": "SANDALYE",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/sandalˈjɛ/",
+    "exampleSentence": "Bilgisayarın önüne rahat bir _____ çektim.",
+    "clues": {
+      "target": "Tek kişinin oturduğu arkalıklı eşya",
+      "bridge": "Seat with a back for one"
+    }
+  },
+  {
+    "id": "tr-a1-kap",
+    "text": "kapı",
+    "normalizedGridText": "KAPI",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/kapˈɯ/",
+    "exampleSentence": "Dışarı çıkmadan önce _____ kilitledim.",
+    "clues": {
+      "target": "Odaya girişi açıp kapatan kanat",
+      "bridge": "Panel you open to enter rooms"
+    }
+  },
+  {
+    "id": "tr-a1-pencere",
+    "text": "pencere",
+    "normalizedGridText": "PENCERE",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/pendʒɛˈɾɛ/",
+    "exampleSentence": "Odayı serinletmek için _____ açtım.",
+    "clues": {
+      "target": "Duvarın ışık ve hava alan açıklığı",
+      "bridge": "Glass opening letting light in"
+    }
+  },
+  {
+    "id": "tr-a1-kitap",
+    "text": "kitap",
+    "normalizedGridText": "KITAP",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/citˈap/",
+    "exampleSentence": "Akşam yatakta yirmi sayfa _____ okudum.",
+    "clues": {
+      "target": "Sayfalardan oluşan okuma kaynağı",
+      "bridge": "Pages bound together to read"
+    }
+  },
+  {
+    "id": "tr-a1-kalem",
+    "text": "kalem",
+    "normalizedGridText": "KALEM",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/kalˈɛm/",
+    "exampleSentence": "Not almak için mavi _____ arıyorum.",
+    "clues": {
+      "target": "Kağıda yazı yazmaya yarayan araç",
+      "bridge": "Tool used for writing on paper"
+    }
+  },
+  {
+    "id": "tr-a1-okul",
+    "text": "okul",
+    "normalizedGridText": "OKUL",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/ocˈul/",
+    "exampleSentence": "Çocuklar sabah sekizde _____ vardı.",
+    "clues": {
+      "target": "Derslerin yapıldığı eğitim kurumu",
+      "bridge": "Place where students have classes"
+    }
+  },
+  {
+    "id": "tr-a1-ogrenci",
+    "text": "öğrenci",
+    "normalizedGridText": "OGRENCI",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/øɾɛndʒˈi/",
+    "exampleSentence": "Her _____ bulmacayı dikkatle çözdü.",
+    "clues": {
+      "target": "Sınıfta ders öğrenen kişi",
+      "bridge": "Person learning in a class"
+    }
+  },
+  {
+    "id": "tr-a1-ogretmen",
+    "text": "öğretmen",
+    "normalizedGridText": "OGRETMEN",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/øɾɛtmˈɛn/",
+    "exampleSentence": "_____ tahtaya üç yeni örnek yazdı.",
+    "clues": {
+      "target": "Konuları anlatan sınıf rehberi",
+      "bridge": "Person who teaches students"
+    }
+  },
+  {
+    "id": "tr-a1-sehir",
+    "text": "şehir",
+    "normalizedGridText": "SEHIR",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/ʃehˈiɾ/",
+    "exampleSentence": "Bu _____ akşam ışıkları çok güzel.",
+    "clues": {
+      "target": "Cadde ve mahallelerden oluşan merkez",
+      "bridge": "Large town with streets and buildings"
+    }
+  },
+  {
+    "id": "tr-a1-yol",
+    "text": "yol",
+    "normalizedGridText": "YOL",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/jol/",
+    "exampleSentence": "Sabah _____ çalışması trafiği yavaşlattı.",
+    "clues": {
+      "target": "İki yeri birbirine bağlayan hat",
+      "bridge": "Path cars or walkers use"
+    }
+  },
+  {
+    "id": "tr-a1-araba",
+    "text": "araba",
+    "normalizedGridText": "ARABA",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/aɾaˈba/",
+    "exampleSentence": "İşe gitmek için _____ bindim.",
+    "clues": {
+      "target": "Dört tekerlekli kara taşıtı",
+      "bridge": "Four-wheeled vehicle driven on roads"
+    }
+  },
+  {
+    "id": "tr-a1-otobus",
+    "text": "otobüs",
+    "normalizedGridText": "OTOBUS",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/otobˈys/",
+    "exampleSentence": "Durakta on dakika _____ bekledim.",
+    "clues": {
+      "target": "Duraklarda yolcu alan büyük taşıt",
+      "bridge": "Large vehicle for city passengers"
+    }
+  },
+  {
+    "id": "tr-a1-tren",
+    "text": "tren",
+    "normalizedGridText": "TREN",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/tɾɛn/",
+    "exampleSentence": "Merkeze hızlı _____ ile geçeceğiz.",
+    "clues": {
+      "target": "Raylarda giden vagon dizisi",
+      "bridge": "Vehicles linked on metal tracks"
+    }
+  },
+  {
+    "id": "tr-a1-ucak",
+    "text": "uçak",
+    "normalizedGridText": "UCAK",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/utʃˈak/",
+    "exampleSentence": "_____ iki saat sonra pistteydi.",
+    "clues": {
+      "target": "Gökyüzünde yolcu taşıyan hava aracı",
+      "bridge": "Aircraft flying passengers long distances"
+    }
+  },
+  {
+    "id": "tr-a1-otel",
+    "text": "otel",
+    "normalizedGridText": "OTEL",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/otˈɛl/",
+    "exampleSentence": "Valizleri _____ odasına bıraktık.",
+    "clues": {
+      "target": "Geceleme için oda tutulan yer",
+      "bridge": "Place to rent a room on trips"
+    }
+  },
+  {
+    "id": "tr-a1-bilet",
+    "text": "bilet",
+    "normalizedGridText": "BILET",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/bilˈɛt/",
+    "exampleSentence": "Gösteri için iki _____ ayırdım.",
+    "clues": {
+      "target": "Sefer veya salona giriş kartı",
+      "bridge": "Pass for a trip or event"
+    }
+  },
+  {
+    "id": "tr-a1-canta",
+    "text": "çanta",
+    "normalizedGridText": "CANTA",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/tʃantˈa/",
+    "exampleSentence": "Şarj kablosunu _____ koydum.",
+    "clues": {
+      "target": "Eşya taşımaya yarayan gereç",
+      "bridge": "Carrier for daily personal items"
+    }
+  },
+  {
+    "id": "tr-a1-telefon",
+    "text": "telefon",
+    "normalizedGridText": "TELEFON",
+    "level": "A1",
+    "category": "Technology",
+    "phonetic": "/tɛlɛfˈon/",
+    "exampleSentence": "_____ pili yüzde ona indi.",
+    "clues": {
+      "target": "Arama ve mesajlaşma cihazı",
+      "bridge": "Device for calls and texts"
+    }
+  },
+  {
+    "id": "tr-a1-bilgisayar",
+    "text": "bilgisayar",
+    "normalizedGridText": "BILGISAYAR",
+    "level": "A1",
+    "category": "Technology",
+    "phonetic": "/bilɡisajˈaɾ/",
+    "exampleSentence": "Dosyayı akşam _____ kaydettim.",
+    "clues": {
+      "target": "Program çalıştıran masa veya dizüstü cihaz",
+      "bridge": "Machine that runs apps and files"
+    }
+  },
+  {
+    "id": "tr-a1-ekran",
+    "text": "ekran",
+    "normalizedGridText": "EKRAN",
+    "level": "A1",
+    "category": "Technology",
+    "phonetic": "/ecɾˈan/",
+    "exampleSentence": "Gece modunda _____ parlaklığını kıstım.",
+    "clues": {
+      "target": "Görüntü ve yazıların göründüğü yüzey",
+      "bridge": "Glowing display on phones or TVs"
+    }
+  },
+  {
+    "id": "tr-a1-gunes",
+    "text": "güneş",
+    "normalizedGridText": "GUNES",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/ɟynˈɛʃ/",
+    "exampleSentence": "Sabah _____ bulutların arasından doğdu.",
+    "clues": {
+      "target": "Gündüz ısı ve ışık veren yıldız",
+      "bridge": "Bright star warming Earth by day"
+    }
+  },
+  {
+    "id": "tr-a1-deniz",
+    "text": "deniz",
+    "normalizedGridText": "DENIZ",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/dɛnˈiz/",
+    "exampleSentence": "Yazın _____ kenarında dinleneceğiz.",
+    "clues": {
+      "target": "Kıyısı bulunan büyük tuzlu su",
+      "bridge": "Large salty water next to land"
+    }
+  },
+  {
+    "id": "tr-a1-dag",
+    "text": "dağ",
+    "normalizedGridText": "DAG",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/daː/",
+    "exampleSentence": "Karlı _____ zirvesi uzaktan seçiliyor.",
+    "clues": {
+      "target": "Yüksek ve kayalık yeryüzü şekli",
+      "bridge": "Very high rocky natural peak"
+    }
+  },
+  {
+    "id": "tr-a1-agac",
+    "text": "ağaç",
+    "normalizedGridText": "AGAC",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/aːtʃ/",
+    "exampleSentence": "Parktaki yaşlı _____ gölgesinde oturduk.",
+    "clues": {
+      "target": "Gövdesi ve dalları olan bitki",
+      "bridge": "Tall plant with trunk and leaves"
+    }
+  },
+  {
+    "id": "tr-a1-cicek",
+    "text": "çiçek",
+    "normalizedGridText": "CICEK",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/tʃitʃˈɛc/",
+    "exampleSentence": "Vazoya taze sarı _____ koydum.",
+    "clues": {
+      "target": "Renkli ve kokulu bitki bölümü",
+      "bridge": "Colorful blossom on a plant"
+    }
+  },
+  {
+    "id": "tr-a1-yagmur",
+    "text": "yağmur",
+    "normalizedGridText": "YAGMUR",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/jaːmˈuɾ/",
+    "exampleSentence": "Akşam bastıran _____ caddeleri yıkadı.",
+    "clues": {
+      "target": "Bulutlardan yere düşen su damlaları",
+      "bridge": "Water falling from clouds"
+    }
+  },
+  {
+    "id": "tr-a1-ruzgar",
+    "text": "rüzgar",
+    "normalizedGridText": "RUZGAR",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/ɾyzɟˈaɾ/",
+    "exampleSentence": "Sahilde serin bir _____ esiyor.",
+    "clues": {
+      "target": "Havanın esen hareketi",
+      "bridge": "Moving air you can feel"
+    }
+  },
+  {
+    "id": "tr-a1-kedi",
+    "text": "kedi",
+    "normalizedGridText": "KEDI",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/cɛdˈi/",
+    "exampleSentence": "Koltuğun ucunda gri _____ uyuyor.",
+    "clues": {
+      "target": "Sessiz yürüyen küçük ev hayvanı",
+      "bridge": "Small pet that purrs"
+    }
+  },
+  {
+    "id": "tr-a1-kopek",
+    "text": "köpek",
+    "normalizedGridText": "KOPEK",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/cøpˈɛc/",
+    "exampleSentence": "Bahçedeki _____ topun peşinden koştu.",
+    "clues": {
+      "target": "Sadık ev hayvanı",
+      "bridge": "Loyal pet that barks"
+    }
+  },
+  {
+    "id": "tr-a1-goz",
+    "text": "göz",
+    "normalizedGridText": "GOZ",
+    "level": "A1",
+    "category": "Health",
+    "phonetic": "/ɟøz/",
+    "exampleSentence": "Uzun ekrandan sonra _____ yoruldu.",
+    "clues": {
+      "target": "Görme organı",
+      "bridge": "Body part we see with"
+    }
+  },
+  {
+    "id": "tr-a1-bas",
+    "text": "baş",
+    "normalizedGridText": "BAS",
+    "level": "A1",
+    "category": "Health",
+    "phonetic": "/baʃ/",
+    "exampleSentence": "Yorgunluktan hafif _____ ağrısı başladı.",
+    "clues": {
+      "target": "Vücudun en üst kısmı",
+      "bridge": "Top part of the body"
+    }
+  },
+  {
+    "id": "tr-a1-doktor",
+    "text": "doktor",
+    "normalizedGridText": "DOKTOR",
+    "level": "A1",
+    "category": "Health",
+    "phonetic": "/doktˈoɾ/",
+    "exampleSentence": "Kontrol için _____ randevu aldım.",
+    "clues": {
+      "target": "Hastaları muayene eden hekim",
+      "bridge": "Medical specialist who treats patients"
+    }
+  },
+  {
+    "id": "tr-a1-hastane",
+    "text": "hastane",
+    "normalizedGridText": "HASTANE",
+    "level": "A1",
+    "category": "Health",
+    "phonetic": "/hastanˈɛ/",
+    "exampleSentence": "Acil girişi _____ solunda kaldı.",
+    "clues": {
+      "target": "Tedavi ve bakım yapılan sağlık binası",
+      "bridge": "Building for medical care"
+    }
+  },
+  {
+    "id": "tr-a1-ilac",
+    "text": "ilaç",
+    "normalizedGridText": "ILAC",
+    "level": "A1",
+    "category": "Health",
+    "phonetic": "/ilˈatʃ/",
+    "exampleSentence": "Yemekten sonra reçetedeki _____ içti.",
+    "clues": {
+      "target": "İyileşmek için alınan tedavi ürünü",
+      "bridge": "Pill or syrup to heal"
+    }
+  },
+  {
+    "id": "tr-a1-ofis",
+    "text": "ofis",
+    "normalizedGridText": "OFIS",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/ofˈis/",
+    "exampleSentence": "_____ ışıkları saat beşte söndü.",
+    "clues": {
+      "target": "Masa başı çalışmaların yapıldığı yer",
+      "bridge": "Workspace with desks and computers"
+    }
+  },
+  {
+    "id": "tr-a1-para",
+    "text": "para",
+    "normalizedGridText": "PARA",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/paɾˈa/",
+    "exampleSentence": "Cüzdanda bozuk _____ kalmamış.",
+    "clues": {
+      "target": "Alışverişte kullanılan ödeme aracı",
+      "bridge": "Coins or bills used to buy"
+    }
+  },
+  {
+    "id": "tr-a1-toplant",
+    "text": "toplantı",
+    "normalizedGridText": "TOPLANTI",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/toplantˈɯ/",
+    "exampleSentence": "Ekip _____ onda başladı.",
+    "clues": {
+      "target": "Karar almak için yapılan buluşma",
+      "bridge": "Group talk to plan work"
+    }
+  },
+  {
+    "id": "tr-a1-mutlu",
+    "text": "mutlu",
+    "normalizedGridText": "MUTLU",
+    "level": "A1",
+    "category": "Emotion",
+    "phonetic": "/mutlˈu/",
+    "exampleSentence": "İyi haberi alınca çok _____ olduk.",
+    "clues": {
+      "target": "Sevinç ve memnuniyet duyan",
+      "bridge": "Feeling joy or pleased"
+    }
+  },
+  {
+    "id": "tr-a1-uzgun",
+    "text": "üzgün",
+    "normalizedGridText": "UZGUN",
+    "level": "A1",
+    "category": "Emotion",
+    "phonetic": "/yzɟˈyn/",
+    "exampleSentence": "Maçın sonucuna hepimiz _____ kaldık.",
+    "clues": {
+      "target": "Keder veya kırgınlık hisseden",
+      "bridge": "Feeling unhappy or down"
+    }
+  },
+  {
+    "id": "tr-a1-sevgi",
+    "text": "sevgi",
+    "normalizedGridText": "SEVGI",
+    "level": "A1",
+    "category": "Emotion",
+    "phonetic": "/sɛvɟˈi/",
+    "exampleSentence": "Aile içindeki _____ güven verir.",
+    "clues": {
+      "target": "Derin yakınlık ve şefkat duygusu",
+      "bridge": "Strong affection and care"
+    }
+  },
+  {
+    "id": "tr-a1-korku",
+    "text": "korku",
+    "normalizedGridText": "KORKU",
+    "level": "A1",
+    "category": "Emotion",
+    "phonetic": "/koɾkˈu/",
+    "exampleSentence": "Karanlık yolda kısa bir _____ duydu.",
+    "clues": {
+      "target": "Tehlike karşısında duyulan telaş",
+      "bridge": "Feeling afraid of danger"
+    }
+  },
+  {
+    "id": "tr-a1-sabah",
+    "text": "sabah",
+    "normalizedGridText": "SABAH",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/sabˈah/",
+    "exampleSentence": "Yedide kalkıp _____ yürüyüşü yaptım.",
+    "clues": {
+      "target": "Günün ilk aydınlık saatleri",
+      "bridge": "Early part of the day"
+    }
+  },
+  {
+    "id": "tr-a1-aksam",
+    "text": "akşam",
+    "normalizedGridText": "AKSAM",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/akʃˈam/",
+    "exampleSentence": "_____ arkadaşlarla merkezde buluştuk.",
+    "clues": {
+      "target": "Gündüzün geceye döndüğü vakit",
+      "bridge": "Time after work before night"
+    }
+  },
+  {
+    "id": "tr-a1-gece",
+    "text": "gece",
+    "normalizedGridText": "GECE",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/ɟɛdʒˈɛ/",
+    "exampleSentence": "_____ geç saatte uyumadım.",
+    "clues": {
+      "target": "Güneş battıktan sonraki karanlık vakit",
+      "bridge": "Dark time when people sleep"
+    }
+  },
+  {
+    "id": "tr-a1-gun",
+    "text": "gün",
+    "normalizedGridText": "GUN",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/ɟyn/",
+    "exampleSentence": "Bugün çok verimli bir _____ geçti.",
+    "clues": {
+      "target": "Yirmi dört saatlik zaman dilimi",
+      "bridge": "Twenty-four hours on a calendar"
+    }
+  },
+  {
+    "id": "tr-a1-hafta",
+    "text": "hafta",
+    "normalizedGridText": "HAFTA",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/haftˈa/",
+    "exampleSentence": "Bu _____ üç yeni görev bitti.",
+    "clues": {
+      "target": "Yedi günlük süre",
+      "bridge": "Period of seven days"
+    }
+  },
+  {
+    "id": "tr-a1-y-l",
+    "text": "yıl",
+    "normalizedGridText": "YIL",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/jɯl/",
+    "exampleSentence": "Yeni _____ yeni hedefler getirecek.",
+    "clues": {
+      "target": "On iki aylık süre",
+      "bridge": "Twelve months on the calendar"
+    }
+  },
+  {
+    "id": "tr-a1-saat",
+    "text": "saat",
+    "normalizedGridText": "SAAT",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/saːt/",
+    "exampleSentence": "Duvar _____ tam dokuza geldi.",
+    "clues": {
+      "target": "Zamanı gösteren alet veya süre",
+      "bridge": "Device or unit showing time"
+    }
+  },
+  {
+    "id": "tr-a1-yemek",
+    "text": "yemek",
+    "normalizedGridText": "YEMEK",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/jɛmˈec/",
+    "exampleSentence": "Öğle _____ birlikte yedik.",
+    "clues": {
+      "target": "Karın doyurmak için sunulan öğün",
+      "bridge": "Food eaten at breakfast or dinner"
+    }
+  },
+  {
+    "id": "tr-a1-corba",
+    "text": "çorba",
+    "normalizedGridText": "CORBA",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/tʃoɾbˈa/",
+    "exampleSentence": "Soğuk günde mercimek _____ iyi gelir.",
+    "clues": {
+      "target": "Kaşıkla içilen sıcak başlangıç",
+      "bridge": "Warm liquid starter eaten with spoon"
+    }
+  },
+  {
+    "id": "tr-a1-peynir",
+    "text": "peynir",
+    "normalizedGridText": "PEYNIR",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/pɛjnˈiɾ/",
+    "exampleSentence": "Tabağa zeytin ve beyaz _____ koydum.",
+    "clues": {
+      "target": "Sütten yapılan kahvaltılık",
+      "bridge": "Dairy food eaten at breakfast"
+    }
+  },
+  {
+    "id": "tr-a1-yumurta",
+    "text": "yumurta",
+    "normalizedGridText": "YUMURTA",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/jumuɾtˈa/",
+    "exampleSentence": "Tavada iki _____ pişirdim.",
+    "clues": {
+      "target": "Haşlanan veya tavada pişen besin",
+      "bridge": "Shelled food cooked for breakfast"
+    }
+  },
+  {
+    "id": "tr-a1-meyve",
+    "text": "meyve",
+    "normalizedGridText": "MEYVE",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/mɛjvˈɛ/",
+    "exampleSentence": "Yemekten sonra bir tabak _____ yedik.",
+    "clues": {
+      "target": "Dalda olgunlaşan tatlı yiyecek",
+      "bridge": "Sweet food growing on trees"
+    }
+  },
+  {
+    "id": "tr-a1-sebze",
+    "text": "sebze",
+    "normalizedGridText": "SEBZE",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/sɛbzˈɛ/",
+    "exampleSentence": "Pazardan taze _____ aldım.",
+    "clues": {
+      "target": "Yemeklerde kullanılan bitki ürünü",
+      "bridge": "Plant food used in cooking"
+    }
+  },
+  {
+    "id": "tr-a1-tuz",
+    "text": "tuz",
+    "normalizedGridText": "TUZ",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/tuz/",
+    "exampleSentence": "Çorbanın _____ biraz eksik olmuş.",
+    "clues": {
+      "target": "Yemeklere tat veren beyaz mineral",
+      "bridge": "White seasoning for food"
+    }
+  },
+  {
+    "id": "tr-a1-seker",
+    "text": "şeker",
+    "normalizedGridText": "SEKER",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/ʃɛcˈɛɾ/",
+    "exampleSentence": "Kahvemi sade içerim, _____ koymam.",
+    "clues": {
+      "target": "Tat veren beyaz kristal",
+      "bridge": "Sweet crystals for tea or cakes"
+    }
+  },
+  {
+    "id": "tr-a1-arkadas",
+    "text": "arkadaş",
+    "normalizedGridText": "ARKADAS",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/aɾkadaʃ/",
+    "exampleSentence": "Akşam eski bir _____ aradım.",
+    "clues": {
+      "target": "Zaman geçirilen yakın dost",
+      "bridge": "Person you like and trust"
+    }
+  },
+  {
+    "id": "tr-a1-aile",
+    "text": "aile",
+    "normalizedGridText": "AILE",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/ailˈɛ/",
+    "exampleSentence": "Bayramda tüm _____ bir araya geldi.",
+    "clues": {
+      "target": "Ebeveyn ve çocuklardan oluşan topluluk",
+      "bridge": "Parents, children, and close relatives"
+    }
+  },
+  {
+    "id": "tr-a1-isim",
+    "text": "isim",
+    "normalizedGridText": "ISIM",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/isˈim/",
+    "exampleSentence": "Listeye yeni bir _____ ekledim.",
+    "clues": {
+      "target": "Kişiyi veya şeyi tanıtan sözcük",
+      "bridge": "Word that identifies a person"
+    }
+  },
+  {
+    "id": "tr-a1-dil",
+    "text": "dil",
+    "normalizedGridText": "DIL",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/dil/",
+    "exampleSentence": "Yeni bir _____ öğrenmek sabır ister.",
+    "clues": {
+      "target": "İnsanların konuştuğu iletişim sistemi",
+      "bridge": "System of words people speak"
+    }
+  },
+  {
+    "id": "tr-a1-kelime",
+    "text": "kelime",
+    "normalizedGridText": "KELIME",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/cɛlimˈɛ/",
+    "exampleSentence": "Bugün listede yüz _____ var.",
+    "clues": {
+      "target": "Harflerden oluşan anlamlı birim",
+      "bridge": "Single unit of meaning in speech"
+    }
+  },
+  {
+    "id": "tr-a1-soru",
+    "text": "soru",
+    "normalizedGridText": "SORU",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/soɾˈu/",
+    "exampleSentence": "Son _____ kolayca çözdüm.",
+    "clues": {
+      "target": "Yanıt bekleyen cümle",
+      "bridge": "Sentence asking for an answer"
+    }
+  },
+  {
+    "id": "tr-a1-cevap",
+    "text": "cevap",
+    "normalizedGridText": "CEVAP",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/dʒɛvap/",
+    "exampleSentence": "Mesaja kısa bir _____ yazdım.",
+    "clues": {
+      "target": "Soruya verilen karşılık",
+      "bridge": "Reply to a question"
+    }
+  },
+  {
+    "id": "tr-a1-haber",
+    "text": "haber",
+    "normalizedGridText": "HABER",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/habˈɛɾ/",
+    "exampleSentence": "Sabah ilk _____ telefonda okudum.",
+    "clues": {
+      "target": "Güncel olayları anlatan bilgi",
+      "bridge": "Report of recent events"
+    }
+  },
+  {
+    "id": "tr-a1-mesaj",
+    "text": "mesaj",
+    "normalizedGridText": "MESAJ",
+    "level": "A1",
+    "category": "Technology",
+    "phonetic": "/mɛsadʒ/",
+    "exampleSentence": "Toplantıdan önce bir _____ attım.",
+    "clues": {
+      "target": "Telefondan gönderilen kısa yazı",
+      "bridge": "Short text sent on a phone"
+    }
+  },
+  {
+    "id": "tr-a1-internet",
+    "text": "internet",
+    "normalizedGridText": "INTERNET",
+    "level": "A1",
+    "category": "Technology",
+    "phonetic": "/intɛɾnˈɛt/",
+    "exampleSentence": "Bağlantı kesilince _____ gitti.",
+    "clues": {
+      "target": "Cihazları birbirine bağlayan ağ",
+      "bridge": "Global network connecting devices"
+    }
+  },
+  {
+    "id": "tr-a1-uygulama",
+    "text": "uygulama",
+    "normalizedGridText": "UYGULAMA",
+    "level": "A1",
+    "category": "Technology",
+    "phonetic": "/uɟulamˈa/",
+    "exampleSentence": "Yeni _____ mağazadan indirdim.",
+    "clues": {
+      "target": "Telefonda çalışan yazılım",
+      "bridge": "Program you install on a phone"
+    }
+  },
+  {
+    "id": "tr-a1-fotograf",
+    "text": "fotoğraf",
+    "normalizedGridText": "FOTOGRAF",
+    "level": "A1",
+    "category": "Technology",
+    "phonetic": "/fotoɾˈaf/",
+    "exampleSentence": "Manzaranın güzel bir _____ çektim.",
+    "clues": {
+      "target": "Kamerayla çekilen görüntü",
+      "bridge": "Picture taken with a camera"
+    }
+  },
+  {
+    "id": "tr-a1-muzik",
+    "text": "müzik",
+    "normalizedGridText": "MUZIK",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/myzˈic/",
+    "exampleSentence": "Yolda hafif bir _____ açtım.",
+    "clues": {
+      "target": "Ses ve ritimden oluşan sanat",
+      "bridge": "Songs, rhythm, and melodies"
+    }
+  },
+  {
+    "id": "tr-a1-film",
+    "text": "film",
+    "normalizedGridText": "FILM",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/film/",
+    "exampleSentence": "Cuma akşamı kısa bir _____ izledik.",
+    "clues": {
+      "target": "Ekranda izlenen hikaye",
+      "bridge": "Story you watch in a cinema"
+    }
+  },
+  {
+    "id": "tr-a1-oyun",
+    "text": "oyun",
+    "normalizedGridText": "OYUN",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/ojˈun/",
+    "exampleSentence": "Bulmaca _____ her gün oynarım.",
+    "clues": {
+      "target": "Kurallı eğlence veya bulmaca",
+      "bridge": "Activity played for fun"
+    }
+  },
+  {
+    "id": "tr-a1-park",
+    "text": "park",
+    "normalizedGridText": "PARK",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/paɾc/",
+    "exampleSentence": "Öğleden sonra _____ biraz yürüdük.",
+    "clues": {
+      "target": "Şehir içindeki ağaçlı dinlenme alanı",
+      "bridge": "Green space with trees in town"
+    }
+  },
+  {
+    "id": "tr-a1-sokak",
+    "text": "sokak",
+    "normalizedGridText": "SOKAK",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/sokˈak/",
+    "exampleSentence": "Bizim _____ akşamları sessiz olur.",
+    "clues": {
+      "target": "Evlerin arasındaki yol",
+      "bridge": "City road lined with houses"
+    }
+  },
+  {
+    "id": "tr-a1-market",
+    "text": "market",
+    "normalizedGridText": "MARKET",
+    "level": "A1",
+    "category": "Food",
+    "phonetic": "/maɾcˈɛt/",
+    "exampleSentence": "Dönüşte _____ uğrayıp süt aldım.",
+    "clues": {
+      "target": "Gıda ve temel ürünlerin satıldığı yer",
+      "bridge": "Shop for food and household items"
+    }
+  },
+  {
+    "id": "tr-a1-dukkan",
+    "text": "dükkan",
+    "normalizedGridText": "DUKKAN",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/dyccˈan/",
+    "exampleSentence": "Köşedeki _____ erken kapanıyor.",
+    "clues": {
+      "target": "Satış yapılan küçük iş yeri",
+      "bridge": "Small store selling goods"
+    }
+  },
+  {
+    "id": "tr-a1-harita",
+    "text": "harita",
+    "normalizedGridText": "HARITA",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/haɾitˈa/",
+    "exampleSentence": "Yeni semti _____ üzerinde buldum.",
+    "clues": {
+      "target": "Yer ve yolları gösteren çizim",
+      "bridge": "Drawing that shows roads and places"
+    }
+  },
+  {
+    "id": "tr-a1-adres",
+    "text": "adres",
+    "normalizedGridText": "ADRES",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/adɾˈɛs/",
+    "exampleSentence": "Kurye için _____ tekrar yazdım.",
+    "clues": {
+      "target": "Cadde ve bina konum bilgisi",
+      "bridge": "Street details showing a location"
+    }
+  },
+  {
+    "id": "tr-a1-oda",
+    "text": "oda",
+    "normalizedGridText": "ODA",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/odˈa/",
+    "exampleSentence": "Çalışma _____ penceresi doğuya bakar.",
+    "clues": {
+      "target": "Evdeki ayrı bölüm",
+      "bridge": "Space inside a house or hotel"
+    }
+  },
+  {
+    "id": "tr-a1-yatak",
+    "text": "yatak",
+    "normalizedGridText": "YATAK",
+    "level": "A1",
+    "category": "Health",
+    "phonetic": "/jatˈak/",
+    "exampleSentence": "Sabah kalkınca _____ topladım.",
+    "clues": {
+      "target": "Uyumak için kullanılan mobilya",
+      "bridge": "Furniture you sleep on at night"
+    }
+  },
+  {
+    "id": "tr-a1-ayna",
+    "text": "ayna",
+    "normalizedGridText": "AYNA",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/ajnˈa/",
+    "exampleSentence": "Banyodaki _____ buğu tutmuştu.",
+    "clues": {
+      "target": "Görüntüyü yansıtan cam",
+      "bridge": "Glass that shows your reflection"
+    }
+  },
+  {
+    "id": "tr-a1-anahtar",
+    "text": "anahtar",
+    "normalizedGridText": "ANAHTAR",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/anahtˈaɾ/",
+    "exampleSentence": "Ev _____ cebimde duruyor.",
+    "clues": {
+      "target": "Kapıyı açan metal parça",
+      "bridge": "Small metal tool to unlock doors"
+    }
+  },
+  {
+    "id": "tr-a1-giysi",
+    "text": "giysi",
+    "normalizedGridText": "GIYSI",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/ɟijsˈi/",
+    "exampleSentence": "Hava serinleyince kalın _____ seçtim.",
+    "clues": {
+      "target": "Üzerimize giydiğimiz parça",
+      "bridge": "Clothes worn on the body"
+    }
+  },
+  {
+    "id": "tr-a1-ayakkab",
+    "text": "ayakkabı",
+    "normalizedGridText": "AYAKKABI",
+    "level": "A1",
+    "category": "Travel",
+    "phonetic": "/ajakabˈɯ/",
+    "exampleSentence": "Kapının önünde yeni _____ duruyor.",
+    "clues": {
+      "target": "Yürürken ayağa giyilen gereç",
+      "bridge": "Footwear worn outside"
+    }
+  },
+  {
+    "id": "tr-a1-sapka",
+    "text": "şapka",
+    "normalizedGridText": "SAPKA",
+    "level": "A1",
+    "category": "Nature",
+    "phonetic": "/ʃapkˈa/",
+    "exampleSentence": "Öğle güneşinde _____ taktım.",
+    "clues": {
+      "target": "Başa giyilen aksesuar",
+      "bridge": "Headwear worn against sun or cold"
+    }
+  },
+  {
+    "id": "tr-a1-renk",
+    "text": "renk",
+    "normalizedGridText": "RENK",
+    "level": "A1",
+    "category": "Technology",
+    "phonetic": "/ɾɛnc/",
+    "exampleSentence": "Bu temanın _____ göz yormuyor.",
+    "clues": {
+      "target": "Mavi, sarı veya kırmızı gibi ton",
+      "bridge": "Hue like blue, red, or yellow"
+    }
+  },
+  {
+    "id": "tr-a1-say",
+    "text": "sayı",
+    "normalizedGridText": "SAYI",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/sajˈɯ/",
+    "exampleSentence": "Satırdaki _____ doğru kontrol et.",
+    "clues": {
+      "target": "Miktarı gösteren işaret",
+      "bridge": "Digit used to count things"
+    }
+  },
+  {
+    "id": "tr-a1-harf",
+    "text": "harf",
+    "normalizedGridText": "HARF",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/haɾf/",
+    "exampleSentence": "Kutuya eksik _____ yerleştirdim.",
+    "clues": {
+      "target": "Alfabedeki her bir işaret",
+      "bridge": "Character in an alphabet"
+    }
+  },
+  {
+    "id": "tr-a1-liste",
+    "text": "liste",
+    "normalizedGridText": "LISTE",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/listˈɛ/",
+    "exampleSentence": "Alışveriş _____ telefona kaydettim.",
+    "clues": {
+      "target": "Alt alta yazılmış maddeler",
+      "bridge": "Items written in order"
+    }
+  },
+  {
+    "id": "tr-a1-plan",
+    "text": "plan",
+    "normalizedGridText": "PLAN",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/plan/",
+    "exampleSentence": "Hafta sonu _____ netleşti.",
+    "clues": {
+      "target": "Yapılacak işlerin sırası",
+      "bridge": "Steps prepared for the future"
+    }
+  },
+  {
+    "id": "tr-a1-baslang-c",
+    "text": "başlangıç",
+    "normalizedGridText": "BASLANGIC",
+    "level": "A1",
+    "category": "Work",
+    "phonetic": "/baʃlaŋˈɯtʃ/",
+    "exampleSentence": "Projenin _____ oldukça sakin geçti.",
+    "clues": {
+      "target": "Bir işin ilk adımı",
+      "bridge": "Beginning point of an activity"
+    }
+  },
+  {
+    "id": "tr-a1-son",
+    "text": "son",
+    "normalizedGridText": "SON",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/son/",
+    "exampleSentence": "Bölümün _____ yaklaştık.",
+    "clues": {
+      "target": "Bir sürecin bitiş noktası",
+      "bridge": "Final part of a story or task"
+    }
+  },
+  {
+    "id": "tr-a1-yard-m",
+    "text": "yardım",
+    "normalizedGridText": "YARDIM",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/jaɾdˈɯm/",
+    "exampleSentence": "Bu adımda küçük bir _____ istedim.",
+    "clues": {
+      "target": "Zor bir işte verilen destek",
+      "bridge": "Support given to someone"
+    }
+  },
+  {
+    "id": "tr-a1-selam",
+    "text": "selam",
+    "normalizedGridText": "SELAM",
+    "level": "A1",
+    "category": "Daily Life",
+    "phonetic": "/sɛlˈam/",
+    "exampleSentence": "Sabah ekibe _____ verip oturdum.",
+    "clues": {
+      "target": "Karşılaşmada söylenen kısa hitap",
+      "bridge": "Friendly greeting when meeting"
+    }
+  },
+  {
+    "id": "tr-a2-komsu",
+    "text": "komşu",
+    "normalizedGridText": "KOMSU",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/komʃˈu/",
+    "exampleSentence": "Yeni _____ bahçedeki çiçekleri suluyor.",
+    "clues": {
+      "target": "Yan dairede veya sokakta yaşayan kişi",
+      "bridge": "Person living next door or nearby"
+    }
+  },
+  {
+    "id": "tr-a2-misafir",
+    "text": "misafir",
+    "normalizedGridText": "MISAFIR",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/misafˈiɾ/",
+    "exampleSentence": "Akşam gelecek _____ için çay demledik.",
+    "clues": {
+      "target": "Eve davet edilen veya gelen konuk",
+      "bridge": "Visitor invited to a home"
+    }
+  },
+  {
+    "id": "tr-a2-randevu",
+    "text": "randevu",
+    "normalizedGridText": "RANDEVU",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/ɾandɛvˈu/",
+    "exampleSentence": "Diş hekimi için saat onda _____ aldım.",
+    "clues": {
+      "target": "Belirli saatte yapılan görüşme kaydı",
+      "bridge": "Scheduled meeting at a set time"
+    }
+  },
+  {
+    "id": "tr-a2-fatura",
+    "text": "fatura",
+    "normalizedGridText": "FATURA",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/fatuɾˈa/",
+    "exampleSentence": "Elektrik _____ son gününden önce ödedim.",
+    "clues": {
+      "target": "Hizmet veya tüketim ödeme belgesi",
+      "bridge": "Statement showing money owed for service"
+    }
+  },
+  {
+    "id": "tr-a2-kira",
+    "text": "kira",
+    "normalizedGridText": "KIRA",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/ciɾˈa/",
+    "exampleSentence": "Her ayın beşinde _____ gönderiyorum.",
+    "clues": {
+      "target": "Ev veya iş yeri kullanım bedeli",
+      "bridge": "Monthly payment to live in a flat"
+    }
+  },
+  {
+    "id": "tr-a2-maas",
+    "text": "maaş",
+    "normalizedGridText": "MAAS",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/maˈaʃ/",
+    "exampleSentence": "Ay başında _____ hesaba yattı.",
+    "clues": {
+      "target": "Çalışma karşılığı ödenen aylık ücret",
+      "bridge": "Regular pay received for a job"
+    }
+  },
+  {
+    "id": "tr-a2-izin",
+    "text": "izin",
+    "normalizedGridText": "IZIN",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/izˈin/",
+    "exampleSentence": "Yazın iki haftalık _____ ayrıldım.",
+    "clues": {
+      "target": "İş veya okuldan onaylı ayrılma süresi",
+      "bridge": "Approved time off from work"
+    }
+  },
+  {
+    "id": "tr-a2-s-nav",
+    "text": "sınav",
+    "normalizedGridText": "SINAV",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/sɯnˈav/",
+    "exampleSentence": "Dil _____ sabah dokuzda başlıyor.",
+    "clues": {
+      "target": "Bilgiyi ölçen yazılı veya sözlü test",
+      "bridge": "Test checking what you learned"
+    }
+  },
+  {
+    "id": "tr-a2-odev",
+    "text": "ödev",
+    "normalizedGridText": "ODEV",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/ødˈɛv/",
+    "exampleSentence": "Akşam yemeğinden önce _____ bitirdim.",
+    "clues": {
+      "target": "Evde tamamlanması beklenen çalışma",
+      "bridge": "Task assigned to finish at home"
+    }
+  },
+  {
+    "id": "tr-a2-kural",
+    "text": "kural",
+    "normalizedGridText": "KURAL",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/kuɾˈal/",
+    "exampleSentence": "Oyunun temel _____ herkes anladı.",
+    "clues": {
+      "target": "Düzeni sağlayan bağlayıcı ilke",
+      "bridge": "Principle guiding how things work"
+    }
+  },
+  {
+    "id": "tr-a2-sebep",
+    "text": "sebep",
+    "normalizedGridText": "SEBEP",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/sɛbˈɛp/",
+    "exampleSentence": "Gecikmenin asıl _____ yoğun trafikti.",
+    "clues": {
+      "target": "Bir olayın ortaya çıkma gerekçesi",
+      "bridge": "Cause explaining why something happened"
+    }
+  },
+  {
+    "id": "tr-a2-sonuc",
+    "text": "sonuç",
+    "normalizedGridText": "SONUC",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/sonˈutʃ/",
+    "exampleSentence": "Test _____ öğleden sonra açıklandı.",
+    "clues": {
+      "target": "Süreç sonunda ortaya çıkan çıktı",
+      "bridge": "Outcome at the end of a process"
+    }
+  },
+  {
+    "id": "tr-a2-karar",
+    "text": "karar",
+    "normalizedGridText": "KARAR",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/kaɾˈaɾ/",
+    "exampleSentence": "Ekip ortak bir _____ aldı.",
+    "clues": {
+      "target": "Seçenekler arasından varılan hüküm",
+      "bridge": "Choice made after thinking options through"
+    }
+  },
+  {
+    "id": "tr-a2-oneri",
+    "text": "öneri",
+    "normalizedGridText": "ONERI",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/ønɛɾˈi/",
+    "exampleSentence": "Tasarım için kısa bir _____ sundum.",
+    "clues": {
+      "target": "Çözüm için sunulan fikir",
+      "bridge": "Idea offered to solve something"
+    }
+  },
+  {
+    "id": "tr-a2-davet",
+    "text": "davet",
+    "normalizedGridText": "DAVET",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/davˈɛt/",
+    "exampleSentence": "Hafta sonu sergisinden _____ aldık.",
+    "clues": {
+      "target": "Bir etkinliğe çağrı",
+      "bridge": "Request to attend an event"
+    }
+  },
+  {
+    "id": "tr-a2-hediye",
+    "text": "hediye",
+    "normalizedGridText": "HEDIYE",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/hɛdijˈɛ/",
+    "exampleSentence": "Doğum günü için küçük bir _____ seçtim.",
+    "clues": {
+      "target": "Özel günde verilen armağan",
+      "bridge": "Present given on a special day"
+    }
+  },
+  {
+    "id": "tr-a2-fiyat",
+    "text": "fiyat",
+    "normalizedGridText": "FIYAT",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/fijˈat/",
+    "exampleSentence": "Etiketteki _____ geçen aya göre aynı.",
+    "clues": {
+      "target": "Bir ürünün satış bedeli",
+      "bridge": "Amount of money asked for an item"
+    }
+  },
+  {
+    "id": "tr-a2-indirim",
+    "text": "indirim",
+    "normalizedGridText": "INDIRIM",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/indiɾˈim/",
+    "exampleSentence": "Kışlık montlarda yüzde yirmi _____ var.",
+    "clues": {
+      "target": "Etiket fiyatındaki düşüş oranı",
+      "bridge": "Reduction off the regular price"
+    }
+  },
+  {
+    "id": "tr-a2-fis",
+    "text": "fiş",
+    "normalizedGridText": "FIS",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/fiʃ/",
+    "exampleSentence": "Muhasebe için market _____ sakladım.",
+    "clues": {
+      "target": "Ödemeyi gösteren kısa belge",
+      "bridge": "Paper slip proving you paid"
+    }
+  },
+  {
+    "id": "tr-a2-kasa",
+    "text": "kasa",
+    "normalizedGridText": "KASA",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/kasˈa/",
+    "exampleSentence": "Sıra azalınca _____ yaklaştık.",
+    "clues": {
+      "target": "Mağazada ödemenin yapıldığı nokta",
+      "bridge": "Counter where shoppers pay"
+    }
+  },
+  {
+    "id": "tr-a2-s-ra",
+    "text": "sıra",
+    "normalizedGridText": "SIRA",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/sɯɾˈa/",
+    "exampleSentence": "Gișede uzun bir _____ oluşmuştu.",
+    "clues": {
+      "target": "Art arda bekleme veya dizilim",
+      "bridge": "People waiting one behind another"
+    }
+  },
+  {
+    "id": "tr-a2-durak",
+    "text": "durak",
+    "normalizedGridText": "DURAK",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/duɾˈak/",
+    "exampleSentence": "İki _____ sonra ineceğiz.",
+    "clues": {
+      "target": "Toplu taşımanın yolcu aldığı yer",
+      "bridge": "Place where buses pick up riders"
+    }
+  },
+  {
+    "id": "tr-a2-bagaj",
+    "text": "bagaj",
+    "normalizedGridText": "BAGAJ",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/badʒˈadʒ/",
+    "exampleSentence": "_____ teslim bankosu alt katta.",
+    "clues": {
+      "target": "Yolculukta taşınan valiz ve çantalar",
+      "bridge": "Suitcases carried on a trip"
+    }
+  },
+  {
+    "id": "tr-a2-pasaport",
+    "text": "pasaport",
+    "normalizedGridText": "PASAPORT",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/pasapoɾt/",
+    "exampleSentence": "Seyahat öncesi _____ süresini kontrol ettim.",
+    "clues": {
+      "target": "Yurt dışı geçiş kimlik belgesi",
+      "bridge": "Official book for crossing borders"
+    }
+  },
+  {
+    "id": "tr-a2-rezervasyon",
+    "text": "rezervasyon",
+    "normalizedGridText": "REZERVASY",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/ɾɛzɛɾvasjˈon/",
+    "exampleSentence": "Akşam yemeği için _____ onaylandı.",
+    "clues": {
+      "target": "Yer veya masa için önceden ayırma",
+      "bridge": "Advance hold for a room or seat"
+    }
+  },
+  {
+    "id": "tr-a2-rehber",
+    "text": "rehber",
+    "normalizedGridText": "REHBER",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/ɾɛhbˈɛɾ/",
+    "exampleSentence": "Müze _____ tarihi yapıyı anlattı.",
+    "clues": {
+      "target": "Gezide rota ve bilgi sunan kişi",
+      "bridge": "Person leading tours and explaining sights"
+    }
+  },
+  {
+    "id": "tr-a2-k-y",
+    "text": "kıyı",
+    "normalizedGridText": "KIYI",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/cɯjˈɯ/",
+    "exampleSentence": "Gün batımında _____ boyunca yürüdük.",
+    "clues": {
+      "target": "Denizin kara ile birleştiği şerit",
+      "bridge": "Edge where land meets the sea"
+    }
+  },
+  {
+    "id": "tr-a2-orman",
+    "text": "orman",
+    "normalizedGridText": "ORMAN",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/oɾmˈan/",
+    "exampleSentence": "Hafta sonu _____ içinde kamp kurduk.",
+    "clues": {
+      "target": "Sık ağaçlarla kaplı geniş alan",
+      "bridge": "Large area covered with trees"
+    }
+  },
+  {
+    "id": "tr-a2-nehir",
+    "text": "nehir",
+    "normalizedGridText": "NEHIR",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/nɛhˈiɾ/",
+    "exampleSentence": "Köprü _____ iki yakasını birleştiriyor.",
+    "clues": {
+      "target": "Karada sürekli akan geniş su",
+      "bridge": "Wide stream flowing across land"
+    }
+  },
+  {
+    "id": "tr-a2-bulut",
+    "text": "bulut",
+    "normalizedGridText": "BULUT",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/bulˈut/",
+    "exampleSentence": "Koyu _____ görünce şemsiye aldım.",
+    "clues": {
+      "target": "Gökyüzünde asılı su buharı kümesi",
+      "bridge": "White or gray mass in the sky"
+    }
+  },
+  {
+    "id": "tr-a2-sis",
+    "text": "sis",
+    "normalizedGridText": "SIS",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/sis/",
+    "exampleSentence": "Sabah _____ yüzünden yavaş sürdük.",
+    "clues": {
+      "target": "Görüş mesafesini azaltan yoğun buğu",
+      "bridge": "Thick mist lowering visibility on roads"
+    }
+  },
+  {
+    "id": "tr-a2-kar",
+    "text": "kar",
+    "normalizedGridText": "KAR",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/kaɾ/",
+    "exampleSentence": "Gece yağan _____ çatıları örttü.",
+    "clues": {
+      "target": "Kışın yağdığı beyaz buz kristalleri",
+      "bridge": "Frozen white flakes falling in winter"
+    }
+  },
+  {
+    "id": "tr-a2-toprak",
+    "text": "toprak",
+    "normalizedGridText": "TOPRAK",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/topɾˈak/",
+    "exampleSentence": "Saksıdaki _____ biraz nemli kaldı.",
+    "clues": {
+      "target": "Bitkilerin kök saldığı üst tabaka",
+      "bridge": "Ground layer where plants grow"
+    }
+  },
+  {
+    "id": "tr-a2-tohum",
+    "text": "tohum",
+    "normalizedGridText": "TOHUM",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/tohˈum/",
+    "exampleSentence": "İlkbaharda bahçeye yeni _____ ektik.",
+    "clues": {
+      "target": "Yeni bitki oluşturan küçük tane",
+      "bridge": "Small grain that grows a plant"
+    }
+  },
+  {
+    "id": "tr-a2-kus",
+    "text": "kuş",
+    "normalizedGridText": "KUS",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/kuʃ/",
+    "exampleSentence": "Pencerenin önünde küçük bir _____ öttü.",
+    "clues": {
+      "target": "Kanatlı ve tüylü omurgalı hayvan",
+      "bridge": "Feathered animal with wings"
+    }
+  },
+  {
+    "id": "tr-a2-bal-k",
+    "text": "balık",
+    "normalizedGridText": "BALIK",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/balˈɯk/",
+    "exampleSentence": "Sahilde taze _____ pişiriyorlardı.",
+    "clues": {
+      "target": "Suda yaşayan solungaçlı canlı",
+      "bridge": "Aquatic animal that breathes underwater"
+    }
+  },
+  {
+    "id": "tr-a2-zeytin",
+    "text": "zeytin",
+    "normalizedGridText": "ZEYTIN",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/zɛjtˈin/",
+    "exampleSentence": "Tabakta siyah ve yeşil _____ vardı.",
+    "clues": {
+      "target": "Kahvaltılık yağlı küçük meyve",
+      "bridge": "Small oily fruit eaten at breakfast"
+    }
+  },
+  {
+    "id": "tr-a2-limon",
+    "text": "limon",
+    "normalizedGridText": "LIMON",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/limˈon/",
+    "exampleSentence": "Çorbaya yarım _____ sıktım.",
+    "clues": {
+      "target": "Ekşi sulu sarı turunçgil",
+      "bridge": "Sour yellow citrus fruit"
+    }
+  },
+  {
+    "id": "tr-a2-pirinc",
+    "text": "pirinç",
+    "normalizedGridText": "PIRINC",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/piɾˈintʃ/",
+    "exampleSentence": "Tencerede _____ suyunu süzdüm.",
+    "clues": {
+      "target": "Pilav yapılan beyaz tahıl tanesi",
+      "bridge": "Small grain cooked for pilaf"
+    }
+  },
+  {
+    "id": "tr-a2-tatl",
+    "text": "tatlı",
+    "normalizedGridText": "TATLI",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/tatlˈɯ/",
+    "exampleSentence": "Akşam yemeğinden sonra _____ yedik.",
+    "clues": {
+      "target": "Yemeğin sonunda sunulan şekerli lezzet",
+      "bridge": "Sweet dish served after meals"
+    }
+  },
+  {
+    "id": "tr-a2-tarif",
+    "text": "tarif",
+    "normalizedGridText": "TARIF",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/taɾˈif/",
+    "exampleSentence": "Bu çorbanın _____ not aldım.",
+    "clues": {
+      "target": "Yemeğin yapılış adımları ve ölçüsü",
+      "bridge": "Instructions for cooking a dish"
+    }
+  },
+  {
+    "id": "tr-a2-kas-k",
+    "text": "kaşık",
+    "normalizedGridText": "KASIK",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/kaʃˈɯk/",
+    "exampleSentence": "Çorba için temiz bir _____ uzattı.",
+    "clues": {
+      "target": "Sıvı ve taneli yemekleri alan gereç",
+      "bridge": "Utensil with a bowl for soup"
+    }
+  },
+  {
+    "id": "tr-a2-tabak",
+    "text": "tabak",
+    "normalizedGridText": "TABAK",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/tabˈak/",
+    "exampleSentence": "Masaya dört derin _____ dizdim.",
+    "clues": {
+      "target": "Yiyeceklerin servis edildiği kap",
+      "bridge": "Dish food is served on"
+    }
+  },
+  {
+    "id": "tr-a2-bardak",
+    "text": "bardak",
+    "normalizedGridText": "BARDAK",
+    "level": "A2",
+    "category": "Food",
+    "phonetic": "/baɾdˈak/",
+    "exampleSentence": "Tepsiye üç cam _____ yerleştirdim.",
+    "clues": {
+      "target": "İçecek konulan kulpsuz kap",
+      "bridge": "Cup used for water or juice"
+    }
+  },
+  {
+    "id": "tr-a2-susamak",
+    "text": "susamak",
+    "normalizedGridText": "SUSAMAK",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/susamˈak/",
+    "exampleSentence": "Yürüyüşten sonra çok _____ hissettim.",
+    "clues": {
+      "target": "Su içme ihtiyacı hissetmek",
+      "bridge": "Feeling the need to drink water"
+    }
+  },
+  {
+    "id": "tr-a2-uyku",
+    "text": "uyku",
+    "normalizedGridText": "UYKU",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/ujkˈu/",
+    "exampleSentence": "Düzenli _____ odaklanmayı artırır.",
+    "clues": {
+      "target": "Zihin ve bedenin dinlenme hali",
+      "bridge": "Restful state during the night"
+    }
+  },
+  {
+    "id": "tr-a2-ates",
+    "text": "ateş",
+    "normalizedGridText": "ATES",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/atˈɛʃ/",
+    "exampleSentence": "Çocuğun _____ akşam düştü.",
+    "clues": {
+      "target": "Enfeksiyonda yükselen vücut ısısı",
+      "bridge": "High body temperature during illness"
+    }
+  },
+  {
+    "id": "tr-a2-eczane",
+    "text": "eczane",
+    "normalizedGridText": "ECZANE",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/ɛdʒanˈɛ/",
+    "exampleSentence": "Nöbetçi _____ köşede açıktı.",
+    "clues": {
+      "target": "Reçeteli ilaçların satıldığı yer",
+      "bridge": "Shop where medicine is sold"
+    }
+  },
+  {
+    "id": "tr-a2-nefes",
+    "text": "nefes",
+    "normalizedGridText": "NEFES",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/nɛfˈɛs/",
+    "exampleSentence": "Derin bir _____ alıp konuşmaya başladım.",
+    "clues": {
+      "target": "Ciğerlere alınıp verilen hava",
+      "bridge": "Air drawn into the lungs"
+    }
+  },
+  {
+    "id": "tr-a2-kalp",
+    "text": "kalp",
+    "normalizedGridText": "KALP",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/kalp/",
+    "exampleSentence": "Koşudan sonra _____ hızla atıyordu.",
+    "clues": {
+      "target": "Kanı vücuda pompalayan organ",
+      "bridge": "Organ pumping blood through the body"
+    }
+  },
+  {
+    "id": "tr-a2-kas",
+    "text": "kas",
+    "normalizedGridText": "KAS",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/kas/",
+    "exampleSentence": "Esneme hareketi sırt _____ gevşetir.",
+    "clues": {
+      "target": "Hareketi sağlayan lifli doku",
+      "bridge": "Tissue that moves the body"
+    }
+  },
+  {
+    "id": "tr-a2-dis",
+    "text": "diş",
+    "normalizedGridText": "DIS",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/diʃ/",
+    "exampleSentence": "Yatmadan önce _____ fırçalamayı unutma.",
+    "clues": {
+      "target": "Çiğnemeye yarayan sert yapı",
+      "bridge": "Hard part used for chewing"
+    }
+  },
+  {
+    "id": "tr-a2-kulak",
+    "text": "kulak",
+    "normalizedGridText": "KULAK",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/kulˈak/",
+    "exampleSentence": "Gürültüde _____ biraz çınladı.",
+    "clues": {
+      "target": "Sesleri algılayan duyu organı",
+      "bridge": "Organ used to hear sounds"
+    }
+  },
+  {
+    "id": "tr-a2-burun",
+    "text": "burun",
+    "normalizedGridText": "BURUN",
+    "level": "A2",
+    "category": "Health",
+    "phonetic": "/buɾˈun/",
+    "exampleSentence": "Soğuk havada _____ hafif tıkandı.",
+    "clues": {
+      "target": "Koku alma ve solunum organı",
+      "bridge": "Part of face for smelling"
+    }
+  },
+  {
+    "id": "tr-a2-sifre",
+    "text": "şifre",
+    "normalizedGridText": "SIFRE",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/ʃifɾˈɛ/",
+    "exampleSentence": "Yeni _____ en az on karakter olsun.",
+    "clues": {
+      "target": "Hesaba girişi koruyan gizli dizilim",
+      "bridge": "Secret code protecting an account"
+    }
+  },
+  {
+    "id": "tr-a2-dosya",
+    "text": "dosya",
+    "normalizedGridText": "DOSYA",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/dosjˈa/",
+    "exampleSentence": "JSON _____ yedek klasörüne taşıdım.",
+    "clues": {
+      "target": "Dijital ortamda saklanan veri birimi",
+      "bridge": "Saved document on a computer"
+    }
+  },
+  {
+    "id": "tr-a2-klasor",
+    "text": "klasör",
+    "normalizedGridText": "KLASOR",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/klasˈøɾ/",
+    "exampleSentence": "Taslakları ayrı bir _____ topladım.",
+    "clues": {
+      "target": "Belgeleri gruplayan dizin",
+      "bridge": "Container grouping related files"
+    }
+  },
+  {
+    "id": "tr-a2-yedek",
+    "text": "yedek",
+    "normalizedGridText": "YEDEK",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/jɛdˈɛc/",
+    "exampleSentence": "Güncellemeden önce _____ aldım.",
+    "clues": {
+      "target": "Kayıplara karşı alınan ikinci kopya",
+      "bridge": "Extra copy kept against data loss"
+    }
+  },
+  {
+    "id": "tr-a2-baglant",
+    "text": "bağlantı",
+    "normalizedGridText": "BAGLANTI",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/baːlantˈɯ/",
+    "exampleSentence": "Wi-Fi _____ aniden koptu.",
+    "clues": {
+      "target": "İki nokta arasındaki ağ veya ilişki",
+      "bridge": "Link between devices or networks"
+    }
+  },
+  {
+    "id": "tr-a2-bildirim",
+    "text": "bildirim",
+    "normalizedGridText": "BILDIRIM",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/bildiɾˈim/",
+    "exampleSentence": "Odaklanmak için _____ sessize aldım.",
+    "clues": {
+      "target": "Uygulamadan gelen kısa uyarı",
+      "bridge": "Alert shown by an app"
+    }
+  },
+  {
+    "id": "tr-a2-ayar",
+    "text": "ayar",
+    "normalizedGridText": "AYAR",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/ajˈaɾ/",
+    "exampleSentence": "Dil _____ menüden değiştirdim.",
+    "clues": {
+      "target": "Sistemin çalışma tercih değeri",
+      "bridge": "Option controlling how software behaves"
+    }
+  },
+  {
+    "id": "tr-a2-tus",
+    "text": "tuş",
+    "normalizedGridText": "TUS",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/tuʃ/",
+    "exampleSentence": "Kaydetmek için kısa yol _____ bastım.",
+    "clues": {
+      "target": "Klavye veya kumandadaki basılan parça",
+      "bridge": "Button pressed on a keyboard"
+    }
+  },
+  {
+    "id": "tr-a2-klavye",
+    "text": "klavye",
+    "normalizedGridText": "KLAVYE",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/klavjˈɛ/",
+    "exampleSentence": "Kablosuz _____ pili bitti.",
+    "clues": {
+      "target": "Harf ve komut girilen donanım",
+      "bridge": "Board of keys for typing"
+    }
+  },
+  {
+    "id": "tr-a2-ses",
+    "text": "ses",
+    "normalizedGridText": "SES",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/sɛs/",
+    "exampleSentence": "Hoparlörden gelen _____ netti.",
+    "clues": {
+      "target": "Kulağın işittiği titreşim",
+      "bridge": "Vibration you hear with ears"
+    }
+  },
+  {
+    "id": "tr-a2-merak",
+    "text": "merak",
+    "normalizedGridText": "MERAK",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/mɛɾˈak/",
+    "exampleSentence": "Yeni sürümdeki özellikleri _____ ettim.",
+    "clues": {
+      "target": "Yeni şeyi öğrenme isteği",
+      "bridge": "Desire to know or learn"
+    }
+  },
+  {
+    "id": "tr-a2-umut",
+    "text": "umut",
+    "normalizedGridText": "UMUT",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/umˈut/",
+    "exampleSentence": "Projenin zamanında bitmesine dair _____ var.",
+    "clues": {
+      "target": "İyi bir sonuç bekleme duygusu",
+      "bridge": "Expectation that things improve"
+    }
+  },
+  {
+    "id": "tr-a2-heyecan",
+    "text": "heyecan",
+    "normalizedGridText": "HEYECAN",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/hɛjɛdʒˈan/",
+    "exampleSentence": "İlk konuşma öncesi hafif _____ duydum.",
+    "clues": {
+      "target": "Beklentiyle artan iç kıpırtısı",
+      "bridge": "Eager feeling before an event"
+    }
+  },
+  {
+    "id": "tr-a2-sakin",
+    "text": "sakin",
+    "normalizedGridText": "SAKIN",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/sacˈin/",
+    "exampleSentence": "Hata anında _____ kalmak işe yarar.",
+    "clues": {
+      "target": "Telaşsız ve dengeli duran",
+      "bridge": "Quiet and not easily upset"
+    }
+  },
+  {
+    "id": "tr-a2-ofke",
+    "text": "öfke",
+    "normalizedGridText": "OFKE",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/øfcˈɛ/",
+    "exampleSentence": "Kısa süren _____ yerini çözüme bıraktı.",
+    "clues": {
+      "target": "Haksızlık karşısında yükselen kızgınlık",
+      "bridge": "Strong feeling of displeasure"
+    }
+  },
+  {
+    "id": "tr-a2-gurur",
+    "text": "gurur",
+    "normalizedGridText": "GURUR",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/ɡuɾˈuɾ/",
+    "exampleSentence": "Ekibin teslimi bizde _____ yarattı.",
+    "clues": {
+      "target": "Başarıdan doğan memnuniyet",
+      "bridge": "Satisfaction from an achievement"
+    }
+  },
+  {
+    "id": "tr-a2-utanc",
+    "text": "utanç",
+    "normalizedGridText": "UTANC",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/utˈantʃ/",
+    "exampleSentence": "Küçük gaf sonrası kısa bir _____ duydu.",
+    "clues": {
+      "target": "Hatadan sonra duyulan mahcubiyet",
+      "bridge": "Embarrassed feeling after a mistake"
+    }
+  },
+  {
+    "id": "tr-a2-suphe",
+    "text": "şüphe",
+    "normalizedGridText": "SUPHE",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/ʃyphˈɛ/",
+    "exampleSentence": "Verinin doğruluğuna dair _____ kaldı.",
+    "clues": {
+      "target": "Kesin olmayan tereddüt hali",
+      "bridge": "Uncertainty about a claim"
+    }
+  },
+  {
+    "id": "tr-a2-guven",
+    "text": "güven",
+    "normalizedGridText": "GUVEN",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/ɟyvˈɛn/",
+    "exampleSentence": "Şeffaf iletişim takımda _____ kurar.",
+    "clues": {
+      "target": "İnanç ve emniyet duygusu",
+      "bridge": "Firm belief in reliability"
+    }
+  },
+  {
+    "id": "tr-a2-sayg",
+    "text": "saygı",
+    "normalizedGridText": "SAYGI",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/sajɡˈɯ/",
+    "exampleSentence": "Farklı fikirlere _____ göstermek gerekir.",
+    "clues": {
+      "target": "Değer verme ve özen gösterme",
+      "bridge": "Polite regard for others"
+    }
+  },
+  {
+    "id": "tr-a2-sab-r",
+    "text": "sabır",
+    "normalizedGridText": "SABIR",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/sabˈɯɾ/",
+    "exampleSentence": "Hata ayıklarken _____ çok önemlidir.",
+    "clues": {
+      "target": "Zorluk karşısında bekleyebilme gücü",
+      "bridge": "Calm waiting during delays"
+    }
+  },
+  {
+    "id": "tr-a2-ozlem",
+    "text": "özlem",
+    "normalizedGridText": "OZLEM",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/øzlˈɛm/",
+    "exampleSentence": "Memleket yemeklerine karşı içimde _____ var.",
+    "clues": {
+      "target": "Uzakta olana duyulan hasret",
+      "bridge": "Missing someone or home"
+    }
+  },
+  {
+    "id": "tr-a2-nese",
+    "text": "neşe",
+    "normalizedGridText": "NESE",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/nɛʃˈɛ/",
+    "exampleSentence": "Sofradaki sohbet ortama _____ kattı.",
+    "clues": {
+      "target": "Canlı ve aydınlık sevinç hali",
+      "bridge": "Bright lively happiness"
+    }
+  },
+  {
+    "id": "tr-a2-huzur",
+    "text": "huzur",
+    "normalizedGridText": "HUZUR",
+    "level": "A2",
+    "category": "Emotion",
+    "phonetic": "/huzˈuɾ/",
+    "exampleSentence": "Akşam yürüyüşü insana _____ verir.",
+    "clues": {
+      "target": "İçsel dinginlik ve rahatlık",
+      "bridge": "Quiet inner comfort"
+    }
+  },
+  {
+    "id": "tr-a2-bolum",
+    "text": "bölüm",
+    "normalizedGridText": "BOLUM",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/bølˈym/",
+    "exampleSentence": "İkinci _____ örneklerle açıklanmış.",
+    "clues": {
+      "target": "Kitap veya sürecin ayrılmış parçası",
+      "bridge": "Part of a book or course"
+    }
+  },
+  {
+    "id": "tr-a2-sayfa",
+    "text": "sayfa",
+    "normalizedGridText": "SAYFA",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/sajfˈa/",
+    "exampleSentence": "Bu _____ önemli bir not düştüm.",
+    "clues": {
+      "target": "Kitabın numaralı yüzü",
+      "bridge": "One side of a sheet in a book"
+    }
+  },
+  {
+    "id": "tr-a2-cumle",
+    "text": "cümle",
+    "normalizedGridText": "CUMLE",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/dʒymlˈɛ/",
+    "exampleSentence": "Yeni kelimelerle kısa bir _____ kurdum.",
+    "clues": {
+      "target": "Tam anlam bildiren söz dizisi",
+      "bridge": "Group of words expressing a thought"
+    }
+  },
+  {
+    "id": "tr-a2-anlam",
+    "text": "anlam",
+    "normalizedGridText": "ANLAM",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/anlˈam/",
+    "exampleSentence": "Bağlam değişince ifadenin _____ kayar.",
+    "clues": {
+      "target": "Sözcüğün zihinde uyandırdığı değer",
+      "bridge": "What a word expresses"
+    }
+  },
+  {
+    "id": "tr-a2-ornek",
+    "text": "örnek",
+    "normalizedGridText": "ORNEK",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/øɾnˈɛc/",
+    "exampleSentence": "Tanımın yanına net bir _____ ekledim.",
+    "clues": {
+      "target": "Kuralı somutlaştıran durum",
+      "bridge": "Case illustrating a rule"
+    }
+  },
+  {
+    "id": "tr-a2-gorev",
+    "text": "görev",
+    "normalizedGridText": "GOREV",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/ɟøɾˈɛv/",
+    "exampleSentence": "Bugünkü _____ listesi erken bitti.",
+    "clues": {
+      "target": "Tamamlanması gereken iş birimi",
+      "bridge": "Piece of work assigned to do"
+    }
+  },
+  {
+    "id": "tr-a2-proje",
+    "text": "proje",
+    "normalizedGridText": "PROJE",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/pɾodʒˈɛ/",
+    "exampleSentence": "Yeni _____ ilk sürümü hazır.",
+    "clues": {
+      "target": "Hedefe yönelik planlı çalışma",
+      "bridge": "Planned effort with a clear goal"
+    }
+  },
+  {
+    "id": "tr-a2-ekip",
+    "text": "ekip",
+    "normalizedGridText": "EKIP",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/ecˈip/",
+    "exampleSentence": "Test _____ hatayı hızlı yakaladı.",
+    "clues": {
+      "target": "Ortak amaçla çalışan grup",
+      "bridge": "Group working toward one goal"
+    }
+  },
+  {
+    "id": "tr-a2-rapor",
+    "text": "rapor",
+    "normalizedGridText": "RAPOR",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/ɾapˈoɾ/",
+    "exampleSentence": "Haftalık _____ yöneticiye gönderdim.",
+    "clues": {
+      "target": "İnceleme bulgularını özetleyen metin",
+      "bridge": "Summary of findings or status"
+    }
+  },
+  {
+    "id": "tr-a2-not",
+    "text": "not",
+    "normalizedGridText": "NOT",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/not/",
+    "exampleSentence": "Görüşmeden sonra üç _____ aldım.",
+    "clues": {
+      "target": "Hatırlamak için düşülen kısa kayıt",
+      "bridge": "Short reminder written down"
+    }
+  },
+  {
+    "id": "tr-a2-sure",
+    "text": "süre",
+    "normalizedGridText": "SURE",
+    "level": "A2",
+    "category": "Work",
+    "phonetic": "/syɾˈɛ/",
+    "exampleSentence": "Deneme _____ bir hafta uzatıldı.",
+    "clues": {
+      "target": "İki an arasında geçen zaman",
+      "bridge": "Length of time something takes"
+    }
+  },
+  {
+    "id": "tr-a2-h-z",
+    "text": "hız",
+    "normalizedGridText": "HIZ",
+    "level": "A2",
+    "category": "Technology",
+    "phonetic": "/hɯz/",
+    "exampleSentence": "Okuma _____ zamanla arttı.",
+    "clues": {
+      "target": "Birim zamanda alınan yol veya tempo",
+      "bridge": "Rate of movement or work"
+    }
+  },
+  {
+    "id": "tr-a2-mesafe",
+    "text": "mesafe",
+    "normalizedGridText": "MESAFE",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/mɛsafˈɛ/",
+    "exampleSentence": "Ev ile durak arasındaki _____ kısa.",
+    "clues": {
+      "target": "İki nokta arasındaki uzaklık",
+      "bridge": "Space between two points"
+    }
+  },
+  {
+    "id": "tr-a2-yon",
+    "text": "yön",
+    "normalizedGridText": "YON",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/jøn/",
+    "exampleSentence": "Kavşaktan kuzey _____ döndük.",
+    "clues": {
+      "target": "Hareketin izlediği istikamet",
+      "bridge": "Course or way something faces"
+    }
+  },
+  {
+    "id": "tr-a2-meydan",
+    "text": "meydan",
+    "normalizedGridText": "MEYDAN",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/mɛjdˈan/",
+    "exampleSentence": "Saat kulesi _____ tam ortasında.",
+    "clues": {
+      "target": "Caddelerin birleştiği açık alan",
+      "bridge": "Open public plaza in a city"
+    }
+  },
+  {
+    "id": "tr-a2-kopru",
+    "text": "köprü",
+    "normalizedGridText": "KOPRU",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/cøpɾˈy/",
+    "exampleSentence": "Sabah _____ trafiği akıcıydı.",
+    "clues": {
+      "target": "Su veya yol üstünden geçiş yapısı",
+      "bridge": "Structure crossing water or roads"
+    }
+  },
+  {
+    "id": "tr-a2-c-k-s",
+    "text": "çıkış",
+    "normalizedGridText": "CIKIS",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/tʃɯkˈɯʃ/",
+    "exampleSentence": "Acil _____ tabelası yeşildi.",
+    "clues": {
+      "target": "Binadan veya alandan ayrılma kapısı",
+      "bridge": "Door or ramp leading out"
+    }
+  },
+  {
+    "id": "tr-a2-giris",
+    "text": "giriş",
+    "normalizedGridText": "GIRIS",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/ɟiɾˈiʃ/",
+    "exampleSentence": "Ana _____ sağdaki turnikeden yapılır.",
+    "clues": {
+      "target": "İçeri adım atılan başlangıç noktası",
+      "bridge": "Way into a building or site"
+    }
+  },
+  {
+    "id": "tr-a2-kat",
+    "text": "kat",
+    "normalizedGridText": "KAT",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/kat/",
+    "exampleSentence": "Arşiv odası üçüncü _____ bulunuyor.",
+    "clues": {
+      "target": "Binanın yatay seviyelerinden biri",
+      "bridge": "Level of a building"
+    }
+  },
+  {
+    "id": "tr-a2-asansor",
+    "text": "asansör",
+    "normalizedGridText": "ASANSOR",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/asansˈøɾ/",
+    "exampleSentence": "Ağır kutuyu _____ ile çıkardık.",
+    "clues": {
+      "target": "Katlar arasında taşıyan kabin",
+      "bridge": "Cab moving passengers between floors"
+    }
+  },
+  {
+    "id": "tr-a2-bahce",
+    "text": "bahçe",
+    "normalizedGridText": "BAHCE",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/bahtʃˈɛ/",
+    "exampleSentence": "İkindi kahvesini _____ içtik.",
+    "clues": {
+      "target": "Bitki ve oturma alanı bulunan avlu",
+      "bridge": "Yard with plants beside a home"
+    }
+  },
+  {
+    "id": "tr-a2-cat",
+    "text": "çatı",
+    "normalizedGridText": "CATI",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/tʃatˈɯ/",
+    "exampleSentence": "Paneller binanın _____ kuruldu.",
+    "clues": {
+      "target": "Binayı yağmurdan koruyan üst örtü",
+      "bridge": "Top covering protecting a building"
+    }
+  },
+  {
+    "id": "tr-a2-duvar",
+    "text": "duvar",
+    "normalizedGridText": "DUVAR",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/duvˈaɾ/",
+    "exampleSentence": "Takvimi çalışma odasının _____ astım.",
+    "clues": {
+      "target": "Odayı çevreleyen dikey yapı",
+      "bridge": "Vertical side enclosing a room"
+    }
+  },
+  {
+    "id": "tr-a2-zemin",
+    "text": "zemin",
+    "normalizedGridText": "ZEMIN",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/zɛmˈin/",
+    "exampleSentence": "Koridor _____ kaymaması için temizlendi.",
+    "clues": {
+      "target": "Üzerine basılan alt yüzey",
+      "bridge": "Surface you walk on indoors"
+    }
+  },
+  {
+    "id": "tr-a2-s-k",
+    "text": "ışık",
+    "normalizedGridText": "ISIK",
+    "level": "A2",
+    "category": "Daily Life",
+    "phonetic": "/ɯʃˈɯk/",
+    "exampleSentence": "Masa lambasının _____ yumuşak ayarlandı.",
+    "clues": {
+      "target": "Görmeyi sağlayan aydınlatma",
+      "bridge": "Brightness letting you see"
+    }
+  },
+  {
+    "id": "tr-a2-golge",
+    "text": "gölge",
+    "normalizedGridText": "GOLGE",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/ɟøldʒˈɛ/",
+    "exampleSentence": "Öğle sıcağında tente _____ sığındık.",
+    "clues": {
+      "target": "Işığın engellenmesiyle oluşan serinlik",
+      "bridge": "Cool area blocked from sun"
+    }
+  },
+  {
+    "id": "tr-a2-s-cakl-k",
+    "text": "sıcaklık",
+    "normalizedGridText": "SICAKLIK",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/sɯdʒaklˈɯk/",
+    "exampleSentence": "Oda _____ yirmi iki derecede sabit.",
+    "clues": {
+      "target": "Havanın veya cismin ısı değeri",
+      "bridge": "Measure of heat or cold"
+    }
+  },
+  {
+    "id": "tr-a2-mevsim",
+    "text": "mevsim",
+    "normalizedGridText": "MEVSIM",
+    "level": "A2",
+    "category": "Nature",
+    "phonetic": "/mɛvsˈim/",
+    "exampleSentence": "Bu _____ yağışlar erken başladı.",
+    "clues": {
+      "target": "Yılın dört iklim döneminden biri",
+      "bridge": "Part of year like spring or winter"
+    }
+  },
+  {
+    "id": "tr-a2-tatil",
+    "text": "tatil",
+    "normalizedGridText": "TATIL",
+    "level": "A2",
+    "category": "Travel",
+    "phonetic": "/tatˈil/",
+    "exampleSentence": "Bayram _____ aileyi ziyarete gideceğiz.",
+    "clues": {
+      "target": "İş ve derslere verilen dinlenme dönemi",
+      "bridge": "Break from work or school"
+    }
+  },
+  {
+    "id": "tr-b1-surec",
+    "text": "süreç",
+    "normalizedGridText": "SUREC",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/syɾˈɛtʃ/",
+    "exampleSentence": "Onay _____ iki gün içinde tamamlandı.",
+    "clues": {
+      "target": "Belirli amaca giden sıralı adımlar",
+      "bridge": "Ordered steps leading to an outcome"
+    }
+  },
+  {
+    "id": "tr-b1-yontem",
+    "text": "yöntem",
+    "normalizedGridText": "YONTEM",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/jøntˈɛm/",
+    "exampleSentence": "Bu _____ karmaşık veriyi sadeleştirir.",
+    "clues": {
+      "target": "Sorun çözmek için izlenen yol",
+      "bridge": "Systematic way of doing a task"
+    }
+  },
+  {
+    "id": "tr-b1-amac",
+    "text": "amaç",
+    "normalizedGridText": "AMAC",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/amˈatʃ/",
+    "exampleSentence": "Eğitimin temel _____ akıcı konuşmak.",
+    "clues": {
+      "target": "Çabanın yöneldiği nihai hedef",
+      "bridge": "Intended aim of an action"
+    }
+  },
+  {
+    "id": "tr-b1-kosul",
+    "text": "koşul",
+    "normalizedGridText": "KOSUL",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/koʃˈul/",
+    "exampleSentence": "Başvuru için temel _____ sağlandı.",
+    "clues": {
+      "target": "Bir durumun gerçekleşmesi için şart",
+      "bridge": "Requirement needed for something to happen"
+    }
+  },
+  {
+    "id": "tr-b1-etki",
+    "text": "etki",
+    "normalizedGridText": "ETKI",
+    "level": "B1",
+    "category": "Health",
+    "phonetic": "/ɛtcˈi/",
+    "exampleSentence": "Uyku düzeninin performansa _____ büyük.",
+    "clues": {
+      "target": "Bir olayın başka bir şeyde bıraktığı iz",
+      "bridge": "Influence one thing has on another"
+    }
+  },
+  {
+    "id": "tr-b1-katk",
+    "text": "katkı",
+    "normalizedGridText": "KATKI",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/katkˈɯ/",
+    "exampleSentence": "Her üyenin _____ raporu güçlendirdi.",
+    "clues": {
+      "target": "Ortak işe verilen faydalı destek",
+      "bridge": "Helpful input toward a shared effort"
+    }
+  },
+  {
+    "id": "tr-b1-engel",
+    "text": "engel",
+    "normalizedGridText": "ENGEL",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/ɛŋɟˈɛl/",
+    "exampleSentence": "Dil bariyeri iş birliğindeki en büyük _____.",
+    "clues": {
+      "target": "İlerlemeyi zorlaştıran güçlük",
+      "bridge": "Barrier slowing down progress"
+    }
+  },
+  {
+    "id": "tr-b1-sorumlu",
+    "text": "sorumlu",
+    "normalizedGridText": "SORUMLU",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/soɾumlˈu/",
+    "exampleSentence": "Dağıtım planından proje lideri _____.",
+    "clues": {
+      "target": "Bir işin hesabını veren kişi",
+      "bridge": "Person accountable for a task"
+    }
+  },
+  {
+    "id": "tr-b1-gumruk",
+    "text": "gümrük",
+    "normalizedGridText": "GUMRUK",
+    "level": "B1",
+    "category": "Travel",
+    "phonetic": "/ɟymɾˈyc/",
+    "exampleSentence": "_____ işlemleri beklenenden hızlı bitti.",
+    "clues": {
+      "target": "Sınır geçişinde denetim ve vergi birimi",
+      "bridge": "Border authority checking goods and passports"
+    }
+  },
+  {
+    "id": "tr-b1-risk",
+    "text": "risk",
+    "normalizedGridText": "RISK",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/ɾisc/",
+    "exampleSentence": "Yedeksiz güncelleme yapmak büyük _____.",
+    "clues": {
+      "target": "Zarar veya kayıp doğurma ihtimali",
+      "bridge": "Chance of loss or trouble"
+    }
+  },
+  {
+    "id": "tr-b1-surekli",
+    "text": "sürekli",
+    "normalizedGridText": "SUREKLI",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/syɾeclˈi/",
+    "exampleSentence": "_____ öğrenme becerileri diri tutar.",
+    "clues": {
+      "target": "Ara vermeden devam eden",
+      "bridge": "Happening without breaks over time"
+    }
+  },
+  {
+    "id": "tr-b1-tepe",
+    "text": "tepe",
+    "normalizedGridText": "TEPE",
+    "level": "B1",
+    "category": "Nature",
+    "phonetic": "/tɛpˈɛ/",
+    "exampleSentence": "_____ çıkınca bütün şehir göründü.",
+    "clues": {
+      "target": "Yükseltinin en üst noktası",
+      "bridge": "Highest point of a hill or ridge"
+    }
+  },
+  {
+    "id": "tr-b1-butce",
+    "text": "bütçe",
+    "normalizedGridText": "BUTCE",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/bytʃˈɛ/",
+    "exampleSentence": "Seyahat _____ yıl sonuna göre ayarlandı.",
+    "clues": {
+      "target": "Gelir ve giderlerin planlı tablosu",
+      "bridge": "Plan for income and spending"
+    }
+  },
+  {
+    "id": "tr-b1-anlasma",
+    "text": "anlaşma",
+    "normalizedGridText": "ANLASMA",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/anlaʃmˈa/",
+    "exampleSentence": "İki kurum arasında yeni _____ imzalandı.",
+    "clues": {
+      "target": "Tarafların vardığı ortak mutabakat",
+      "bridge": "Mutual deal reached by parties"
+    }
+  },
+  {
+    "id": "tr-b1-sozlesme",
+    "text": "sözleşme",
+    "normalizedGridText": "SOZLESME",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/søzlɛʃmˈɛ/",
+    "exampleSentence": "Hizmet _____ maddeleri tek tek incelendi.",
+    "clues": {
+      "target": "Hak ve yükümlülükleri bağlayan belge",
+      "bridge": "Binding written legal deal"
+    }
+  },
+  {
+    "id": "tr-b1-talep",
+    "text": "talep",
+    "normalizedGridText": "TALEP",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/talˈɛp/",
+    "exampleSentence": "Yeni özelliğe gelen _____ arttı.",
+    "clues": {
+      "target": "Resmi veya açık istek",
+      "bridge": "Request or need for something"
+    }
+  },
+  {
+    "id": "tr-b1-kaynak",
+    "text": "kaynak",
+    "normalizedGridText": "KAYNAK",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/kajnˈak/",
+    "exampleSentence": "Eğitim için güvenilir _____ listeledim.",
+    "clues": {
+      "target": "Üretim veya bilgi sağlayan temel",
+      "bridge": "Supply or reference used to build"
+    }
+  },
+  {
+    "id": "tr-b1-veri",
+    "text": "veri",
+    "normalizedGridText": "VERI",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/vɛɾˈi/",
+    "exampleSentence": "Eksik _____ temizlenip sisteme aktarıldı.",
+    "clues": {
+      "target": "Analiz için toplanan ölçüm veya kayıt",
+      "bridge": "Facts or values stored for analysis"
+    }
+  },
+  {
+    "id": "tr-b1-guvenlik",
+    "text": "güvenlik",
+    "normalizedGridText": "GUVENLIK",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/ɟyvɛnlˈic/",
+    "exampleSentence": "Sunucu _____ güncel yamalarla güçlendirildi.",
+    "clues": {
+      "target": "Tehditlere karşı koruma düzeyi",
+      "bridge": "Protection against harm or access"
+    }
+  },
+  {
+    "id": "tr-b1-erisim",
+    "text": "erişim",
+    "normalizedGridText": "ERISIM",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/ɛɾiʃˈim/",
+    "exampleSentence": "Arşiv klasörüne yalnızca yetkili _____ var.",
+    "clues": {
+      "target": "Bir kaynağa ulaşma yetkisi",
+      "bridge": "Ability or permission to enter"
+    }
+  },
+  {
+    "id": "tr-b1-surum",
+    "text": "sürüm",
+    "normalizedGridText": "SURUM",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/syɾˈym/",
+    "exampleSentence": "Yeni _____ hata düzeltmeleri içeriyor.",
+    "clues": {
+      "target": "Yazılımın belirli yayın aşaması",
+      "bridge": "Specific release of a program"
+    }
+  },
+  {
+    "id": "tr-b1-bak-m",
+    "text": "bakım",
+    "normalizedGridText": "BAKIM",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/bakˈɯm/",
+    "exampleSentence": "Hafta sonu planlı _____ yapılacak.",
+    "clues": {
+      "target": "Sistemin sağlam kalması için onarım",
+      "bridge": "Routine upkeep to prevent failures"
+    }
+  },
+  {
+    "id": "tr-b1-performans",
+    "text": "performans",
+    "normalizedGridText": "PERFORMAN",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/pɛɾfoɾmˈans/",
+    "exampleSentence": "Sorgu optimizasyonu sayfa _____ yükseltti.",
+    "clues": {
+      "target": "İş veya sistemin verim düzeyi",
+      "bridge": "How well a person or system runs"
+    }
+  },
+  {
+    "id": "tr-b1-deneme",
+    "text": "deneme",
+    "normalizedGridText": "DENEME",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/dɛnɛmˈɛ/",
+    "exampleSentence": "Ücretsiz _____ süresi yedi gün sürer.",
+    "clues": {
+      "target": "Sonucu görmek için yapılan ilk test",
+      "bridge": "Test run to evaluate quality"
+    }
+  },
+  {
+    "id": "tr-b1-deneyim",
+    "text": "deneyim",
+    "normalizedGridText": "DENEYIM",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/dɛnɛjˈim/",
+    "exampleSentence": "Saha _____ kararları hızlandırır.",
+    "clues": {
+      "target": "Yaşanarak kazanılan pratik birikim",
+      "bridge": "Practical skill gained over time"
+    }
+  },
+  {
+    "id": "tr-b1-beceri",
+    "text": "beceri",
+    "normalizedGridText": "BECERI",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/bɛdʒɛɾˈi/",
+    "exampleSentence": "Dinleme _____ düzenli pratikle gelişir.",
+    "clues": {
+      "target": "Öğrenilip uygulanan ustalık",
+      "bridge": "Learned ability to do something well"
+    }
+  },
+  {
+    "id": "tr-b1-al-skanl-k",
+    "text": "alışkanlık",
+    "normalizedGridText": "ALISKANL",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/alɯʃkanlˈɯk/",
+    "exampleSentence": "Sabah kahvesi güzel bir _____ oldu.",
+    "clues": {
+      "target": "Tekrarla otomatikleşen davranış",
+      "bridge": "Routine done regularly without effort"
+    }
+  },
+  {
+    "id": "tr-b1-caba",
+    "text": "çaba",
+    "normalizedGridText": "CABA",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/tʃabˈa/",
+    "exampleSentence": "Düzenli _____ sonuç vermeye başladı.",
+    "clues": {
+      "target": "Bir hedefe ulaşmak için harcanan emek",
+      "bridge": "Physical or mental energy spent"
+    }
+  },
+  {
+    "id": "tr-b1-basar",
+    "text": "başarı",
+    "normalizedGridText": "BASARI",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/baʃaɾˈɯ/",
+    "exampleSentence": "Sınavdaki _____ tüm ekibi sevindirdi.",
+    "clues": {
+      "target": "Hedeflenen düzeye ulaşma hali",
+      "bridge": "Achieving a set objective"
+    }
+  },
+  {
+    "id": "tr-b1-kay-p",
+    "text": "kayıp",
+    "normalizedGridText": "KAYIP",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/kajˈɯp/",
+    "exampleSentence": "Veri _____ önlemek için kopya aldık.",
+    "clues": {
+      "target": "Elde bulunanın eksilmesi veya yok olması",
+      "bridge": "Being deprived of something held"
+    }
+  },
+  {
+    "id": "tr-b1-f-rsat",
+    "text": "fırsat",
+    "normalizedGridText": "FIRSAT",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/fɯɾsˈat/",
+    "exampleSentence": "Konferans yeni bağlantılar için _____ sundu.",
+    "clues": {
+      "target": "Değerlendirilebilecek uygun zaman",
+      "bridge": "Favorable chance to act or grow"
+    }
+  },
+  {
+    "id": "tr-b1-avantaj",
+    "text": "avantaj",
+    "normalizedGridText": "AVANTAJ",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/avantˈadʒ/",
+    "exampleSentence": "Erken başlamak bize büyük _____ verdi.",
+    "clues": {
+      "target": "Rakiplere göre üstünlük sağlayan durum",
+      "bridge": "Helpful edge in a situation"
+    }
+  },
+  {
+    "id": "tr-b1-dezavantaj",
+    "text": "dezavantaj",
+    "normalizedGridText": "DEZAVANT",
+    "level": "B1",
+    "category": "Travel",
+    "phonetic": "/dɛzavantˈadʒ/",
+    "exampleSentence": "Uzun mesafe günlük planda _____ yaratır.",
+    "clues": {
+      "target": "Durumu zorlaştıran olumsuz yön",
+      "bridge": "Unfavorable factor or drawback"
+    }
+  },
+  {
+    "id": "tr-b1-secenek",
+    "text": "seçenek",
+    "normalizedGridText": "SECENEK",
+    "level": "B1",
+    "category": "Food",
+    "phonetic": "/sɛtʃɛnˈɛc/",
+    "exampleSentence": "Menüde vejetaryen _____ de bulunuyor.",
+    "clues": {
+      "target": "Tercih edilebilecek alternatiflerden biri",
+      "bridge": "Choice available in a decision"
+    }
+  },
+  {
+    "id": "tr-b1-tercih",
+    "text": "tercih",
+    "normalizedGridText": "TERCIH",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/tɛɾdʒˈih/",
+    "exampleSentence": "Kullanıcı _____ ayarlarda saklanıyor.",
+    "clues": {
+      "target": "Diğerlerine göre öne çıkarılan seçim",
+      "bridge": "Liking one option over others"
+    }
+  },
+  {
+    "id": "tr-b1-ihtiyac",
+    "text": "ihtiyaç",
+    "normalizedGridText": "IHTIYAC",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/ihtijˈatʃ/",
+    "exampleSentence": "Yeni modülün _____ sahada doğrulandı.",
+    "clues": {
+      "target": "Eksikliği hissedilen zorunlu gereksinim",
+      "bridge": "Essential thing required to function"
+    }
+  },
+  {
+    "id": "tr-b1-destek",
+    "text": "destek",
+    "normalizedGridText": "DESTEK",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/dɛstˈɛc/",
+    "exampleSentence": "Teknik _____ hattı gece de açık.",
+    "clues": {
+      "target": "Sürdürmeye yardımcı olan katkı",
+      "bridge": "Assistance helping someone keep going"
+    }
+  },
+  {
+    "id": "tr-b1-onay",
+    "text": "onay",
+    "normalizedGridText": "ONAY",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/onˈaj/",
+    "exampleSentence": "Yayın öncesi yönetici _____ alındı.",
+    "clues": {
+      "target": "Yetkili merciden gelen kabul",
+      "bridge": "Official sign-off to proceed"
+    }
+  },
+  {
+    "id": "tr-b1-red",
+    "text": "red",
+    "normalizedGridText": "RED",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/ɾɛt/",
+    "exampleSentence": "Eksik belge yüzünden _____ geldi.",
+    "clues": {
+      "target": "Talebin geri çevrilmesi",
+      "bridge": "Refusal of a request or offer"
+    }
+  },
+  {
+    "id": "tr-b1-sikayet",
+    "text": "şikayet",
+    "normalizedGridText": "SIKAYET",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/ʃicajˈɛt/",
+    "exampleSentence": "Gelen _____ kayıt altına alındı.",
+    "clues": {
+      "target": "Memnuniyetsizliği bildiren geri dönüş",
+      "bridge": "Expression of dissatisfaction with service"
+    }
+  },
+  {
+    "id": "tr-b1-memnuniyet",
+    "text": "memnuniyet",
+    "normalizedGridText": "MEMNUNIY",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/mɛmnunijˈɛt/",
+    "exampleSentence": "Müşteri _____ anketi olumlu çıktı.",
+    "clues": {
+      "target": "Beklentinin karşılanmasından doğan hoşnutluk",
+      "bridge": "Contentment when expectations are met"
+    }
+  },
+  {
+    "id": "tr-b1-iletisim",
+    "text": "iletişim",
+    "normalizedGridText": "ILETISIM",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/ilɛtiʃˈim/",
+    "exampleSentence": "Açık _____ yanlış anlamaları azaltır.",
+    "clues": {
+      "target": "Bilgi ve duygu paylaşım süreci",
+      "bridge": "Exchange of ideas and messages"
+    }
+  },
+  {
+    "id": "tr-b1-tart-sma",
+    "text": "tartışma",
+    "normalizedGridText": "TARTISMA",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/taɾtɯʃmˈa/",
+    "exampleSentence": "Mimari _____ iki saat sürdü.",
+    "clues": {
+      "target": "Farklı görüşlerin ele alındığı konuşma",
+      "bridge": "Debate exploring different viewpoints"
+    }
+  },
+  {
+    "id": "tr-b1-uzlas",
+    "text": "uzlaşı",
+    "normalizedGridText": "UZLASI",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/uzlaʃˈɯ/",
+    "exampleSentence": "Toplantının sonunda _____ sağlandı.",
+    "clues": {
+      "target": "Tarafların orta noktada buluşması",
+      "bridge": "General agreement across a group"
+    }
+  },
+  {
+    "id": "tr-b1-isbirligi",
+    "text": "işbirliği",
+    "normalizedGridText": "ISBIRLIGI",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/iʃbiɾliːˈi/",
+    "exampleSentence": "Birimler arası _____ hız kazandı.",
+    "clues": {
+      "target": "Ortak üretim için birlikte çalışma",
+      "bridge": "Working together toward one aim"
+    }
+  },
+  {
+    "id": "tr-b1-rekabet",
+    "text": "rekabet",
+    "normalizedGridText": "REKABET",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/ɾɛkabˈɛt/",
+    "exampleSentence": "Sağlıklı _____ kaliteyi artırır.",
+    "clues": {
+      "target": "Aynı alanda öne çıkma yarışı",
+      "bridge": "Rivalry to win or lead"
+    }
+  },
+  {
+    "id": "tr-b1-toplum",
+    "text": "toplum",
+    "normalizedGridText": "TOPLUM",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/toplˈum/",
+    "exampleSentence": "Dijital okuryazarlık _____ genelini etkiler.",
+    "clues": {
+      "target": "Ortak kurallarla yaşayan insan bütünü",
+      "bridge": "Community living under shared norms"
+    }
+  },
+  {
+    "id": "tr-b1-kultur",
+    "text": "kültür",
+    "normalizedGridText": "KULTUR",
+    "level": "B1",
+    "category": "Travel",
+    "phonetic": "/cyltˈyɾ/",
+    "exampleSentence": "Yerel mutfak _____ önemli parçasıdır.",
+    "clues": {
+      "target": "Bir topluluğun gelenek ve değerleri",
+      "bridge": "Shared traditions, arts, and values"
+    }
+  },
+  {
+    "id": "tr-b1-gelenek",
+    "text": "gelenek",
+    "normalizedGridText": "GELENEK",
+    "level": "B1",
+    "category": "Food",
+    "phonetic": "/ɟɛlɛnˈɛc/",
+    "exampleSentence": "Bayram sofrası köklü bir _____ yaşatır.",
+    "clues": {
+      "target": "Nesilden nesile aktarılan alışkanlık",
+      "bridge": "Custom passed down over generations"
+    }
+  },
+  {
+    "id": "tr-b1-miras",
+    "text": "miras",
+    "normalizedGridText": "MIRAS",
+    "level": "B1",
+    "category": "Travel",
+    "phonetic": "/miɾˈas/",
+    "exampleSentence": "Antik kent korunması gereken bir _____.",
+    "clues": {
+      "target": "Geçmişten kalan tarihi ve kültürel değer",
+      "bridge": "Cultural legacy inherited from ancestors"
+    }
+  },
+  {
+    "id": "tr-b1-tarih",
+    "text": "tarih",
+    "normalizedGridText": "TARIH",
+    "level": "B1",
+    "category": "Travel",
+    "phonetic": "/taɾˈih/",
+    "exampleSentence": "Hafta sonu _____ kitabı okuyacağım.",
+    "clues": {
+      "target": "Geçmiş olayların incelenmesi",
+      "bridge": "Study of past human events"
+    }
+  },
+  {
+    "id": "tr-b1-cografya",
+    "text": "coğrafya",
+    "normalizedGridText": "COGRAFY",
+    "level": "B1",
+    "category": "Nature",
+    "phonetic": "/dʒoːɾafjˈa/",
+    "exampleSentence": "Bölgenin _____ ulaşımı şekillendirir.",
+    "clues": {
+      "target": "Yeryüzü şekilleri ve bölgeler bilimi",
+      "bridge": "Study of lands, climates, and places"
+    }
+  },
+  {
+    "id": "tr-b1-iklim",
+    "text": "iklim",
+    "normalizedGridText": "IKLIM",
+    "level": "B1",
+    "category": "Nature",
+    "phonetic": "/iclˈim/",
+    "exampleSentence": "Değişen _____ tarım takvimini etkiliyor.",
+    "clues": {
+      "target": "Bölgenin uzun süreli hava karakteri",
+      "bridge": "Long-term weather pattern of a region"
+    }
+  },
+  {
+    "id": "tr-b1-cevre",
+    "text": "çevre",
+    "normalizedGridText": "CEVRE",
+    "level": "B1",
+    "category": "Nature",
+    "phonetic": "/tʃɛvɾˈɛ/",
+    "exampleSentence": "Geri dönüşüm _____ yükünü azaltır.",
+    "clues": {
+      "target": "Canlıların içinde yaşadığı doğal çevre",
+      "bridge": "Natural surroundings around living things"
+    }
+  },
+  {
+    "id": "tr-b1-enerji",
+    "text": "enerji",
+    "normalizedGridText": "ENERJI",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/ɛnɛɾdʒˈi/",
+    "exampleSentence": "Tasarruf modu pil _____ korur.",
+    "clues": {
+      "target": "İş yapma veya sistem çalıştırma gücü",
+      "bridge": "Power driving work or devices"
+    }
+  },
+  {
+    "id": "tr-b1-at-k",
+    "text": "atık",
+    "normalizedGridText": "ATIK",
+    "level": "B1",
+    "category": "Nature",
+    "phonetic": "/atˈɯk/",
+    "exampleSentence": "Plastik _____ ayrı kutuda toplandı.",
+    "clues": {
+      "target": "Kullanım sonrası kalan artık madde",
+      "bridge": "Leftover material discarded after use"
+    }
+  },
+  {
+    "id": "tr-b1-verim",
+    "text": "verim",
+    "normalizedGridText": "VERIM",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/vɛɾˈim/",
+    "exampleSentence": "Odak blokları çalışma _____ artırdı.",
+    "clues": {
+      "target": "Girdiye karşılık elde edilen çıktı",
+      "bridge": "Output produced from given input"
+    }
+  },
+  {
+    "id": "tr-b1-kalite",
+    "text": "kalite",
+    "normalizedGridText": "KALITE",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/kalitˈɛ/",
+    "exampleSentence": "Kod incelemesi ürün _____ yükseltir.",
+    "clues": {
+      "target": "Standartlara uygunluk ve sağlamlık",
+      "bridge": "Degree of excellence or durability"
+    }
+  },
+  {
+    "id": "tr-b1-standart",
+    "text": "standart",
+    "normalizedGridText": "STANDAR",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/standˈaɾt/",
+    "exampleSentence": "Tüm modüller aynı _____ uymalı.",
+    "clues": {
+      "target": "Ortak kabul edilen ölçü veya kural",
+      "bridge": "Agreed benchmark for consistency"
+    }
+  },
+  {
+    "id": "tr-b1-kuralc",
+    "text": "kuralcı",
+    "normalizedGridText": "KURALCI",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/kuɾaldʒˈɯ/",
+    "exampleSentence": "Güvenlik politikası oldukça _____.",
+    "clues": {
+      "target": "Esneklik tanımadan kurallara bağlı",
+      "bridge": "Following rules strictly without exceptions"
+    }
+  },
+  {
+    "id": "tr-b1-esnek",
+    "text": "esnek",
+    "normalizedGridText": "ESNEK",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/ɛsnˈɛc/",
+    "exampleSentence": "_____ mimari yeni dilleri kolay ekler.",
+    "clues": {
+      "target": "Değişime kolay uyum sağlayabilen",
+      "bridge": "Able to adapt to new plans"
+    }
+  },
+  {
+    "id": "tr-b1-ac-k",
+    "text": "açık",
+    "normalizedGridText": "ACIK",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/atʃˈɯk/",
+    "exampleSentence": "Fiyatlandırma politikası tamamen _____.",
+    "clues": {
+      "target": "Gizli olmayan ve kolay anlaşılan",
+      "bridge": "Clear and easy to understand"
+    }
+  },
+  {
+    "id": "tr-b1-dogruluk",
+    "text": "doğruluk",
+    "normalizedGridText": "DOGRULU",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/doːɾulˈuk/",
+    "exampleSentence": "Sözlük verisinde _____ ilk sıradadır.",
+    "clues": {
+      "target": "Gerçeğe ve ölçüme uygunluk derecesi",
+      "bridge": "Correctness without errors"
+    }
+  },
+  {
+    "id": "tr-b1-tutarl",
+    "text": "tutarlı",
+    "normalizedGridText": "TUTARLI",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/tutaɾlˈɯ/",
+    "exampleSentence": "Renk paleti tüm ekranlarda _____.",
+    "clues": {
+      "target": "Kendi içinde çelişmeyen",
+      "bridge": "Aligned and steady over time"
+    }
+  },
+  {
+    "id": "tr-b1-celiski",
+    "text": "çelişki",
+    "normalizedGridText": "CELISKI",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/tʃɛliʃcˈi/",
+    "exampleSentence": "Rapordaki _____ gözden kaçmadı.",
+    "clues": {
+      "target": "İki ifadenin birbiriyle uyuşmaması",
+      "bridge": "Conflict between two statements"
+    }
+  },
+  {
+    "id": "tr-b1-varsay-m",
+    "text": "varsayım",
+    "normalizedGridText": "VARSAYI",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/vaɾsajˈɯm/",
+    "exampleSentence": "Bu _____ testlerle doğrulamalıyız.",
+    "clues": {
+      "target": "Kanıtlanmadan doğru kabul edilen fikir",
+      "bridge": "Idea accepted without proof yet"
+    }
+  },
+  {
+    "id": "tr-b1-kan-t",
+    "text": "kanıt",
+    "normalizedGridText": "KANIT",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/kanˈɯt/",
+    "exampleSentence": "Log kayıtları hataya dair _____ sundu.",
+    "clues": {
+      "target": "Bir iddiayı destekleyen somut bulgu",
+      "bridge": "Facts supporting a claim"
+    }
+  },
+  {
+    "id": "tr-b1-gozlem",
+    "text": "gözlem",
+    "normalizedGridText": "GOZLEM",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/ɟøzlˈɛm/",
+    "exampleSentence": "Saha _____ arayüzü sadeleştirdi.",
+    "clues": {
+      "target": "Dikkatle izleyerek elde edilen not",
+      "bridge": "Careful watching and recording"
+    }
+  },
+  {
+    "id": "tr-b1-tahmin",
+    "text": "tahmin",
+    "normalizedGridText": "TAHMIN",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/tahmˈin/",
+    "exampleSentence": "Süre _____ geçmiş sprints verisine dayalı.",
+    "clues": {
+      "target": "Mevcut bilgiye dayalı öngörü",
+      "bridge": "Rough forecast based on clues"
+    }
+  },
+  {
+    "id": "tr-b1-beklenti",
+    "text": "beklenti",
+    "normalizedGridText": "BEKLENTI",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/bɛclɛntˈi/",
+    "exampleSentence": "Kullanıcı _____ net şekilde tanımlandı.",
+    "clues": {
+      "target": "Gelecekten umulan durum",
+      "bridge": "Belief about what will happen"
+    }
+  },
+  {
+    "id": "tr-b1-ayr-nt",
+    "text": "ayrıntı",
+    "normalizedGridText": "AYRINTI",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/ajɾɯntˈɯ/",
+    "exampleSentence": "Küçük bir _____ kontrolü atlamayalım.",
+    "clues": {
+      "target": "Bütünü tamamlayan küçük bilgi",
+      "bridge": "Small specific fact in a whole"
+    }
+  },
+  {
+    "id": "tr-b1-ozet",
+    "text": "özet",
+    "normalizedGridText": "OZET",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/øzˈɛt/",
+    "exampleSentence": "Toplantı sonunda kısa bir _____ paylaştım.",
+    "clues": {
+      "target": "Uzun metnin kısa ve öz hali",
+      "bridge": "Short recap of main points"
+    }
+  },
+  {
+    "id": "tr-b1-baglam",
+    "text": "bağlam",
+    "normalizedGridText": "BAGLAM",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/baːlˈam/",
+    "exampleSentence": "Kelimeyi _____ içinde değerlendirmek gerekir.",
+    "clues": {
+      "target": "Sözü çevreleyen durum ve çerçeve",
+      "bridge": "Surrounding situation shaping meaning"
+    }
+  },
+  {
+    "id": "tr-b1-ifade",
+    "text": "ifade",
+    "normalizedGridText": "IFADE",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/ifadˈɛ/",
+    "exampleSentence": "İpucu metnindeki _____ daha doğal oldu.",
+    "clues": {
+      "target": "Düşüncenin söz veya yazıya dökülüşü",
+      "bridge": "Phrase conveying a thought"
+    }
+  },
+  {
+    "id": "tr-b1-vurgu",
+    "text": "vurgu",
+    "normalizedGridText": "VURGU",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/vuɾɡˈu/",
+    "exampleSentence": "Sunumda ana _____ pratikliğe yaptım.",
+    "clues": {
+      "target": "Sözde öne çıkarılan hece veya fikir",
+      "bridge": "Extra weight placed on a point"
+    }
+  },
+  {
+    "id": "tr-b1-ton",
+    "text": "ton",
+    "normalizedGridText": "TON",
+    "level": "B1",
+    "category": "Emotion",
+    "phonetic": "/ton/",
+    "exampleSentence": "Mesajın _____ nazik ve yapıcıydı.",
+    "clues": {
+      "target": "Konuşma veya metnin duygu rengi",
+      "bridge": "Mood or attitude in speech"
+    }
+  },
+  {
+    "id": "tr-b1-uslup",
+    "text": "üslup",
+    "normalizedGridText": "USLUP",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/yslˈup/",
+    "exampleSentence": "Yazarın sade _____ okumayı kolaylaştırıyor.",
+    "clues": {
+      "target": "Anlatımda seçilen kişisel biçim",
+      "bridge": "Distinctive manner of writing or speaking"
+    }
+  },
+  {
+    "id": "tr-b1-ak-c-l-k",
+    "text": "akıcılık",
+    "normalizedGridText": "AKICILIK",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/akɯdʒɯlˈɯk/",
+    "exampleSentence": "Günlük diyaloglar konuşma _____ artırır.",
+    "clues": {
+      "target": "Duraksamadan konuşabilme rahatlığı",
+      "bridge": "Smooth, effortless speaking ability"
+    }
+  },
+  {
+    "id": "tr-b1-telaffuz",
+    "text": "telaffuz",
+    "normalizedGridText": "TELAFFU",
+    "level": "B1",
+    "category": "Daily Life",
+    "phonetic": "/tɛlaffˈuz/",
+    "exampleSentence": "Yeni kelimenin _____ ses kaydından dinledim.",
+    "clues": {
+      "target": "Seslerin doğru çıkarılma biçimi",
+      "bridge": "Way a word is spoken aloud"
+    }
+  },
+  {
+    "id": "tr-b1-ceviri",
+    "text": "çeviri",
+    "normalizedGridText": "CEVIRI",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/tʃɛviɾˈi/",
+    "exampleSentence": "İpucu _____ yerel bağlama uyarlandı.",
+    "clues": {
+      "target": "Metnin başka dile aktarılması",
+      "bridge": "Rendering text into another language"
+    }
+  },
+  {
+    "id": "tr-b1-uyum",
+    "text": "uyum",
+    "normalizedGridText": "UYUM",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/ujˈum/",
+    "exampleSentence": "Ekip içi _____ teslim tarihini korudu.",
+    "clues": {
+      "target": "Parçaların birbirini tamamlaması",
+      "bridge": "Agreement and smooth fit between parts"
+    }
+  },
+  {
+    "id": "tr-b1-denge",
+    "text": "denge",
+    "normalizedGridText": "DENGE",
+    "level": "B1",
+    "category": "Health",
+    "phonetic": "/dɛŋɟˈɛ/",
+    "exampleSentence": "İş ve dinlenme _____ sağlığı korur.",
+    "clues": {
+      "target": "Karşıt unsurların eşit durması",
+      "bridge": "Steady proportion between elements"
+    }
+  },
+  {
+    "id": "tr-b1-s-n-r",
+    "text": "sınır",
+    "normalizedGridText": "SINIR",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/sɯnˈɯɾ/",
+    "exampleSentence": "Izgara uzunluğu için net bir _____ var.",
+    "clues": {
+      "target": "Aşılmaması gereken son çizgi",
+      "bridge": "Boundary marking maximum allowed"
+    }
+  },
+  {
+    "id": "tr-b1-kapsam",
+    "text": "kapsam",
+    "normalizedGridText": "KAPSAM",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/kapsˈam/",
+    "exampleSentence": "İkinci faz _____ raporda netleşti.",
+    "clues": {
+      "target": "Konunun içine aldığı alan",
+      "bridge": "Range covered by a plan"
+    }
+  },
+  {
+    "id": "tr-b1-oncelik",
+    "text": "öncelik",
+    "normalizedGridText": "ONCELIK",
+    "level": "B1",
+    "category": "Work",
+    "phonetic": "/øndʒɛlˈic/",
+    "exampleSentence": "Kritik hatalar listede ilk _____ alır.",
+    "clues": {
+      "target": "Önce ele alınması gereken iş",
+      "bridge": "Thing treated as most urgent"
+    }
+  },
+  {
+    "id": "tr-b1-acil",
+    "text": "acil",
+    "normalizedGridText": "ACIL",
+    "level": "B1",
+    "category": "Health",
+    "phonetic": "/adʒˈil/",
+    "exampleSentence": "_____ bildirim yalnızca kritik olayda çıkar.",
+    "clues": {
+      "target": "Gecikmeden müdahale gerektiren",
+      "bridge": "Needing immediate attention"
+    }
+  },
+  {
+    "id": "tr-b1-gecikme",
+    "text": "gecikme",
+    "normalizedGridText": "GECIKME",
+    "level": "B1",
+    "category": "Travel",
+    "phonetic": "/ɟɛdʒicmˈɛ/",
+    "exampleSentence": "Ağ hatası nedeniyle kısa bir _____ oldu.",
+    "clues": {
+      "target": "Planlanan saatten sonra gerçekleşme",
+      "bridge": "Being later than scheduled"
+    }
+  },
+  {
+    "id": "tr-b1-kesinti",
+    "text": "kesinti",
+    "normalizedGridText": "KESINTI",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/cɛsintˈi/",
+    "exampleSentence": "Gece yarısı üç dakikalık _____ yaşandı.",
+    "clues": {
+      "target": "Hizmetin geçici olarak durması",
+      "bridge": "Temporary stop in service"
+    }
+  },
+  {
+    "id": "tr-b1-cozum",
+    "text": "çözüm",
+    "normalizedGridText": "COZUM",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/tʃøzˈym/",
+    "exampleSentence": "Kök neden bulununca kalıcı _____ geldi.",
+    "clues": {
+      "target": "Problemi ortadan kaldıran yanıt",
+      "bridge": "Answer resolving a problem"
+    }
+  },
+  {
+    "id": "tr-b1-ar-za",
+    "text": "arıza",
+    "normalizedGridText": "ARIZA",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/aɾɯzˈa/",
+    "exampleSentence": "Sensör _____ sabah kaydıyla fark edildi.",
+    "clues": {
+      "target": "Cihaz veya sistemdeki işlev bozukluğu",
+      "bridge": "Fault stopping normal operation"
+    }
+  },
+  {
+    "id": "tr-b1-onar-m",
+    "text": "onarım",
+    "normalizedGridText": "ONARIM",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/onaɾˈɯm/",
+    "exampleSentence": "Kablo _____ yarım saat sürdü.",
+    "clues": {
+      "target": "Bozulan parçayı çalışır hale getirme",
+      "bridge": "Fixing damaged equipment"
+    }
+  },
+  {
+    "id": "tr-b1-koruma",
+    "text": "koruma",
+    "normalizedGridText": "KORUMA",
+    "level": "B1",
+    "category": "Technology",
+    "phonetic": "/koɾumˈa/",
+    "exampleSentence": "Gizlilik ayarları veri _____ sağlar.",
+    "clues": {
+      "target": "Zararlı etkilere karşı önlem alma",
+      "bridge": "Shielding people or data from harm"
+    }
+  },
+  {
+    "id": "tr-b1-onlem",
+    "text": "önlem",
+    "normalizedGridText": "ONLEM",
+    "level": "B1",
+    "category": "Health",
+    "phonetic": "/ønlˈɛm/",
+    "exampleSentence": "Erken _____ büyük aksaklıkları önler.",
+    "clues": {
+      "target": "Olası riski azaltan tedbir",
+      "bridge": "Action taken to prevent trouble"
+    }
+  },
+  {
+    "id": "tr-b1-belirti",
+    "text": "belirti",
+    "normalizedGridText": "BELIRTI",
+    "level": "B1",
+    "category": "Health",
+    "phonetic": "/bɛliɾtˈi/",
+    "exampleSentence": "Yorgunluk ilk _____ olarak öne çıktı.",
+    "clues": {
+      "target": "Durumu haber veren ilk işaret",
+      "bridge": "Sign pointing to a condition"
+    }
+  },
+  {
+    "id": "tr-b1-iyilesme",
+    "text": "iyileşme",
+    "normalizedGridText": "IYILESME",
+    "level": "B1",
+    "category": "Health",
+    "phonetic": "/ijilɛʃmˈɛ/",
+    "exampleSentence": "Dinlenme _____ sürecini hızlandırdı.",
+    "clues": {
+      "target": "Sağlık veya gücün geri kazanılması",
+      "bridge": "Return to health after illness"
+    }
+  },
+  {
+    "id": "tr-b1-beslenme",
+    "text": "beslenme",
+    "normalizedGridText": "BESLENME",
+    "level": "B1",
+    "category": "Health",
+    "phonetic": "/bɛslɛnmˈɛ/",
+    "exampleSentence": "Dengeli _____ gün boyu zinde tutar.",
+    "clues": {
+      "target": "Vücudun ihtiyaç duyduğu gıdayı alma",
+      "bridge": "Intake of food supporting health"
+    }
+  },
+  {
+    "id": "tr-b1-egzersiz",
+    "text": "egzersiz",
+    "normalizedGridText": "EGZERSIZ",
+    "level": "B1",
+    "category": "Health",
+    "phonetic": "/ɛɡzɛɾsˈiz/",
+    "exampleSentence": "Haftada üç gün _____ yapmaya başladım.",
+    "clues": {
+      "target": "Bedeni güçlendiren düzenli hareket",
+      "bridge": "Physical activity building fitness"
+    }
+  },
+  {
+    "id": "tr-b1-stres",
+    "text": "stres",
+    "normalizedGridText": "STRES",
+    "level": "B1",
+    "category": "Emotion",
+    "phonetic": "/stɾɛs/",
+    "exampleSentence": "Kısa molalar _____ seviyesini düşürür.",
+    "clues": {
+      "target": "Yoğun baskı altında oluşan gerginlik",
+      "bridge": "Tension from heavy pressure"
+    }
+  },
+  {
+    "id": "tr-b1-rahatlama",
+    "text": "rahatlama",
+    "normalizedGridText": "RAHATLAM",
+    "level": "B1",
+    "category": "Emotion",
+    "phonetic": "/ɾahatlamˈa/",
+    "exampleSentence": "Akşam kahvesi güzel bir _____ anı.",
+    "clues": {
+      "target": "Gerginliğin azalıp gevşeme hali",
+      "bridge": "Unwinding after busy hours"
+    }
+  },
+  {
+    "id": "tr-b1-motivasyon",
+    "text": "motivasyon",
+    "normalizedGridText": "MOTIVASY",
+    "level": "B1",
+    "category": "Emotion",
+    "phonetic": "/motivasjˈon/",
+    "exampleSentence": "Küçük hedefler _____ canlı tutar.",
+    "clues": {
+      "target": "Harekete geçiren içsel istek",
+      "bridge": "Drive pushing you to act"
+    }
+  },
+  {
+    "id": "tr-b1-kararl-l-k",
+    "text": "kararlılık",
+    "normalizedGridText": "KARARLIL",
+    "level": "B1",
+    "category": "Emotion",
+    "phonetic": "/kaɾaɾlɯlˈɯk/",
+    "exampleSentence": "Aynı _____ devam edince biter.",
+    "clues": {
+      "target": "Engellere rağmen hedefte ısrar",
+      "bridge": "Firm resolve despite setbacks"
+    }
+  },
+  {
+    "id": "tr-b1-ozguven",
+    "text": "özgüven",
+    "normalizedGridText": "OZGUVEN",
+    "level": "B1",
+    "category": "Emotion",
+    "phonetic": "/øzɟyvˈɛn/",
+    "exampleSentence": "Pratik yaptıkça konuşma _____ artar.",
+    "clues": {
+      "target": "Kendi yeteneğine duyulan inanç",
+      "bridge": "Belief in your own ability"
+    }
+  },
+  {
+    "id": "tr-b1-empati",
+    "text": "empati",
+    "normalizedGridText": "EMPATI",
+    "level": "B1",
+    "category": "Emotion",
+    "phonetic": "/ɛmpatˈi/",
+    "exampleSentence": "Kullanıcı görüşünde _____ kilit rol oynar.",
+    "clues": {
+      "target": "Başkasının duygusunu anlayabilme",
+      "bridge": "Understanding another person's feelings"
+    }
+  },
+  {
+    "id": "tr-b1-samimiyet",
+    "text": "samimiyet",
+    "normalizedGridText": "SAMIMIYE",
+    "level": "B1",
+    "category": "Emotion",
+    "phonetic": "/samimijˈɛt/",
+    "exampleSentence": "Sohbetteki _____ güveni pekiştirdi.",
+    "clues": {
+      "target": "Yapmacık olmayan içtenlik",
+      "bridge": "Honest, genuine warmth"
+    }
+  },
+  {
+    "id": "tr-b1-misafirperver",
+    "text": "misafirperver",
+    "normalizedGridText": "MISAFIRP",
+    "level": "B1",
+    "category": "Travel",
+    "phonetic": "/misafiɾpɛɾvˈɛɾ/",
+    "exampleSentence": "Bölge halkı son derece _____.",
+    "clues": {
+      "target": "Konukları sıcak karşılayan",
+      "bridge": "Welcoming guests generously"
+    }
+  },
+  {
+    "id": "tr-b1-manzara",
+    "text": "manzara",
+    "normalizedGridText": "MANZARA",
+    "level": "B1",
+    "category": "Nature",
+    "phonetic": "/manzaɾˈa/",
+    "exampleSentence": "Sırt hattından vadi _____ nefes kesiciydi.",
+    "clues": {
+      "target": "Göz alabildiğine uzanan görünüm",
+      "bridge": "Wide natural view seen from afar"
+    }
+  },
+  {
+    "id": "tr-b1-rota",
+    "text": "rota",
+    "normalizedGridText": "ROTA",
+    "level": "B1",
+    "category": "Travel",
+    "phonetic": "/ɾotˈa/",
+    "exampleSentence": "Trafik nedeniyle alternatif _____ seçtik.",
+    "clues": {
+      "target": "Yolculuk için çizilen güzergah",
+      "bridge": "Planned path between stops"
+    }
+  },
+  {
+    "id": "tr-b1-konaklama",
+    "text": "konaklama",
+    "normalizedGridText": "KONAKLAM",
+    "level": "B1",
+    "category": "Travel",
+    "phonetic": "/konaklamˈa/",
+    "exampleSentence": "Merkeze yakın _____ erken ayarlandı.",
+    "clues": {
+      "target": "Gezide kalacak yer sağlama",
+      "bridge": "Place to stay during travel"
+    }
+  },
+  {
+    "id": "tr-b1-lezzet",
+    "text": "lezzet",
+    "normalizedGridText": "LEZZET",
+    "level": "B1",
+    "category": "Food",
+    "phonetic": "/lɛzzˈɛt/",
+    "exampleSentence": "Baharat dengesi yemeğe derin _____ verdi.",
+    "clues": {
+      "target": "Yiyeceğin damakta bıraktığı tat",
+      "bridge": "Distinctive taste of food"
+    }
+  },
+  {
+    "id": "tr-b2-mesru",
+    "text": "meşru",
+    "normalizedGridText": "MESRU",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/mɛʃɾˈu/",
+    "exampleSentence": "Kullanıcıların güvenlik kaygısı tamamen _____.",
+    "clues": {
+      "target": "Hukuka ve mantığa uygun kabul edilen",
+      "bridge": "Lawful, fair, and reasonable"
+    }
+  },
+  {
+    "id": "tr-b2-duzenleyici",
+    "text": "düzenleyici",
+    "normalizedGridText": "DUZENLEYIC",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/dyzɛnlɛjidʒˈi/",
+    "exampleSentence": "_____ kurum yeni raporlama formatı istedi.",
+    "clues": {
+      "target": "Kuralları belirleyen ve denetleyen",
+      "bridge": "Authority setting rules and oversight"
+    }
+  },
+  {
+    "id": "tr-b2-besin",
+    "text": "besin",
+    "normalizedGridText": "BESIN",
+    "level": "B2",
+    "category": "Food",
+    "phonetic": "/bɛsˈin/",
+    "exampleSentence": "Baklagiller lif ve mineral açısından zengin _____.",
+    "clues": {
+      "target": "Canlının büyümesini sağlayan madde",
+      "bridge": "Substance nourishing living bodies"
+    }
+  },
+  {
+    "id": "tr-b2-fermente",
+    "text": "fermente",
+    "normalizedGridText": "FERMENTE",
+    "level": "B2",
+    "category": "Food",
+    "phonetic": "/fɛɾmɛntˈɛ/",
+    "exampleSentence": "_____ ürünler bağırsak dengesine katkı sağlar.",
+    "clues": {
+      "target": "Mayalanma süreciyle dönüşmüş gıda",
+      "bridge": "Transformed by controlled fermentation"
+    }
+  },
+  {
+    "id": "tr-b2-olceklenebilir",
+    "text": "ölçeklenebilir",
+    "normalizedGridText": "OLCEKLENEB",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/øltʃɛklɛnɛbilˈiɾ/",
+    "exampleSentence": "Dağıtık kuyruk mimarisi _____ bir yapı sunar.",
+    "clues": {
+      "target": "Artan yüke uyum sağlayabilen sistem",
+      "bridge": "Able to grow under heavier load"
+    }
+  },
+  {
+    "id": "tr-b2-mudahale",
+    "text": "müdahale",
+    "normalizedGridText": "MUDAHALE",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/mydahalˈɛ/",
+    "exampleSentence": "Erken _____ kesintinin yayılmasını önledi.",
+    "clues": {
+      "target": "Süreci yönlendirmek için yapılan girişim",
+      "bridge": "Direct action to alter an outcome"
+    }
+  },
+  {
+    "id": "tr-b2-ongoru",
+    "text": "öngörü",
+    "normalizedGridText": "ONGORU",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/øŋɟøɾˈy/",
+    "exampleSentence": "Doğru _____ kapasite planını kolaylaştırır.",
+    "clues": {
+      "target": "Gelecekteki eğilimi önceden sezme",
+      "bridge": "Anticipating future trends early"
+    }
+  },
+  {
+    "id": "tr-b2-sapma",
+    "text": "sapma",
+    "normalizedGridText": "SAPMA",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/sapmˈa/",
+    "exampleSentence": "Metrikteki _____ uyarı eşiğine ulaştı.",
+    "clues": {
+      "target": "Beklenen değerden uzaklaşma miktarı",
+      "bridge": "Difference from an expected baseline"
+    }
+  },
+  {
+    "id": "tr-b2-uyumluluk",
+    "text": "uyumluluk",
+    "normalizedGridText": "UYUMLULUK",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/ujumlulˈuk/",
+    "exampleSentence": "Denetim öncesi _____ kontrolü tamamlandı.",
+    "clues": {
+      "target": "Standart ve mevzuata uygunluk",
+      "bridge": "Adherence to standards and laws"
+    }
+  },
+  {
+    "id": "tr-b2-dogrulama",
+    "text": "doğrulama",
+    "normalizedGridText": "DOGRULAMA",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/doːɾulamˈa/",
+    "exampleSentence": "İki aşamalı _____ hesabı korur.",
+    "clues": {
+      "target": "Bilginin geçerliliğini teyit etme",
+      "bridge": "Checking that a claim is valid"
+    }
+  },
+  {
+    "id": "tr-b2-seffafl-k",
+    "text": "şeffaflık",
+    "normalizedGridText": "SEFFAFLIK",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/ʃɛffaflˈɯk/",
+    "exampleSentence": "Karar kayıtlarındaki _____ güveni artırır.",
+    "clues": {
+      "target": "Süreçlerin açık ve izlenebilir olması",
+      "bridge": "Openness making processes auditable"
+    }
+  },
+  {
+    "id": "tr-b2-sorumluluk",
+    "text": "sorumluluk",
+    "normalizedGridText": "SORUMLULUK",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/soɾumlulˈuk/",
+    "exampleSentence": "Net görev dağılımı _____ güçlendirir.",
+    "clues": {
+      "target": "Üstlenilen görevin sonucunu sahiplenme",
+      "bridge": "Owning results of assigned duties"
+    }
+  },
+  {
+    "id": "tr-b2-yetki",
+    "text": "yetki",
+    "normalizedGridText": "YETKI",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/jɛtcˈi/",
+    "exampleSentence": "Rol tabanlı _____ sınırları daraltıldı.",
+    "clues": {
+      "target": "Karar alma veya işlem yapma hakkı",
+      "bridge": "Formal power to act or decide"
+    }
+  },
+  {
+    "id": "tr-b2-devir",
+    "text": "devir",
+    "normalizedGridText": "DEVIR",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/dɛvˈiɾ/",
+    "exampleSentence": "Sürüm _____ notları eksiksiz yazıldı.",
+    "clues": {
+      "target": "Sorumluluğun başka birine aktarılması",
+      "bridge": "Transferring ownership between teams"
+    }
+  },
+  {
+    "id": "tr-b2-k-s-tlama",
+    "text": "kısıtlama",
+    "normalizedGridText": "KISITLAMA",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/kɯsɯtlamˈa/",
+    "exampleSentence": "Kota _____ kuyruğu sıraya aldı.",
+    "clues": {
+      "target": "Seçenekleri sınırlayan teknik kural",
+      "bridge": "Rule limiting allowed choices"
+    }
+  },
+  {
+    "id": "tr-b2-darbogaz",
+    "text": "darboğaz",
+    "normalizedGridText": "DARBOGAZ",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/daɾboːˈaz/",
+    "exampleSentence": "Veritabanı kilidi _____ oluşturdu.",
+    "clues": {
+      "target": "Sistem akışını yavaşlatan nokta",
+      "bridge": "Stage slowing overall throughput"
+    }
+  },
+  {
+    "id": "tr-b2-kurtarma",
+    "text": "kurtarma",
+    "normalizedGridText": "KURTARMA",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/kuɾtaɾmˈa/",
+    "exampleSentence": "Otomatik _____ saniyeler içinde çalıştı.",
+    "clues": {
+      "target": "Arıza anında yedek yola geçiş",
+      "bridge": "Switching to backup during outage"
+    }
+  },
+  {
+    "id": "tr-b2-cak-sma",
+    "text": "çakışma",
+    "normalizedGridText": "CAKISMA",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/tʃakɯʃmˈa/",
+    "exampleSentence": "Paralel düzenleme _____ doğurdu.",
+    "clues": {
+      "target": "İki kaydın aynı anda uyuşmaması",
+      "bridge": "Clash between overlapping updates"
+    }
+  },
+  {
+    "id": "tr-b2-oncul",
+    "text": "öncül",
+    "normalizedGridText": "ONCUL",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/øndʒˈyl/",
+    "exampleSentence": "Küçük pilotlar büyük dönüşümün _____.",
+    "clues": {
+      "target": "Sonraki gelişmeyi hazırlayan ilk adım",
+      "bridge": "Early sign preceding a shift"
+    }
+  },
+  {
+    "id": "tr-b2-emsal",
+    "text": "emsal",
+    "normalizedGridText": "EMSAL",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/ɛmsˈal/",
+    "exampleSentence": "Bu içtihat ileride _____ sayılacak.",
+    "clues": {
+      "target": "Benzer durumlara örnek sayılan karar",
+      "bridge": "Earlier case guiding later decisions"
+    }
+  },
+  {
+    "id": "tr-b2-kriter",
+    "text": "kriter",
+    "normalizedGridText": "KRITER",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/kɾitˈɛɾ/",
+    "exampleSentence": "Kabul _____ test planında netleşti.",
+    "clues": {
+      "target": "Değerlendirmede baz alınan ölçü",
+      "bridge": "Standard used to judge quality"
+    }
+  },
+  {
+    "id": "tr-b2-gerekce",
+    "text": "gerekçe",
+    "normalizedGridText": "GEREKCE",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/ɟɛɾɛctʃˈɛ/",
+    "exampleSentence": "Mimari değişikliğin _____ raporda var.",
+    "clues": {
+      "target": "Kararın dayandığı mantıksal neden",
+      "bridge": "Logical reason behind a choice"
+    }
+  },
+  {
+    "id": "tr-b2-etkinlik",
+    "text": "etkinlik",
+    "normalizedGridText": "ETKINLIK",
+    "level": "B2",
+    "category": "Health",
+    "phonetic": "/ɛtcinlˈic/",
+    "exampleSentence": "Yeni yöntemin _____ sahada ölçüldü.",
+    "clues": {
+      "target": "Hedeflenen sonucu üretme gücü",
+      "bridge": "Ability to produce intended results"
+    }
+  },
+  {
+    "id": "tr-b2-verimlilik",
+    "text": "verimlilik",
+    "normalizedGridText": "VERIMLILIK",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/vɛɾimlilˈic/",
+    "exampleSentence": "Otomasyon ekip _____ artırdı.",
+    "clues": {
+      "target": "Kaynak başına üretilen değer oranı",
+      "bridge": "Output achieved per unit of effort"
+    }
+  },
+  {
+    "id": "tr-b2-sureklilik",
+    "text": "süreklilik",
+    "normalizedGridText": "SUREKLILIK",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/syɾeclilˈic/",
+    "exampleSentence": "Hizmet _____ yedek hatla sağlandı.",
+    "clues": {
+      "target": "Kesintisiz sürme ve korunma hali",
+      "bridge": "Unbroken persistence across time"
+    }
+  },
+  {
+    "id": "tr-b2-donusum",
+    "text": "dönüşüm",
+    "normalizedGridText": "DONUSUM",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/dønysˈym/",
+    "exampleSentence": "Dijital _____ iş akışını yeniledi.",
+    "clues": {
+      "target": "Yapının köklü biçimde değişmesi",
+      "bridge": "Deep change in form or function"
+    }
+  },
+  {
+    "id": "tr-b2-uyarlama",
+    "text": "uyarlama",
+    "normalizedGridText": "UYARLAMA",
+    "level": "B2",
+    "category": "Daily Life",
+    "phonetic": "/ujaɾlamˈa/",
+    "exampleSentence": "İpuçlarının kültürel _____ tamamlandı.",
+    "clues": {
+      "target": "İçeriği yerel koşula göre biçimlendirme",
+      "bridge": "Adjusting content for local context"
+    }
+  },
+  {
+    "id": "tr-b2-butunluk",
+    "text": "bütünlük",
+    "normalizedGridText": "BUTUNLUK",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/bytynlˈyc/",
+    "exampleSentence": "Veri _____ işlem sınırıyla korundu.",
+    "clues": {
+      "target": "Veri ve yapının bozulmadan kalması",
+      "bridge": "Completeness and uncorrupted state"
+    }
+  },
+  {
+    "id": "tr-b2-ayr-sma",
+    "text": "ayrışma",
+    "normalizedGridText": "AYRISMA",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/ajɾɯʃmˈa/",
+    "exampleSentence": "Dallar arasındaki _____ birleştirildi.",
+    "clues": {
+      "target": "İki yolun zamanla birbirinden kopması",
+      "bridge": "Gradual split between two paths"
+    }
+  },
+  {
+    "id": "tr-b2-yak-nsama",
+    "text": "yakınsama",
+    "normalizedGridText": "YAKINSAMA",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/jakɯnsamˈa/",
+    "exampleSentence": "Standartların _____ entegrasyonu kolaylaştırır.",
+    "clues": {
+      "target": "Farklı eğilimlerin ortak noktada buluşması",
+      "bridge": "Trends meeting at a common point"
+    }
+  },
+  {
+    "id": "tr-b2-kutuplasma",
+    "text": "kutuplaşma",
+    "normalizedGridText": "KUTUPLASMA",
+    "level": "B2",
+    "category": "Daily Life",
+    "phonetic": "/kutuplaʃmˈa/",
+    "exampleSentence": "Tartışmada _____ sağlıklı diyaloğu boğar.",
+    "clues": {
+      "target": "Görüşlerin iki zıt uçta toplanması",
+      "bridge": "Opinions gathering at opposite poles"
+    }
+  },
+  {
+    "id": "tr-b2-temsil",
+    "text": "temsil",
+    "normalizedGridText": "TEMSIL",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/tɛmsˈil/",
+    "exampleSentence": "Şema hiyerarşiyi net şekilde _____ eder.",
+    "clues": {
+      "target": "Bir kavramı simge veya modelle gösterme",
+      "bridge": "Standing for an idea or group"
+    }
+  },
+  {
+    "id": "tr-b2-alg",
+    "text": "algı",
+    "normalizedGridText": "ALGI",
+    "level": "B2",
+    "category": "Emotion",
+    "phonetic": "/alɡˈɯ/",
+    "exampleSentence": "İlk ekran marka _____ belirler.",
+    "clues": {
+      "target": "Bilgiyi duyum ve deneyimle yorumlama",
+      "bridge": "How people interpret what they sense"
+    }
+  },
+  {
+    "id": "tr-b2-sezgi",
+    "text": "sezgi",
+    "normalizedGridText": "SEZGI",
+    "level": "B2",
+    "category": "Emotion",
+    "phonetic": "/sɛzɟˈi/",
+    "exampleSentence": "Deneyimli tasarımcının _____ hatayı sezdi.",
+    "clues": {
+      "target": "Doğrudan kavrama ve hızlı içgörü",
+      "bridge": "Immediate insight without formal proof"
+    }
+  },
+  {
+    "id": "tr-b2-onyarg",
+    "text": "önyargı",
+    "normalizedGridText": "ONYARGI",
+    "level": "B2",
+    "category": "Emotion",
+    "phonetic": "/ønjaɾɡˈɯ/",
+    "exampleSentence": "Veri odaklı analiz _____ azaltır.",
+    "clues": {
+      "target": "Kanıtlanmadan edinilen peşin hüküm",
+      "bridge": "Premature judgment before evidence"
+    }
+  },
+  {
+    "id": "tr-b2-ikna",
+    "text": "ikna",
+    "normalizedGridText": "IKNA",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/iknˈa/",
+    "exampleSentence": "Somut örnekler paydaşları _____ etti.",
+    "clues": {
+      "target": "Gerekçelerle başkasını inandırma",
+      "bridge": "Convincing someone through reasons"
+    }
+  },
+  {
+    "id": "tr-b2-muzakere",
+    "text": "müzakere",
+    "normalizedGridText": "MUZAKERE",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/myzacɛɾˈɛ/",
+    "exampleSentence": "Koşullar uzun bir _____ sonrası netleşti.",
+    "clues": {
+      "target": "Ortak şartlarda buluşma görüşmesi",
+      "bridge": "Structured talks to reach terms"
+    }
+  },
+  {
+    "id": "tr-b2-taviz",
+    "text": "taviz",
+    "normalizedGridText": "TAVIZ",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/tavˈiz/",
+    "exampleSentence": "Güvenlikten asla _____ verilmemeli.",
+    "clues": {
+      "target": "Uzlaşı için yapılan sınırlı esneme",
+      "bridge": "Giving ground to reach agreement"
+    }
+  },
+  {
+    "id": "tr-b2-ozerklik",
+    "text": "özerklik",
+    "normalizedGridText": "OZERKLIK",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/øzɛɾclˈic/",
+    "exampleSentence": "Alt ekiplerin _____ hız kazandırdı.",
+    "clues": {
+      "target": "Kendi kararını alabilme bağımsızlığı",
+      "bridge": "Self-rule in making decisions"
+    }
+  },
+  {
+    "id": "tr-b2-kapsay-c",
+    "text": "kapsayıcı",
+    "normalizedGridText": "KAPSAYICI",
+    "level": "B2",
+    "category": "Daily Life",
+    "phonetic": "/kapsajɯdʒˈɯ/",
+    "exampleSentence": "Erişilebilir arayüz daha _____ olur.",
+    "clues": {
+      "target": "Farklı kullanıcıları dışlamayan yaklaşım",
+      "bridge": "Welcoming diverse users without barriers"
+    }
+  },
+  {
+    "id": "tr-b2-surdurulebilir",
+    "text": "sürdürülebilir",
+    "normalizedGridText": "SURDURULEB",
+    "level": "B2",
+    "category": "Nature",
+    "phonetic": "/syɾdyɾylɛbilˈiɾ/",
+    "exampleSentence": "_____ alışkanlıklar motivasyonu korur.",
+    "clues": {
+      "target": "Kaynakları tüketmeden uzun süre yaşayan",
+      "bridge": "Maintainable over time without depletion"
+    }
+  },
+  {
+    "id": "tr-b2-yenilenebilir",
+    "text": "yenilenebilir",
+    "normalizedGridText": "YENILENEBI",
+    "level": "B2",
+    "category": "Nature",
+    "phonetic": "/jɛnilɛnɛbilˈiɾ/",
+    "exampleSentence": "_____ kaynaklar şebekeyi destekliyor.",
+    "clues": {
+      "target": "Doğal döngüde kendini yenileyen enerji",
+      "bridge": "Energy replenished naturally over time"
+    }
+  },
+  {
+    "id": "tr-b2-ekolojik",
+    "text": "ekolojik",
+    "normalizedGridText": "EKOLOJIK",
+    "level": "B2",
+    "category": "Nature",
+    "phonetic": "/ɛkolodʒˈic/",
+    "exampleSentence": "_____ denge koruma planıyla sürer.",
+    "clues": {
+      "target": "Canlı ve çevre ilişkisine dair",
+      "bridge": "Relating to ecosystems and balance"
+    }
+  },
+  {
+    "id": "tr-b2-biyolojik",
+    "text": "biyolojik",
+    "normalizedGridText": "BIYOLOJIK",
+    "level": "B2",
+    "category": "Health",
+    "phonetic": "/biˈolodʒˈic/",
+    "exampleSentence": "_____ saat uyku kalitesini etkiler.",
+    "clues": {
+      "target": "Canlı yapısına ve işleyişine ait",
+      "bridge": "Related to living organisms"
+    }
+  },
+  {
+    "id": "tr-b2-bag-s-kl-k",
+    "text": "bağışıklık",
+    "normalizedGridText": "BAGISIKLIK",
+    "level": "B2",
+    "category": "Health",
+    "phonetic": "/baːɯʃɯklˈɯk/",
+    "exampleSentence": "Düzenli uyku _____ sistemini destekler.",
+    "clues": {
+      "target": "Vücudun hastalıklara karşı savunması",
+      "bridge": "Body defense against pathogens"
+    }
+  },
+  {
+    "id": "tr-b2-kronik",
+    "text": "kronik",
+    "normalizedGridText": "KRONIK",
+    "level": "B2",
+    "category": "Health",
+    "phonetic": "/kɾonˈic/",
+    "exampleSentence": "_____ yorgunluk yaşam tarzını sorgulatır.",
+    "clues": {
+      "target": "Uzun süre devam eden rahatsızlık",
+      "bridge": "Persistent over a long period"
+    }
+  },
+  {
+    "id": "tr-b2-teshis",
+    "text": "teşhis",
+    "normalizedGridText": "TESHIS",
+    "level": "B2",
+    "category": "Health",
+    "phonetic": "/tɛʃhˈis/",
+    "exampleSentence": "Erken _____ tedavi süresini kısaltır.",
+    "clues": {
+      "target": "Belirtilerden hastalığı belirleme",
+      "bridge": "Identifying a condition from signs"
+    }
+  },
+  {
+    "id": "tr-b2-rehabilitasyon",
+    "text": "rehabilitasyon",
+    "normalizedGridText": "REHABILITA",
+    "level": "B2",
+    "category": "Health",
+    "phonetic": "/ɾɛhabilitasjˈon/",
+    "exampleSentence": "Fiziksel _____ sabırla ilerledi.",
+    "clues": {
+      "target": "İşlevi geri kazandırma süreci",
+      "bridge": "Therapy restoring function after injury"
+    }
+  },
+  {
+    "id": "tr-b2-kulturel",
+    "text": "kültürel",
+    "normalizedGridText": "KULTUREL",
+    "level": "B2",
+    "category": "Travel",
+    "phonetic": "/cyltyɾˈɛl/",
+    "exampleSentence": "_____ çeşitlilik şehre canlılık katar.",
+    "clues": {
+      "target": "Toplumsal miras ve sanata ilişkin",
+      "bridge": "Connected to heritage and arts"
+    }
+  },
+  {
+    "id": "tr-b2-cografi",
+    "text": "coğrafi",
+    "normalizedGridText": "COGRAFI",
+    "level": "B2",
+    "category": "Travel",
+    "phonetic": "/dʒoːɾafˈi/",
+    "exampleSentence": "_____ koşullar rotayı değiştirdi.",
+    "clues": {
+      "target": "Yerleşim ve arazi özelliklerine ait",
+      "bridge": "Pertaining to land and locations"
+    }
+  },
+  {
+    "id": "tr-b2-kentsel",
+    "text": "kentsel",
+    "normalizedGridText": "KENTSEL",
+    "level": "B2",
+    "category": "Travel",
+    "phonetic": "/cɛntsˈɛl/",
+    "exampleSentence": "_____ ulaşım ağları genişletiliyor.",
+    "clues": {
+      "target": "Şehir dokusu ve planlamasıyla ilgili",
+      "bridge": "Related to cities and planning"
+    }
+  },
+  {
+    "id": "tr-b2-altyap",
+    "text": "altyapı",
+    "normalizedGridText": "ALTYAPI",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/altjapˈɯ/",
+    "exampleSentence": "Sağlam _____ yeni modülleri taşır.",
+    "clues": {
+      "target": "Hizmeti taşıyan temel sistemler",
+      "bridge": "Foundational systems supporting services"
+    }
+  },
+  {
+    "id": "tr-b2-entegrasyon",
+    "text": "entegrasyon",
+    "normalizedGridText": "ENTEGRASYO",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/ɛntɛɡɾasjˈon/",
+    "exampleSentence": "Ödeme _____ test ortamında doğrulandı.",
+    "clues": {
+      "target": "Farklı sistemleri birlikte çalıştırma",
+      "bridge": "Connecting separate systems smoothly"
+    }
+  },
+  {
+    "id": "tr-b2-otomasyon",
+    "text": "otomasyon",
+    "normalizedGridText": "OTOMASYON",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/otomasjˈon/",
+    "exampleSentence": "Dağıtım _____ insan hatasını azalttı.",
+    "clues": {
+      "target": "Tekrarlı işleri otomatikleştirme",
+      "bridge": "Running repetitive tasks automatically"
+    }
+  },
+  {
+    "id": "tr-b2-telemetri",
+    "text": "telemetri",
+    "normalizedGridText": "TELEMETRI",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/tɛlɛmɛtɾˈi/",
+    "exampleSentence": "Canlı _____ gecikmeyi erken gösterdi.",
+    "clues": {
+      "target": "Uzaktan ölçüm ve durum toplama",
+      "bridge": "Automated remote status measurements"
+    }
+  },
+  {
+    "id": "tr-b2-sifreleme",
+    "text": "şifreleme",
+    "normalizedGridText": "SIFRELEME",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/ʃifɾɛlɛmˈɛ/",
+    "exampleSentence": "Aktarım sırasında _____ zorunlu tutuldu.",
+    "clues": {
+      "target": "Veriyi yetkisiz okumaya kapatma",
+      "bridge": "Scrambling data against unauthorized access"
+    }
+  },
+  {
+    "id": "tr-b2-kimlik",
+    "text": "kimlik",
+    "normalizedGridText": "KIMLIK",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/cimlˈic/",
+    "exampleSentence": "Kurumsal _____ sağlayıcısı yenilendi.",
+    "clues": {
+      "target": "Kullanıcıyı benzersiz doğrulayan yapı",
+      "bridge": "Unique credentials verifying a user"
+    }
+  },
+  {
+    "id": "tr-b2-oturum",
+    "text": "oturum",
+    "normalizedGridText": "OTURUM",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/otuɾˈum/",
+    "exampleSentence": "Güvenlik gereği _____ süresi kısaltıldı.",
+    "clues": {
+      "target": "Girişle başlayıp kapanan aktif süre",
+      "bridge": "Active authenticated period in app"
+    }
+  },
+  {
+    "id": "tr-b2-onbellek",
+    "text": "önbellek",
+    "normalizedGridText": "ONBELLEK",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/ønbɛllˈɛc/",
+    "exampleSentence": "Sık okunan veriler _____ tutuldu.",
+    "clues": {
+      "target": "Hızlı erişim için geçici saklama",
+      "bridge": "Fast temporary storage for reuse"
+    }
+  },
+  {
+    "id": "tr-b2-senkron",
+    "text": "senkron",
+    "normalizedGridText": "SENKRON",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/sɛŋkɾˈon/",
+    "exampleSentence": "_____ çağrılar kuyrukta beklemeye yol açtı.",
+    "clues": {
+      "target": "Eş zamanlı ve sıralı işleyen",
+      "bridge": "Happening in lockstep timing"
+    }
+  },
+  {
+    "id": "tr-b2-asenkron",
+    "text": "asenkron",
+    "normalizedGridText": "ASENKRON",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/asɛŋkɾˈon/",
+    "exampleSentence": "_____ işleme arayüzü akıcı tutar.",
+    "clues": {
+      "target": "Bloklamadan arka planda çalışan",
+      "bridge": "Running without blocking the caller"
+    }
+  },
+  {
+    "id": "tr-b2-maliyet",
+    "text": "maliyet",
+    "normalizedGridText": "MALIYET",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/malijˈɛt/",
+    "exampleSentence": "Bulut _____ sorgu sıklığına bağlı.",
+    "clues": {
+      "target": "Üretim veya işletme gideri",
+      "bridge": "Expense incurred to run something"
+    }
+  },
+  {
+    "id": "tr-b2-getiri",
+    "text": "getiri",
+    "normalizedGridText": "GETIRI",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/ɟɛtiɾˈi/",
+    "exampleSentence": "Test otomasyonu kısa sürede _____ verdi.",
+    "clues": {
+      "target": "Yatırımdan elde edilen kazanç oranı",
+      "bridge": "Gain relative to investment spent"
+    }
+  },
+  {
+    "id": "tr-b2-tasarruf",
+    "text": "tasarruf",
+    "normalizedGridText": "TASARRUF",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/tasaɾɾˈuf/",
+    "exampleSentence": "Token _____ ardışık kuyrukla sağlandı.",
+    "clues": {
+      "target": "Kaynak tüketimini azaltarak kazanma",
+      "bridge": "Preserving money or resources"
+    }
+  },
+  {
+    "id": "tr-b2-sozcuk",
+    "text": "sözcük",
+    "normalizedGridText": "SOZCUK",
+    "level": "B2",
+    "category": "Daily Life",
+    "phonetic": "/søzdʒˈyc/",
+    "exampleSentence": "Her _____ tekil kök formunda saklanır.",
+    "clues": {
+      "target": "Dil bilgisel anlam taşıyan birim",
+      "bridge": "Core lexical unit in language"
+    }
+  },
+  {
+    "id": "tr-b2-sozdizim",
+    "text": "sözdizim",
+    "normalizedGridText": "SOZDIZIM",
+    "level": "B2",
+    "category": "Daily Life",
+    "phonetic": "/søzdizˈim/",
+    "exampleSentence": "Doğru _____ anlamı netleştirir.",
+    "clues": {
+      "target": "Cümlede ögelerin diziliş kuralı",
+      "bridge": "Rules arranging words into sentences"
+    }
+  },
+  {
+    "id": "tr-b2-anlambilim",
+    "text": "anlambilim",
+    "normalizedGridText": "ANLAMBILIM",
+    "level": "B2",
+    "category": "Daily Life",
+    "phonetic": "/anlambulˈim/",
+    "exampleSentence": "İpucu kalitesi _____ kurallarına uyar.",
+    "clues": {
+      "target": "Sözcük ve cümle anlamını inceleyen alan",
+      "bridge": "Study of meaning in language"
+    }
+  },
+  {
+    "id": "tr-b2-edimbilim",
+    "text": "edimbilim",
+    "normalizedGridText": "EDIMBILIM",
+    "level": "B2",
+    "category": "Daily Life",
+    "phonetic": "/ɛdimbilˈim/",
+    "exampleSentence": "Günlük diyalogda _____ öne çıkar.",
+    "clues": {
+      "target": "Bağlama göre niyet ve anlam analizi",
+      "bridge": "How context shapes intended meaning"
+    }
+  },
+  {
+    "id": "tr-b2-retorik",
+    "text": "retorik",
+    "normalizedGridText": "RETORIK",
+    "level": "B2",
+    "category": "Daily Life",
+    "phonetic": "/ɾɛtoɾˈic/",
+    "exampleSentence": "Konuşmadaki _____ dinleyiciyi bağladı.",
+    "clues": {
+      "target": "Etkili ikna ve anlatım sanatı",
+      "bridge": "Art of persuasive speaking or writing"
+    }
+  },
+  {
+    "id": "tr-b2-elestiri",
+    "text": "eleştiri",
+    "normalizedGridText": "ELESTIRI",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/ɛlɛʃtiɾˈi/",
+    "exampleSentence": "Yapıcı _____ tasarımı olgunlaştırdı.",
+    "clues": {
+      "target": "Güçlü ve zayıf yönleri değerlendirme",
+      "bridge": "Structured analysis of strengths and flaws"
+    }
+  },
+  {
+    "id": "tr-b2-sentez",
+    "text": "sentez",
+    "normalizedGridText": "SENTEZ",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/sɛntˈɛz/",
+    "exampleSentence": "Görüşmelerden net bir _____ çıktı.",
+    "clues": {
+      "target": "Farklı fikirleri yeni bütünde toplama",
+      "bridge": "Combining ideas into a cohesive whole"
+    }
+  },
+  {
+    "id": "tr-b2-analiz",
+    "text": "analiz",
+    "normalizedGridText": "ANALIZ",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/analˈiz/",
+    "exampleSentence": "Hata _____ kök nedeni ortaya koydu.",
+    "clues": {
+      "target": "Bütünü bileşenlerine ayırıp inceleme",
+      "bridge": "Breaking a system down to inspect"
+    }
+  },
+  {
+    "id": "tr-b2-hipotez",
+    "text": "hipotez",
+    "normalizedGridText": "HIPOTEZ",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/hipotˈɛz/",
+    "exampleSentence": "İlk _____ entegrasyon testinde elendi.",
+    "clues": {
+      "target": "Deneyle sınanacak başlangıç iddiası",
+      "bridge": "Testable claim proposed for inquiry"
+    }
+  },
+  {
+    "id": "tr-b2-deneysel",
+    "text": "deneysel",
+    "normalizedGridText": "DENEYSEL",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/dɛnɛjsˈɛl/",
+    "exampleSentence": "_____ arayüz seçili grupta denendi.",
+    "clues": {
+      "target": "Gözlem ve ölçüme dayalı yaklaşım",
+      "bridge": "Based on tests and trials"
+    }
+  },
+  {
+    "id": "tr-b2-nicelik",
+    "text": "nicelik",
+    "normalizedGridText": "NICELIK",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/nidʒɛlˈic/",
+    "exampleSentence": "Kelime _____ kadar çeşitlilik de önemli.",
+    "clues": {
+      "target": "Sayıyla ölçülebilen büyüklük",
+      "bridge": "Measurable amount or count"
+    }
+  },
+  {
+    "id": "tr-b2-nitelik",
+    "text": "nitelik",
+    "normalizedGridText": "NITELIK",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/nitɛlˈic/",
+    "exampleSentence": "Okunaklılık temel bir _____ sayılır.",
+    "clues": {
+      "target": "Nesne veya kavramın ayırt edici özelliği",
+      "bridge": "Defining trait or quality"
+    }
+  },
+  {
+    "id": "tr-b2-korelasyon",
+    "text": "korelasyon",
+    "normalizedGridText": "KORELASYON",
+    "level": "B2",
+    "category": "Daily Life",
+    "phonetic": "/koɾɛlasjˈon/",
+    "exampleSentence": "Pratik sıklığı ile akıcılık arasında _____ var.",
+    "clues": {
+      "target": "İki değişken arasındaki birlikte değişim",
+      "bridge": "Statistical link between two variables"
+    }
+  },
+  {
+    "id": "tr-b2-nedensellik",
+    "text": "nedensellik",
+    "normalizedGridText": "NEDENSELLI",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/nɛdɛnsɛllˈic/",
+    "exampleSentence": "Kayıtlar _____ zincirini doğruladı.",
+    "clues": {
+      "target": "Sebep ile sonuç arasındaki zorunlu bağ",
+      "bridge": "Cause-and-effect relationship between events"
+    }
+  },
+  {
+    "id": "tr-b2-olas-l-k",
+    "text": "olasılık",
+    "normalizedGridText": "OLASILIK",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/olasɯlˈɯk/",
+    "exampleSentence": "Tekrar denemede başarı _____ yükseldi.",
+    "clues": {
+      "target": "Bir olayın gerçekleşme ihtimal ölçüsü",
+      "bridge": "Likelihood of an event occurring"
+    }
+  },
+  {
+    "id": "tr-b2-belirsizlik",
+    "text": "belirsizlik",
+    "normalizedGridText": "BELIRSIZLI",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/bɛliɾsizlˈic/",
+    "exampleSentence": "Erken aşamada _____ yüksekti.",
+    "clues": {
+      "target": "Net bilginin bulunmadığı kararsız durum",
+      "bridge": "Lack of clear or predictable facts"
+    }
+  },
+  {
+    "id": "tr-b2-ihtiyat",
+    "text": "ihtiyat",
+    "normalizedGridText": "IHTIYAT",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/ihtijˈat/",
+    "exampleSentence": "Büyük göç öncesi _____ payı bırakıldı.",
+    "clues": {
+      "target": "Olası aksaklığa karşı temkinli davranma",
+      "bridge": "Prudent care against surprises"
+    }
+  },
+  {
+    "id": "tr-b2-feragat",
+    "text": "feragat",
+    "normalizedGridText": "FERAGAT",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/fɛɾaːˈat/",
+    "exampleSentence": "Ek süre talebinde _____ gerekmedi.",
+    "clues": {
+      "target": "Bir haktan bilinçli olarak vazgeçme",
+      "bridge": "Voluntarily giving up a right"
+    }
+  },
+  {
+    "id": "tr-b2-muktesebat",
+    "text": "müktesebat",
+    "normalizedGridText": "MUKTESEBA",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/myktɛsɛbˈat/",
+    "exampleSentence": "Kurumsal _____ yeni düzenlemede korundu.",
+    "clues": {
+      "target": "Birikmiş hukuki veya kurumsal kazanım",
+      "bridge": "Accumulated legal or institutional gains"
+    }
+  },
+  {
+    "id": "tr-b2-mevzuat",
+    "text": "mevzuat",
+    "normalizedGridText": "MEVZUAT",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/mɛvzuˈat/",
+    "exampleSentence": "Saklama süresi _____ göre ayarlandı.",
+    "clues": {
+      "target": "Yürürlükteki kanun ve yönetmelik bütünü",
+      "bridge": "Body of laws and regulations"
+    }
+  },
+  {
+    "id": "tr-b2-denetim",
+    "text": "denetim",
+    "normalizedGridText": "DENETIM",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/dɛnɛtˈim/",
+    "exampleSentence": "Yıllık güvenlik _____ bulgusuz bitti.",
+    "clues": {
+      "target": "Kayıt ve kuralların bağımsız incelemesi",
+      "bridge": "Formal review of records and rules"
+    }
+  },
+  {
+    "id": "tr-b2-yapt-r-m",
+    "text": "yaptırım",
+    "normalizedGridText": "YAPTIRIM",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/japtɯɾˈɯm/",
+    "exampleSentence": "Kural ihlalinde kademeli _____ işler.",
+    "clues": {
+      "target": "İhlal durumunda uygulanan bağlayıcı ceza",
+      "bridge": "Penalty enforced for rule violations"
+    }
+  },
+  {
+    "id": "tr-b2-temsiliyet",
+    "text": "temsiliyet",
+    "normalizedGridText": "TEMSILIYET",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/tɛmsilijˈɛt/",
+    "exampleSentence": "Komisyonun _____ kapsamı açıklandı.",
+    "clues": {
+      "target": "Yetkiyle konuşma ve temsil kapasitesi",
+      "bridge": "Authorized power to represent others"
+    }
+  },
+  {
+    "id": "tr-b2-ittifak",
+    "text": "ittifak",
+    "normalizedGridText": "ITTIFAK",
+    "level": "B2",
+    "category": "Travel",
+    "phonetic": "/ittifˈak/",
+    "exampleSentence": "Bölgesel _____ ticaret hacmini büyüttü.",
+    "clues": {
+      "target": "Ortak çıkar için kurulan iş birliği",
+      "bridge": "Coalition formed for shared goals"
+    }
+  },
+  {
+    "id": "tr-b2-egemenlik",
+    "text": "egemenlik",
+    "normalizedGridText": "EGEMENLIK",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/ɛɟɛmɛnlˈic/",
+    "exampleSentence": "Veri _____ yerel sunucularla güvenceye alındı.",
+    "clues": {
+      "target": "Üst karar yetkisinin bağımsızlığı",
+      "bridge": "Supreme authority over a territory"
+    }
+  },
+  {
+    "id": "tr-b2-kuresellesme",
+    "text": "küreselleşme",
+    "normalizedGridText": "KURESELLES",
+    "level": "B2",
+    "category": "Travel",
+    "phonetic": "/cyɾɛsɛllɛʃmˈɛ/",
+    "exampleSentence": "_____ tedarik zincirini çeşitlendirdi.",
+    "clues": {
+      "target": "Ekonomi ve kültürlerin sınır ötesi bağı",
+      "bridge": "Cross-border economic and cultural links"
+    }
+  },
+  {
+    "id": "tr-b2-yerellestirme",
+    "text": "yerelleştirme",
+    "normalizedGridText": "YERELLESTI",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/jɛɾɛllɛʃtiɾmˈɛ/",
+    "exampleSentence": "Yedi dildeki _____ son aşamada.",
+    "clues": {
+      "target": "Ürünü dil ve kültüre göre uyarlama",
+      "bridge": "Adapting products to local languages"
+    }
+  },
+  {
+    "id": "tr-b2-erisilebilirlik",
+    "text": "erişilebilirlik",
+    "normalizedGridText": "ERISILEBIL",
+    "level": "B2",
+    "category": "Technology",
+    "phonetic": "/ɛɾiʃilɛbilislˈic/",
+    "exampleSentence": "Kontrast oranları _____ standartlarını karşılar.",
+    "clues": {
+      "target": "Herkesin engeller olmadan kullanabilmesi",
+      "bridge": "Usable by people with diverse needs"
+    }
+  },
+  {
+    "id": "tr-b2-sezinleme",
+    "text": "sezinleme",
+    "normalizedGridText": "SEZINLEME",
+    "level": "B2",
+    "category": "Emotion",
+    "phonetic": "/sɛzinlɛmˈɛ/",
+    "exampleSentence": "Erken _____ kriz maliyetini düşürür.",
+    "clues": {
+      "target": "Olası değişimi önceden fark etme",
+      "bridge": "Expecting and preparing for shifts"
+    }
+  },
+  {
+    "id": "tr-b2-metanet",
+    "text": "metanet",
+    "normalizedGridText": "METANET",
+    "level": "B2",
+    "category": "Emotion",
+    "phonetic": "/mɛtanˈɛt/",
+    "exampleSentence": "Uzun süren baskıda _____ belirleyiciydi.",
+    "clues": {
+      "target": "Zorluk karşısında sarsılmayan dayanma",
+      "bridge": "Courage and calm under hardship"
+    }
+  },
+  {
+    "id": "tr-b2-tevekkul",
+    "text": "tevekkül",
+    "normalizedGridText": "TEVEKKUL",
+    "level": "B2",
+    "category": "Emotion",
+    "phonetic": "/tɛvɛccˈyl/",
+    "exampleSentence": "Hazırlık sonrası _____ zihni dinlendirir.",
+    "clues": {
+      "target": "Kontrol dışı sonuçlara dingin teslimiyet",
+      "bridge": "Calm acceptance beyond one's control"
+    }
+  },
+  {
+    "id": "tr-b2-ferahl-k",
+    "text": "ferahlık",
+    "normalizedGridText": "FERAHLIK",
+    "level": "B2",
+    "category": "Emotion",
+    "phonetic": "/fɛɾahlˈɯk/",
+    "exampleSentence": "Temiz derleme sonrası büyük _____ geldi.",
+    "clues": {
+      "target": "Yük kalktıktan sonraki rahatlama",
+      "bridge": "Ease felt after tension passes"
+    }
+  },
+  {
+    "id": "tr-b2-mahcubiyet",
+    "text": "mahcubiyet",
+    "normalizedGridText": "MAHCUBIYET",
+    "level": "B2",
+    "category": "Emotion",
+    "phonetic": "/mahdʒubijˈɛt/",
+    "exampleSentence": "İlk konuşmadaki _____ zamanla eridi.",
+    "clues": {
+      "target": "İnce bir çekingenlik ve sıkılma",
+      "bridge": "Gentle shyness in social moments"
+    }
+  },
+  {
+    "id": "tr-b2-husnukabul",
+    "text": "hüsnükabul",
+    "normalizedGridText": "HUSNUKABUL",
+    "level": "B2",
+    "category": "Work",
+    "phonetic": "/hysnykabul/",
+    "exampleSentence": "Yeni tasarım ekipte _____ gördü.",
+    "clues": {
+      "target": "Önerinin sıcak ve olumlu karşılanması",
+      "bridge": "Warm acceptance of an idea"
+    }
+  },
+  {
+    "id": "tr-b2-musamaha",
+    "text": "müsamaha",
+    "normalizedGridText": "MUSAMAHA",
+    "level": "B2",
+    "category": "Emotion",
+    "phonetic": "/mysamahˈa/",
+    "exampleSentence": "Öğrenme sürecinde _____ ilerlemeyi açar.",
+    "clues": {
+      "target": "Farklılıklara karşı geniş hoşgörü",
+      "bridge": "Patient allowance for differences"
+    }
+  },
+  {
+    "id": "tr-b2-kulturlenme",
+    "text": "kültürlenme",
+    "normalizedGridText": "KULTURLENM",
+    "level": "B2",
+    "category": "Travel",
+    "phonetic": "/cyltyɾlɛnmˈɛ/",
+    "exampleSentence": "Yurt dışı deneyimi _____ hızlandırır.",
+    "clues": {
+      "target": "Yeni ortamdaki değerlere uyum sağlama",
+      "bridge": "Adapting to a new cultural setting"
+    }
+  },
+  {
+    "id": "tr-c1-katmanl",
+    "text": "katmanlı",
+    "normalizedGridText": "KATMANLI",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/katmanlˈɯ/",
+    "exampleSentence": "Güvenlik mimarisi _____ savunma prensibine dayanır.",
+    "clues": {
+      "target": "Birden fazla güvenlik veya yapı kademesi içeren",
+      "bridge": "Having multiple defense or structural tiers"
+    }
+  },
+  {
+    "id": "tr-c1-kavram",
+    "text": "kavram",
+    "normalizedGridText": "KAVRAM",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/kavɾˈam/",
+    "exampleSentence": "Sürdürülebilirlik modern planlamada merkezi bir _____.",
+    "clues": {
+      "target": "Zihinde soyut bir olguyu temsil eden düşünce",
+      "bridge": "Abstract idea representing a phenomenon"
+    }
+  },
+  {
+    "id": "tr-c1-k-r-lgan",
+    "text": "kırılgan",
+    "normalizedGridText": "KIRILGAN",
+    "level": "C1",
+    "category": "Nature",
+    "phonetic": "/kɯɾɯlɡˈan/",
+    "exampleSentence": "Ekoloji ağları kirlilik karşısında oldukça _____.",
+    "clues": {
+      "target": "Dış şoklara karşı kolayca bozulabilen",
+      "bridge": "Easily disrupted by external shocks"
+    }
+  },
+  {
+    "id": "tr-c1-kisisel",
+    "text": "kişisel",
+    "normalizedGridText": "KISISEL",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/ciʃisˈɛl/",
+    "exampleSentence": "_____ veriler maskelenerek saklanmalıdır.",
+    "clues": {
+      "target": "Bireyin kimliği ve mahremiyetiyle ilgili",
+      "bridge": "Relating to an individual's identity and privacy"
+    }
+  },
+  {
+    "id": "tr-c1-kurumsal",
+    "text": "kurumsal",
+    "normalizedGridText": "KURUMSAL",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/kuɾumsˈal/",
+    "exampleSentence": "_____ hafıza yeni üyelerin uyumunu hızlandırır.",
+    "clues": {
+      "target": "Bir örgütün yerleşik yapı ve kültürüne ait",
+      "bridge": "Belonging to an organization's formal structure"
+    }
+  },
+  {
+    "id": "tr-c1-paradigma",
+    "text": "paradigma",
+    "normalizedGridText": "PARADIGMA",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/paɾadiɡmˈa/",
+    "exampleSentence": "Dağıtık mimari geleneksel _____ değiştirdi.",
+    "clues": {
+      "target": "Bir alanda düşünme biçimini belirleyen model",
+      "bridge": "Framework shaping thought in a field"
+    }
+  },
+  {
+    "id": "tr-c1-mutekabiliyet",
+    "text": "mütekabiliyet",
+    "normalizedGridText": "MUTEKABILI",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/mytɛcabUlijˈɛt/",
+    "exampleSentence": "Diplomatik anlaşmalarda _____ esastır.",
+    "clues": {
+      "target": "Tarafların karşılıklı eşit yükümlülük ilkesi",
+      "bridge": "Mutual exchange of equivalent obligations"
+    }
+  },
+  {
+    "id": "tr-c1-sorgulama",
+    "text": "sorgulama",
+    "normalizedGridText": "SORGULAMA",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/soɾɡulamˈa/",
+    "exampleSentence": "Sürekli _____ köklü hataları açığa çıkarır.",
+    "clues": {
+      "target": "Varsayımları kanıt arayarak derinlemesine inceleme",
+      "bridge": "Probing assumptions with systematic evidence"
+    }
+  },
+  {
+    "id": "tr-c1-muglakl-k",
+    "text": "muğlaklık",
+    "normalizedGridText": "MUGLAKLIK",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/muːlaklˈɯk/",
+    "exampleSentence": "Şartnamedeki _____ uygulama sorunları doğurdu.",
+    "clues": {
+      "target": "İfadenin birden fazla yoruma açık olması",
+      "bridge": "Allowing more than one interpretation"
+    }
+  },
+  {
+    "id": "tr-c1-icsellestirme",
+    "text": "içselleştirme",
+    "normalizedGridText": "ICSELLESTI",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/itʃsɛllɛʃtiɾmˈɛ/",
+    "exampleSentence": "Güvenlik kurallarının _____ denetimi kolaylaştırır.",
+    "clues": {
+      "target": "İlke ve alışkanlıkları davranışa dönüştürme",
+      "bridge": "Absorbing norms into everyday behavior"
+    }
+  },
+  {
+    "id": "tr-c1-mesruiyet",
+    "text": "meşruiyet",
+    "normalizedGridText": "MESRUIYET",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/mɛʃɾuijˈɛt/",
+    "exampleSentence": "Kurumsal kararların _____ şeffaflığa bağlıdır.",
+    "clues": {
+      "target": "Yetki ve kararın toplumca kabul görmesi",
+      "bridge": "Accepted rightfulness of authority or rule"
+    }
+  },
+  {
+    "id": "tr-c1-tahakkum",
+    "text": "tahakküm",
+    "normalizedGridText": "TAHAKKUM",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/tahaccˈym/",
+    "exampleSentence": "Pazardaki _____ rekabeti zayıflatır.",
+    "clues": {
+      "target": "Tek taraflı baskı ve üstünlük kurma",
+      "bridge": "Dominance exercised over others"
+    }
+  },
+  {
+    "id": "tr-c1-mudahil",
+    "text": "müdahil",
+    "normalizedGridText": "MUDAHIL",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/mydahˈil/",
+    "exampleSentence": "Tüm _____ ekipler karar oturumuna katıldı.",
+    "clues": {
+      "target": "Sürece doğrudan katılan veya etkilenen",
+      "bridge": "Directly participating in an issue"
+    }
+  },
+  {
+    "id": "tr-c1-feraset",
+    "text": "feraset",
+    "normalizedGridText": "FERASET",
+    "level": "C1",
+    "category": "Emotion",
+    "phonetic": "/fɛɾasˈɛt/",
+    "exampleSentence": "Kriz anındaki _____ hasarı sınırladı.",
+    "clues": {
+      "target": "İnce ayrıntıları sezip doğru hüküm verme",
+      "bridge": "Sharp judgment beneath surface details"
+    }
+  },
+  {
+    "id": "tr-c1-basiret",
+    "text": "basiret",
+    "normalizedGridText": "BASIRET",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/basiɾˈɛt/",
+    "exampleSentence": "Yönetimin _____ kaynakları korudu.",
+    "clues": {
+      "target": "Uzun vadeli sonuçları gözeterek davranma",
+      "bridge": "Long-sighted care in decision-making"
+    }
+  },
+  {
+    "id": "tr-c1-ihtilaf",
+    "text": "ihtilaf",
+    "normalizedGridText": "IHTILAF",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/ihtilˈaf/",
+    "exampleSentence": "Sözleşme yorumundaki _____ tahkime taşındı.",
+    "clues": {
+      "target": "Taraflar arasındaki görüş ayrılığı",
+      "bridge": "Formal disagreement between parties"
+    }
+  },
+  {
+    "id": "tr-c1-mutabakat",
+    "text": "mutabakat",
+    "normalizedGridText": "MUTABAKAT",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/mutabakˈat/",
+    "exampleSentence": "Teknik heyetler ortak _____ sağladı.",
+    "clues": {
+      "target": "Kapsamlı ve yazılı uzlaşma metni",
+      "bridge": "Formal alignment across stakeholders"
+    }
+  },
+  {
+    "id": "tr-c1-tedarik",
+    "text": "tedarik",
+    "normalizedGridText": "TEDARIK",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/tɛdaɾˈic/",
+    "exampleSentence": "Alternatif _____ kanalları devreye alındı.",
+    "clues": {
+      "target": "Gerekli mal veya hizmeti temin etme",
+      "bridge": "Sourcing required goods or inputs"
+    }
+  },
+  {
+    "id": "tr-c1-sarfiyat",
+    "text": "sarfiyat",
+    "normalizedGridText": "SARFIYAT",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/saɾfijˈat/",
+    "exampleSentence": "Bellek _____ profilleme ile düşürüldü.",
+    "clues": {
+      "target": "Üretim veya kullanım sırasındaki tüketim",
+      "bridge": "Resource usage during operation"
+    }
+  },
+  {
+    "id": "tr-c1-tahsisi",
+    "text": "tahsisi",
+    "normalizedGridText": "TAHSISI",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/tahsisˈi/",
+    "exampleSentence": "Bütçe _____ üç aylık plana göre yapıldı.",
+    "clues": {
+      "target": "Kaynağın belirli amaca ayrılması",
+      "bridge": "Assigning funds or capacity to goals"
+    }
+  },
+  {
+    "id": "tr-c1-suzgec",
+    "text": "süzgeç",
+    "normalizedGridText": "SUZGEC",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/syzɟˈɛtʃ/",
+    "exampleSentence": "Girdi doğrulama ilk _____ görevi görür.",
+    "clues": {
+      "target": "İstenmeyen öğeleri ayıklayan katman",
+      "bridge": "Layer screening out unwanted items"
+    }
+  },
+  {
+    "id": "tr-c1-yans-tma",
+    "text": "yansıtma",
+    "normalizedGridText": "YANSITMA",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/jansɯtmˈa/",
+    "exampleSentence": "Okuma modeli raporlamaya _____ yapar.",
+    "clues": {
+      "target": "Durum veya veriyi hedef modele aktarma",
+      "bridge": "Mapping data onto a target view"
+    }
+  },
+  {
+    "id": "tr-c1-soyutlama",
+    "text": "soyutlama",
+    "normalizedGridText": "SOYUTLAMA",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/sojutlamˈa/",
+    "exampleSentence": "Doğru _____ kodu bakımı kolaylaştırır.",
+    "clues": {
+      "target": "Ayrıntıyı gizleyip temel arayüzü sunma",
+      "bridge": "Hiding details behind a clean interface"
+    }
+  },
+  {
+    "id": "tr-c1-ayr-st-rma",
+    "text": "ayrıştırma",
+    "normalizedGridText": "AYRISTIRMA",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/ajɾɯʃtɯɾmˈa/",
+    "exampleSentence": "JSON _____ hatası erken yakalandı.",
+    "clues": {
+      "target": "Ham metni yapılandırılmış öğelere bölme",
+      "bridge": "Breaking raw text into structured tokens"
+    }
+  },
+  {
+    "id": "tr-c1-cozumleme",
+    "text": "çözümleme",
+    "normalizedGridText": "COZUMLEME",
+    "level": "C1",
+    "category": "Daily Life",
+    "phonetic": "/tʃøzymlɛmˈɛ/",
+    "exampleSentence": "Metin _____ dilbilgisel yapıyı gösterir.",
+    "clues": {
+      "target": "Karmaşık olguyu kurucu parçalara ayırma",
+      "bridge": "Dissecting a problem into root parts"
+    }
+  },
+  {
+    "id": "tr-c1-s-n-fland-rma",
+    "text": "sınıflandırma",
+    "normalizedGridText": "SINIFLANDI",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/sɯnɯflandɯɾmˈa/",
+    "exampleSentence": "Kelime _____ CEFR düzeylerine göre kuruldu.",
+    "clues": {
+      "target": "Öğeleri ortak ölçütlere göre gruplama",
+      "bridge": "Grouping items by shared criteria"
+    }
+  },
+  {
+    "id": "tr-c1-izlenebilirlik",
+    "text": "izlenebilirlik",
+    "normalizedGridText": "IZLENEBEBI",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/izlɛnɛbilislˈic/",
+    "exampleSentence": "Dağıtık loglar _____ sağlar.",
+    "clues": {
+      "target": "Sistemin iç durumunu dışarıdan ölçebilme",
+      "bridge": "Inferring internal state from outputs"
+    }
+  },
+  {
+    "id": "tr-c1-dayan-kl-l-k",
+    "text": "dayanıklılık",
+    "normalizedGridText": "DAYANIKLIL",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/dajanɯklɯlˈɯk/",
+    "exampleSentence": "Yeniden deneme politikası _____ artırır.",
+    "clues": {
+      "target": "Hatalar altında hizmet verebilme gücü",
+      "bridge": "Sustaining service despite faults"
+    }
+  },
+  {
+    "id": "tr-c1-yedeklilik",
+    "text": "yedeklilik",
+    "normalizedGridText": "YEDEKLILIK",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/jɛdɛklilˈic/",
+    "exampleSentence": "Kritik düğümlerde _____ zorunludur.",
+    "clues": {
+      "target": "Tek nokta arızasını önleyen çoğaltma",
+      "bridge": "Duplicating components against failure"
+    }
+  },
+  {
+    "id": "tr-c1-k-s-t",
+    "text": "kısıt",
+    "normalizedGridText": "KISIT",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/kɯsˈɯt/",
+    "exampleSentence": "Bellek _____ aşılmadan işlem bitti.",
+    "clues": {
+      "target": "Çözüm uzayını daraltan kesin sınır",
+      "bridge": "Hard boundary restricting solutions"
+    }
+  },
+  {
+    "id": "tr-c1-tutarl-l-k",
+    "text": "tutarlılık",
+    "normalizedGridText": "TUTARLILIK",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/tutaɾlɯlˈɯk/",
+    "exampleSentence": "Veri _____ kuralları test edildi.",
+    "clues": {
+      "target": "Bölümlerin mantıksal bütünlük taşıması",
+      "bridge": "Logical unity across parts"
+    }
+  },
+  {
+    "id": "tr-c1-carp-tma",
+    "text": "çarpıtma",
+    "normalizedGridText": "CARPITMA",
+    "level": "C1",
+    "category": "Daily Life",
+    "phonetic": "/tʃaɾpɯtmˈa/",
+    "exampleSentence": "Eksik alıntı anlamda _____ yaratır.",
+    "clues": {
+      "target": "Bilgiyi bağlamından koparıp saptırma",
+      "bridge": "Twisting facts out of context"
+    }
+  },
+  {
+    "id": "tr-c1-yan-lsama",
+    "text": "yanılsama",
+    "normalizedGridText": "YANILSAMA",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/janɯlsamˈa/",
+    "exampleSentence": "Sahte yeşil testler güvenlik _____ verir.",
+    "clues": {
+      "target": "Gerçekle örtüşmeyen zihinsel izlenim",
+      "bridge": "Impression diverging from reality"
+    }
+  },
+  {
+    "id": "tr-c1-kestirim",
+    "text": "kestirim",
+    "normalizedGridText": "KESTIRIM",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/cɛstiɾˈim/",
+    "exampleSentence": "Model _____ gecikmesi ölçüldü.",
+    "clues": {
+      "target": "Mevcut bulgudan mantıksal çıkarım",
+      "bridge": "Conclusion drawn from evidence"
+    }
+  },
+  {
+    "id": "tr-c1-onceliklendirme",
+    "text": "önceliklendirme",
+    "normalizedGridText": "ONCELIKLEN",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/øndʒɛliklɛndiɾmˈɛ/",
+    "exampleSentence": "Net _____ kuyruk tıkanıklığını önler.",
+    "clues": {
+      "target": "İşleri etki ve aciliyete göre sıralama",
+      "bridge": "Ordering tasks by impact and urgency"
+    }
+  },
+  {
+    "id": "tr-c1-sadelestirme",
+    "text": "sadeleştirme",
+    "normalizedGridText": "SADELESTIR",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/sadɛlɛʃtiɾmˈɛ/",
+    "exampleSentence": "Akış _____ kullanıcı süresini kısalttı.",
+    "clues": {
+      "target": "Karmaşıklığı özü bozmadan azaltma",
+      "bridge": "Cutting complexity while keeping clarity"
+    }
+  },
+  {
+    "id": "tr-c1-derinlesme",
+    "text": "derinleşme",
+    "normalizedGridText": "DERINLESME",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/dɛɾinlɛʃmˈɛ/",
+    "exampleSentence": "İkinci turda teknik _____ yapıldı.",
+    "clues": {
+      "target": "Bir konuyu katmanlarıyla açımlama",
+      "bridge": "Expanding an idea with nuance"
+    }
+  },
+  {
+    "id": "tr-c1-cerceve",
+    "text": "çerçeve",
+    "normalizedGridText": "CERCEVE",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/tʃɛɾtʃɛvˈɛ/",
+    "exampleSentence": "Etik _____ tüm projeye rehberlik eder.",
+    "clues": {
+      "target": "İnceleme ve kararı sınırlayan yapı",
+      "bridge": "Structure guiding analysis and choices"
+    }
+  },
+  {
+    "id": "tr-c1-kapsay-c-l-k",
+    "text": "kapsayıcılık",
+    "normalizedGridText": "KAPSAYICIL",
+    "level": "C1",
+    "category": "Daily Life",
+    "phonetic": "/kapsajɯdʒɯlˈɯk/",
+    "exampleSentence": "Dil desteğinde _____ hedefledik.",
+    "clues": {
+      "target": "Farklı profilleri sisteme dahil etme",
+      "bridge": "Broad participation across backgrounds"
+    }
+  },
+  {
+    "id": "tr-c1-surdurulebilirlik",
+    "text": "sürdürülebilirlik",
+    "normalizedGridText": "SURDURULEB",
+    "level": "C1",
+    "category": "Nature",
+    "phonetic": "/syɾdyɾylɛbilislˈic/",
+    "exampleSentence": "Bakım maliyeti _____ belirler.",
+    "clues": {
+      "target": "Uzun vadeli dengeyi koruyabilme",
+      "bridge": "Capacity to endure over long horizons"
+    }
+  },
+  {
+    "id": "tr-c1-uyarlanabilirlik",
+    "text": "uyarlanabilirlik",
+    "normalizedGridText": "UYARLANABI",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/ujaɾlanabilislˈic/",
+    "exampleSentence": "Ekibin _____ sürprizleri kolaylaştırdı.",
+    "clues": {
+      "target": "Koşul değişiminde hızla biçim alabilme",
+      "bridge": "Speed of adjusting to shifting conditions"
+    }
+  },
+  {
+    "id": "tr-c1-butuncul",
+    "text": "bütüncül",
+    "normalizedGridText": "BUTUNCUL",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/bytyndʒˈyl/",
+    "exampleSentence": "_____ bakış gizli bağımlılıkları açar.",
+    "clues": {
+      "target": "Parçaları tek sistem içinde ele alan",
+      "bridge": "Viewing parts as one connected system"
+    }
+  },
+  {
+    "id": "tr-c1-indirgemeci",
+    "text": "indirgemeci",
+    "normalizedGridText": "INDIRGEMEC",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/indiɾɟɛmɛdʒˈi/",
+    "exampleSentence": "_____ yorumlar bağlamı göz ardı eder.",
+    "clues": {
+      "target": "Karmaşık olguyu tek nedene bağlayan",
+      "bridge": "Explaining complex systems by one factor"
+    }
+  },
+  {
+    "id": "tr-c1-goreli",
+    "text": "göreli",
+    "normalizedGridText": "GORELI",
+    "level": "C1",
+    "category": "Emotion",
+    "phonetic": "/ɟøɾɛlˈi/",
+    "exampleSentence": "Zorluk algısı önceki deneyime _____.",
+    "clues": {
+      "target": "Başka bir referansa göre anlam kazanan",
+      "bridge": "Defined in comparison to a reference"
+    }
+  },
+  {
+    "id": "tr-c1-mutlak",
+    "text": "mutlak",
+    "normalizedGridText": "MUTLAK",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/mutlˈak/",
+    "exampleSentence": "Güvenlikte _____ istisna tanınmaz.",
+    "clues": {
+      "target": "Koşula bağlı olmayan kesin ölçüt",
+      "bridge": "Unconditional and fixed in value"
+    }
+  },
+  {
+    "id": "tr-c1-ozgunluk",
+    "text": "özgünlük",
+    "normalizedGridText": "OZGUNLUK",
+    "level": "C1",
+    "category": "Daily Life",
+    "phonetic": "/øzɟynlˈyc/",
+    "exampleSentence": "İpucu kurgusundaki _____ dikkat çekti.",
+    "clues": {
+      "target": "Taklit olmayan yaratıcı nitelik",
+      "bridge": "Distinctive creative quality"
+    }
+  },
+  {
+    "id": "tr-c1-sahicilik",
+    "text": "sahicilik",
+    "normalizedGridText": "SAHICILIK",
+    "level": "C1",
+    "category": "Daily Life",
+    "phonetic": "/sahidʒilˈic/",
+    "exampleSentence": "Anlatımdaki _____ okuru yakaladı.",
+    "clues": {
+      "target": "Doğrudan kaynağa ve gerçeğe sadakat",
+      "bridge": "Faithfulness to real origin and intent"
+    }
+  },
+  {
+    "id": "tr-c1-itidal",
+    "text": "itidal",
+    "normalizedGridText": "ITIDAL",
+    "level": "C1",
+    "category": "Emotion",
+    "phonetic": "/itidˈal/",
+    "exampleSentence": "Tartışmada _____ çözüm kapısını açtı.",
+    "clues": {
+      "target": "Aşırılıklardan uzak dengeli tutum",
+      "bridge": "Restraint avoiding extremes"
+    }
+  },
+  {
+    "id": "tr-c1-dirayet",
+    "text": "dirayet",
+    "normalizedGridText": "DIRAYET",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/diɾajˈɛt/",
+    "exampleSentence": "Sürüm haftasında ekip _____ gösterdi.",
+    "clues": {
+      "target": "Uzun soluklu yükü taşıma gücü",
+      "bridge": "Sustained endurance over time"
+    }
+  },
+  {
+    "id": "tr-c1-tefekkur",
+    "text": "tefekkür",
+    "normalizedGridText": "TEFEKKUR",
+    "level": "C1",
+    "category": "Emotion",
+    "phonetic": "/tɛfɛccˈyɾ/",
+    "exampleSentence": "Hafta sonu okuması _____ alanı açtı.",
+    "clues": {
+      "target": "Sessiz ve derin zihinsel muhasebe",
+      "bridge": "Quiet, sustained reflection"
+    }
+  },
+  {
+    "id": "tr-c1-mulahaza",
+    "text": "mülahaza",
+    "normalizedGridText": "MULAHAZA",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/mylahazˈa/",
+    "exampleSentence": "Teknik _____ taslakta yer aldı.",
+    "clues": {
+      "target": "Karar öncesi tartılan dikkat notu",
+      "bridge": "Thoughtful point weighed before acting"
+    }
+  },
+  {
+    "id": "tr-c1-istisna",
+    "text": "istisna",
+    "normalizedGridText": "ISTISNA",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/istisnˈa/",
+    "exampleSentence": "Her _____ loglanıp incelenmeli.",
+    "clues": {
+      "target": "Genel kuralın dışında kalan durum",
+      "bridge": "Case outside a general rule"
+    }
+  },
+  {
+    "id": "tr-c1-munhas-r",
+    "text": "münhasır",
+    "normalizedGridText": "MUNHASIR",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/mynhasˈɯɾ/",
+    "exampleSentence": "Bu erişim _____ servise tanındı.",
+    "clues": {
+      "target": "Yalnızca belirli bir kapsama ait",
+      "bridge": "Restricted to a specific scope"
+    }
+  },
+  {
+    "id": "tr-c1-musterek",
+    "text": "müşterek",
+    "normalizedGridText": "MUSTEREK",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/myʃtɛɾˈɛc/",
+    "exampleSentence": "_____ sözlük şeması güncellendi.",
+    "clues": {
+      "target": "Birden fazla tarafın ortak sahip olduğu",
+      "bridge": "Held jointly by multiple parties"
+    }
+  },
+  {
+    "id": "tr-c1-mutemmim",
+    "text": "mütemmim",
+    "normalizedGridText": "MUTEMMIM",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/mytɛmmˈim/",
+    "exampleSentence": "Birim testler entegrasyonun _____.",
+    "clues": {
+      "target": "Ana yapıyı eksiksiz tamamlayan parça",
+      "bridge": "Element completing a primary whole"
+    }
+  },
+  {
+    "id": "tr-c1-ikame",
+    "text": "ikame",
+    "normalizedGridText": "IKAME",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/ikamˈɛ/",
+    "exampleSentence": "Eski bağımlılık yeni paketle _____ edildi.",
+    "clues": {
+      "target": "Bir bileşenin yerine eşdeğerini koyma",
+      "bridge": "Replacing a component with an equivalent"
+    }
+  },
+  {
+    "id": "tr-c1-telafi",
+    "text": "telafi",
+    "normalizedGridText": "TELAFI",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/tɛlafˈi/",
+    "exampleSentence": "Kuyruk gecikmesi toplu işlerle _____ edildi.",
+    "clues": {
+      "target": "Kaybı veya sapmayı dengeleyici işlem",
+      "bridge": "Action offsetting a loss or drift"
+    }
+  },
+  {
+    "id": "tr-c1-tashih",
+    "text": "tashih",
+    "normalizedGridText": "TASHIH",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/tashˈih/",
+    "exampleSentence": "Bozuk satırlar için _____ çalıştırıldı.",
+    "clues": {
+      "target": "Kayıt veya metindeki hatayı düzeltme",
+      "bridge": "Correcting an error in records"
+    }
+  },
+  {
+    "id": "tr-c1-tasfiye",
+    "text": "tasfiye",
+    "normalizedGridText": "TASFIYE",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/tasfijˈɛ/",
+    "exampleSentence": "Eski önbellek anahtarları _____ edildi.",
+    "clues": {
+      "target": "Atıl kayıt veya yapıyı sistemden çıkarma",
+      "bridge": "Retiring obsolete records or units"
+    }
+  },
+  {
+    "id": "tr-c1-konsolidasyon",
+    "text": "konsolidasyon",
+    "normalizedGridText": "KONSOLIDAS",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/konsolidasjˈon/",
+    "exampleSentence": "Kural dosyalarının _____ kota kazandırdı.",
+    "clues": {
+      "target": "Dağınık birimleri tek çatıda toplama",
+      "bridge": "Merging scattered units into one"
+    }
+  },
+  {
+    "id": "tr-c1-senkronizasyon",
+    "text": "senkronizasyon",
+    "normalizedGridText": "SENKRONIZA",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/sɛŋkɾonizasjˈon/",
+    "exampleSentence": "Çevrimdışı _____ bağlantı gelince başlar.",
+    "clues": {
+      "target": "Farklı kopyaları aynı duruma getirme",
+      "bridge": "Aligning replicas to one state"
+    }
+  },
+  {
+    "id": "tr-c1-sartname",
+    "text": "şartname",
+    "normalizedGridText": "SARTNAME",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/ʃaɾtnamˈɛ/",
+    "exampleSentence": "Teknik _____ tüm alanlar tanımlandı.",
+    "clues": {
+      "target": "Beklenen özellikleri kesinleştiren belge",
+      "bridge": "Document defining exact requirements"
+    }
+  },
+  {
+    "id": "tr-c1-mufredat",
+    "text": "müfredat",
+    "normalizedGridText": "MUFREDAT",
+    "level": "C1",
+    "category": "Daily Life",
+    "phonetic": "/myfɾɛdˈat/",
+    "exampleSentence": "Altı seviyeli _____ tamamlandı.",
+    "clues": {
+      "target": "Öğrenme hedeflerinin sıralı programı",
+      "bridge": "Structured sequence of study topics"
+    }
+  },
+  {
+    "id": "tr-c1-soylem",
+    "text": "söylem",
+    "normalizedGridText": "SOYLEM",
+    "level": "C1",
+    "category": "Daily Life",
+    "phonetic": "/søjlˈɛm/",
+    "exampleSentence": "Kamusal _____ netlik aranır.",
+    "clues": {
+      "target": "Toplumsal bağlamda şekillenen dil pratiği",
+      "bridge": "Pattern of language within a context"
+    }
+  },
+  {
+    "id": "tr-c1-anlat",
+    "text": "anlatı",
+    "normalizedGridText": "ANLATI",
+    "level": "C1",
+    "category": "Travel",
+    "phonetic": "/anlatˈɯ/",
+    "exampleSentence": "Gezi kitabının _____ sade ilerler.",
+    "clues": {
+      "target": "Olayları anlamlı akışta sunan yapı",
+      "bridge": "Coherent framing of events"
+    }
+  },
+  {
+    "id": "tr-c1-temellendirme",
+    "text": "temellendirme",
+    "normalizedGridText": "TEMELLENDI",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/tɛmɛllɛndiɾmˈɛ/",
+    "exampleSentence": "Mimari kararın _____ ikna ediciydi.",
+    "clues": {
+      "target": "İddiayı somut dayanaklara bağlama",
+      "bridge": "Anchoring claims in concrete evidence"
+    }
+  },
+  {
+    "id": "tr-c1-s-nama",
+    "text": "sınama",
+    "normalizedGridText": "SINAMA",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/sɯnamˈa/",
+    "exampleSentence": "Yük _____ darbogazı gösterdi.",
+    "clues": {
+      "target": "Varsayımı gerçek koşullarda ölçme",
+      "bridge": "Testing assumptions under real load"
+    }
+  },
+  {
+    "id": "tr-c1-saglaml-k",
+    "text": "sağlamlık",
+    "normalizedGridText": "SAGLAMLIK",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/saːlamlˈɯk/",
+    "exampleSentence": "Şema doğrulama sistem _____ artırır.",
+    "clues": {
+      "target": "Beklenmeyen girdilere karşı bozulmama",
+      "bridge": "Tolerance of unexpected inputs"
+    }
+  },
+  {
+    "id": "tr-c1-mudahalecilik",
+    "text": "müdahalecilik",
+    "normalizedGridText": "MUDAHALECI",
+    "level": "C1",
+    "category": "Work",
+    "phonetic": "/mydahalɛdʒilˈic/",
+    "exampleSentence": "Aşırı _____ ekip hızını keser.",
+    "clues": {
+      "target": "Süreçlere sık ve doğrudan karışma eğilimi",
+      "bridge": "Tendency to interfere directly in processes"
+    }
+  },
+  {
+    "id": "tr-c1-istikrar",
+    "text": "i̇stikrar",
+    "normalizedGridText": "ISTIKRAR",
+    "level": "C1",
+    "category": "Technology",
+    "phonetic": "/isticɾˈaɾ/",
+    "exampleSentence": "Sürüm sonrası _____ izlendi.",
+    "clues": {
+      "target": "Dalgalanmalara rağmen süren kararlılık",
+      "bridge": "Steadiness despite fluctuations"
+    }
+  },
+  {
+    "id": "tr-c1-bolgesellik",
+    "text": "bölgesellik",
+    "normalizedGridText": "BOLGESELLI",
+    "level": "C1",
+    "category": "Food",
+    "phonetic": "/bøldʒɛsɛllˈic/",
+    "exampleSentence": "Mutfaktaki _____ çeşitliliği korur.",
+    "clues": {
+      "target": "Yerel kimlik ve mutfağın öne çıkması",
+      "bridge": "Emphasis on local identity and traits"
+    }
+  },
+  {
+    "id": "tr-c1-sifa",
+    "text": "şifa",
+    "normalizedGridText": "SIFA",
+    "level": "C1",
+    "category": "Health",
+    "phonetic": "/ʃifˈa/",
+    "exampleSentence": "Ilık çorba boğaza _____ oldu.",
+    "clues": {
+      "target": "Bedensel veya ruhsal onarım süreci",
+      "bridge": "Restorative relief from illness"
+    }
+  },
+  {
+    "id": "tr-c1-tahammul",
+    "text": "tahammül",
+    "normalizedGridText": "TAHAMMUL",
+    "level": "C1",
+    "category": "Emotion",
+    "phonetic": "/tahammˈyl/",
+    "exampleSentence": "Uzun beklemede _____ sınandı.",
+    "clues": {
+      "target": "Güçlüğe karşı sabırla dayanabilme",
+      "bridge": "Patient tolerance under strain"
+    }
+  },
+  {
+    "id": "tr-c1-vakar",
+    "text": "vakar",
+    "normalizedGridText": "VAKAR",
+    "level": "C1",
+    "category": "Emotion",
+    "phonetic": "/vakˈaɾ/",
+    "exampleSentence": "Konuşmacının _____ salonu sakinleştirdi.",
+    "clues": {
+      "target": "Ağırbaşlı ve ölçülü duruş",
+      "bridge": "Composed, measured bearing"
+    }
+  },
+  {
+    "id": "tr-c1-tecessus",
+    "text": "tecessüs",
+    "normalizedGridText": "TECESSUS",
+    "level": "C1",
+    "category": "Emotion",
+    "phonetic": "/tɛdʒɛssˈys/",
+    "exampleSentence": "Teknik _____ yeni araçlar keşfettirir.",
+    "clues": {
+      "target": "Derinlemesine öğrenme ve araştırma tutkusu",
+      "bridge": "Keen drive to investigate deeply"
+    }
+  },
+  {
+    "id": "tr-c1-intibak",
+    "text": "i̇ntibak",
+    "normalizedGridText": "INTIBAK",
+    "level": "C1",
+    "category": "Travel",
+    "phonetic": "/intibˈak/",
+    "exampleSentence": "Yeni şehre _____ ilk yıl tamamlandı.",
+    "clues": {
+      "target": "Yeni çevreye uyum sağlama süreci",
+      "bridge": "Settling into a new environment"
+    }
+  },
+  {
+    "id": "tr-c2-yeknesakl-k",
+    "text": "yeknesaklık",
+    "normalizedGridText": "YEKNESAKLI",
+    "level": "C2",
+    "category": "Emotion",
+    "phonetic": "/jɛknɛsaklˈɯk/",
+    "exampleSentence": "Uzun süren _____ zihinsel dikkati dağıtır.",
+    "clues": {
+      "target": "Değişimsizlikten doğan tekdüze sıkıcılık",
+      "bridge": "Tedious sameness lacking variation"
+    }
+  },
+  {
+    "id": "tr-c2-mutekabiliyet",
+    "text": "mütekabiliyet",
+    "normalizedGridText": "MUTEKABILI",
+    "level": "C2",
+    "category": "Work",
+    "phonetic": "/mytɛcabulijˈɛt/",
+    "exampleSentence": "Çok taraflı metinde _____ maddesi korundu.",
+    "clues": {
+      "target": "Karşılıklı eşit yükümlülük dengesi",
+      "bridge": "Mutual exchange of equivalent duties"
+    }
+  },
+  {
+    "id": "tr-c2-epistemoloji",
+    "text": "epistemoloji",
+    "normalizedGridText": "EPISTEMOLO",
+    "level": "C2",
+    "category": "Daily Life",
+    "phonetic": "/ɛpistɛmolodʒˈi/",
+    "exampleSentence": "Çağdaş _____ kanıt ölçütlerini sorgular.",
+    "clues": {
+      "target": "Bilginin kaynağını ve sınırını inceleyen dal",
+      "bridge": "Branch studying grounds and limits of knowledge"
+    }
+  },
+  {
+    "id": "tr-c2-ontoloji",
+    "text": "ontoloji",
+    "normalizedGridText": "ONTOLOJI",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/ontolodʒˈi/",
+    "exampleSentence": "Veri modelinin _____ alanları netleştirildi.",
+    "clues": {
+      "target": "Varlığın kategorilerini ve yapısını ele alan kuram",
+      "bridge": "Theory classifying categories of being"
+    }
+  },
+  {
+    "id": "tr-c2-hermeneutik",
+    "text": "hermeneutik",
+    "normalizedGridText": "HERMENEUTI",
+    "level": "C2",
+    "category": "Work",
+    "phonetic": "/hɛɾmɛnøtˈic/",
+    "exampleSentence": "Hukuki _____ eski içtihatları yeniden okur.",
+    "clues": {
+      "target": "Metinleri tarihsel bağlamda yorumlama sanatı",
+      "bridge": "Method of interpreting texts in context"
+    }
+  },
+  {
+    "id": "tr-c2-diyalektik",
+    "text": "diyalektik",
+    "normalizedGridText": "DIYALEKTIK",
+    "level": "C2",
+    "category": "Daily Life",
+    "phonetic": "/dijalɛctˈic/",
+    "exampleSentence": "Seminerdeki _____ tartışma yeni ufuk açtı.",
+    "clues": {
+      "target": "Karşıt savların çatışmasıyla ilerleyen akıl yürütme",
+      "bridge": "Reasoning through opposing claims and synthesis"
+    }
+  },
+  {
+    "id": "tr-c2-muammal",
+    "text": "muammalı",
+    "normalizedGridText": "MUAMMALI",
+    "level": "C2",
+    "category": "Travel",
+    "phonetic": "/muamˈmalɯ/",
+    "exampleSentence": "Arşivdeki son mektup hâlâ _____.",
+    "clues": {
+      "target": "Çözümü güç ve çok katmanlı gizem içeren",
+      "bridge": "Puzzling and hard to decipher"
+    }
+  },
+  {
+    "id": "tr-c2-mustakil",
+    "text": "müstakil",
+    "normalizedGridText": "MUSTAKIL",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/mystacˈil/",
+    "exampleSentence": "Servis _____ bir dağıtım hattına alındı.",
+    "clues": {
+      "target": "Dış müdahale olmaksızın kendi başına işleyen",
+      "bridge": "Self-governing without external control"
+    }
+  },
+  {
+    "id": "tr-c2-mutecanis",
+    "text": "mütecanis",
+    "normalizedGridText": "MUTECANIS",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/mytɛdʒanˈis/",
+    "exampleSentence": "Örneklem kümesi istatistiksel olarak _____.",
+    "clues": {
+      "target": "Tüm bileşenleri aynı türden oluşan",
+      "bridge": "Uniform in composition throughout"
+    }
+  },
+  {
+    "id": "tr-c2-heterojen",
+    "text": "heterojen",
+    "normalizedGridText": "HETEROJEN",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/hɛtɛɾodʒˈɛn/",
+    "exampleSentence": "Kullanıcı tabanı oldukça _____ bir yapıdadır.",
+    "clues": {
+      "target": "Farklı nitelikte unsurları bir arada barındıran",
+      "bridge": "Composed of diverse, distinct elements"
+    }
+  },
+  {
+    "id": "tr-c2-mutemadiyen",
+    "text": "mütemadiyen",
+    "normalizedGridText": "MUTEMADIYE",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/mytɛmadijˈɛn/",
+    "exampleSentence": "Arka plan işçisi kuyruğu _____ tarıyor.",
+    "clues": {
+      "target": "Kesintisiz ve aralıksız biçimde süren",
+      "bridge": "Continuing without pause or relief"
+    }
+  },
+  {
+    "id": "tr-c2-muspet",
+    "text": "müspet",
+    "normalizedGridText": "MUSPET",
+    "level": "C2",
+    "category": "Health",
+    "phonetic": "/myspˈɛt/",
+    "exampleSentence": "Klinik bulgular ilk aşamada _____ çıktı.",
+    "clues": {
+      "target": "Olumlu ve doğrulanabilir nitelikte olan",
+      "bridge": "Positive and empirically verifiable"
+    }
+  },
+  {
+    "id": "tr-c2-menfi",
+    "text": "menfi",
+    "normalizedGridText": "MENFI",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/mɛnfˈi/",
+    "exampleSentence": "Yetersiz test kapsamı _____ sonuç üretti.",
+    "clues": {
+      "target": "Olumsuz etki veya sonuç doğuran",
+      "bridge": "Unfavorable or counteracting in effect"
+    }
+  },
+  {
+    "id": "tr-c2-tezat",
+    "text": "tezat",
+    "normalizedGridText": "TEZAT",
+    "level": "C2",
+    "category": "Daily Life",
+    "phonetic": "/tɛzˈat/",
+    "exampleSentence": "Sade arayüz ile yoğun veri arasında _____ var.",
+    "clues": {
+      "target": "İki düşüncenin keskin karşıtlığı",
+      "bridge": "Direct contrast between two ideas"
+    }
+  },
+  {
+    "id": "tr-c2-paradoks",
+    "text": "paradoks",
+    "normalizedGridText": "PARADOKS",
+    "level": "C2",
+    "category": "Emotion",
+    "phonetic": "/paɾadˈoks/",
+    "exampleSentence": "Daha fazla seçenek bazen kararı _____ kılar.",
+    "clues": {
+      "target": "Mantıksal olarak tutarlı görünen çelişki",
+      "bridge": "Self-contradictory statement with truth"
+    }
+  },
+  {
+    "id": "tr-c2-mustehzi",
+    "text": "müstehzi",
+    "normalizedGridText": "MUSTEHZI",
+    "level": "C2",
+    "category": "Daily Life",
+    "phonetic": "/mystɛhzˈi/",
+    "exampleSentence": "Yazarın _____ üslubu eleştiriyi keskinleştirir.",
+    "clues": {
+      "target": "İnce alay ve mesafe barındıran",
+      "bridge": "Marked by dry, detached irony"
+    }
+  },
+  {
+    "id": "tr-c2-belagat",
+    "text": "belagat",
+    "normalizedGridText": "BELAGAT",
+    "level": "C2",
+    "category": "Daily Life",
+    "phonetic": "/bɛlaːˈat/",
+    "exampleSentence": "Kapanış konuşmasındaki _____ salona yansıdı.",
+    "clues": {
+      "target": "Sözü ölçülü, berrak ve etkileyici kılma sanatı",
+      "bridge": "Fluent, persuasive command of speech"
+    }
+  },
+  {
+    "id": "tr-c2-vecize",
+    "text": "vecize",
+    "normalizedGridText": "VECIZE",
+    "level": "C2",
+    "category": "Daily Life",
+    "phonetic": "/vɛdʒizˈɛ/",
+    "exampleSentence": "Bölüm başındaki _____ tüm metni özetler.",
+    "clues": {
+      "target": "Derin bir hakikati yoğunlaştıran kısa söz",
+      "bridge": "Concise maxim condensing a truth"
+    }
+  },
+  {
+    "id": "tr-c2-kinaye",
+    "text": "kinaye",
+    "normalizedGridText": "KINAYE",
+    "level": "C2",
+    "category": "Daily Life",
+    "phonetic": "/cinajˈɛ/",
+    "exampleSentence": "Sözlerindeki _____ niyeti açıkça belliydi.",
+    "clues": {
+      "target": "Doğrudan söylemeden ima yoluyla anlatım",
+      "bridge": "Indirect reference implying another sense"
+    }
+  },
+  {
+    "id": "tr-c2-istinbat",
+    "text": "istinbat",
+    "normalizedGridText": "ISTINBAT",
+    "level": "C2",
+    "category": "Work",
+    "phonetic": "/istinbˈat/",
+    "exampleSentence": "Eksik kayıtlardan yapılan _____ doğrulandı.",
+    "clues": {
+      "target": "Öncüllerden gizli hükmü çıkarma",
+      "bridge": "Inferring a hidden rule from premises"
+    }
+  },
+  {
+    "id": "tr-c2-ictihat",
+    "text": "ictihat",
+    "normalizedGridText": "ICTIHAT",
+    "level": "C2",
+    "category": "Work",
+    "phonetic": "/idʒtihˈat/",
+    "exampleSentence": "Yüksek mahkeme _____ yeni davayı etkiledi.",
+    "clues": {
+      "target": "Hukuki metinlerin yerleşik yorum birikimi",
+      "bridge": "Settled judicial interpretation of law"
+    }
+  },
+  {
+    "id": "tr-c2-tahkim",
+    "text": "tahkim",
+    "normalizedGridText": "TAHKIM",
+    "level": "C2",
+    "category": "Work",
+    "phonetic": "/tahcˈim/",
+    "exampleSentence": "Sınır ötesi ihtilaf _____ yoluna gitti.",
+    "clues": {
+      "target": "Uyuşmazlığın bağımsız hakem heyetiyle çözümü",
+      "bridge": "Resolving disputes via neutral arbitrators"
+    }
+  },
+  {
+    "id": "tr-c2-mueyyide",
+    "text": "müeyyide",
+    "normalizedGridText": "MUEYYIDE",
+    "level": "C2",
+    "category": "Work",
+    "phonetic": "/myɛjjidˈɛ/",
+    "exampleSentence": "Denetimsiz ilke _____ olmadan zayıf kalır.",
+    "clues": {
+      "target": "Kuralı bağlayıcı kılan yaptırım desteği",
+      "bridge": "Backing mechanism compelling compliance"
+    }
+  },
+  {
+    "id": "tr-c2-vazifesinas",
+    "text": "vazifeşinas",
+    "normalizedGridText": "VAZIFESINA",
+    "level": "C2",
+    "category": "Work",
+    "phonetic": "/vazifɛʃinˈas/",
+    "exampleSentence": "Nöbet ekibi son ana kadar _____ davrandı.",
+    "clues": {
+      "target": "Sorumluluğunu titizlikle ve eksiksiz yerine getiren",
+      "bridge": "Conscientiously fulfilling assigned duties"
+    }
+  },
+  {
+    "id": "tr-c2-haysiyet",
+    "text": "haysiyet",
+    "normalizedGridText": "HAYSIYET",
+    "level": "C2",
+    "category": "Work",
+    "phonetic": "/hajsijˈɛt/",
+    "exampleSentence": "Kurumsal _____ kısa vadeli kazanca satılmaz.",
+    "clues": {
+      "target": "Mesleki ve ahlaki onurun bozulmazlığı",
+      "bridge": "Upright moral and professional honor"
+    }
+  },
+  {
+    "id": "tr-c2-nezaket",
+    "text": "nezaket",
+    "normalizedGridText": "NEZAKET",
+    "level": "C2",
+    "category": "Emotion",
+    "phonetic": "/nɛzacˈɛt/",
+    "exampleSentence": "Geri bildirimdeki _____ diyaloğu korudu.",
+    "clues": {
+      "target": "İncelik ve başkalarının sınırına saygı",
+      "bridge": "Refined consideration for others' boundaries"
+    }
+  },
+  {
+    "id": "tr-c2-melankoli",
+    "text": "melankoli",
+    "normalizedGridText": "MELANKOLI",
+    "level": "C2",
+    "category": "Emotion",
+    "phonetic": "/mɛlaŋkolˈi/",
+    "exampleSentence": "Yağmurlu akşamda hafif bir _____ çöktü.",
+    "clues": {
+      "target": "Derin ve dingin hüznün estetik tonu",
+      "bridge": "Pensive, lingering sadness"
+    }
+  },
+  {
+    "id": "tr-c2-efor",
+    "text": "efor",
+    "normalizedGridText": "EFOR",
+    "level": "C2",
+    "category": "Health",
+    "phonetic": "/ɛfˈoɾ/",
+    "exampleSentence": "Migrasyon gecesi yüksek _____ gerektirdi.",
+    "clues": {
+      "target": "Hedef için harcanan yoğun fiziksel veya zihinsel güç",
+      "bridge": "Sustained physical or mental strain"
+    }
+  },
+  {
+    "id": "tr-c2-homeostazi",
+    "text": "homeostazi",
+    "normalizedGridText": "HOMEOSTAZI",
+    "level": "C2",
+    "category": "Health",
+    "phonetic": "/homɛostazˈi/",
+    "exampleSentence": "Uyku ritmi hücresel _____ destekler.",
+    "clues": {
+      "target": "Canlının iç dengesini sabit tutma mekanizması",
+      "bridge": "Self-regulation keeping internal balance steady"
+    }
+  },
+  {
+    "id": "tr-c2-metabolik",
+    "text": "metabolik",
+    "normalizedGridText": "METABOLIK",
+    "level": "C2",
+    "category": "Health",
+    "phonetic": "/mɛtabolˈic/",
+    "exampleSentence": "Düzenli hareket _____ dengeyi iyileştirir.",
+    "clues": {
+      "target": "Hücresel enerji dönüşümüne ilişkin",
+      "bridge": "Relating to cellular energy turnover"
+    }
+  },
+  {
+    "id": "tr-c2-gastronomi",
+    "text": "gastronomi",
+    "normalizedGridText": "GASTRONOMI",
+    "level": "C2",
+    "category": "Food",
+    "phonetic": "/ɡastɾonomˈi/",
+    "exampleSentence": "Akdeniz _____ baharat dengesiyle öne çıkar.",
+    "clues": {
+      "target": "Yemek kültürü, malzeme ve teknik bilimi",
+      "bridge": "Art and science of regional cuisine"
+    }
+  },
+  {
+    "id": "tr-c2-teruar",
+    "text": "teruar",
+    "normalizedGridText": "TERUAR",
+    "level": "C2",
+    "category": "Food",
+    "phonetic": "/tɛɾuˈaɾ/",
+    "exampleSentence": "Zeytinin karakteri yetiştiği _____ borçlu.",
+    "clues": {
+      "target": "Toprak, iklim ve yörenin tada yansıması",
+      "bridge": "Geographic traits shaping local flavor"
+    }
+  },
+  {
+    "id": "tr-c2-idempotans",
+    "text": "idempotans",
+    "normalizedGridText": "IDEMPOTANS",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/idɛmpotˈans/",
+    "exampleSentence": "Tüketici katmanında _____ zorunlu kılındı.",
+    "clues": {
+      "target": "Tekrarlanan işlemin durumu değiştirmemesi",
+      "bridge": "Property where repeats leave state unchanged"
+    }
+  },
+  {
+    "id": "tr-c2-determinizm",
+    "text": "determinizm",
+    "normalizedGridText": "DETERMINIZ",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/dɛtɛɾminˈizm/",
+    "exampleSentence": "Tekrarlanabilir derleme _____ güçlendirir.",
+    "clues": {
+      "target": "Her olayın önceki koşullarla belirlendiği görüş",
+      "bridge": "View that prior states fix outcomes"
+    }
+  },
+  {
+    "id": "tr-c2-stokastik",
+    "text": "stokastik",
+    "normalizedGridText": "STOKASTIK",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/stokastˈic/",
+    "exampleSentence": "Gecikme simülasyonu _____ model kullanır.",
+    "clues": {
+      "target": "Olasılıksal dağılım içeren rastgele süreç",
+      "bridge": "Process governed by probability distributions"
+    }
+  },
+  {
+    "id": "tr-c2-algoritmik",
+    "text": "algoritmik",
+    "normalizedGridText": "ALGORITMIK",
+    "level": "C2",
+    "category": "Technology",
+    "phonetic": "/alɡoɾitmˈic/",
+    "exampleSentence": "Bulmaca yerleşimi _____ denetimle üretilir.",
+    "clues": {
+      "target": "Sonlu ve kesin adımlara dayalı işlem yapısı",
+      "bridge": "Structured around finite step-by-step rules"
+    }
+  },
+  {
+    "id": "tr-c2-mulkiyet",
+    "text": "mülkiyet",
+    "normalizedGridText": "MULKIYET",
+    "level": "C2",
+    "category": "Work",
+    "phonetic": "/mylcijˈɛt/",
+    "exampleSentence": "Veri _____ sözleşmede açıkça tanımlandı.",
+    "clues": {
+      "target": "Varlık üzerindeki yasal tasarruf hakkı",
+      "bridge": "Legal ownership and control of assets"
+    }
+  },
+  {
+    "id": "tr-c2-jeopolitik",
+    "text": "jeopolitik",
+    "normalizedGridText": "JEOPOLITIK",
+    "level": "C2",
+    "category": "Travel",
+    "phonetic": "/dʒɛopolitˈic/",
+    "exampleSentence": "_____ gerilimler rota planını etkiledi.",
+    "clues": {
+      "target": "Coğrafya ve uluslararası güç dengesine dair",
+      "bridge": "Relating geography to state power dynamics"
+    }
+  },
+  {
+    "id": "tr-c2-kozmos",
+    "text": "kozmos",
+    "normalizedGridText": "KOZMOS",
+    "level": "C2",
+    "category": "Nature",
+    "phonetic": "/kozmˈos/",
+    "exampleSentence": "Gece göğü insana _____ büyüklüğünü hatırlatır.",
+    "clues": {
+      "target": "Düzenli ve bütünsel evren tasarımı",
+      "bridge": "Ordered universe viewed as a whole"
+    }
+  }
+]
