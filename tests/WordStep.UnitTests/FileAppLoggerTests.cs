@@ -26,7 +26,7 @@ public sealed class FileAppLoggerTests
         }
         finally
         {
-            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+            DeleteDirectorySafe(tempDir);
         }
     }
 
@@ -50,7 +50,7 @@ public sealed class FileAppLoggerTests
         }
         finally
         {
-            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+            DeleteDirectorySafe(tempDir);
         }
     }
 
@@ -71,7 +71,30 @@ public sealed class FileAppLoggerTests
         }
         finally
         {
-            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+            DeleteDirectorySafe(tempDir);
+        }
+    }
+
+    private static void DeleteDirectorySafe(string path)
+    {
+        if (!Directory.Exists(path))
+            return;
+
+        for (int attempt = 0; attempt < 6; attempt++)
+        {
+            try
+            {
+                Directory.Delete(path, recursive: true);
+                return;
+            }
+            catch (IOException) when (attempt < 5)
+            {
+                Thread.Sleep(150);
+            }
+            catch (UnauthorizedAccessException) when (attempt < 5)
+            {
+                Thread.Sleep(150);
+            }
         }
     }
 }

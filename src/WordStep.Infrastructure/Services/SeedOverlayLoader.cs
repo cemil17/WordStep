@@ -3,7 +3,7 @@ using WordStep.Domain.Models;
 
 namespace WordStep.Infrastructure.Services;
 
-public sealed class SeedOverlayLoader
+public sealed class SeedOverlayLoader : ISeedOverlayLoader
 {
     private static readonly JsonSerializerOptions JsonOptions = new()
     {
