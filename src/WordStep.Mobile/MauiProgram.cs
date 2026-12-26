@@ -42,6 +42,7 @@ public static class MauiProgram
         builder.Services.AddTransient<SummaryPage>();
         builder.Services.AddTransient<SavedWordsViewModel>();
         builder.Services.AddTransient<SavedWordsPage>();
+        builder.Services.AddSingleton<WordStep.Application.Services.IWordClueProvider, WordStep.Application.Services.WordClueProvider>();
 
         return builder.Build();
     }

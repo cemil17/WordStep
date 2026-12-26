@@ -18,14 +18,14 @@ public sealed class InfrastructureSeedAndSqliteTests
         IReadOnlyList<Word> words = await DatabaseSeeder.LoadEmbeddedSeedWordsAsync();
 
         Assert.NotEmpty(words);
-        Assert.Equal(3639, words.Count);
+        Assert.Equal(4248, words.Count);
 
         List<Word> uniqueWords = words
             .GroupBy(w => (w.LanguageCode.ToLowerInvariant(), w.Text.ToUpperInvariant()))
             .Select(g => g.First())
             .ToList();
 
-        Assert.Equal(3616, uniqueWords.Count);
+        Assert.Equal(4216, uniqueWords.Count);
 
         foreach (string lang in SupportedLanguages)
         {
@@ -78,7 +78,7 @@ public sealed class InfrastructureSeedAndSqliteTests
 
             IReadOnlyList<Word> embeddedWords = await DatabaseSeeder.LoadEmbeddedSeedWordsAsync();
             int expectedUniqueTotal = embeddedWords
-                .Select(w => (w.LanguageCode.ToLowerInvariant(), w.Text.ToUpperInvariant()))
+                .Select(w => (Lang: (w.LanguageCode ?? "en").Trim().ToLowerInvariant(), Key: (w.Text ?? string.Empty).Trim().ToUpperInvariant()))
                 .Distinct()
                 .Count();
 

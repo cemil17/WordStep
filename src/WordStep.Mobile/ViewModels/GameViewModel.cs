@@ -1,4 +1,4 @@
-﻿using System.Collections.ObjectModel;
+using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using WordStep.Application.Models;
@@ -168,8 +168,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
         _activeRow = cell.Row;
         _activeCol = cell.Col;
         RefreshBoardPresentation();
-
-        string sessionKey = BuildCurrentSessionKey();
+string sessionKey = BuildCurrentSessionKey();
         if (!string.IsNullOrEmpty(sessionKey) && _hydratedSessionKey != sessionKey)
         {
             _hydratedSessionKey = sessionKey;
@@ -220,7 +219,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
         }
 
         RefreshBoardPresentation();
-        await SaveCurrentStateAsync().ConfigureAwait(true);
+await SaveCurrentStateAsync().ConfigureAwait(true);
     }
 
     [RelayCommand]
@@ -249,7 +248,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
         }
 
         RefreshBoardPresentation();
-        await SaveCurrentStateAsync().ConfigureAwait(true);
+await SaveCurrentStateAsync().ConfigureAwait(true);
     }
 
     [RelayCommand]
@@ -303,7 +302,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
             _ => "Native"
         };
         RefreshBoardPresentation();
-    }
+}
 
 
     [RelayCommand]
@@ -328,7 +327,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
             _hintsUsedCount++;
             _hapticService.Trigger(HapticFeedbackKind.Light);
             RefreshBoardPresentation();
-            await SaveCurrentStateAsync().ConfigureAwait(true);
+await SaveCurrentStateAsync().ConfigureAwait(true);
             return;
         }
 
@@ -358,7 +357,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
                     }
 
                     RefreshBoardPresentation();
-                    await SaveCurrentStateAsync().ConfigureAwait(true);
+await SaveCurrentStateAsync().ConfigureAwait(true);
                 }
 
                 return;
@@ -379,7 +378,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
 
         NextWord();
         RefreshBoardPresentation();
-        await SaveCurrentStateAsync().ConfigureAwait(true);
+await SaveCurrentStateAsync().ConfigureAwait(true);
     }
 
     public async Task SaveCurrentStateAsync()
@@ -478,7 +477,8 @@ public partial string ClueModeLabel { get; set; } = "Native";
 
             await SavedPuzzleHydrator.HydrateAsync(tempState, _wordRepository).ConfigureAwait(true);
             RefreshBoardPresentation();
-        }
+            SyncClueResolutionFromActiveClue();
+}
         finally
         {
             _isHydratingClues = false;
@@ -553,7 +553,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
         _activeCol = saved.ActiveCol;
 
         RefreshBoardPresentation();
-        UpdateFormattedTimer();
+UpdateFormattedTimer();
     }
 
     private void BuildGridCells(
@@ -690,7 +690,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
     {
         _isCompleting = true;
         RefreshBoardPresentation();
-        await _puzzleStateRepository.ClearActivePuzzleAsync().ConfigureAwait(true);
+await _puzzleStateRepository.ClearActivePuzzleAsync().ConfigureAwait(true);
 
         int xp = Math.Max(5, (_clues.Count * 5) - (_hintsUsedCount * 2));
                 _sessionService.SetCompletedSummary(new PuzzleSummaryPayload(
@@ -738,7 +738,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
         {
             // İlk kutu boşsa doğrudan 1. kutudan başla, 2. kutuya atlama.
             RefreshBoardPresentation();
-            return;
+return;
         }
 
         // İlk kutuda harf varsa veya kilitliyse ilk boş/kilitli olmayan kutuya geç.
@@ -754,7 +754,7 @@ public partial string ClueModeLabel { get; set; } = "Native";
         }
 
         RefreshBoardPresentation();
-    }
+}
 
     private void AdvanceToNextEditableCellInActiveClue(bool fromCurrent)
     {
