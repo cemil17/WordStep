@@ -1,4 +1,4 @@
-using System.Collections.ObjectModel;
+﻿using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using WordStep.Application.Models;
@@ -59,7 +59,6 @@ public sealed partial class GameViewModel : ObservableObject
         FormattedTimer = "00:00";
         ActiveClueHeader = string.Empty;
         ActiveClueMeaning = string.Empty;
-        ActiveHintSentence = string.Empty;
         HintButtonText = "Hint";
         ProgressText = "0/0";
         Cells = [];
@@ -859,6 +858,19 @@ public partial string ClueModeLabel { get; set; } = "Native";
         return null;
     }
 
+    private static string ResolveClueForMode(WordClue clue, string? mode)
+    {
+        static string? FirstNonEmpty(params string?[] values)
+            => values.FirstOrDefault(static v => !string.IsNullOrWhiteSpace(v))?.Trim();
+
+        return mode?.Trim().ToLowerInvariant() switch
+        {
+            "bridge" => FirstNonEmpty(clue.BridgeClue, clue.Meaning, clue.TargetClue, clue.ClueText, clue.ExampleSentence) ?? string.Empty,
+            "target" => FirstNonEmpty(clue.TargetClue, clue.ClueText, clue.Meaning, clue.BridgeClue, clue.ExampleSentence) ?? string.Empty,
+            _ => FirstNonEmpty(clue.Meaning, clue.BridgeClue, clue.TargetClue, clue.ClueText, clue.ExampleSentence) ?? string.Empty
+        };
+    }
+
     private void RefreshBoardPresentation()
     {
         if (_clues.Count == 0)
@@ -871,12 +883,12 @@ public partial string ClueModeLabel { get; set; } = "Native";
         ActiveClueHeader = $"{activeClue.Number} {dirLabel}:";
 
         HasActiveHintSentence = activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence);
+        string modeClue = ResolveClueForMode(activeClue, ClueModeLabel);
+        ActiveClueMeaning = HasActiveHintSentence
+            ? $"{modeClue}  •  {activeClue.ExampleSentence}"
+            : modeClue;
         ActiveHintSentence = HasActiveHintSentence ? activeClue.ExampleSentence ?? string.Empty : string.Empty;
 
-        // İpucu açıldığında kullanıcı baktığı ana satırda değişimi anında görsün
-        ActiveClueMeaning = HasActiveHintSentence
-            ? $"{activeClue.ClueText}  •  {activeClue.ExampleSentence}"
-            : activeClue.ClueText;
 
         HintButtonText = !activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence)
             ? "Hint"

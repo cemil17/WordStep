@@ -1,0 +1,55 @@
+[1mdiff --git a/src/WordStep.Mobile/ViewModels/GameViewModel.cs b/src/WordStep.Mobile/ViewModels/GameViewModel.cs[m
+[1mindex 1236262..e848cd9 100644[m
+[1m--- a/src/WordStep.Mobile/ViewModels/GameViewModel.cs[m
+[1m+++ b/src/WordStep.Mobile/ViewModels/GameViewModel.cs[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-using System.Collections.ObjectModel;[m
+[32m+[m[32m﻿using System.Collections.ObjectModel;[m
+ using CommunityToolkit.Mvvm.ComponentModel;[m
+ using CommunityToolkit.Mvvm.Input;[m
+ using WordStep.Application.Models;[m
+[36m@@ -59,7 +59,6 @@[m [mpublic sealed partial class GameViewModel : ObservableObject[m
+         FormattedTimer = "00:00";[m
+         ActiveClueHeader = string.Empty;[m
+         ActiveClueMeaning = string.Empty;[m
+[31m-        ActiveHintSentence = string.Empty;[m
+         HintButtonText = "Hint";[m
+         ProgressText = "0/0";[m
+         Cells = [];[m
+[36m@@ -859,6 +858,19 @@[m [mpublic partial string ClueModeLabel { get; set; } = "Native";[m
+         return null;[m
+     }[m
+ [m
+[32m+[m[32m    private static string ResolveClueForMode(WordClue clue, string? mode)[m
+[32m+[m[32m    {[m
+[32m+[m[32m        static string? FirstNonEmpty(params string?[] values)[m
+[32m+[m[32m            => values.FirstOrDefault(static v => !string.IsNullOrWhiteSpace(v))?.Trim();[m
+[32m+[m
+[32m+[m[32m        return mode?.Trim().ToLowerInvariant() switch[m
+[32m+[m[32m        {[m
+[32m+[m[32m            "bridge" => FirstNonEmpty(clue.BridgeClue, clue.Meaning, clue.TargetClue, clue.ClueText, clue.ExampleSentence) ?? string.Empty,[m
+[32m+[m[32m            "target" => FirstNonEmpty(clue.TargetClue, clue.ClueText, clue.Meaning, clue.BridgeClue, clue.ExampleSentence) ?? string.Empty,[m
+[32m+[m[32m            _ => FirstNonEmpty(clue.Meaning, clue.BridgeClue, clue.TargetClue, clue.ClueText, clue.ExampleSentence) ?? string.Empty[m
+[32m+[m[32m        };[m
+[32m+[m[32m    }[m
+[32m+[m
+     private void RefreshBoardPresentation()[m
+     {[m
+         if (_clues.Count == 0)[m
+[36m@@ -871,12 +883,12 @@[m [mpublic partial string ClueModeLabel { get; set; } = "Native";[m
+         ActiveClueHeader = $"{activeClue.Number} {dirLabel}:";[m
+ [m
+         HasActiveHintSentence = activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence);[m
+[32m+[m[32m        string modeClue = ResolveClueForMode(activeClue, ClueModeLabel);[m
+[32m+[m[32m        ActiveClueMeaning = HasActiveHintSentence[m
+[32m+[m[32m            ? $"{modeClue}  •  {activeClue.ExampleSentence}"[m
+[32m+[m[32m            : modeClue;[m
+         ActiveHintSentence = HasActiveHintSentence ? activeClue.ExampleSentence ?? string.Empty : string.Empty;[m
+ [m
+[31m-        // İpucu açıldığında kullanıcı baktığı ana satırda değişimi anında görsün[m
+[31m-        ActiveClueMeaning = HasActiveHintSentence[m
+[31m-            ? $"{activeClue.ClueText}  •  {activeClue.ExampleSentence}"[m
+[31m-            : activeClue.ClueText;[m
+ [m
+         HintButtonText = !activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence)[m
+             ? "Hint"[m
