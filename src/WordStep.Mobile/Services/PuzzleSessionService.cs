@@ -15,12 +15,18 @@ public sealed class PuzzleSessionService
 
     public PuzzleSummaryPayload? CompletedSummary { get; private set; }
 
-    public void StartNewPuzzle(GeneratedPuzzle puzzle)
+    public string PendingLanguageCode { get; private set; } = "en";
+
+    public void StartNewPuzzle(GeneratedPuzzle puzzle, string? languageCode = null)
     {
         ArgumentNullException.ThrowIfNull(puzzle);
         PendingPuzzle = puzzle;
         PendingSavedState = null;
         CompletedSummary = null;
+        if (!string.IsNullOrWhiteSpace(languageCode))
+        {
+            PendingLanguageCode = languageCode.Trim().ToLowerInvariant();
+        }
     }
 
     public void ResumePuzzle(SavedPuzzleState savedState)
@@ -29,6 +35,10 @@ public sealed class PuzzleSessionService
         PendingSavedState = savedState;
         PendingPuzzle = null;
         CompletedSummary = null;
+        if (!string.IsNullOrWhiteSpace(savedState.LanguageCode))
+        {
+            PendingLanguageCode = savedState.LanguageCode.Trim().ToLowerInvariant();
+        }
     }
 
     public void SetCompletedSummary(PuzzleSummaryPayload summary)
@@ -39,6 +49,15 @@ public sealed class PuzzleSessionService
         PendingSavedState = null;
     }
 
+public void SetPendingLanguage(string languageCode)
+{
+    if (!string.IsNullOrWhiteSpace(languageCode))
+    {
+        PendingLanguageCode = languageCode.Trim().ToLowerInvariant();
+    }
+}
+
+
     public void ClearActive()
     {
         PendingPuzzle = null;
@@ -47,6 +66,7 @@ public sealed class PuzzleSessionService
 }
 
 public sealed record PuzzleSummaryPayload(
+    string LanguageCode,
     CefrLevel Level,
     string Category,
     int ElapsedSeconds,

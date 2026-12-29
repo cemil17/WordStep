@@ -12,8 +12,6 @@ using WordStep.Mobile.Views;
 
 namespace WordStep.Mobile.ViewModels;
 
-
-
 /// <summary>
 /// Drives the WordStep home dashboard, async database seeding, CEFR track selection, and saved puzzle resumption.
 /// </summary>
@@ -46,10 +44,11 @@ public sealed partial class DashboardViewModel : ObservableObject
 
         IsInitializing = true;
         IsBusy = false;
+        HasSelectedLanguage = false;
         StatusMessage = "Preparing vocabulary database...";
         GreetingTitle = "Welcome back!";
-        GreetingSubtitle = "Ready for your daily vocabulary puzzle?";
-        SelectedLanguageCode = Preferences.Get(SelectedLanguagePreferenceKey, "en");
+        GreetingSubtitle = "Pick a language to start your puzzle.";
+        SelectedLanguageCode = NormalizeLanguageCode(TryGetSavedLanguagePreference());
         SelectedCategory = AllCategoriesOption;
         SavedPuzzleSummaryText = string.Empty;
         LevelCards = [];
@@ -61,6 +60,11 @@ public sealed partial class DashboardViewModel : ObservableObject
 
     [ObservableProperty]
     public partial bool IsBusy { get; set; }
+
+    [ObservableProperty]
+    public partial bool HasSelectedLanguage { get; set; }
+
+    public bool IsLanguageHubVisible => !HasSelectedLanguage;
 
     [ObservableProperty]
     public partial string StatusMessage { get; set; }
@@ -104,6 +108,16 @@ public sealed partial class DashboardViewModel : ObservableObject
 
     public bool IsPortugueseSelected => string.Equals(SelectedLanguageCode, "pt", StringComparison.OrdinalIgnoreCase);
 
+    public bool IsTurkishSelected => string.Equals(SelectedLanguageCode, "tr", StringComparison.OrdinalIgnoreCase);
+
+    partial void OnHasSelectedLanguageChanged(bool value)
+    {
+        OnPropertyChanged(nameof(IsLanguageHubVisible));
+        GreetingSubtitle = value
+            ? "Ready for your daily vocabulary puzzle?"
+            : "Pick a language from the honeycomb to continue.";
+    }
+
     partial void OnSelectedLanguageCodeChanged(string value)
     {
         OnPropertyChanged(nameof(IsEnglishSelected));
@@ -112,6 +126,7 @@ public sealed partial class DashboardViewModel : ObservableObject
         OnPropertyChanged(nameof(IsItalianSelected));
         OnPropertyChanged(nameof(IsFrenchSelected));
         OnPropertyChanged(nameof(IsPortugueseSelected));
+        OnPropertyChanged(nameof(IsTurkishSelected));
     }
 
     public ObservableCollection<CefrLevelCardItem> LevelCards { get; }
@@ -132,6 +147,7 @@ public sealed partial class DashboardViewModel : ObservableObject
             StatusMessage = "Loading curated CEFR vocabulary...";
             await _databaseSeeder.SeedIfEmptyAsync().ConfigureAwait(true);
 
+            _sessionService.SetPendingLanguage(SelectedLanguageCode);
             await RefreshDashboardMetricsAsync().ConfigureAwait(true);
             IsInitializing = false;
             StatusMessage = string.Empty;
@@ -155,20 +171,23 @@ public sealed partial class DashboardViewModel : ObservableObject
             return;
         }
 
-        string normalized = languageCode.Trim().ToLowerInvariant();
-        if (string.Equals(SelectedLanguageCode, normalized, StringComparison.OrdinalIgnoreCase))
-        {
-            return;
-        }
+        string normalized = NormalizeLanguageCode(languageCode);
+        bool languageChanged = !string.Equals(SelectedLanguageCode, normalized, StringComparison.OrdinalIgnoreCase);
 
         try
         {
             IsBusy = true;
             SelectedLanguageCode = normalized;
-            Preferences.Set(SelectedLanguagePreferenceKey, normalized);
-            SelectedCategory = AllCategoriesOption;
+            TrySaveLanguagePreference(normalized);
+            _sessionService.SetPendingLanguage(normalized);
 
-            await RefreshDashboardMetricsAsync().ConfigureAwait(true);
+            if (languageChanged)
+            {
+                SelectedCategory = AllCategoriesOption;
+                await RefreshDashboardMetricsAsync().ConfigureAwait(true);
+            }
+
+            HasSelectedLanguage = true;
             StatusMessage = string.Empty;
         }
         catch (Exception ex)
@@ -179,6 +198,12 @@ public sealed partial class DashboardViewModel : ObservableObject
         {
             IsBusy = false;
         }
+    }
+
+    [RelayCommand]
+    private void OpenLanguageHub()
+    {
+        HasSelectedLanguage = false;
     }
 
     [RelayCommand]
@@ -254,7 +279,7 @@ public sealed partial class DashboardViewModel : ObservableObject
                 LanguageCode = SelectedLanguageCode
             }).ConfigureAwait(true);
 
-            _sessionService.StartNewPuzzle(puzzle);
+            _sessionService.StartNewPuzzle(puzzle, SelectedLanguageCode);
             StatusMessage = string.Empty;
             await Shell.Current.GoToAsync(nameof(GamePage)).ConfigureAwait(true);
         }
@@ -365,6 +390,33 @@ public sealed partial class DashboardViewModel : ObservableObject
                 percent,
                 percent / 100.0,
                 percent >= 100));
+        }
+    }
+
+    private static string NormalizeLanguageCode(string? languageCode) =>
+        string.IsNullOrWhiteSpace(languageCode) ? "en" : languageCode.Trim().ToLowerInvariant();
+
+    private static string TryGetSavedLanguagePreference()
+    {
+        try
+        {
+            return Preferences.Get(SelectedLanguagePreferenceKey, "en");
+        }
+        catch (NotImplementedException)
+        {
+            return "en";
+        }
+    }
+
+    private static void TrySaveLanguagePreference(string code)
+    {
+        try
+        {
+            Preferences.Set(SelectedLanguagePreferenceKey, code);
+        }
+        catch (NotImplementedException)
+        {
+            // Headless / test environments.
         }
     }
 

@@ -68,31 +68,45 @@ Audio & Haptics: Wrap Microsoft.Maui.Media.TextToSpeech and Microsoft.Maui.Devic
 
 ### Dosya 4: `PROGRESS.md`
 ```markdown
+
 # WordStep — Development Progress Log (.NET 10)
 
 ## Current Phase
-Phase 1: .NET 10 Solution Setup & Core Domain Layer
+Phase 4 Extended: 6-Lang (EN/ES/DE/IT/FR/PT), Win Asset/Flag Fixes, Video QA Backlog
 
-## Completed
-- [x] Product scope, MVP features (Auto-Check, Hint Escalation, Flashcard Summary, Simple SRS), and CEFR (A1-C2) mechanics defined.
-- [x] Stitch UI design prompts prepared (Dashboard, Gameplay Grid, Summary).
-- [x] .NET 10 / C# 14 N-Tier Clean Architecture rules (`PROJECT_RULES.md`) and bootstrap script (`setup.ps1`) created.
+## Done
+- [x] Steps 1–6: N-Tier Clean Architecture (`Domain`, `Application`, `Infrastructure`, `Mobile`, `UnitTests`), `.NET 10`/C# 14, Win build 0W/0E.
+- [x] `NU1903`: `SQLitePCLRaw.lib.e_sqlite3` (`2.1.14`) + Android-conditional `2.1.14`.
+- [x] Steps 7–12: Multi-lang schema/seeder, `EN`/`ES`/`DE`/`IT`/`FR`/`PT` (3,600 words), 3×2 selector, `pt-PT` TTS, scoped resume, cursor/activation fixes.
+- [x] Win `DashboardPage`: Removed `LogoImage`/`SelectedLanguageFlagImage` duplicates & extra `</ContentPage>`, moved logo to header, flag inside button, added `LanguageHubPage`.
 
-## In Progress / Next Up
-- [ ] Step 1: Run `setup.ps1` (or initialize `WordStep.sln`) and verify `.NET 10` build passes cleanly across all 5 projects.
-- [ ] Step 2: Implement `WordStep.Domain` entities (`Word`, `WordClue`, `UserProgress`, `SavedPuzzleState`), `CefrLevel` enum, and repository/service interfaces (`IWordRepository`, `IProgressRepository`, `IAudioPronunciationService`, `IHapticService`).
-- [ ] Step 3: Implement `CrosswordGeneratorEngine`, `BoardValidator` (with `Span<char>`, `ToUpperInvariant()`, and adjacency checks), and `WordSelector` (20/80 SRS) in `WordStep.Application`.
-- [ ] Step 4: Write comprehensive xUnit tests in `WordStep.UnitTests` verifying grid intersections, Turkish-locale safety, adjacency boundaries, and SRS ratios.
-- [ ] Step 5: Generate curated initial `seed_words.json` (everyday Oxford 3000/5000 words across A1-C2 with TR meanings & EN context sentences) and implement `WordStep.Infrastructure` SQLite repositories + `[JsonSerializable]` seeder.
-- [ ] Step 6: Build .NET 10 MAUI `DashboardPage`, `GamePage` (9x9 dynamic Grid + Custom QWERTY Keyboard), and `SummaryPage` matching Stitch designs in `WordStep.Mobile`.
+## Next Up
 
-## Architectural Decisions & Notes
-- Target framework locked to `.NET 10` via `global.json` with `System.Text.Json` source generation for NativeAOT/Trimming compatibility.
-- Turkish locale protection enforced (`ToUpperInvariant()`) to prevent `'i' -> 'İ'` corruption in English puzzle grids.
-- Platform features (TTS Audio & Haptics) abstracted behind Domain interfaces for clean MVVM unit testing.
-## 7. STITCH UI REFERENCE MAPPING (`/design`)
-- **Reference Source:** Before building any XAML page in `WordStep.Mobile`, ALWAYS inspect the corresponding reference files in `/design` (`01_dashboard.*`, `02_gameplay.*`, `03_summary.*`).
-- **HTML/CSS to .NET MAUI XAML Translation:**
-  - Translate flexbox/grid layouts into native MAUI `Grid`, `VerticalStackLayout`, or `HorizontalStackLayout` (avoid nested `StackLayout`s for performance).
-  - Translate rounded cards and shadows into MAUI `Border` (`StrokeShape="RoundRectangle 12"`) and `Shadow` elements.
-  - Extract exact hex colors, corner radii, font weights, and padding values from the `/design` files and centralize them in `Resources/Styles/Colors.xaml` and `Styles.xaml` rather than hardcoding inline values.
+### A) Quick UI / Hygiene (Ours)
+- [ ] Verify `SelectedLanguageFlagImage` inside language button (Win/Android).
+- [ ] Fix `🔥 7 Days` badge disappearing on `EN` → `DE` (`DashboardViewModel`).
+- [ ] Align modal labels (`İptal` → `Cancel`), tighten `SummaryPage` spacing, strengthen `GamePage` active cell focus.
+- [ ] Fix `CsWinRT1032` in `HexLanguageSelectorDrawable.cs` (concrete type/cast).
+- [ ] Re-export `Resources/Images/wordstep_logo.png` (~2.18 MB → 256/512px PNG).
+
+### B) HQ RBAC & Approval (Antigravity)
+- [ ] `repo-manifest.json`: Role RW scopes (`frontend`, `core`, `qa`, `design`, `security`, `radar`); `lead` (Deniz) full read/review; lock `.git`, `bin`, `obj`, `Platforms`, `node_modules`, `.env`.
+- [ ] `hq-bridge.ps1`: Server-side `role="lead"` guard on `verify_and_run` & `verifyBuild`; block alt-agent run/approval.
+- [ ] `wordstep-hq.html`: 2-stage queue (`Lider Onayı Bekleyenler` → `minor` auto/1-click, `major` → `Kullanıcı Onayı Bekleyenler`).
+- [ ] Keep `hq-bridge.port.json`, CRLF/LF, UTF-8, timeout/retry.
+
+### C) Step 13 & Video QA
+- [ ] **Favorites / Saved Words:** Add dedicated view/tab for starred `SummaryPage` words.
+- [ ] **Hint / Reveal / Cursor:** Fix `3 ACROSS` no-feedback skip, `Reveal` corruption/drift (`movedToNextWord`), remove duplicate `ExampleSentence` in `RefreshBoardPresentation()`.
+- [ ] **Schema & Clues:** `Meaning` + `TargetClue` across `Word`/`WordRecord`/`WordClue`/`WordStepJsonContext`/`DatabaseSeeder`/`seed_*.json`; `TargetClue` priority + `Meaning` fallback + `ResolveClueText` (`Auto`/`Target`/`Native`).
+- [ ] **Summary & SRS:** Add hint/error/solve badges, clarify 0-error `Review` tag, prioritize `Solve`-assisted words.
+- [ ] **Sync & Flash:** Fix `Review Weak Words` `0` → `3` initial jump; reduce Android nav flash.
+
+### D) Verification
+- [ ] `dotnet test tests/WordStep.UnitTests/WordStep.UnitTests.csproj`
+- [ ] Win smoke: `LogoImage`, flag (`gb`/`es`/`de`), `7 Days`, `EN`↔`DE`.
+- [ ] Re-seed SQLite → `dotnet publish src\WordStep.Mobile\WordStep.Mobile.csproj -f net10.0-android -c Release -p:AndroidPackageFormat=apk -p:AndroidSdkDirectory="%LOCALAPPDATA%\Android\Sdk"` → `adb` smoke on S24 FE.
+
+## Rules & Notes
+- Target `net10.0` (`global.json` rollForward w/ .NET 11 SDK), C# 14, `ToUpperInvariant()` / `OrdinalIgnoreCase`, `[JsonSerializable]` AOT/trimming.
+- Abstract TTS/Haptics/Persistence behind Domain interfaces; follow `/design` tokens (`Colors.xaml`, `Styles.xaml`, `Border`).

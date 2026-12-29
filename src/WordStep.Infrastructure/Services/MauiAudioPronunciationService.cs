@@ -91,6 +91,7 @@ public sealed class MauiAudioPronunciationService : IAudioPronunciationService, 
         "fr" => "fr-FR",
         "it" => "it-IT",
         "pt" => "pt-PT",
+        "tr" => "tr-TR",
         _ => "en-US"
     };
 }

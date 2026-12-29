@@ -90,17 +90,37 @@
                     <VerticalStackLayout BindableLayout.ItemsSource="{Binding Words}" Spacing="8">
                         <BindableLayout.ItemTemplate>
                             <DataTemplate x:DataType="vm:SummaryWordItemViewModel">
-                                <Border Style="{StaticResource ElevatedCardBorder}" Padding="14,10">
+                                                                <Border Style="{StaticResource ElevatedCardBorder}" Padding="14,10">
                                     <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
                                         <VerticalStackLayout Grid.Column="0" Spacing="3" VerticalOptions="Center">
+                                            <HorizontalStackLayout Spacing="6" VerticalOptions="Center">
+                                                <Label
+                                                    Text="{Binding WordText}"
+                                                    Style="{StaticResource TitleMd}"
+                                                    TextColor="{StaticResource Primary}" />
+                                                <Border
+                                                    IsVisible="{Binding UsedAssistance}"
+                                                    Padding="6,1"
+                                                    StrokeShape="RoundRectangle 6"
+                                                    StrokeThickness="0"
+                                                    BackgroundColor="{StaticResource AccentContainer}"
+                                                    VerticalOptions="Center">
+                                                    <Label
+                                                        Text="Review"
+                                                        FontSize="10"
+                                                        FontAttributes="Bold"
+                                                        TextColor="{StaticResource OnAccentContainer}" />
+                                                </Border>
+                                            </HorizontalStackLayout>
                                             <Label
-                                                Text="{Binding WordText}"
-                                                Style="{StaticResource TitleMd}"
-                                                TextColor="{StaticResource Primary}" />
-                                            <Label
-                                                Text="{Binding TurkishMeaning}"
+                                                Text="{Binding Meaning}"
                                                 Style="{StaticResource BodySm}"
                                                 TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}" />
+                                            <Label
+                                                Text="{Binding ClueText}"
+                                                Style="{StaticResource BodySm}"
+                                                FontSize="12"
+                                                LineBreakMode="WordWrap" />
                                             <Label
                                                 Text="{Binding ExampleSentence}"
                                                 Style="{StaticResource BodySm}"
@@ -139,6 +159,7 @@
                                         </HorizontalStackLayout>
                                     </Grid>
                                 </Border>
+
                             </DataTemplate>
                         </BindableLayout.ItemTemplate>
                     </VerticalStackLayout>

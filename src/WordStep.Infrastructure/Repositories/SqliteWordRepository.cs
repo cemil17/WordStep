@@ -121,11 +121,12 @@ public sealed class SqliteWordRepository(WordStepDbContext dbContext) : IWordRep
 
                 string compositeKey = BuildCompositeKey(normalizedLang, normalizedText);
 
-                if (existingByKey.TryGetValue(compositeKey, out WordRecord? existing))
+                                if (existingByKey.TryGetValue(compositeKey, out WordRecord? existing))
                 {
                     existing.LanguageCode = normalizedLang;
                     existing.NormalizedGridText = normalizedGridText;
-                    existing.TurkishMeaning = word.TurkishMeaning;
+                    existing.Meaning = word.Meaning;
+                    existing.TargetClue = word.TargetClue;
                     existing.ExampleSentence = word.ExampleSentence;
                     existing.Level = (int)word.Level;
                     existing.Category = word.Category;
@@ -139,7 +140,8 @@ public sealed class SqliteWordRepository(WordStepDbContext dbContext) : IWordRep
                         LanguageCode = normalizedLang,
                         Text = normalizedText,
                         NormalizedGridText = normalizedGridText,
-                        TurkishMeaning = word.TurkishMeaning,
+                        Meaning = word.Meaning,
+                        TargetClue = word.TargetClue,
                         ExampleSentence = word.ExampleSentence,
                         Level = (int)word.Level,
                         Category = word.Category,
@@ -148,6 +150,7 @@ public sealed class SqliteWordRepository(WordStepDbContext dbContext) : IWordRep
                     syncConn.Insert(inserted);
                     existingByKey[compositeKey] = inserted;
                 }
+
             }
         }).ConfigureAwait(false);
     }
@@ -158,16 +161,18 @@ public sealed class SqliteWordRepository(WordStepDbContext dbContext) : IWordRep
     private static string BuildCompositeKey(string languageCode, string text) =>
         $"{NormalizeLanguageCode(languageCode)}::{text.Trim().ToUpperInvariant()}";
 
-    private static Word ToDomain(WordRecord record) => new()
+        private static Word ToDomain(WordRecord record) => new()
     {
         Id = record.Id,
         LanguageCode = string.IsNullOrWhiteSpace(record.LanguageCode) ? "en" : record.LanguageCode,
         Text = record.Text,
         NormalizedGridText = string.IsNullOrWhiteSpace(record.NormalizedGridText) ? record.Text : record.NormalizedGridText,
-        TurkishMeaning = record.TurkishMeaning,
+        Meaning = record.Meaning,
+        TargetClue = record.TargetClue,
         ExampleSentence = record.ExampleSentence,
         Level = (CefrLevel)record.Level,
         Category = record.Category,
         Phonetic = record.Phonetic
     };
+
 }

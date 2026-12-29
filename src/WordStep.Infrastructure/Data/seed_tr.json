@@ -1,0 +1,5152 @@
+[
+    {
+        "text": "SU",
+        "normalizedGridText": "SU",
+        "meaning": "Water",
+        "targetClue": "İçilen renksiz sıvı",
+        "exampleSentence": "Sabahları bir bardak _____ içerim.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/su/"
+    },
+    {
+        "text": "CAY",
+        "normalizedGridText": "CAY",
+        "meaning": "Tea",
+        "targetClue": "İnce belli bardakta sunulan sıcak içecek",
+        "exampleSentence": "Mola sırasında sıcak _____ içtik.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/tʃaj/"
+    },
+    {
+        "text": "KAHVE",
+        "normalizedGridText": "KAHVE",
+        "meaning": "Coffee",
+        "targetClue": "Sabahları uyanmak için içilen koyu içecek",
+        "exampleSentence": "Dokuzda ilk _____mi yaparım.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/kahˈve/"
+    },
+    {
+        "text": "SUT",
+        "normalizedGridText": "SUT",
+        "meaning": "Milk",
+        "targetClue": "Beyaz ve besleyici içecek",
+        "exampleSentence": "Çocuklar yatmadan önce _____ içer.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/syt/"
+    },
+    {
+        "text": "PEYNIR",
+        "normalizedGridText": "PEYNIR",
+        "meaning": "Cheese",
+        "targetClue": "Kahvaltıda yenen süt ürünü",
+        "exampleSentence": "Ekmeğin üzerine beyaz _____ sürdük.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/pejˈniɾ/"
+    },
+    {
+        "text": "YUMURTA",
+        "normalizedGridText": "YUMURTA",
+        "meaning": "Egg",
+        "targetClue": "Tavada veya suda pişen kahvaltılık",
+        "exampleSentence": "Bugün haşlanmış _____ yedim.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/jumuɾˈta/"
+    },
+    {
+        "text": "ZEYTIN",
+        "normalizedGridText": "ZEYTIN",
+        "meaning": "Olive",
+        "targetClue": "Siyah veya yeşil küçük meyve",
+        "exampleSentence": "Hatay'dan gelen _____ çok güzel.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/zejˈtin/"
+    },
+    {
+        "text": "BAL",
+        "normalizedGridText": "BAL",
+        "meaning": "Honey",
+        "targetClue": "Arıların yaptığı tatlı yiyecek",
+        "exampleSentence": "Kaymağın üstüne biraz _____ döktüm.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/bal/"
+    },
+    {
+        "text": "CORBA",
+        "normalizedGridText": "CORBA",
+        "meaning": "Soup",
+        "targetClue": "Kasede içilen sıcak başlangıç yemeği",
+        "exampleSentence": "Öğle yemeğinde mercimek _____sı aldık.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/tʃoɾˈba/"
+    },
+    {
+        "text": "PILAV",
+        "normalizedGridText": "PILAV",
+        "meaning": "Rice",
+        "targetClue": "Pirinçle yapılan temel yemek",
+        "exampleSentence": "Etin yanında tereyağlı _____ var.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/piˈlav/"
+    },
+    {
+        "text": "ET",
+        "normalizedGridText": "ET",
+        "meaning": "Meat",
+        "targetClue": "Protein kaynağı hayvansal besin",
+        "exampleSentence": "Akşam yemeğinde fırında _____ pişirdi.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/et/"
+    },
+    {
+        "text": "TAVUK",
+        "normalizedGridText": "TAVUK",
+        "meaning": "Chicken",
+        "targetClue": "Sık tüketilen beyaz et",
+        "exampleSentence": "Izgara _____ salata ile iyi gider.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/taˈvuk/"
+    },
+    {
+        "text": "BALIK",
+        "normalizedGridText": "BALIK",
+        "meaning": "Fish",
+        "targetClue": "Denizde yaşayan besin",
+        "exampleSentence": "Cuma akşamı taze _____ yedik.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/baˈlɯk/"
+    },
+    {
+        "text": "DOMATES",
+        "normalizedGridText": "DOMATES",
+        "meaning": "Tomato",
+        "targetClue": "Salatalarda kullanılan kırmızı sebze",
+        "exampleSentence": "Salataya iki küçük _____ doğradı.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/domaˈtes/"
+    },
+    {
+        "text": "SALATALIK",
+        "normalizedGridText": "SALATALIK",
+        "meaning": "Cucumber",
+        "targetClue": "Yeşil ve sulu sebze",
+        "exampleSentence": "Yoğurdun içine _____ rendeledik.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/salataˈlɯk/"
+    },
+    {
+        "text": "MUZ",
+        "normalizedGridText": "MUZ",
+        "meaning": "Banana",
+        "targetClue": "Sarı kabuklu uzun meyve",
+        "exampleSentence": "Çantama bir _____ koydum.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/muz/"
+    },
+    {
+        "text": "PORTAKAL",
+        "normalizedGridText": "PORTAKAL",
+        "meaning": "Orange",
+        "targetClue": "Turuncu kabuklu C vitamini kaynağı",
+        "exampleSentence": "Sabah taze _____ suyu sıktı.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/poɾtaˈkal/"
+    },
+    {
+        "text": "TUZ",
+        "normalizedGridText": "TUZ",
+        "meaning": "Salt",
+        "targetClue": "Yemeğe tat veren beyaz kristal",
+        "exampleSentence": "Çorbanın _____u tam olmuş.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/tuz/"
+    },
+    {
+        "text": "SEKER",
+        "normalizedGridText": "SEKER",
+        "meaning": "Sugar",
+        "targetClue": "Tatlılık veren madde",
+        "exampleSentence": "Çayıma _____ atmıyorum.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/ʃeˈceɾ/"
+    },
+    {
+        "text": "PASTA",
+        "normalizedGridText": "PASTA",
+        "meaning": "Cake",
+        "targetClue": "Özel günlerde kesilen tatlı",
+        "exampleSentence": "Doğum gününde çikolatalı _____ aldık.",
+        "level": "A1",
+        "category": "Food",
+        "phonetic": "/pasˈta/"
+    },
+    {
+        "text": "ODA",
+        "normalizedGridText": "ODA",
+        "meaning": "Room",
+        "targetClue": "Ev içindeki ayrılmış bölüm",
+        "exampleSentence": "Çalışma _____m pencereye bakıyor.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/oˈda/"
+    },
+    {
+        "text": "KAPI",
+        "normalizedGridText": "KAPI",
+        "meaning": "Door",
+        "targetClue": "Odaya giriş çıkışı sağlayan kanat",
+        "exampleSentence": "İçeri girmeden önce _____yı çaldı.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/kaˈpɯ/"
+    },
+    {
+        "text": "PENCERE",
+        "normalizedGridText": "PENCERE",
+        "meaning": "Window",
+        "targetClue": "Dışarıyı gösteren camlı açıklık",
+        "exampleSentence": "Sabah _____yi açıp hava aldık.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/pendʒeˈɾe/"
+    },
+    {
+        "text": "MASA",
+        "normalizedGridText": "MASA",
+        "meaning": "Table",
+        "targetClue": "Üzerinde çalışılan veya yemek yenilen eşya",
+        "exampleSentence": "Bilgisayar _____nın üstünde duruyor.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/maˈsa/"
+    },
+    {
+        "text": "SANDALYE",
+        "normalizedGridText": "SANDALYE",
+        "meaning": "Chair",
+        "targetClue": "Tek kişilik oturma eşyası",
+        "exampleSentence": "Masaya bir _____ daha çekti.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/sandalˈje/"
+    },
+    {
+        "text": "YATAK",
+        "normalizedGridText": "YATAK",
+        "meaning": "Bed",
+        "targetClue": "Gece uyumak için kullanılan eşya",
+        "exampleSentence": "On bir buçukta _____a girerim.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/jaˈtak/"
+    },
+    {
+        "text": "ANAHTAR",
+        "normalizedGridText": "ANAHTAR",
+        "meaning": "Key",
+        "targetClue": "Kilidi açan metal parça",
+        "exampleSentence": "Ev _____ını cebime koydum.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/anahˈtaɾ/"
+    },
+    {
+        "text": "SAAT",
+        "normalizedGridText": "SAAT",
+        "meaning": "Clock",
+        "targetClue": "Zamanı gösteren araç",
+        "exampleSentence": "Alarm yedide çalacak şekilde _____i kurdum.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/saˈat/"
+    },
+    {
+        "text": "GUN",
+        "normalizedGridText": "GUN",
+        "meaning": "Day",
+        "targetClue": "Yirmi dört saatlik zaman dilimi",
+        "exampleSentence": "Bugün çok verimli bir _____ geçti.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/ɟyn/"
+    },
+    {
+        "text": "HAFTA",
+        "normalizedGridText": "HAFTA",
+        "meaning": "Week",
+        "targetClue": "Yedi günden oluşan süre",
+        "exampleSentence": "Bu _____ sonu kitap okuyacağım.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/hafˈta/"
+    },
+    {
+        "text": "SABAH",
+        "normalizedGridText": "SABAH",
+        "meaning": "Morning",
+        "targetClue": "Günün erken saatleri",
+        "exampleSentence": "_____ erkenden yola çıktım.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/saˈbah/"
+    },
+    {
+        "text": "AKSAM",
+        "normalizedGridText": "AKSAM",
+        "meaning": "Evening",
+        "targetClue": "İş çıkışından geceye uzanan vakit",
+        "exampleSentence": "_____ arkadaşlarla kahveye indik.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/akˈʃam/"
+    },
+    {
+        "text": "KITAP",
+        "normalizedGridText": "KITAP",
+        "meaning": "Book",
+        "targetClue": "Sayfaları olan okuma kaynağı",
+        "exampleSentence": "Hafta sonu tarih _____ı okudum.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/ciˈtap/"
+    },
+    {
+        "text": "KALEM",
+        "normalizedGridText": "KALEM",
+        "meaning": "Pen",
+        "targetClue": "Kağıda yazmak için kullanılan araç",
+        "exampleSentence": "Not almak için mavi _____ seçti.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/kaˈlem/"
+    },
+    {
+        "text": "DEFTER",
+        "normalizedGridText": "DEFTER",
+        "meaning": "Notebook",
+        "targetClue": "Günlük liste yazılan sayfalık",
+        "exampleSentence": "Yapılacakları _____ime yazdım.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/defˈteɾ/"
+    },
+    {
+        "text": "CANTA",
+        "normalizedGridText": "CANTA",
+        "meaning": "Bag",
+        "targetClue": "Eşya taşımaya yarayan gereç",
+        "exampleSentence": "Dizüstü bilgisayarı _____ma aldım.",
+        "level": "A1",
+        "category": "Daily Life",
+        "phonetic": "/tʃanˈta/"
+    },
+    {
+        "text": "YOL",
+        "normalizedGridText": "YOL",
+        "meaning": "Road",
+        "targetClue": "İki yer arasındaki ulaşım hattı",
+        "exampleSentence": "İşe giderken bu _____u kullanırım.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/jol/"
+    },
+    {
+        "text": "ARABA",
+        "normalizedGridText": "ARABA",
+        "meaning": "Car",
+        "targetClue": "Dört tekerlekli kara taşıtı",
+        "exampleSentence": "Her sabah _____mla işe gidiyorum.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/aɾaˈba/"
+    },
+    {
+        "text": "OTOBUS",
+        "normalizedGridText": "OTOBUS",
+        "meaning": "Bus",
+        "targetClue": "Toplu taşıma aracı",
+        "exampleSentence": "Durakta _____ bekledik.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/otoˈbys/"
+    },
+    {
+        "text": "TREN",
+        "normalizedGridText": "TREN",
+        "meaning": "Train",
+        "targetClue": "Raylarda giden uzun taşıt",
+        "exampleSentence": "_____ garına erken vardık.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/tɾen/"
+    },
+    {
+        "text": "UCAK",
+        "normalizedGridText": "UCAK",
+        "meaning": "Airplane",
+        "targetClue": "Havada uçan yolcu aracı",
+        "exampleSentence": "Yurt dışı gezisi için _____ bileti baktı.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/uˈtʃak/"
+    },
+    {
+        "text": "BILET",
+        "normalizedGridText": "BILET",
+        "meaning": "Ticket",
+        "targetClue": "Yolculuk veya etkinlik giriş kartı",
+        "exampleSentence": "_____i telefondan gösterdim.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/biˈlet/"
+    },
+    {
+        "text": "DURAK",
+        "normalizedGridText": "DURAK",
+        "meaning": "Stop",
+        "targetClue": "Araçların yolcu aldığı nokta",
+        "exampleSentence": "Sonraki _____ta ineceğiz.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/duˈɾak/"
+    },
+    {
+        "text": "OTEL",
+        "normalizedGridText": "OTEL",
+        "meaning": "Hotel",
+        "targetClue": "Gezginlerin kaldığı tesis",
+        "exampleSentence": "Merkeze yakın bir _____ ayırttık.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/oˈtel/"
+    },
+    {
+        "text": "HARITA",
+        "normalizedGridText": "HARITA",
+        "meaning": "Map",
+        "targetClue": "Yön ve yer gösteren çizim",
+        "exampleSentence": "Yeni sokakları _____dan inceledik.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/haɾiˈta/"
+    },
+    {
+        "text": "PASAPORT",
+        "normalizedGridText": "PASAPORT",
+        "meaning": "Passport",
+        "targetClue": "Sınır geçiş belgesi",
+        "exampleSentence": "_____umu dosyada saklıyorum.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/pasapoɾt/"
+    },
+    {
+        "text": "SOKAK",
+        "normalizedGridText": "SOKAK",
+        "meaning": "Street",
+        "targetClue": "Evlerin sıralandığı dar yol",
+        "exampleSentence": "Bu _____ akşamları çok sessiz.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/soˈkak/"
+    },
+    {
+        "text": "KOY",
+        "normalizedGridText": "KOY",
+        "meaning": "Village",
+        "targetClue": "Küçük kırsal yerleşim",
+        "exampleSentence": "Yazın sahildeki _____e uğradık.",
+        "level": "A1",
+        "category": "Travel",
+        "phonetic": "/cøj/"
+    },
+    {
+        "text": "IS",
+        "normalizedGridText": "IS",
+        "meaning": "Job",
+        "targetClue": "Düzenli yapılan meslek veya görev",
+        "exampleSentence": "_____e gidiş gelişim yaklaşık yarım saat.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/iʃ/"
+    },
+    {
+        "text": "MUDUR",
+        "normalizedGridText": "MUDUR",
+        "meaning": "Manager",
+        "targetClue": "Birimi yöneten kişi",
+        "exampleSentence": "_____ümüz planı onayladı.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/myˈdyɾ/"
+    },
+    {
+        "text": "EKIP",
+        "normalizedGridText": "EKIP",
+        "meaning": "Team",
+        "targetClue": "Birlikte çalışan grup",
+        "exampleSentence": "_____ öğle yemeğinde bir araya geldi.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/eˈcip/"
+    },
+    {
+        "text": "MASAJ",
+        "normalizedGridText": "MASAJ",
+        "meaning": "Workstation",
+        "targetClue": "Çalışma masasının bulunduğu yer",
+        "exampleSentence": "Kabloları _____ın altında topladım.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/maˈsaʒ/"
+    },
+    {
+        "text": "POSTA",
+        "normalizedGridText": "POSTA",
+        "meaning": "Mail",
+        "targetClue": "Elektronik veya basılı ileti",
+        "exampleSentence": "Sabah ilk _____yı kontrol ettim.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/posˈta/"
+    },
+    {
+        "text": "LISTE",
+        "normalizedGridText": "LISTE",
+        "meaning": "List",
+        "targetClue": "Alt alta sıralanan maddeler",
+        "exampleSentence": "Günlük görev _____mi güncelledim.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/lisˈte/"
+    },
+    {
+        "text": "NOT",
+        "normalizedGridText": "NOT",
+        "meaning": "Note",
+        "targetClue": "Kısa hatırlatma yazısı",
+        "exampleSentence": "Kodun yanına küçük bir _____ düştüm.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/not/"
+    },
+    {
+        "text": "MOLA",
+        "normalizedGridText": "MOLA",
+        "meaning": "Break",
+        "targetClue": "Çalışmaya verilen kısa ara",
+        "exampleSentence": "On dakikalık _____da çay içtik.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/moˈla/"
+    },
+    {
+        "text": "IZIN",
+        "normalizedGridText": "IZIN",
+        "meaning": "Leave",
+        "targetClue": "İşten ayrılma süresi",
+        "exampleSentence": "Yaz için iki hafta _____ ayırdı.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/iˈzin/"
+    },
+    {
+        "text": "SIRKET",
+        "normalizedGridText": "SIRKET",
+        "meaning": "Company",
+        "targetClue": "Kurumsal çalışma yapısı",
+        "exampleSentence": "_____ yeni sürümü test ediyor.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/ʃiɾˈcet/"
+    },
+    {
+        "text": "PROJE",
+        "normalizedGridText": "PROJE",
+        "meaning": "Project",
+        "targetClue": "Hedefli geliştirme çalışması",
+        "exampleSentence": "WordStep _____si hızla ilerliyor.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/pɾoˈʒe/"
+    },
+    {
+        "text": "ODUL",
+        "normalizedGridText": "ODUL",
+        "meaning": "Reward",
+        "targetClue": "Başarıya verilen karşılık",
+        "exampleSentence": "İpucu için küçük bir _____ verdik.",
+        "level": "A1",
+        "category": "Work",
+        "phonetic": "/øˈdyl/"
+    },
+    {
+        "text": "DENIZ",
+        "normalizedGridText": "DENIZ",
+        "meaning": "Sea",
+        "targetClue": "Büyük tuzlu su kütlesi",
+        "exampleSentence": "Sabah _____ kokusu geliyordu.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/deˈniz/"
+    },
+    {
+        "text": "GOL",
+        "normalizedGridText": "GOL",
+        "meaning": "Lake",
+        "targetClue": "Kıyıları kapalı su alanı",
+        "exampleSentence": "_____ kenarında kısa bir mola verdik.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/ɟøl/"
+    },
+    {
+        "text": "NEHIR",
+        "normalizedGridText": "NEHIR",
+        "meaning": "River",
+        "targetClue": "Sürekli akan geniş su yolu",
+        "exampleSentence": "Köprü _____in üzerinden geçiyor.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/neˈhiɾ/"
+    },
+    {
+        "text": "DAG",
+        "normalizedGridText": "DAG",
+        "meaning": "Mountain",
+        "targetClue": "Yüksek doğal kütle",
+        "exampleSentence": "Karlı _____ uzaktan görünüyor.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/daː/"
+    },
+    {
+        "text": "GUNES",
+        "normalizedGridText": "GUNES",
+        "meaning": "Sun",
+        "targetClue": "Gündüz ısı ve ışık veren yıldız",
+        "exampleSentence": "_____ erken doğdu.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/ɟyˈneʃ/"
+    },
+    {
+        "text": "AY",
+        "normalizedGridText": "AY",
+        "meaning": "Moon",
+        "targetClue": "Gece gökyüzünde parlayan gök cismi",
+        "exampleSentence": "_____ bu gece çok parlak.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/aj/"
+    },
+    {
+        "text": "YILDIZ",
+        "normalizedGridText": "YILDIZ",
+        "meaning": "Star",
+        "targetClue": "Gece gökte nokta gibi görünen ışık",
+        "exampleSentence": "Açık havada her _____ seçiliyor.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/jɯlˈdɯz/"
+    },
+    {
+        "text": "YAGMUR",
+        "normalizedGridText": "YAGMUR",
+        "meaning": "Rain",
+        "targetClue": "Buluttan düşen su damlaları",
+        "exampleSentence": "_____ başlayınca şemsiye açtım.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/jaːˈmuɾ/"
+    },
+    {
+        "text": "KAR",
+        "normalizedGridText": "KAR",
+        "meaning": "Snow",
+        "targetClue": "Beyaz ve soğuk yağış türü",
+        "exampleSentence": "Kışın çatılarda _____ birikir.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/kaɾ/"
+    },
+    {
+        "text": "RUZGAR",
+        "normalizedGridText": "RUZGAR",
+        "meaning": "Wind",
+        "targetClue": "Hava akımı",
+        "exampleSentence": "Serin _____ ağaçları salladı.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/ɾyzˈɟaɾ/"
+    },
+    {
+        "text": "CICEK",
+        "normalizedGridText": "CICEK",
+        "meaning": "Flower",
+        "targetClue": "Renkli ve kokulu bitki bölümü",
+        "exampleSentence": "Masaya sarı bir _____ koydu.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/tʃiˈtʃec/"
+    },
+    {
+        "text": "KUS",
+        "normalizedGridText": "KUS",
+        "meaning": "Bird",
+        "targetClue": "Kanatlı hayvan",
+        "exampleSentence": "Sabah pencerenin önünde bir _____ öttü.",
+        "level": "A1",
+        "category": "Nature",
+        "phonetic": "/kuʃ/"
+    },
+    {
+        "text": "BAS",
+        "normalizedGridText": "BAS",
+        "meaning": "Head",
+        "targetClue": "Vücudun üst bölümü",
+        "exampleSentence": "Ekran başında uzun kalınca _____ım ağrır.",
+        "level": "A1",
+        "category": "Health",
+        "phonetic": "/baʃ/"
+    },
+    {
+        "text": "GOZ",
+        "normalizedGridText": "GOZ",
+        "meaning": "Eye",
+        "targetClue": "Görme organı",
+        "exampleSentence": "Uzakları görmek için _____lük takarım.",
+        "level": "A1",
+        "category": "Health",
+        "phonetic": "/ɟøz/"
+    },
+    {
+        "text": "KULAK",
+        "normalizedGridText": "KULAK",
+        "meaning": "Ear",
+        "targetClue": "İşitme organı",
+        "exampleSentence": "Konuşma kulübünde dikkatle _____ verdim.",
+        "level": "A1",
+        "category": "Health",
+        "phonetic": "/kuˈlak/"
+    },
+    {
+        "text": "EL",
+        "normalizedGridText": "EL",
+        "meaning": "Hand",
+        "targetClue": "Tutma ve yazma organı",
+        "exampleSentence": "İşe girmeden önce _____lerimi yıkadım.",
+        "level": "A1",
+        "category": "Health",
+        "phonetic": "/el/"
+    },
+    {
+        "text": "AYAK",
+        "normalizedGridText": "AYAK",
+        "meaning": "Foot",
+        "targetClue": "Yürüme organı",
+        "exampleSentence": "Uzun yürüyüşten sonra _____larım dinlendi.",
+        "level": "A1",
+        "category": "Health",
+        "phonetic": "/aˈjak/"
+    },
+    {
+        "text": "DIS",
+        "normalizedGridText": "DIS",
+        "meaning": "Tooth",
+        "targetClue": "Çiğneme organı",
+        "exampleSentence": "Yatmadan önce _____lerimi fırçalarım.",
+        "level": "A1",
+        "category": "Health",
+        "phonetic": "/diʃ/"
+    },
+    {
+        "text": "UYKU",
+        "normalizedGridText": "UYKU",
+        "meaning": "Sleep",
+        "targetClue": "Gece dinlenme hali",
+        "exampleSentence": "Düzenli _____ enerji verir.",
+        "level": "A1",
+        "category": "Health",
+        "phonetic": "/ujˈku/"
+    },
+    {
+        "text": "DOKTOR",
+        "normalizedGridText": "DOKTOR",
+        "meaning": "Doctor",
+        "targetClue": "Sağlık kontrolü yapan uzman",
+        "exampleSentence": "_____ yıllık kontrolü önerdi.",
+        "level": "A1",
+        "category": "Health",
+        "phonetic": "/dokˈtoɾ/"
+    },
+    {
+        "text": "TELEFON",
+        "normalizedGridText": "TELEFON",
+        "meaning": "Phone",
+        "targetClue": "Arama ve mesaj cihazı",
+        "exampleSentence": "_____un pili bitmek üzere.",
+        "level": "A1",
+        "category": "Technology",
+        "phonetic": "/teleˈfon/"
+    },
+    {
+        "text": "EKRAN",
+        "normalizedGridText": "EKRAN",
+        "meaning": "Screen",
+        "targetClue": "Görüntü gösteren yüzey",
+        "exampleSentence": "Mobil _____ dokunuşa anında yanıt verir.",
+        "level": "A1",
+        "category": "Technology",
+        "phonetic": "/ecˈɾan/"
+    },
+    {
+        "text": "KLAVYE",
+        "normalizedGridText": "KLAVYE",
+        "meaning": "Keyboard",
+        "targetClue": "Harf tuşlarının bulunduğu panel",
+        "exampleSentence": "Türkçe _____ düzeni açık.",
+        "level": "A1",
+        "category": "Technology",
+        "phonetic": "/klavˈje/"
+    },
+    {
+        "text": "FARE",
+        "normalizedGridText": "FARE",
+        "meaning": "Mouse",
+        "targetClue": "İmleci hareket ettiren aygıt",
+        "exampleSentence": "Kablosuz _____ masada duruyor.",
+        "level": "A1",
+        "category": "Technology",
+        "phonetic": "/faˈɾe/"
+    },
+    {
+        "text": "SIFRE",
+        "normalizedGridText": "SIFRE",
+        "meaning": "Password",
+        "targetClue": "Hesaba giriş kodu",
+        "exampleSentence": "Yeni _____yi güvenli yere kaydettim.",
+        "level": "A1",
+        "category": "Technology",
+        "phonetic": "/ʃifˈɾe/"
+    },
+    {
+        "text": "MESAJ",
+        "normalizedGridText": "MESAJ",
+        "meaning": "Message",
+        "targetClue": "Kısa yazılı bildirim",
+        "exampleSentence": "Arkadaştan gelen _____ı okudum.",
+        "level": "A1",
+        "category": "Technology",
+        "phonetic": "/meˈsaʒ/"
+    },
+    {
+        "text": "AG",
+        "normalizedGridText": "AG",
+        "meaning": "Network",
+        "targetClue": "Cihazları birbirine bağlayan yapı",
+        "exampleSentence": "Evdeki _____ bağlantısı kararlı.",
+        "level": "A1",
+        "category": "Technology",
+        "phonetic": "/aː/"
+    },
+    {
+        "text": "SES",
+        "normalizedGridText": "SES",
+        "meaning": "Sound",
+        "targetClue": "Kulakla duyulan titreşim",
+        "exampleSentence": "Oyun _____ini biraz kıstım.",
+        "level": "A1",
+        "category": "Technology",
+        "phonetic": "/ses/"
+    },
+    {
+        "text": "MUTLULUK",
+        "normalizedGridText": "MUTLULUK",
+        "meaning": "Happiness",
+        "targetClue": "İçten gelen hoşnutluk hali",
+        "exampleSentence": "Küçük başarılar _____ verir.",
+        "level": "A1",
+        "category": "Emotion",
+        "phonetic": "/mutluˈluk/"
+    },
+    {
+        "text": "SEVGI",
+        "normalizedGridText": "SEVGI",
+        "meaning": "Love",
+        "targetClue": "Derin yakınlık duygusu",
+        "exampleSentence": "Aile _____si her zaman destek olur.",
+        "level": "A1",
+        "category": "Emotion",
+        "phonetic": "/sevˈɟi/"
+    },
+    {
+        "text": "KORKU",
+        "normalizedGridText": "KORKU",
+        "meaning": "Fear",
+        "targetClue": "Tehlike karşısında hissedilen çekince",
+        "exampleSentence": "İlk konuşmada hafif bir _____ normaldir.",
+        "level": "A1",
+        "category": "Emotion",
+        "phonetic": "/koɾˈku/"
+    },
+    {
+        "text": "UMUT",
+        "normalizedGridText": "UMUT",
+        "meaning": "Hope",
+        "targetClue": "İyi bir sonuca dair beklenti",
+        "exampleSentence": "Yeni yıl için güçlü bir _____ var.",
+        "level": "A1",
+        "category": "Emotion",
+        "phonetic": "/uˈmut/"
+    },
+    {
+        "text": "MERAK",
+        "normalizedGridText": "MERAK",
+        "meaning": "Curiosity",
+        "targetClue": "Yeni şeyler öğrenme isteği",
+        "exampleSentence": "Farklı diller _____ımı artırıyor.",
+        "level": "A1",
+        "category": "Emotion",
+        "phonetic": "/meˈɾak/"
+    },
+    {
+        "text": "HUZUR",
+        "normalizedGridText": "HUZUR",
+        "meaning": "Peace",
+        "targetClue": "Sessiz ve sakin iç hali",
+        "exampleSentence": "Akşam yürüyüşü _____ getirir.",
+        "level": "A1",
+        "category": "Emotion",
+        "phonetic": "/huˈzuɾ/"
+    },
+    {
+        "text": "SASKINLIK",
+        "normalizedGridText": "SASKINLIK",
+        "meaning": "Surprise",
+        "targetClue": "Beklenmedik durum karşısındaki tepki",
+        "exampleSentence": "Bu hızlı sonuç _____ yarattı.",
+        "level": "A1",
+        "category": "Emotion",
+        "phonetic": "/ʃaʃkɯnˈlɯk/"
+    },
+    {
+        "text": "GUVEN",
+        "normalizedGridText": "GUVEN",
+        "meaning": "Trust",
+        "targetClue": "Karşılıklı sağlam inanç",
+        "exampleSentence": "Ekip içindeki _____ işi kolaylaştırır.",
+        "level": "A1",
+        "category": "Emotion",
+        "phonetic": "/ɟyˈven/"
+    },
+    {
+        "text": "KAHVALTI",
+        "normalizedGridText": "KAHVALTI",
+        "meaning": "Breakfast",
+        "targetClue": "İşe gitmeden önce günün ilk öğünü",
+        "exampleSentence": "Sekizde birlikte _____ yaparız.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/kahvalˈtɯ/"
+    },
+    {
+        "text": "SEBZE",
+        "normalizedGridText": "SEBZE",
+        "meaning": "Vegetable",
+        "targetClue": "Havuç veya biber gibi bitkisel besin",
+        "exampleSentence": "Pazardan taze _____ aldık.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/sebˈze/"
+    },
+    {
+        "text": "MEYVE",
+        "normalizedGridText": "MEYVE",
+        "meaning": "Fruit",
+        "targetClue": "Armut veya üzüm gibi tatlı ürün",
+        "exampleSentence": "Öğleden sonra çocuklara _____ yedirdik.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/mejˈve/"
+    },
+    {
+        "text": "MAKARNA",
+        "normalizedGridText": "MAKARNA",
+        "meaning": "Pasta",
+        "targetClue": "Sosla servis edilen haşlanmış hamur",
+        "exampleSentence": "Bugün _____yı domates sosuyla yaptım.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/makaɾˈna/"
+    },
+    {
+        "text": "TARIF",
+        "normalizedGridText": "TARIF",
+        "meaning": "Recipe",
+        "targetClue": "Bir yemeği hazırlamak için adım ve ölçüler",
+        "exampleSentence": "Bu kekin _____i sende var mı?",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/taˈɾif/"
+    },
+    {
+        "text": "BAHARAT",
+        "normalizedGridText": "BAHARAT",
+        "meaning": "Spice",
+        "targetClue": "Yemeğe aroma veya acılık katan malzeme",
+        "exampleSentence": "Bu _____ pilava çok yakışıyor.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/bahaˈɾat/"
+    },
+    {
+        "text": "KASE",
+        "normalizedGridText": "KASE",
+        "meaning": "Bowl",
+        "targetClue": "Çorba veya gevrek için derin kap",
+        "exampleSentence": "Masanın üstüne üç _____ koy.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/caˈse/"
+    },
+    {
+        "text": "TATLI",
+        "normalizedGridText": "TATLI",
+        "meaning": "Dessert",
+        "targetClue": "Yemeğin sonunda sunulan şekerli tabak",
+        "exampleSentence": "_____ olarak künefe seçtik.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/tatˈlɯ/"
+    },
+    {
+        "text": "ICECEK",
+        "normalizedGridText": "ICECEK",
+        "meaning": "Drink",
+        "targetClue": "Kafede sipariş edilen sıvı",
+        "exampleSentence": "Ne _____ istersin?",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/itʃeˈdʒec/"
+    },
+    {
+        "text": "TEREYAGI",
+        "normalizedGridText": "TEREYAGI",
+        "meaning": "Butter",
+        "targetClue": "Kahvaltılık süt yağı",
+        "exampleSentence": "Sıcak ekmeğe _____ sürdüm.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/teɾejaˈɯ/"
+    },
+    {
+        "text": "RECEL",
+        "normalizedGridText": "RECEL",
+        "meaning": "Jam",
+        "targetClue": "Meyve ve şekerle kaynatılan kahvaltılık",
+        "exampleSentence": "Sabahları vişne _____i severim.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/ɾeˈdʒel/"
+    },
+    {
+        "text": "IZGARA",
+        "normalizedGridText": "IZGARA",
+        "meaning": "Grill",
+        "targetClue": "Ateş üzerinde pişirme yöntemi",
+        "exampleSentence": "Hafta sonu _____ et yaptık.",
+        "level": "A2",
+        "category": "Food",
+        "phonetic": "/ɯzɡaˈɾa/"
+    },
+    {
+        "text": "RUTIN",
+        "normalizedGridText": "RUTIN",
+        "meaning": "Routine",
+        "targetClue": "Günlerin alışıldık akışı",
+        "exampleSentence": "Spor yoğun _____ime iyi geliyor.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/ɾuˈtin/"
+    },
+    {
+        "text": "ALISKANLIK",
+        "normalizedGridText": "ALISKANLIK",
+        "meaning": "Habit",
+        "targetClue": "Neredeyse düşünmeden tekrarlanan davranış",
+        "exampleSentence": "Sabah yürüyüşü güzel bir _____.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/alɯʃkanˈlɯk/"
+    },
+    {
+        "text": "RANDEVU",
+        "normalizedGridText": "RANDEVU",
+        "meaning": "Appointment",
+        "targetClue": "Buluşmak için belirlenen saat",
+        "exampleSentence": "Onda bir _____m var.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/ɾandeˈvu/"
+    },
+    {
+        "text": "TOPLAMAK",
+        "normalizedGridText": "TOPLAMAK",
+        "meaning": "Tidy up",
+        "targetClue": "Eşyaları yeniden yerine koymak",
+        "exampleSentence": "Cumartesi evi _____ gerekiyor.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/toplaˈmak/"
+    },
+    {
+        "text": "YIKAMAK",
+        "normalizedGridText": "YIKAMAK",
+        "meaning": "Wash",
+        "targetClue": "Çamaşırları suyla temizlemek",
+        "exampleSentence": "Bugün çamaşırları _____ lazım.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/jɯkaˈmak/"
+    },
+    {
+        "text": "KIRA",
+        "normalizedGridText": "KIRA",
+        "meaning": "Rent",
+        "targetClue": "Konut için aylık ödeme",
+        "exampleSentence": "_____ gelecek yıl artıyor.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/ciˈɾa/"
+    },
+    {
+        "text": "KOMSU",
+        "normalizedGridText": "KOMSU",
+        "meaning": "Neighbor",
+        "targetClue": "Hemen yanda oturan kişi",
+        "exampleSentence": "_____muz bitkileri suluyor.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/komˈʃu/"
+    },
+    {
+        "text": "DOLAP",
+        "normalizedGridText": "DOLAP",
+        "meaning": "Wardrobe",
+        "targetClue": "Giysiler için geniş mobilya",
+        "exampleSentence": "Kabanlar _____ta duruyor.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/doˈlap/"
+    },
+    {
+        "text": "KANEPE",
+        "normalizedGridText": "KANEPE",
+        "meaning": "Sofa",
+        "targetClue": "Salonun rahat oturma alanı",
+        "exampleSentence": "Akşamları _____de kitap okuruz.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/kaneˈpe/"
+    },
+    {
+        "text": "BALKON",
+        "normalizedGridText": "BALKON",
+        "meaning": "Balcony",
+        "targetClue": "Sokağa bakan dış mekan",
+        "exampleSentence": "Yazın _____da bir şeyler içeriz.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/balˈkon/"
+    },
+    {
+        "text": "DAKIK",
+        "normalizedGridText": "DAKIK",
+        "meaning": "Punctual",
+        "targetClue": "Kararlaştırılan saatte hazır olan",
+        "exampleSentence": "Derse her zaman _____ gelir.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/daˈcik/"
+    },
+    {
+        "text": "BOSZAMAN",
+        "normalizedGridText": "BOSZAMAN",
+        "meaning": "Free time",
+        "targetClue": "İş ve ders dışındaki saatler",
+        "exampleSentence": "_____ımda gitar çalıyorum.",
+        "level": "A2",
+        "category": "Daily Life",
+        "phonetic": "/boʃzaˈman/"
+    },
+    {
+        "text": "GEZI",
+        "normalizedGridText": "GEZI",
+        "meaning": "Excursion",
+        "targetClue": "Günübirlik kısa çıkış",
+        "exampleSentence": "Yaylaya bir _____ düzenledik.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/ɟeˈzi/"
+    },
+    {
+        "text": "BAGAJ",
+        "normalizedGridText": "BAGAJ",
+        "meaning": "Luggage",
+        "targetClue": "Yola çıkarken alınan valiz ve çantalar",
+        "exampleSentence": "_____ımız kapıda bekliyor.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/baˈɡaʒ/"
+    },
+    {
+        "text": "BAVUL",
+        "normalizedGridText": "BAVUL",
+        "meaning": "Suitcase",
+        "targetClue": "Giysiler için sert taşıma çantası",
+        "exampleSentence": "Tatil için _____ hazırlıyorum.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/baˈvul/"
+    },
+    {
+        "text": "PERON",
+        "normalizedGridText": "PERON",
+        "meaning": "Platform",
+        "targetClue": "Trenin durduğu ray kenarı",
+        "exampleSentence": "Tren beşinci _____dan kalkıyor.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/peˈɾon/"
+    },
+    {
+        "text": "GECIKME",
+        "normalizedGridText": "GECIKME",
+        "meaning": "Delay",
+        "targetClue": "Beklenen saatten sonra varma",
+        "exampleSentence": "Bugün trende on dakika _____ var.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/ɟedʒikˈme/"
+    },
+    {
+        "text": "AKTARMA",
+        "normalizedGridText": "AKTARMA",
+        "meaning": "Transfer",
+        "targetClue": "Bir araçtan diğerine hızlı geçiş",
+        "exampleSentence": "Ankara'da kısa bir _____ yapacağız.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/aktaɾˈma/"
+    },
+    {
+        "text": "KONAKLAMA",
+        "normalizedGridText": "KONAKLAMA",
+        "meaning": "Accommodation",
+        "targetClue": "Gecelemek için oda veya ev",
+        "exampleSentence": "Uygun fiyatlı bir _____ arıyoruz.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/konaklaˈma/"
+    },
+    {
+        "text": "ANIT",
+        "normalizedGridText": "ANIT",
+        "meaning": "Monument",
+        "targetClue": "Ziyaret edilen tarihi yapı",
+        "exampleSentence": "Bu kule şehrin ana _____ı.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/aˈnɯt/"
+    },
+    {
+        "text": "YURTDISI",
+        "normalizedGridText": "YURTDISI",
+        "meaning": "Abroad",
+        "targetClue": "Kendi ülkesinin dışındaki yer",
+        "exampleSentence": "Bir yıl _____nda çalışacak.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/juɾtdɯˈʃɯ/"
+    },
+    {
+        "text": "SINIR",
+        "normalizedGridText": "SINIR",
+        "meaning": "Border",
+        "targetClue": "Ülkeler arasındaki ayrım hattı",
+        "exampleSentence": "_____da pasaportları gösterdik.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/sɯˈnɯɾ/"
+    },
+    {
+        "text": "VARIS",
+        "normalizedGridText": "VARIS",
+        "meaning": "Arrival",
+        "targetClue": "Hedefe ulaşılan an",
+        "exampleSentence": "_____ saati on dört olarak görünüyor.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/vaˈɾɯʃ/"
+    },
+    {
+        "text": "KAVSAK",
+        "normalizedGridText": "KAVSAK",
+        "meaning": "Junction",
+        "targetClue": "Yolların kesiştiği nokta",
+        "exampleSentence": "_____ta sağa dönün.",
+        "level": "A2",
+        "category": "Travel",
+        "phonetic": "/kavˈʃak/"
+    },
+    {
+        "text": "BASVURU",
+        "normalizedGridText": "BASVURU",
+        "meaning": "Application",
+        "targetClue": "Bir pozisyon için gönderilen talep",
+        "exampleSentence": "_____yu e-posta ile yolladım.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/baʃvuˈɾu/"
+    },
+    {
+        "text": "MESLEKTAS",
+        "normalizedGridText": "MESLEKTAS",
+        "meaning": "Colleague",
+        "targetClue": "Aynı kurumda çalışan kişi",
+        "exampleSentence": "_____ım sorularda bana yardım eder.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/meslecˈtaʃ/"
+    },
+    {
+        "text": "MAAS",
+        "normalizedGridText": "MAAS",
+        "meaning": "Salary",
+        "targetClue": "Çalışma karşılığı aylık ücret",
+        "exampleSentence": "_____ ay sonunda yatıyor.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/maˈaʃ/"
+    },
+    {
+        "text": "SOZLESME",
+        "normalizedGridText": "SOZLESME",
+        "meaning": "Contract",
+        "targetClue": "İşe dair yazılı anlaşma",
+        "exampleSentence": "İmzalamadan önce _____yi oku.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/søzleʃˈme/"
+    },
+    {
+        "text": "GOREV",
+        "normalizedGridText": "GOREV",
+        "meaning": "Task",
+        "targetClue": "Proje içindeki somut iş",
+        "exampleSentence": "Bugün yeni bir _____i kapattım.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/ɟøˈɾev/"
+    },
+    {
+        "text": "DINLENME",
+        "normalizedGridText": "DINLENME",
+        "meaning": "Rest",
+        "targetClue": "Güç toplamak için kısa ara",
+        "exampleSentence": "_____ sırasında kahve içtik.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/dinlenˈme/"
+    },
+    {
+        "text": "MUSTERI",
+        "normalizedGridText": "MUSTERI",
+        "meaning": "Client",
+        "targetClue": "Ürün veya hizmet alan kişi",
+        "exampleSentence": "_____ telefonda bekliyor.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/myʃteˈɾi/"
+    },
+    {
+        "text": "FATURA",
+        "normalizedGridText": "FATURA",
+        "meaning": "Invoice",
+        "targetClue": "Ödenecek tutarı gösteren belge",
+        "exampleSentence": "_____yı çevrimiçi ödedim.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/fatuˈɾa/"
+    },
+    {
+        "text": "BASARI",
+        "normalizedGridText": "BASARI",
+        "meaning": "Success",
+        "targetClue": "Emek sonrası olumlu sonuç",
+        "exampleSentence": "Sınavda bol _____!",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/baʃaˈɾɯ/"
+    },
+    {
+        "text": "TOPLANTI",
+        "normalizedGridText": "TOPLANTIWK",
+        "meaning": "Meeting",
+        "targetClue": "Ekiple yapılan planlı görüşme",
+        "exampleSentence": "Haftalık _____ on birde.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/toplanˈtɯ/"
+    },
+    {
+        "text": "RAPOR",
+        "normalizedGridText": "RAPOR",
+        "meaning": "Report",
+        "targetClue": "Durumu özetleyen belge",
+        "exampleSentence": "Akşam _____u teslim ettim.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/ɾaˈpoɾ/"
+    },
+    {
+        "text": "EGITIM",
+        "normalizedGridText": "EGITIM",
+        "meaning": "Training",
+        "targetClue": "Beceri kazandıran program",
+        "exampleSentence": "Ekip yeni bir _____ aldı.",
+        "level": "A2",
+        "category": "Work",
+        "phonetic": "/eɟiˈtim/"
+    },
+    {
+        "text": "ORMAN",
+        "normalizedGridText": "ORMAN",
+        "meaning": "Forest",
+        "targetClue": "Ağaçlarla kaplı geniş alan",
+        "exampleSentence": "Pazar günü _____da yürüdük.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/oɾˈman/"
+    },
+    {
+        "text": "TEPE",
+        "normalizedGridText": "TEPE",
+        "meaning": "Hill",
+        "targetClue": "Çevreye göre yüksek nokta",
+        "exampleSentence": "_____den şehir görünüyor.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/teˈpe/"
+    },
+    {
+        "text": "HAVA",
+        "normalizedGridText": "HAVA",
+        "meaning": "Weather",
+        "targetClue": "Sıcaklık, yağmur ve rüzgar durumu",
+        "exampleSentence": "Bugün _____ ılık.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/haˈva/"
+    },
+    {
+        "text": "ADA",
+        "normalizedGridText": "ADA",
+        "meaning": "Island",
+        "targetClue": "Dört yanı suyla çevrili kara",
+        "exampleSentence": "_____ya vapurla geçtik.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/aˈda/"
+    },
+    {
+        "text": "VADI",
+        "normalizedGridText": "VADI",
+        "meaning": "Valley",
+        "targetClue": "İki dağ arasındaki çukur alan",
+        "exampleSentence": "_____nin ortasından dere akıyor.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/vaˈdi/"
+    },
+    {
+        "text": "YAPRAK",
+        "normalizedGridText": "YAPRAK",
+        "meaning": "Leaf",
+        "targetClue": "Dalın yeşil veya sarı parçası",
+        "exampleSentence": "Sonbaharda her _____ düşer.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/japˈɾak/"
+    },
+    {
+        "text": "CIMEN",
+        "normalizedGridText": "CIMEN",
+        "meaning": "Grass",
+        "targetClue": "Parktaki yeşil örtü",
+        "exampleSentence": "Taze _____in üzerine oturduk.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/tʃiˈmen/"
+    },
+    {
+        "text": "TAS",
+        "normalizedGridText": "TAS",
+        "meaning": "Stone",
+        "targetClue": "Kıyıdaki sert parça",
+        "exampleSentence": "Suya küçük bir _____ attı.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/taʃ/"
+    },
+    {
+        "text": "FIRTINA",
+        "normalizedGridText": "FIRTINA",
+        "meaning": "Storm",
+        "targetClue": "Sağanaklı sert rüzgar",
+        "exampleSentence": "_____ dalları eğdi.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/fɯɾtɯˈna/"
+    },
+    {
+        "text": "GOKYUZU",
+        "normalizedGridText": "GOKYUZU",
+        "meaning": "Sky",
+        "targetClue": "Şehrin üzerindeki mavi boşluk",
+        "exampleSentence": "Bugün _____ masmavi.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/ɟøcjyˈzy/"
+    },
+    {
+        "text": "HAYVAN",
+        "normalizedGridText": "HAYVAN",
+        "meaning": "Animal",
+        "targetClue": "Köpek veya kuş gibi canlı",
+        "exampleSentence": "Her _____ suya ihtiyaç duyar.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/hajˈvan/"
+    },
+    {
+        "text": "KIYI",
+        "normalizedGridText": "KIYI",
+        "meaning": "Shore",
+        "targetClue": "Denizin karayla birleştiği yer",
+        "exampleSentence": "_____ boyunca yürüdük.",
+        "level": "A2",
+        "category": "Nature",
+        "phonetic": "/kɯˈjɯ/"
+    },
+    {
+        "text": "SAGLIK",
+        "normalizedGridText": "SAGLIK",
+        "meaning": "Health",
+        "targetClue": "Bedensel iyilik hali",
+        "exampleSentence": "Uyku _____ için önemli.",
+        "level": "A2",
+        "category": "Health",
+        "phonetic": "/saˈlɯk/"
+    },
+    {
+        "text": "ECZANE",
+        "normalizedGridText": "ECZANE",
+        "meaning": "Pharmacy",
+        "targetClue": "İlaç satılan yer",
+        "exampleSentence": "Damlaları _____den aldım.",
+        "level": "A2",
+        "category": "Health",
+        "phonetic": "/edʒaˈne/"
+    },
+    {
+        "text": "ILAC",
+        "normalizedGridText": "ILAC",
+        "meaning": "Medicine",
+        "targetClue": "Reçeteli hap veya şurup",
+        "exampleSentence": "Bu _____ı yemekten sonra iç.",
+        "level": "A2",
+        "category": "Health",
+        "phonetic": "/iˈlatʃ/"
+    },
+    {
+        "text": "ATES",
+        "normalizedGridText": "ATES",
+        "meaning": "Fever",
+        "targetClue": "Grip sırasında yükselen vücut ısısı",
+        "exampleSentence": "Çocuğun hafif _____i var.",
+        "level": "A2",
+        "category": "Health",
+        "phonetic": "/aˈteʃ/"
+    },
+    {
+        "text": "OKSURUK",
+        "normalizedGridText": "OKSURUK",
+        "meaning": "Cough",
+        "targetClue": "Kışın boğazdaki tahriş tepkisi",
+        "exampleSentence": "Bitki çayı _____ü yatıştırır.",
+        "level": "A2",
+        "category": "Health",
+        "phonetic": "/øksyˈɾyk/"
+    },
+    {
+        "text": "SPOR",
+        "normalizedGridText": "SPOR",
+        "meaning": "Sport",
+        "targetClue": "Koşma veya yüzme gibi etkinlik",
+        "exampleSentence": "Haftada üç gün _____ yapıyorum.",
+        "level": "A2",
+        "category": "Health",
+        "phonetic": "/spoɾ/"
+    },
+    {
+        "text": "SIRT",
+        "normalizedGridText": "SIRT",
+        "meaning": "Back",
+        "targetClue": "Gövdenin arka kısmı",
+        "exampleSentence": "Uzun oturunca _____ ağrır.",
+        "level": "A2",
+        "category": "Health",
+        "phonetic": "/sɯɾt/"
+    },
+    {
+        "text": "DINLENMEK",
+        "normalizedGridText": "DINLENMEK",
+        "meaning": "Recover",
+        "targetClue": "Yoğun günlerden sonra ara vermek",
+        "exampleSentence": "Hafta sonu biraz _____ lazım.",
+        "level": "A2",
+        "category": "Health",
+        "phonetic": "/dinlenˈmec/"
+    },
+    {
+        "text": "BILGISAYAR",
+        "normalizedGridText": "BILGISAYAR",
+        "meaning": "Computer",
+        "targetClue": "Kod ve belge yazılan cihaz",
+        "exampleSentence": "_____ımda çalışıyorum.",
+        "level": "A2",
+        "category": "Technology",
+        "phonetic": "/bilɟisaˈjaɾ/"
+    },
+    {
+        "text": "TUS",
+        "normalizedGridText": "TUS",
+        "meaning": "Keycap",
+        "targetClue": "Klavyedeki basılabilir parça",
+        "exampleSentence": "Bu klavyede bir _____ eksik.",
+        "level": "A2",
+        "category": "Technology",
+        "phonetic": "/tuʃ/"
+    },
+    {
+        "text": "DOSYA",
+        "normalizedGridText": "DOSYA",
+        "meaning": "File",
+        "targetClue": "Klasörde tutulan belge",
+        "exampleSentence": "_____yı JSON formatında kaydet.",
+        "level": "A2",
+        "category": "Technology",
+        "phonetic": "/dosˈja/"
+    },
+    {
+        "text": "KLASOR",
+        "normalizedGridText": "KLASOR",
+        "meaning": "Folder",
+        "targetClue": "Dosyaları gruplayan yapı",
+        "exampleSentence": "Seed verileri ayrı _____de.",
+        "level": "A2",
+        "category": "Technology",
+        "phonetic": "/klaˈsøɾ/"
+    },
+    {
+        "text": "GUNCELLEME",
+        "normalizedGridText": "GUNCELLEME",
+        "meaning": "Update",
+        "targetClue": "Uygulamanın yeni sürümü",
+        "exampleSentence": "_____ bu hatayı düzeltiyor.",
+        "level": "A2",
+        "category": "Technology",
+        "phonetic": "/ɟyndʒelleˈme/"
+    },
+    {
+        "text": "BAGLANTI",
+        "normalizedGridText": "BAGLANTI",
+        "meaning": "Connection",
+        "targetClue": "Ağ veya sunucu erişimi",
+        "exampleSentence": "Kafedeki _____ şifresi nedir?",
+        "level": "A2",
+        "category": "Technology",
+        "phonetic": "/baːlanˈtɯ/"
+    },
+    {
+        "text": "BILDIRIM",
+        "normalizedGridText": "BILDIRIM",
+        "meaning": "Notification",
+        "targetClue": "Ekranda beliren kısa uyarı",
+        "exampleSentence": "Yeni bir _____ geldi.",
+        "level": "A2",
+        "category": "Technology",
+        "phonetic": "/bildiˈɾim/"
+    },
+    {
+        "text": "TARAYICI",
+        "normalizedGridText": "TARAYICI",
+        "meaning": "Browser",
+        "targetClue": "Web sitelerini açan yazılım",
+        "exampleSentence": "Sayfayı başka bir _____da dene.",
+        "level": "A2",
+        "category": "Technology",
+        "phonetic": "/taɾajɯˈdʒɯ/"
+    },
+    {
+        "text": "SEVINC",
+        "normalizedGridText": "SEVINC",
+        "meaning": "Joy",
+        "targetClue": "Başarı sonrası canlı duygu",
+        "exampleSentence": "Bu hediye büyük _____ verdi.",
+        "level": "A2",
+        "category": "Emotion",
+        "phonetic": "/seˈvindʒ/"
+    },
+    {
+        "text": "KIZGINLIK",
+        "normalizedGridText": "KIZGINLIK",
+        "meaning": "Annoyance",
+        "targetClue": "Hata yüzünden oluşan gerginlik",
+        "exampleSentence": "Sıradan sonra biraz _____ kaldı.",
+        "level": "A2",
+        "category": "Emotion",
+        "phonetic": "/kɯzɡɯnˈlɯk/"
+    },
+    {
+        "text": "SABIR",
+        "normalizedGridText": "SABIR",
+        "meaning": "Patience",
+        "targetClue": "Yanıt beklerken soğukkanlılık",
+        "exampleSentence": "Öğrenmek _____ ister.",
+        "level": "A2",
+        "category": "Emotion",
+        "phonetic": "/saˈbɯɾ/"
+    },
+    {
+        "text": "CESARET",
+        "normalizedGridText": "CESARET",
+        "meaning": "Courage",
+        "targetClue": "Yeni bir adım atma gücü",
+        "exampleSentence": "Canlı konuşmak _____ ister.",
+        "level": "A2",
+        "category": "Emotion",
+        "phonetic": "/dʒesaˈɾet/"
+    },
+    {
+        "text": "GURUR",
+        "normalizedGridText": "GURUR",
+        "meaning": "Pride",
+        "targetClue": "Kendi emeğinden duyulan memnuniyet",
+        "exampleSentence": "Uygulama için _____ duyuyor.",
+        "level": "A2",
+        "category": "Emotion",
+        "phonetic": "/ɡuˈɾuɾ/"
+    },
+    {
+        "text": "ENDISE",
+        "normalizedGridText": "ENDISE",
+        "meaning": "Worry",
+        "targetClue": "Olası aksiliklere dair düşünce",
+        "exampleSentence": "Bu konuda _____ etme.",
+        "level": "A2",
+        "category": "Emotion",
+        "phonetic": "/endiˈʃe/"
+    },
+    {
+        "text": "MINNET",
+        "normalizedGridText": "MINNET",
+        "meaning": "Gratitude",
+        "targetClue": "Alınan yardıma karşı duyulan teşekkür",
+        "exampleSentence": "Öneriler için _____tarım.",
+        "level": "A2",
+        "category": "Emotion",
+        "phonetic": "/minˈnet/"
+    },
+    {
+        "text": "MERAK",
+        "normalizedGridText": "MERAKA2",
+        "meaning": "Curiosity",
+        "targetClue": "Başka dilleri keşfetme isteği",
+        "exampleSentence": "_____ büyümeyi destekler.",
+        "level": "A2",
+        "category": "Emotion",
+        "phonetic": "/meˈɾak/"
+    },
+    {
+        "text": "LEZZET",
+        "normalizedGridText": "LEZZET",
+        "meaning": "Flavor",
+        "targetClue": "Bir yemeğin damakta bıraktığı tat",
+        "exampleSentence": "Bu baharat et suyunun _____ini artırır.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/lezˈzet/"
+    },
+    {
+        "text": "TERBIYE",
+        "normalizedGridText": "TERBIYE",
+        "meaning": "Seasoning",
+        "targetClue": "Tuz, yağ veya otlarla tatlandırma",
+        "exampleSentence": "Salatayı servis etmeden önce _____ etmek gerekir.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/teɾbiˈje/"
+    },
+    {
+        "text": "PISIRMEK",
+        "normalizedGridText": "PISIRMEK",
+        "meaning": "Simmer",
+        "targetClue": "Yiyecekleri kısık ateşte hazırlamak",
+        "exampleSentence": "Sosun bir saat boyunca _____i gerekiyor.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/piʃiɾˈmec/"
+    },
+    {
+        "text": "HAMURISI",
+        "normalizedGridText": "HAMURISI",
+        "meaning": "Pastry",
+        "targetClue": "Fırından çıkan tatlı unlu mamul",
+        "exampleSentence": "Çilekli bir _____ seçtik.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/hamuɾɯˈsɯ/"
+    },
+    {
+        "text": "HASAT",
+        "normalizedGridText": "HASAT",
+        "meaning": "Harvest",
+        "targetClue": "Mevsimlik tarım toplama dönemi",
+        "exampleSentence": "Zeytin _____ı bu yıl bereketliydi.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/haˈsat/"
+    },
+    {
+        "text": "UN",
+        "normalizedGridText": "UN",
+        "meaning": "Flour",
+        "targetClue": "Ekmek ve makarna için buğday tozu",
+        "exampleSentence": "_____u geniş bir kaba dökün.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/un/"
+    },
+    {
+        "text": "MAYA",
+        "normalizedGridText": "MAYA",
+        "meaning": "Yeast",
+        "targetClue": "Hamuru kabartan doğal madde",
+        "exampleSentence": "_____ ekmeğin yükselmesine yardım eder.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/maˈja/"
+    },
+    {
+        "text": "MARINE",
+        "normalizedGridText": "MARINE",
+        "meaning": "Marinade",
+        "targetClue": "Eti yumuşatan aromatik sıvı",
+        "exampleSentence": "Tavuk _____ içinde dinleniyor.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/maˈɾine/"
+    },
+    {
+        "text": "GEREC",
+        "normalizedGridText": "GEREC",
+        "meaning": "Utensil",
+        "targetClue": "Çırpıcı veya kepçe gibi mutfak aleti",
+        "exampleSentence": "Her _____i çekmecede tutun.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/ɟeˈɾetʃ/"
+    },
+    {
+        "text": "ORGANIK",
+        "normalizedGridText": "ORGANIK",
+        "meaning": "Organic",
+        "targetClue": "Sentetik ilaçsız yetiştirilmiş olan",
+        "exampleSentence": "_____ menşeli sebzeleri tercih ediyor.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/oɾɣaˈnik/"
+    },
+    {
+        "text": "FIRINLAMA",
+        "normalizedGridText": "FIRINLAMA",
+        "meaning": "Batch",
+        "targetClue": "Tek seferde fırından çıkan miktar",
+        "exampleSentence": "Taze bir ekmek _____sı çıktı.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/fɯɾɯnlaˈma/"
+    },
+    {
+        "text": "SAMIMI",
+        "normalizedGridText": "SAMIMI",
+        "meaning": "Convivial",
+        "targetClue": "Paylaşılan sofradaki sıcak atmosfer",
+        "exampleSentence": "Akşam yemeği sade ve _____ geçti.",
+        "level": "B1",
+        "category": "Food",
+        "phonetic": "/samiˈmi/"
+    },
+    {
+        "text": "DUZEN",
+        "normalizedGridText": "DUZEN",
+        "meaning": "Routine",
+        "targetClue": "Günlük eylemlerin tekrarlayan sırası",
+        "exampleSentence": "Kararlı bir _____ sabahı sakinleştirir.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/dyˈzen/"
+    },
+    {
+        "text": "BIRIKTIRMEK",
+        "normalizedGridText": "BIRIKTIRMEK",
+        "meaning": "Save",
+        "targetClue": "Para veya enerji ayırmak",
+        "exampleSentence": "Her ay biraz _____ çalışıyoruz.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/biɾictiɾˈmec/"
+    },
+    {
+        "text": "TASINMAK",
+        "normalizedGridText": "TASINMAK",
+        "meaning": "Move",
+        "targetClue": "Kolilerle başka eve geçmek",
+        "exampleSentence": "Baharda yeni eve _____ planlıyorlar.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/taʃɯnˈmak/"
+    },
+    {
+        "text": "TAMIRAT",
+        "normalizedGridText": "TAMIRAT",
+        "meaning": "Repairs",
+        "targetClue": "Evdeki küçük onarımlar",
+        "exampleSentence": "Cumartesi sabahı _____ yapıyor.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/tamiˈɾat/"
+    },
+    {
+        "text": "CAMASIR",
+        "normalizedGridText": "CAMASIR",
+        "meaning": "Laundry",
+        "targetClue": "Giysilerin yıkama döngüsü",
+        "exampleSentence": "Erkenden bir _____ makinesi çalıştırdım.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/tʃamaˈsɯɾ/"
+    },
+    {
+        "text": "SIKISIKLIK",
+        "normalizedGridText": "SIKISIKLIK",
+        "meaning": "Traffic jam",
+        "targetClue": "Yoğun saatte duran trafik",
+        "exampleSentence": "Trafikteki _____ yolculuğu uzattı.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/sɯkɯʃɯkˈlɯk/"
+    },
+    {
+        "text": "MAHALLE",
+        "normalizedGridText": "MAHALLE",
+        "meaning": "Neighborhood",
+        "targetClue": "Komşular ve semt ortamı",
+        "exampleSentence": "_____ sakin ve sıcak.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/mahalˈle/"
+    },
+    {
+        "text": "ONCELIK",
+        "normalizedGridText": "ONCELIK",
+        "meaning": "Priority",
+        "targetClue": "Diğerlerinden önce gelen konu",
+        "exampleSentence": "Uyku hâlâ en önemli _____im.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/øndʒeˈlic/"
+    },
+    {
+        "text": "RAHAT",
+        "normalizedGridText": "RAHAT",
+        "meaning": "Comfortable",
+        "targetClue": "Oturuş veya tempoda konforlu olan",
+        "exampleSentence": "Bu koltuk çok _____.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/ɾaˈhat/"
+    },
+    {
+        "text": "ARDIYE",
+        "normalizedGridText": "ARDIYE",
+        "meaning": "Storage room",
+        "targetClue": "Nadiren kullanılan eşyalar için oda",
+        "exampleSentence": "Valizler _____de duruyor.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/aɾdiˈje/"
+    },
+    {
+        "text": "YAZISMA",
+        "normalizedGridText": "YAZISMA",
+        "meaning": "Correspondence",
+        "targetClue": "Eve gelen mektup ve bildirimler",
+        "exampleSentence": "Kutusundaki _____yı topla.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/jazɯʃˈma/"
+    },
+    {
+        "text": "HATIRA",
+        "normalizedGridText": "HATIRA",
+        "meaning": "Souvenir",
+        "targetClue": "Bir andan kalan iz",
+        "exampleSentence": "Bu defter güzel bir _____ saklıyor.",
+        "level": "B1",
+        "category": "Daily Life",
+        "phonetic": "/hatɯˈɾa/"
+    },
+    {
+        "text": "GUZERGAH",
+        "normalizedGridText": "GUZERGAH",
+        "meaning": "Itinerary",
+        "targetClue": "İki nokta arasında seçilen rota",
+        "exampleSentence": "Uygulama kısa bir _____ önerdi.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/ɟuzeɾˈɟah/"
+    },
+    {
+        "text": "SAATFARKI",
+        "normalizedGridText": "SAATFARKI",
+        "meaning": "Time zone",
+        "targetClue": "Bölgeler arası zaman farkı",
+        "exampleSentence": "_____ ilk gün yoruyor.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/saˈat faɾˈkɯ/"
+    },
+    {
+        "text": "IKAMET",
+        "normalizedGridText": "IKAMET",
+        "meaning": "Stay",
+        "targetClue": "Bir şehirde geçirilen süre",
+        "exampleSentence": "İzmir'deki _____ dört gün sürdü.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/ikaˈmet/"
+    },
+    {
+        "text": "BINIS",
+        "normalizedGridText": "BINIS",
+        "meaning": "Boarding",
+        "targetClue": "Uçağa veya gemiye çıkış işlemi",
+        "exampleSentence": "_____ otuz dakika önce başlar.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/biˈniʃ/"
+    },
+    {
+        "text": "GUMRUK",
+        "normalizedGridText": "GUMRUK",
+        "meaning": "Customs",
+        "targetClue": "Girişte yapılan eşya kontrolü",
+        "exampleSentence": "_____ü sorunsuz geçtik.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/ɟymˈɾyk/"
+    },
+    {
+        "text": "TEKLIF",
+        "normalizedGridText": "TEKLIF",
+        "meaning": "Quote",
+        "targetClue": "Seyahat için yazılı maliyet tahmini",
+        "exampleSentence": "Acente net bir _____ gönderdi.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/tecˈlif/"
+    },
+    {
+        "text": "GECIS",
+        "normalizedGridText": "GECIS",
+        "meaning": "Crossing",
+        "targetClue": "Bir kıyıdan diğerine yolculuk",
+        "exampleSentence": "Şafak vakti _____ sakindi.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/ɟetʃˈiʃ/"
+    },
+    {
+        "text": "MANZARA",
+        "normalizedGridText": "MANZARA",
+        "meaning": "Scenery",
+        "targetClue": "Dağ ve ağaçların görünen bütünü",
+        "exampleSentence": "Camdan bakınca _____ hızla değişiyor.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/manzaˈɾa/"
+    },
+    {
+        "text": "PANSIYON",
+        "normalizedGridText": "PANSIYON",
+        "meaning": "Hostel",
+        "targetClue": "Sade ve samimi konaklama",
+        "exampleSentence": "Yaylada küçük bir _____da kaldık.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/pansɪˈjon/"
+    },
+    {
+        "text": "SEYAHAT",
+        "normalizedGridText": "SEYAHAT",
+        "meaning": "Commute",
+        "targetClue": "İş veya dinlenme amaçlı gidiş",
+        "exampleSentence": "Bu _____ arabayla iki saat sürüyor.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/sejaˈhat/"
+    },
+    {
+        "text": "DURAKLAMA",
+        "normalizedGridText": "DURAKLAMA",
+        "meaning": "Layover",
+        "targetClue": "Uçuşta ara mola noktası",
+        "exampleSentence": "Roma'da kısa bir _____ yapıyoruz.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/duɾaklaˈma/"
+    },
+    {
+        "text": "MIRAS",
+        "normalizedGridText": "MIRAS",
+        "meaning": "Heritage",
+        "targetClue": "Kültürel ve mimari birikim",
+        "exampleSentence": "Tarihi merkez _____ını koruyor.",
+        "level": "B1",
+        "category": "Travel",
+        "phonetic": "/miˈɾas/"
+    },
+    {
+        "text": "SONTARIH",
+        "normalizedGridText": "SONTARIH",
+        "meaning": "Deadline",
+        "targetClue": "Teslim veya tahsilat için son gün",
+        "exampleSentence": "Sprintin _____i yaklaşıyor.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/son taˈɾih/"
+    },
+    {
+        "text": "YETKINLIK",
+        "normalizedGridText": "YETKINLIK",
+        "meaning": "Competence",
+        "targetClue": "Bir işte kabul görmüş beceri",
+        "exampleSentence": "Bu rol sağlam bir _____ ister.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/jecˈcinlic/"
+    },
+    {
+        "text": "PAZARLIK",
+        "normalizedGridText": "PAZARLIK",
+        "meaning": "Negotiation",
+        "targetClue": "Anlaşmaya varmak için görüşme",
+        "exampleSentence": "Süreleri sakinlikle _____ gerekir.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/pazaɾˈlɯk/"
+    },
+    {
+        "text": "BUTCE",
+        "normalizedGridText": "BUTCE",
+        "meaning": "Budget",
+        "targetClue": "Gelir ve gider tahmini",
+        "exampleSentence": "_____ bu çeyrekte kontrol altında.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/bytˈtʃe/"
+    },
+    {
+        "text": "YONETIM",
+        "normalizedGridText": "YONETIM",
+        "meaning": "Management",
+        "targetClue": "Kaynak ve görevlerin düzenlenmesi",
+        "exampleSentence": "Risk _____i tıkanıklıkları önler.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/jøneˈtim/"
+    },
+    {
+        "text": "RAPORLAMA",
+        "normalizedGridText": "RAPORLAMA",
+        "meaning": "Reporting",
+        "targetClue": "Sonuçları özetleyen belge süreci",
+        "exampleSentence": "_____ öğleden önce tamamlandı.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/ɾapoɾlaˈma/"
+    },
+    {
+        "text": "GELISIM",
+        "normalizedGridText": "GELISIM",
+        "meaning": "Training",
+        "targetClue": "Ekibi güçlendiren öğrenme yolu",
+        "exampleSentence": "Grup güvenlik _____ini sürdürüyor.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/ɟeliˈʃim/"
+    },
+    {
+        "text": "ORTAKLIK",
+        "normalizedGridText": "ORTAKLIK",
+        "meaning": "Alliance",
+        "targetClue": "Kurumlar arası kalıcı iş birliği",
+        "exampleSentence": "Bu _____ yeni pazarlar açıyor.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/oɾtakˈlɯk/"
+    },
+    {
+        "text": "GEREKSINIM",
+        "normalizedGridText": "GEREKSINIMWK",
+        "meaning": "Requirement",
+        "targetClue": "Müşterinin istediği net ölçüt",
+        "exampleSentence": "Her _____ bir testle doğrulanır.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/ɟeɾecsiˈnim/"
+    },
+    {
+        "text": "ILERLEME",
+        "normalizedGridText": "ILERLEME",
+        "meaning": "Progress",
+        "targetClue": "Sürecin ölçülen adımı",
+        "exampleSentence": "Pano günlük _____yi izliyor.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/ileɾleˈme/"
+    },
+    {
+        "text": "ISLEM",
+        "normalizedGridText": "ISLEM",
+        "meaning": "Procedure",
+        "targetClue": "Tamamlanması gereken idari adım",
+        "exampleSentence": "Çevrimiçi _____ beş dakika sürüyor.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/iʃˈlem/"
+    },
+    {
+        "text": "VERIMLILIK",
+        "normalizedGridText": "VERIMLILIK",
+        "meaning": "Output",
+        "targetClue": "Emeğe karşılık elde edilen sonuç",
+        "exampleSentence": "İyi bir araç _____i artırır.",
+        "level": "B1",
+        "category": "Work",
+        "phonetic": "/veɾimliˈlic/"
+    },
+    {
+        "text": "EKOSISTEM",
+        "normalizedGridText": "EKOSISTEM",
+        "meaning": "Ecosystem",
+        "targetClue": "Türlerin ve toprağın etkileştiği ortam",
+        "exampleSentence": "Sulak alanlar hassas bir _____i korur.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/ekosisˈtem/"
+    },
+    {
+        "text": "UCURUM",
+        "normalizedGridText": "UCURUM",
+        "meaning": "Cliff",
+        "targetClue": "Denize bakan dik kaya duvarı",
+        "exampleSentence": "Rüzgar açık _____a çarpıyor.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/utʃuˈɾum/"
+    },
+    {
+        "text": "GELGIT",
+        "normalizedGridText": "GELGIT",
+        "meaning": "Tide",
+        "targetClue": "Denizin düzenli yükselip alçalması",
+        "exampleSentence": "_____ çekilince kayalar görünür.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/ɟelˈɟit/"
+    },
+    {
+        "text": "SIS",
+        "normalizedGridText": "SIS",
+        "meaning": "Fog",
+        "targetClue": "Yere yakın yoğun bulut",
+        "exampleSentence": "Sabah _____i patikayı örtüyor.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/sis/"
+    },
+    {
+        "text": "KURAKLIK",
+        "normalizedGridText": "KURAKLIK",
+        "meaning": "Drought",
+        "targetClue": "Uzun süren yağış eksikliği",
+        "exampleSentence": "_____ su rezervlerini zorluyor.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/kuɾakˈlɯk/"
+    },
+    {
+        "text": "TOPRAK",
+        "normalizedGridText": "TOPRAK",
+        "meaning": "Soil",
+        "targetClue": "Köklerin büyüdüğü yüzey tabakası",
+        "exampleSentence": "Yağmurdan sonra _____ nemi tutar.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/topˈɾak/"
+    },
+    {
+        "text": "DERE",
+        "normalizedGridText": "DERE",
+        "meaning": "Stream",
+        "targetClue": "Dağdaki küçük su akıntısı",
+        "exampleSentence": "Berrak bir _____ patikayı kesiyor.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/deˈɾe/"
+    },
+    {
+        "text": "TUR",
+        "normalizedGridText": "TUR",
+        "meaning": "Species",
+        "targetClue": "Ortak özellikli canlı grubu",
+        "exampleSentence": "Koruma alanı nadir bir _____ü barındırıyor.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/tyɾ/"
+    },
+    {
+        "text": "UFUK",
+        "normalizedGridText": "UFUK",
+        "meaning": "Horizon",
+        "targetClue": "Gökyüzü ile denizin birleştiği çizgi",
+        "exampleSentence": "Güneş _____ta kayboluyor.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/uˈfuk/"
+    },
+    {
+        "text": "DON",
+        "normalizedGridText": "DON",
+        "meaning": "Frost",
+        "targetClue": "Suyu buza çeviren soğuk",
+        "exampleSentence": "_____ camlarda kırağı bıraktı.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/don/"
+    },
+    {
+        "text": "GECIT",
+        "normalizedGridText": "GECIT",
+        "meaning": "Mountain pass",
+        "targetClue": "İki zirve arasındaki alçak yol",
+        "exampleSentence": "Yol karlı bir _____ten geçiyor.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/ɟetʃˈit/"
+    },
+    {
+        "text": "CAYIR",
+        "normalizedGridText": "CAYIR",
+        "meaning": "Meadow",
+        "targetClue": "Geniş doğal çimenlik",
+        "exampleSentence": "Atlar _____da otluyor.",
+        "level": "B1",
+        "category": "Nature",
+        "phonetic": "/tʃajɯˈɾ/"
+    },
+    {
+        "text": "BELIRTI",
+        "normalizedGridText": "BELIRTI",
+        "meaning": "Symptom",
+        "targetClue": "Rahatsızlığın görünür işareti",
+        "exampleSentence": "Yorgunluk yaygın bir _____.",
+        "level": "B1",
+        "category": "Health",
+        "phonetic": "/beliɾˈtɯ/"
+    },
+    {
+        "text": "ONLEME",
+        "normalizedGridText": "ONLEME",
+        "meaning": "Prevention",
+        "targetClue": "Hastalığı engelleme adımları",
+        "exampleSentence": "_____ hâlâ en iyi seçenek.",
+        "level": "B1",
+        "category": "Health",
+        "phonetic": "/ønleˈme/"
+    },
+    {
+        "text": "IYILESME",
+        "normalizedGridText": "IYILESME",
+        "meaning": "Recovery",
+        "targetClue": "Sağlığa tam dönüş süreci",
+        "exampleSentence": "Dinlenmek _____yi hızlandırır.",
+        "level": "B1",
+        "category": "Health",
+        "phonetic": "/ijileʃˈme/"
+    },
+    {
+        "text": "ALERJI",
+        "normalizedGridText": "ALERJI",
+        "meaning": "Allergy",
+        "targetClue": "Polen veya gıdaya güçlü tepki",
+        "exampleSentence": "Baharda _____si yeniden başlıyor.",
+        "level": "B1",
+        "category": "Health",
+        "phonetic": "/aleɾˈʒi/"
+    },
+    {
+        "text": "DOLASIM",
+        "normalizedGridText": "DOLASIM",
+        "meaning": "Circulation",
+        "targetClue": "Kanın vücuttaki akışı",
+        "exampleSentence": "Yürümek kan _____ını uyarır.",
+        "level": "B1",
+        "category": "Health",
+        "phonetic": "/dolaˈʃɯm/"
+    },
+    {
+        "text": "TUKENMISLIK",
+        "normalizedGridText": "TUKENMISLIK",
+        "meaning": "Burnout",
+        "targetClue": "Aşırı yük sonrası derin yorgunluk",
+        "exampleSentence": "İşte _____ten kaçınmak gerekir.",
+        "level": "B1",
+        "category": "Health",
+        "phonetic": "/tycenmiʃˈlic/"
+    },
+    {
+        "text": "RECETE",
+        "normalizedGridText": "RECETE",
+        "meaning": "Prescription",
+        "targetClue": "Doktor imzalı ilaç kağıdı",
+        "exampleSentence": "Bu _____yi eczanede gösterin.",
+        "level": "B1",
+        "category": "Health",
+        "phonetic": "/ɾetʃeˈte/"
+    },
+    {
+        "text": "ESNEKLIK",
+        "normalizedGridText": "ESNEKLIK",
+        "meaning": "Flexibility",
+        "targetClue": "Kasları rahatça esnetme yetisi",
+        "exampleSentence": "Esneme hareketleri _____i korur.",
+        "level": "B1",
+        "category": "Health",
+        "phonetic": "/esnecˈlic/"
+    },
+    {
+        "text": "ALGORITMA",
+        "normalizedGridText": "ALGORITMA",
+        "meaning": "Algorithm",
+        "targetClue": "Sorun çözen adım dizisi",
+        "exampleSentence": "Bu _____ kelimeleri ızgaraya dizer.",
+        "level": "B1",
+        "category": "Technology",
+        "phonetic": "/alɟoɾitˈma/"
+    },
+    {
+        "text": "YEDEK",
+        "normalizedGridText": "YEDEK",
+        "meaning": "Backup",
+        "targetClue": "Verilerin güvenlik kopyası",
+        "exampleSentence": "Her gece otomatik _____ planlayın.",
+        "level": "B1",
+        "category": "Technology",
+        "phonetic": "/jeˈdec/"
+    },
+    {
+        "text": "ARAYUZ",
+        "normalizedGridText": "ARAYUZ",
+        "meaning": "Interface",
+        "targetClue": "Kullanıcının gördüğü ekran ve tuşlar",
+        "exampleSentence": "Mobil _____ sade ve net.",
+        "level": "B1",
+        "category": "Technology",
+        "phonetic": "/aɾaˈjyz/"
+    },
+    {
+        "text": "INDIRMEK",
+        "normalizedGridText": "INDIRMEK",
+        "meaning": "Download",
+        "targetClue": "Dosyayı cihaza kopyalamak",
+        "exampleSentence": "Paketi çevrimdışı için _____ bilirsin.",
+        "level": "B1",
+        "category": "Technology",
+        "phonetic": "/indiɾˈmec/"
+    },
+    {
+        "text": "GUVENLIK",
+        "normalizedGridText": "GUVENLIK",
+        "meaning": "Security",
+        "targetClue": "Hesap ve anahtarların korunması",
+        "exampleSentence": "Token _____i erişimi korur.",
+        "level": "B1",
+        "category": "Technology",
+        "phonetic": "/ɟyvenˈlic/"
+    },
+    {
+        "text": "PERFORMANS",
+        "normalizedGridText": "PERFORMANS",
+        "meaning": "Performance",
+        "targetClue": "Çalışma hızı ve akıcılığı",
+        "exampleSentence": "Bu önbellek genel _____ı artırır.",
+        "level": "B1",
+        "category": "Technology",
+        "phonetic": "/peɾfoɾˈmans/"
+    },
+    {
+        "text": "VERI",
+        "normalizedGridText": "VERI",
+        "meaning": "Data",
+        "targetClue": "Saklanan veya aktarılan bilgi",
+        "exampleSentence": "Her _____ sıkı bir şemaya uyar.",
+        "level": "B1",
+        "category": "Technology",
+        "phonetic": "/veˈɾi/"
+    },
+    {
+        "text": "TARAYICI",
+        "normalizedGridText": "TARAYICI",
+        "meaning": "Browser",
+        "targetClue": "Web sitelerini açan program",
+        "exampleSentence": "Sayfayı başka bir _____da deneyin.",
+        "level": "B1",
+        "category": "Technology",
+        "phonetic": "/taɾajɯˈdʒɯ/"
+    },
+    {
+        "text": "COSKU",
+        "normalizedGridText": "COSKU",
+        "meaning": "Enthusiasm",
+        "targetClue": "Projeye karşı canlı ivme",
+        "exampleSentence": "Ekip aynı _____yu paylaşıyor.",
+        "level": "B1",
+        "category": "Emotion",
+        "phonetic": "/dʒoʃˈku/"
+    },
+    {
+        "text": "KAYGI",
+        "normalizedGridText": "KAYGI",
+        "meaning": "Unease",
+        "targetClue": "Yayın öncesi hafif tereddüt",
+        "exampleSentence": "Küçük bir _____ yayından önce gelir.",
+        "level": "B1",
+        "category": "Emotion",
+        "phonetic": "/kajˈɡɯ/"
+    },
+    {
+        "text": "HAYALKIRIKLIGI",
+        "normalizedGridText": "HAYALKIRIKLIGI",
+        "meaning": "Disappointment",
+        "targetClue": "Beklentinin karşılanmama hissi",
+        "exampleSentence": "_____ bir kahveyle çabuk geçer.",
+        "level": "B1",
+        "category": "Emotion",
+        "phonetic": "/hajal kɯɾɯklɯˈɯ/"
+    },
+    {
+        "text": "HUZUR",
+        "normalizedGridText": "HUZUREM",
+        "meaning": "Serenity",
+        "targetClue": "Acele olmadan iç dinginliği",
+        "exampleSentence": "Akşam gerçek bir _____ getiriyor.",
+        "level": "B1",
+        "category": "Emotion",
+        "phonetic": "/huˈzuɾ/"
+    },
+    {
+        "text": "EMPATI",
+        "normalizedGridText": "EMPATI",
+        "meaning": "Empathy",
+        "targetClue": "Başkasının bakışını yakalama gücü",
+        "exampleSentence": "_____ her sohbeti geliştirir.",
+        "level": "B1",
+        "category": "Emotion",
+        "phonetic": "/empaˈti/"
+    },
+    {
+        "text": "TEMKINLILIK",
+        "normalizedGridText": "TEMKINLILIK",
+        "meaning": "Wariness",
+        "targetClue": "Belirsiz tekliflere karşı ihtiyat",
+        "exampleSentence": "Sağlıklı bir _____ tuzakları önler.",
+        "level": "B1",
+        "category": "Emotion",
+        "phonetic": "/temcinliˈlic/"
+    },
+    {
+        "text": "RAHATLAMAK",
+        "normalizedGridText": "RAHATLAMAK",
+        "meaning": "Relief",
+        "targetClue": "Hata çözüldükten sonraki ferahlık",
+        "exampleSentence": "Yama büyük bir _____ sağladı.",
+        "level": "B1",
+        "category": "Emotion",
+        "phonetic": "/ɾahatlaˈmak/"
+    },
+    {
+        "text": "HAYRANLIK",
+        "normalizedGridText": "HAYRANLIK",
+        "meaning": "Admiration",
+        "targetClue": "Özenli işe duyulan içten takdir",
+        "exampleSentence": "Herkes _____ını dile getirdi.",
+        "level": "B1",
+        "category": "Emotion",
+        "phonetic": "/hajɾanˈlɯk/"
+    },
+    {
+        "text": "GASTRONOMI",
+        "normalizedGridText": "GASTRONOMI",
+        "meaning": "Gastronomy",
+        "targetClue": "Yüksek mutfak sanatı ve kültürü",
+        "exampleSentence": "Yerel _____ hasat ile fırınları buluşturur.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/ɡastɾonoˈmi/"
+    },
+    {
+        "text": "YORE",
+        "normalizedGridText": "YORE",
+        "meaning": "Terroir",
+        "targetClue": "Toprak, iklim ve lezzet arasındaki bağ",
+        "exampleSentence": "Bu şarap kendi _____sinin izini taşır.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/jøˈɾe/"
+    },
+    {
+        "text": "EMULSIYON",
+        "normalizedGridText": "EMULSIYON",
+        "meaning": "Emulsion",
+        "targetClue": "Yağ ve sıvının kararlı karışımı",
+        "exampleSentence": "_____u korumak için yavaşça karıştırın.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/emylsiˈjon/"
+    },
+    {
+        "text": "KARAMELIZE",
+        "normalizedGridText": "KARAMELIZE",
+        "meaning": "Caramelize",
+        "targetClue": "Şekeri kısık ateşte altın rengine getirmek",
+        "exampleSentence": "Soğanı ağır ağır _____ olmaya bırakın.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/kaɾameliˈze/"
+    },
+    {
+        "text": "SOKLAMA",
+        "normalizedGridText": "SOKLAMA",
+        "meaning": "Blanching",
+        "targetClue": "Sebzeleri kaynar suda tutup soğutma",
+        "exampleSentence": "Sotelemeden önce fasulyeye _____ uygun olur.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/soklaˈma/"
+    },
+    {
+        "text": "DAYANIKSIZ",
+        "normalizedGridText": "DAYANIKSIZ",
+        "meaning": "Perishable",
+        "targetClue": "Soğutulmazsa çabuk bozulan",
+        "exampleSentence": "_____ ürünleri gelir gelmez kaldırın.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/dajanɯkˈsɯz/"
+    },
+    {
+        "text": "DEMLEME",
+        "normalizedGridText": "DEMLEME",
+        "meaning": "Infusion",
+        "targetClue": "Sıcak sudaki bitkisel özüt",
+        "exampleSentence": "Bir nane _____ akşamı gevşetir.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/demleˈme/"
+    },
+    {
+        "text": "GARNITUR",
+        "normalizedGridText": "GARNITUR",
+        "meaning": "Garnish",
+        "targetClue": "Ana yemeği tamamlayan eşlikçi",
+        "exampleSentence": "Sebze _____ü kızartmayı dengeler.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/ɡaɾniˈtyɾ/"
+    },
+    {
+        "text": "TADIM",
+        "normalizedGridText": "TADIM",
+        "meaning": "Tasting",
+        "targetClue": "Birden fazla tabağın dikkatli denemesi",
+        "exampleSentence": "_____ menüsü beş kadeh sunuyor.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/taˈdɯm/"
+    },
+    {
+        "text": "IKAME",
+        "normalizedGridText": "IKAME",
+        "meaning": "Substitute",
+        "targetClue": "Tarifteki alternatif malzeme",
+        "exampleSentence": "Yulaf sütü _____ olarak iş görür.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/ikaˈme/"
+    },
+    {
+        "text": "FERMANTASYON",
+        "normalizedGridText": "FERMANTASYON",
+        "meaning": "Fermentation",
+        "targetClue": "Mayalarla gerçekleşen doğal dönüşüm",
+        "exampleSentence": "_____ ekmeğin kokusunu olgunlaştırır.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/feɾmantasɪˈjon/"
+    },
+    {
+        "text": "BURUKLUK",
+        "normalizedGridText": "BURUKLUK",
+        "meaning": "Astringency",
+        "targetClue": "Damakta kalan kuru ve sıkı not",
+        "exampleSentence": "Dinlenmek çayın _____unu yumuşattı.",
+        "level": "B2",
+        "category": "Food",
+        "phonetic": "/buɾukˈluk/"
+    },
+    {
+        "text": "DISIPLIN",
+        "normalizedGridText": "DISIPLIN",
+        "meaning": "Discipline",
+        "targetClue": "Alışkanlıkları ayakta tutan süreklilik",
+        "exampleSentence": "Günlük _____ coşkunun önüne geçer.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/disipˈlin/"
+    },
+    {
+        "text": "KADANS",
+        "normalizedGridText": "KADANS",
+        "meaning": "Cadence",
+        "targetClue": "Günlerin düzenli adımı",
+        "exampleSentence": "Kararlı bir _____ haftayı toparlar.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/kaˈdans/"
+    },
+    {
+        "text": "SADALIK",
+        "normalizedGridText": "SADALIK",
+        "meaning": "Sobriety",
+        "targetClue": "Aşırılıktan uzak özlü seçim",
+        "exampleSentence": "Mobilyadaki _____ dinginliği destekler.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/sadaˈlɯk/"
+    },
+    {
+        "text": "BAKIM",
+        "normalizedGridText": "BAKIM",
+        "meaning": "Maintenance",
+        "targetClue": "Ev ve tesisatın periyodik gözetimi",
+        "exampleSentence": "Düzenli _____ kullanım ömrünü uzatır.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/baˈkɯm/"
+    },
+    {
+        "text": "HAVALANDIRMA",
+        "normalizedGridText": "HAVALANDIRMA",
+        "meaning": "Ventilation",
+        "targetClue": "Odaların havasının yenilenmesi",
+        "exampleSentence": "İyi bir _____ nemi önler.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/havalandɯɾˈma/"
+    },
+    {
+        "text": "YAKINLIK",
+        "normalizedGridText": "YAKINLIK",
+        "meaning": "Proximity",
+        "targetClue": "Hizmet ve metroya mesafe avantajı",
+        "exampleSentence": "Parka olan _____ bizi ikna etti.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/jakɯnˈlɯk/"
+    },
+    {
+        "text": "YALNIZLIK",
+        "normalizedGridText": "YALNIZLIK",
+        "meaning": "Solitude",
+        "targetClue": "Tek başına yaşanan sessiz zaman",
+        "exampleSentence": "Okumak onarıcı bir _____ sunar.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/jalnɯzˈlɯk/"
+    },
+    {
+        "text": "MISAFIRPERVERLIK",
+        "normalizedGridText": "MISAFIRPERVERLIK",
+        "meaning": "Hospitality",
+        "targetClue": "Konuklara gösterilen sıcak karşılama",
+        "exampleSentence": "_____ her buluşmaya damga vurur.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/misaɾpeɾveɾˈlic/"
+    },
+    {
+        "text": "KISITLAMA",
+        "normalizedGridText": "KISITLAMA",
+        "meaning": "Restriction",
+        "targetClue": "Süre veya bütçenin koyduğu sınır",
+        "exampleSentence": "Planı _____yı gözeterek kurduk.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/kɯsɯtlaˈma/"
+    },
+    {
+        "text": "AGIRLAMAK",
+        "normalizedGridText": "AGIRLAMAK",
+        "meaning": "Host",
+        "targetClue": "Dostlara ev sahipliği yapmak",
+        "exampleSentence": "Hafta sonu iki konuğu _____ biliriz.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/aːɾlaˈmak/"
+    },
+    {
+        "text": "YIGINAK",
+        "normalizedGridText": "YIGINAK",
+        "meaning": "Clutter",
+        "targetClue": "Eşya veya koli fazlalığı",
+        "exampleSentence": "Düzenlemek masadaki _____ı azaltır.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/jɯːˈnak/"
+    },
+    {
+        "text": "ESENLIK",
+        "normalizedGridText": "ESENLIK",
+        "meaning": "Well-being",
+        "targetClue": "Uyku ve hareket arasındaki denge",
+        "exampleSentence": "_____ kararlı ritimlerden doğar.",
+        "level": "B2",
+        "category": "Daily Life",
+        "phonetic": "/esenˈlic/"
+    },
+    {
+        "text": "KESIF",
+        "normalizedGridText": "KESIF",
+        "meaning": "Expedition",
+        "targetClue": "Uzak bölgelere planlı yolculuk",
+        "exampleSentence": "Kuzeye doğru bir _____ başlattılar.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/ceˈʃif/"
+    },
+    {
+        "text": "HAC",
+        "normalizedGridText": "HAC",
+        "meaning": "Pilgrimage",
+        "targetClue": "Kutsal duraklara geleneksel yürüyüş",
+        "exampleSentence": "Eski rotalar _____ yolcularını çeker.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/hadʒ/"
+    },
+    {
+        "text": "TRANSIT",
+        "normalizedGridText": "TRANSIT",
+        "meaning": "Transit",
+        "targetClue": "Aktarmada kısa bekleme",
+        "exampleSentence": "Bagaj hâlâ _____ halinde.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/tɾanˈsit/"
+    },
+    {
+        "text": "KARANTINA",
+        "normalizedGridText": "KARANTINA",
+        "meaning": "Quarantine",
+        "targetClue": "Önleyici izolasyon süresi",
+        "exampleSentence": "Bazı kurallar _____ gerektiriyordu.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/kaɾantiˈna/"
+    },
+    {
+        "text": "GERIDONUS",
+        "normalizedGridText": "GERIDONUS",
+        "meaning": "Repatriation",
+        "targetClue": "Yurt dışından organize dönüş",
+        "exampleSentence": "Yetkililer _____ü koordine etti.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/ɟeɾi døˈnyʃ/"
+    },
+    {
+        "text": "ATRIYUM",
+        "normalizedGridText": "ATRIYUM",
+        "meaning": "Atrium",
+        "targetClue": "İstasyonun geniş giriş salonu",
+        "exampleSentence": "Kafeler aydınlık _____u çevreliyor.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/atɾiˈjum/"
+    },
+    {
+        "text": "GOCEBELIK",
+        "normalizedGridText": "GOCEBELIK",
+        "meaning": "Nomadism",
+        "targetClue": "Sabit merkezsiz yaşam biçimi",
+        "exampleSentence": "Uzaktan çalışma _____i besliyor.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/ɟødʒebeˈlic/"
+    },
+    {
+        "text": "TOPOGRAFYA",
+        "normalizedGridText": "TOPOGRAFYA",
+        "meaning": "Topography",
+        "targetClue": "Arazinin yükseklik ve biçimleri",
+        "exampleSentence": "_____ güzergahı zorlaştırıyor.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/topoɟɾafˈja/"
+    },
+    {
+        "text": "SIGINAK",
+        "normalizedGridText": "SIGINAK",
+        "meaning": "Refuge",
+        "targetClue": "Gürültüden uzak sessiz yer",
+        "exampleSentence": "İç avlu gerçek bir _____.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/sɯːˈnak/"
+    },
+    {
+        "text": "TARIFE",
+        "normalizedGridText": "TARIFE",
+        "meaning": "Fare",
+        "targetClue": "Bilet veya harçlara uygulanan tutar",
+        "exampleSentence": "Yeni _____ maliyetleri değiştirdi.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/taɾiˈfe/"
+    },
+    {
+        "text": "KALKIŞLAR",
+        "normalizedGridText": "KALKIŞLAR",
+        "meaning": "Departures",
+        "targetClue": "Kalkış veya hareket saatleri",
+        "exampleSentence": "Ekran güncel _____ı gösteriyor.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/kalkɯʃˈlaɾ/"
+    },
+    {
+        "text": "YONSASKINLIGI",
+        "normalizedGridText": "YONSASKINLIGI",
+        "meaning": "Disorientation",
+        "targetClue": "Yeni şehirde yaşanan kafa karışıklığı",
+        "exampleSentence": "Bir harita _____nı dağıtır.",
+        "level": "B2",
+        "category": "Travel",
+        "phonetic": "/jøn ʃaʃkɯnlɯˈɯ/"
+    },
+    {
+        "text": "OZERKLIK",
+        "normalizedGridText": "OZERKLIK",
+        "meaning": "Autonomy",
+        "targetClue": "Kapsam içinde karar serbestisi",
+        "exampleSentence": "Ekipler _____le çalışıyor.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/øzeɾcˈlic/"
+    },
+    {
+        "text": "SINERJI",
+        "normalizedGridText": "SINERJI",
+        "meaning": "Synergy",
+        "targetClue": "İş birliğiyle büyüyen etki",
+        "exampleSentence": "Tasarım ve kod _____ üretir.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/sineɾˈʒi/"
+    },
+    {
+        "text": "BILANCO",
+        "normalizedGridText": "BILANCO",
+        "meaning": "Balance sheet",
+        "targetClue": "Dönemin son özeti",
+        "exampleSentence": "Döngü için dürüst bir _____ çıkarıyoruz.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/bilanˈtʃo/"
+    },
+    {
+        "text": "YONETISIM",
+        "normalizedGridText": "YONETISIM",
+        "meaning": "Governance",
+        "targetClue": "Kontrol ve koruma kuralları",
+        "exampleSentence": "Net bir _____ veriyi korur.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/jønetiˈsim/"
+    },
+    {
+        "text": "KALDIRAC",
+        "normalizedGridText": "KALDIRAC",
+        "meaning": "Leverage",
+        "targetClue": "Odaklı çabanın geniş getirisi",
+        "exampleSentence": "Testler güçlü bir _____ sunar.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/kaldɯˈɾatʃ/"
+    },
+    {
+        "text": "MUTABAKAT",
+        "normalizedGridText": "MUTABAKAT",
+        "meaning": "Consensus",
+        "targetClue": "İnceleme sonrası geniş uzlaşı",
+        "exampleSentence": "İncelemeden sonra _____ sağlandı.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/mutabaˈkat/"
+    },
+    {
+        "text": "YETKI",
+        "normalizedGridText": "YETKI",
+        "meaning": "Mandate",
+        "targetClue": "Uygulama için resmi görevlendirme",
+        "exampleSentence": "Grup açık bir _____ aldı.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/jetˈci/"
+    },
+    {
+        "text": "ODEMEGUCU",
+        "normalizedGridText": "ODEMEGUCU",
+        "meaning": "Solvency",
+        "targetClue": "Borçları karşılama kapasitesi",
+        "exampleSentence": "Bankalar _____nü doğrular.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/ødeme ɟyˈdʒy/"
+    },
+    {
+        "text": "YUKUMLULUK",
+        "normalizedGridText": "YUKUMLULUK",
+        "meaning": "Obligation",
+        "targetClue": "Yasal borç veya resmi taahhüt",
+        "exampleSentence": "Sözleşmeler her _____ü düzenler.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/jycymlyˈluk/"
+    },
+    {
+        "text": "SADAKAT",
+        "normalizedGridText": "SADAKAT",
+        "meaning": "Retention",
+        "targetClue": "Kullanıcıların kalıcı bağlılığı",
+        "exampleSentence": "Adil bir hizmet _____i artırır.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/sadaˈkat/"
+    },
+    {
+        "text": "OLCEKLENEBILIR",
+        "normalizedGridText": "OLCEKLENEBILIRWK",
+        "meaning": "Scalable",
+        "targetClue": "Kopmadan büyümeyi taşıyan",
+        "exampleSentence": "_____ bir veri modeli seçin.",
+        "level": "B2",
+        "category": "Work",
+        "phonetic": "/øldʒeclenebiˈliɾ/"
+    },
+    {
+        "text": "BIYOCESITLILIK",
+        "normalizedGridText": "BIYOCESITLILIK",
+        "meaning": "Biodiversity",
+        "targetClue": "Habitatlardaki tür çeşitliliği",
+        "exampleSentence": "Resifler _____i korur.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/bɯjodʒeʃitliˈlic/"
+    },
+    {
+        "text": "DONUSTOPRAK",
+        "normalizedGridText": "DONUSTOPRAK",
+        "meaning": "Permafrost",
+        "targetClue": "Sürekli donmuş zemin",
+        "exampleSentence": "_____ erimesi gaz salar.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/dønyʃ topˈɾak/"
+    },
+    {
+        "text": "HALIC",
+        "normalizedGridText": "HALIC",
+        "meaning": "Estuary",
+        "targetClue": "Nehrin denize açılan geniş ağzı",
+        "exampleSentence": "Kuşlar _____te dinlenir.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/haˈlɯtʃ/"
+    },
+    {
+        "text": "TAKIMADA",
+        "normalizedGridText": "TAKIMADA",
+        "meaning": "Archipelago",
+        "targetClue": "Yakın adalar topluluğu",
+        "exampleSentence": "Feribotlar _____yı birbirine bağlar.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/takɯmaˈda/"
+    },
+    {
+        "text": "MUSON",
+        "normalizedGridText": "MUSON",
+        "meaning": "Monsoon",
+        "targetClue": "Mevsimsel yağmur rüzgarı",
+        "exampleSentence": "_____ barajları doldurur.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/muˈson/"
+    },
+    {
+        "text": "TORTU",
+        "normalizedGridText": "TORTU",
+        "meaning": "Sediment",
+        "targetClue": "Kum ve çamur birikintisi",
+        "exampleSentence": "_____ verimli ovalar oluşturur.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/toɾˈtu/"
+    },
+    {
+        "text": "AKIFER",
+        "normalizedGridText": "AKIFER",
+        "meaning": "Aquifer",
+        "targetClue": "Kayalar arasındaki derin su",
+        "exampleSentence": "Kuyular _____e ulaşır.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/aciˈfeɾ/"
+    },
+    {
+        "text": "SUBLIMASYON",
+        "normalizedGridText": "SUBLIMASYON",
+        "meaning": "Sublimation",
+        "targetClue": "Katıdan gaza doğrudan geçiş",
+        "exampleSentence": "Kuru buz _____ yaşayabilir.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/syblimasɪˈjon/"
+    },
+    {
+        "text": "TUNDRA",
+        "normalizedGridText": "TUNDRA",
+        "meaning": "Tundra",
+        "targetClue": "Ağaçsız soğuk ova",
+        "exampleSentence": "Ren geyikleri _____yı geçer.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/tunˈdɾa/"
+    },
+    {
+        "text": "PLATO",
+        "normalizedGridText": "PLATO",
+        "meaning": "Plateau",
+        "targetClue": "Vadilerin üzerindeki yüksek düzlük",
+        "exampleSentence": "Rüzgar _____yu süpürür.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/plaˈto/"
+    },
+    {
+        "text": "CINTAK",
+        "normalizedGridText": "CINTAK",
+        "meaning": "Outcrop",
+        "targetClue": "Yüzeyde görünen kaya",
+        "exampleSentence": "_____tan yukarı tırmandılar.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/dʒinˈtak/"
+    },
+    {
+        "text": "TURBALIK",
+        "normalizedGridText": "TURBALIK",
+        "meaning": "Peatland",
+        "targetClue": "Turba zengini sulak alan",
+        "exampleSentence": "Sis _____tan yükseliyor.",
+        "level": "B2",
+        "category": "Nature",
+        "phonetic": "/tuɾbaˈlɯk/"
+    },
+    {
+        "text": "PROGNOZ",
+        "normalizedGridText": "PROGNOZ",
+        "meaning": "Prognosis",
+        "targetClue": "Seyre ilişkin değerlendirme",
+        "exampleSentence": "Erken müdahale _____u iyileştirdi.",
+        "level": "B2",
+        "category": "Health",
+        "phonetic": "/pɾoɡˈnoz/"
+    },
+    {
+        "text": "PLASEBO",
+        "normalizedGridText": "PLASEBO",
+        "meaning": "Placebo",
+        "targetClue": "Çalışmalarda etkisiz madde",
+        "exampleSentence": "Bir grup _____ aldı.",
+        "level": "B2",
+        "category": "Health",
+        "phonetic": "/plaseˈbo/"
+    },
+    {
+        "text": "HIDRASYON",
+        "normalizedGridText": "HIDRASYON",
+        "meaning": "Hydration",
+        "targetClue": "Yeterli sıvı alımı",
+        "exampleSentence": "İyi _____ yorgunluğu azaltır.",
+        "level": "B2",
+        "category": "Health",
+        "phonetic": "/hidɾasɪˈjon/"
+    },
+    {
+        "text": "ATROFI",
+        "normalizedGridText": "ATROFI",
+        "meaning": "Atrophy",
+        "targetClue": "Az kullanımdan küçülme",
+        "exampleSentence": "Hareket hafif _____yi yavaşlatır.",
+        "level": "B2",
+        "category": "Health",
+        "phonetic": "/atɾoˈfi/"
+    },
+    {
+        "text": "KRONIK",
+        "normalizedGridText": "KRONIK",
+        "meaning": "Chronic",
+        "targetClue": "Uzun süre devam eden",
+        "exampleSentence": "Uyku _____ tabloları etkiler.",
+        "level": "B2",
+        "category": "Health",
+        "phonetic": "/kɾoˈnik/"
+    },
+    {
+        "text": "REMISYON",
+        "normalizedGridText": "REMISYON",
+        "meaning": "Remission",
+        "targetClue": "Belirtilerin geçici hafiflemesi",
+        "exampleSentence": "Hekimler _____u izliyor.",
+        "level": "B2",
+        "category": "Health",
+        "phonetic": "/remisɪˈjon/"
+    },
+    {
+        "text": "BULASMA",
+        "normalizedGridText": "BULASMA",
+        "meaning": "Transmission",
+        "targetClue": "Kişiler arası geçiş",
+        "exampleSentence": "Hijyen _____yı durdurur.",
+        "level": "B2",
+        "category": "Health",
+        "phonetic": "/bulaʃˈma/"
+    },
+    {
+        "text": "METABOLIZMA",
+        "normalizedGridText": "METABOLIZMA",
+        "meaning": "Metabolism",
+        "targetClue": "Besinlerin dönüşümü",
+        "exampleSentence": "Antrenman _____yı destekler.",
+        "level": "B2",
+        "category": "Health",
+        "phonetic": "/metabolizˈma/"
+    },
+    {
+        "text": "IDEMPOTENT",
+        "normalizedGridText": "IDEMPOTENT",
+        "meaning": "Idempotent",
+        "targetClue": "Tekrarlanınca sonucu değiştirmeyen",
+        "exampleSentence": "Her çağrıyı _____ yapın.",
+        "level": "B2",
+        "category": "Technology",
+        "phonetic": "/idempoˈtent/"
+    },
+    {
+        "text": "SANDBOX",
+        "normalizedGridText": "SANDBOX",
+        "meaning": "Sandbox",
+        "targetClue": "Test için izole ortam",
+        "exampleSentence": "Ödemeleri _____ta deneyin.",
+        "level": "B2",
+        "category": "Technology",
+        "phonetic": "/ˈsɛnbɔks/"
+    },
+    {
+        "text": "KULLANIMDISI",
+        "normalizedGridText": "KULLANIMDISI",
+        "meaning": "Deprecated",
+        "targetClue": "Kodda artık önerilmeyen",
+        "exampleSentence": "Eski metotları _____ işaretleyin.",
+        "level": "B2",
+        "category": "Technology",
+        "phonetic": "/kullanɯm dɯˈʃɯ/"
+    },
+    {
+        "text": "SEMA",
+        "normalizedGridText": "SEMA",
+        "meaning": "Schema",
+        "targetClue": "Veri için beklenen yapı",
+        "exampleSentence": "JSON'u _____ya göre doğrulayın.",
+        "level": "B2",
+        "category": "Technology",
+        "phonetic": "/ʃeˈma/"
+    },
+    {
+        "text": "ESZAMANLILIK",
+        "normalizedGridText": "ESZAMANLILIK",
+        "meaning": "Concurrency",
+        "targetClue": "İş parçacıklarının eş anlı erişimi",
+        "exampleSentence": "Kilitler _____ta durumu korur.",
+        "level": "B2",
+        "category": "Technology",
+        "phonetic": "/eʃ zamanlɯˈlɯk/"
+    },
+    {
+        "text": "ARTEFAKT",
+        "normalizedGridText": "ARTEFAKT",
+        "meaning": "Artifact",
+        "targetClue": "Derleme sonucu üretilen paket",
+        "exampleSentence": "Paketi _____ olarak arşivleyin.",
+        "level": "B2",
+        "category": "Technology",
+        "phonetic": "/aɾteˈfakt/"
+    },
+    {
+        "text": "KARARTMA",
+        "normalizedGridText": "KARARTMA",
+        "meaning": "Obfuscation",
+        "targetClue": "İç sembolleri gizleme",
+        "exampleSentence": "Derlemeler isimlere _____ uygular.",
+        "level": "B2",
+        "category": "Technology",
+        "phonetic": "/kaɾaɾtˈma/"
+    },
+    {
+        "text": "VERIKAPASITESI",
+        "normalizedGridText": "VERIKAPASITESI",
+        "meaning": "Throughput",
+        "targetClue": "Saniyede işlenen hacim",
+        "exampleSentence": "Toplu işlemler _____ni yükseltir.",
+        "level": "B2",
+        "category": "Technology",
+        "phonetic": "/veɾi kapasiteˈsi/"
+    },
+    {
+        "text": "BELIRSIZLIK",
+        "normalizedGridText": "BELIRSIZLIK",
+        "meaning": "Ambiguity",
+        "targetClue": "İfadede çift anlamlılık",
+        "exampleSentence": "Net ipuçları _____i önler.",
+        "level": "B2",
+        "category": "Emotion",
+        "phonetic": "/beliɾsizˈlic/"
+    },
+    {
+        "text": "KATARSIS",
+        "normalizedGridText": "KATARSIS",
+        "meaning": "Catharsis",
+        "targetClue": "Derin duygusal arınma",
+        "exampleSentence": "Yazmak çoğu zaman _____ sağlar.",
+        "level": "B2",
+        "category": "Emotion",
+        "phonetic": "/kataɾˈsis/"
+    },
+    {
+        "text": "KIRGINLIK",
+        "normalizedGridText": "KIRGINLIK",
+        "meaning": "Resentment",
+        "targetClue": "Hata sonrası süren acılık",
+        "exampleSentence": "Sessizlik _____ı besler.",
+        "level": "B2",
+        "category": "Emotion",
+        "phonetic": "/kɯɾɡɯnˈlɯk/"
+    },
+    {
+        "text": "ITIDAL",
+        "normalizedGridText": "ITIDAL",
+        "meaning": "Restraint",
+        "targetClue": "Krizde korunan ölçülü sükunet",
+        "exampleSentence": "Test sırasında _____ini korudu.",
+        "level": "B2",
+        "category": "Emotion",
+        "phonetic": "/itiˈdal/"
+    },
+    {
+        "text": "MELANKOLI",
+        "normalizedGridText": "MELANKOLI",
+        "meaning": "Melancholy",
+        "targetClue": "Hafif ve düşünceli hüzün",
+        "exampleSentence": "Yağmurlar _____ çağrıştırır.",
+        "level": "B2",
+        "category": "Emotion",
+        "phonetic": "/melancoˈli/"
+    },
+    {
+        "text": "OFORI",
+        "normalizedGridText": "OFORI",
+        "meaning": "Euphoria",
+        "targetClue": "Başarı sonrası coşku dalgası",
+        "exampleSentence": "Yayın _____yi ateşledi.",
+        "level": "B2",
+        "category": "Emotion",
+        "phonetic": "/øfoˈɾi/"
+    },
+    {
+        "text": "SUPHECILIK",
+        "normalizedGridText": "SUPHECILIK",
+        "meaning": "Skepticism",
+        "targetClue": "Kolay vaatlere karşı temkin",
+        "exampleSentence": "Sağlıklı _____ abartıdan korur.",
+        "level": "B2",
+        "category": "Emotion",
+        "phonetic": "/ʃyphedʒiˈlic/"
+    },
+    {
+        "text": "SAVUNMASIZLIK",
+        "normalizedGridText": "SAVUNMASIZLIK",
+        "meaning": "Vulnerability",
+        "targetClue": "Eleştiri veya hataya açıklık",
+        "exampleSentence": "İnceleme her _____ı azaltır.",
+        "level": "B2",
+        "category": "Emotion",
+        "phonetic": "/savunmasɯzˈlɯk/"
+    },
+    {
+        "text": "GURME",
+        "normalizedGridText": "GURME",
+        "meaning": "Epicurean",
+        "targetClue": "Tabak ve kadeh inceliklerine duyarlı olan",
+        "exampleSentence": "Tadım _____ bir finalle kapanıyor.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/ɟyɾˈme/"
+    },
+    {
+        "text": "SOMELYE",
+        "normalizedGridText": "SOMELYE",
+        "meaning": "Sommelier",
+        "targetClue": "Sofra uyumları ve yıllanmış içecek uzmanı",
+        "exampleSentence": "Dikkatli bir _____ çiçeksi notaları yakalar.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/somelˈje/"
+    },
+    {
+        "text": "GECIMLIK",
+        "normalizedGridText": "GECIMLIK",
+        "meaning": "Subsistence",
+        "targetClue": "Günlük beslenme için temel kaynaklar",
+        "exampleSentence": "Tahıllar vadinin _____ını güvence altına alır.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/ɟetʃimˈlic/"
+    },
+    {
+        "text": "KOYULASTIRMA",
+        "normalizedGridText": "KOYULASTIRMA",
+        "meaning": "Reduction",
+        "targetClue": "Yavaş buharlaşmayla yoğunlaşmış sos",
+        "exampleSentence": "Filizleri bir sirke _____sıyla gezdirin.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/kojulɑʃtɯɾˈma/"
+    },
+    {
+        "text": "SEKERLEME",
+        "normalizedGridText": "SEKERLEME",
+        "meaning": "Confectionery",
+        "targetClue": "Şeker veya meyve bazlı tatlı yapım",
+        "exampleSentence": "Bu _____nin her parçasında badem vardı.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/ʃeceɾleˈme/"
+    },
+    {
+        "text": "ISLATMA",
+        "normalizedGridText": "ISLATMA",
+        "meaning": "Macerate",
+        "targetClue": "Meyveleri soğuk sıvıya emdirmek",
+        "exampleSentence": "Fırınlamadan önce narenciyeyi _____ bıraktık.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/ɯslatˈma/"
+    },
+    {
+        "text": "TAVASOSLAMA",
+        "normalizedGridText": "TAVASOSLAMA",
+        "meaning": "Deglaze",
+        "targetClue": "Tava dibindeki tortuyu sıvıyla çözmek",
+        "exampleSentence": "Kızarttıktan sonra dibi _____ uygun olur.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/tava soslaˈma/"
+    },
+    {
+        "text": "GASTRIK",
+        "normalizedGridText": "GASTRIK",
+        "meaning": "Gastric",
+        "targetClue": "Mide ve sindirimle ilgili",
+        "exampleSentence": "Ağır baharatlar _____ rahatsızlık yapar.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/ɡasˈtɾik/"
+    },
+    {
+        "text": "BURUK",
+        "normalizedGridText": "BURUK",
+        "meaning": "Astringent",
+        "targetClue": "Damağı büzüştüren kuru tat",
+        "exampleSentence": "Demleme _____ ve net bir bitiş bırakıyor.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/buˈɾuk/"
+    },
+    {
+        "text": "KILER",
+        "normalizedGridText": "KILER",
+        "meaning": "Pantry",
+        "targetClue": "Kumanya ve şarküteri için serin oda",
+        "exampleSentence": "Peynirler eski _____de dinleniyordu.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/ciˈleɾ/"
+    },
+    {
+        "text": "NEFIS",
+        "normalizedGridText": "NEFIS",
+        "meaning": "Delicious",
+        "targetClue": "Zengin aromalı ve dengeli",
+        "exampleSentence": "Et suyu giderek daha _____ hale geliyordu.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/neˈfis/"
+    },
+    {
+        "text": "ERZAK",
+        "normalizedGridText": "ERZAK",
+        "meaning": "Provisions",
+        "targetClue": "Uzun etap için taşınan yiyecek",
+        "exampleSentence": "Tırmanıştan önce su ve _____ hazırlayın.",
+        "level": "C1",
+        "category": "Food",
+        "phonetic": "/eɾˈzak/"
+    },
+    {
+        "text": "UYUMCUK",
+        "normalizedGridText": "UYUMCUK",
+        "meaning": "Conformism",
+        "targetClue": "Alışkanlıklara katı bağlılık",
+        "exampleSentence": "Aşırı bir _____ yeniliği frenler.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/ujumˈdʒuk/"
+    },
+    {
+        "text": "ACILIYET",
+        "normalizedGridText": "ACILIYET",
+        "meaning": "Urgency",
+        "targetClue": "Gecikmeden harekete geçme gereği",
+        "exampleSentence": "Planı _____ nedeniyle kısalttık.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/adʒɯlɯˈjet/"
+    },
+    {
+        "text": "YAPMACIKSIZLIK",
+        "normalizedGridText": "YAPMACIKSIZLIK",
+        "meaning": "Austerity",
+        "targetClue": "Lüksü dışlayan maddi sadelik",
+        "exampleSentence": "_____ salonu öze döndürüyor.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/japmadʒɯksɯzˈlɯk/"
+    },
+    {
+        "text": "ATALET",
+        "normalizedGridText": "ATALET",
+        "meaning": "Inertia",
+        "targetClue": "Tempoyu değiştirme direnci",
+        "exampleSentence": "Sabah _____i kahveden sonra azalır.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/ataˈlet/"
+    },
+    {
+        "text": "ADAB",
+        "normalizedGridText": "ADAB",
+        "meaning": "Decorum",
+        "targetClue": "Görgü kurallarına titiz saygı",
+        "exampleSentence": "O notu sırf _____ gereği yazdı.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/aˈdab/"
+    },
+    {
+        "text": "REPERTUVAR",
+        "normalizedGridText": "REPERTUVAR",
+        "meaning": "Repertoire",
+        "targetClue": "Hakim olunan hareket ve araç bütünü",
+        "exampleSentence": "Kısayollar _____ını genişletiyor.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/ɾepeɾtuˈvaɾ/"
+    },
+    {
+        "text": "EVSEL",
+        "normalizedGridText": "EVSEL",
+        "meaning": "Domestic",
+        "targetClue": "Hane yaşamına ilişkin",
+        "exampleSentence": "_____ işler akşamı boş bırakır.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/evˈsel/"
+    },
+    {
+        "text": "TUTUMLULUK",
+        "normalizedGridText": "TUTUMLULUK",
+        "meaning": "Frugality",
+        "targetClue": "Harcamalarda ölçülü tutum",
+        "exampleSentence": "_____ gidişini finanse etti.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/tutumluˈluk/"
+    },
+    {
+        "text": "OLAGAN",
+        "normalizedGridText": "OLAGAN",
+        "meaning": "Usual",
+        "targetClue": "Günlük tekrarla yerleşmiş",
+        "exampleSentence": "Gazeteye göz atmak _____ bir hareket.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/olaˈan/"
+    },
+    {
+        "text": "MAHREMIYET",
+        "normalizedGridText": "MAHREMIYET",
+        "meaning": "Privacy",
+        "targetClue": "Bakışlardan uzak kişisel alan",
+        "exampleSentence": "Buzlu cam _____i korur.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/mahɾemiˈjet/"
+    },
+    {
+        "text": "KONKLAV",
+        "normalizedGridText": "KONKLAV",
+        "meaning": "Conclave",
+        "targetClue": "Düğümü çözmek için kapalı toplantı",
+        "exampleSentence": "Yöneticiler kısa bir _____ yaptı.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/konkˈlav/"
+    },
+    {
+        "text": "SIRADAN",
+        "normalizedGridText": "SIRADAN",
+        "meaning": "Profane",
+        "targetClue": "Törensel olmayan, gündelik",
+        "exampleSentence": "Müzik _____ yolculukları bile aydınlatır.",
+        "level": "C1",
+        "category": "Daily Life",
+        "phonetic": "/sɯɾaˈdan/"
+    },
+    {
+        "text": "GEZGIND",
+        "normalizedGridText": "GEZGIND",
+        "meaning": "Itinerant",
+        "targetClue": "Durakları zincirleyen yolcu",
+        "exampleSentence": "_____ yazarlar limanları geçerdi.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/ɟezɟinˈd/"
+    },
+    {
+        "text": "SAYFIYE",
+        "normalizedGridText": "SAYFIYE",
+        "meaning": "Summer retreat",
+        "targetClue": "Şehir dışında dinlenme konaklaması",
+        "exampleSentence": "Lizbon _____si bir defter doldurdu.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/sajfiˈje/"
+    },
+    {
+        "text": "DEVRE",
+        "normalizedGridText": "DEVRE",
+        "meaning": "Circuit",
+        "targetClue": "Duraklar arası işaretli halka",
+        "exampleSentence": "Kıyı boyunca bir _____ izledik.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/devˈɾe/"
+    },
+    {
+        "text": "ODISE",
+        "normalizedGridText": "ODISE",
+        "meaning": "Odyssey",
+        "targetClue": "Sınamalarla dolu uzun yolculuk",
+        "exampleSentence": "Rotanın _____ havası vardı.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/odiˈse/"
+    },
+    {
+        "text": "DEMIRALMAK",
+        "normalizedGridText": "DEMIRALMAK",
+        "meaning": "Set sail",
+        "targetClue": "Çapayı çekip rıhtımdan ayrılmak",
+        "exampleSentence": "Yolcular şafakta _____ istiyordu.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/demiɾ alˈmak/"
+    },
+    {
+        "text": "DIASPORA",
+        "normalizedGridText": "DIASPORA",
+        "meaning": "Diaspora",
+        "targetClue": "Yurdundan uzakta dağılmış topluluk",
+        "exampleSentence": "Sofralar _____daki tarifleri taşıyordu.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/diaspoˈɾa/"
+    },
+    {
+        "text": "ANKLAV",
+        "normalizedGridText": "ANKLAV",
+        "meaning": "Enclave",
+        "targetClue": "Başka devletle çevrili bölge",
+        "exampleSentence": "O sakin sokaklar bir _____ kurar.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/ankˈlav/"
+    },
+    {
+        "text": "BOGAZ",
+        "normalizedGridText": "BOGAZ",
+        "meaning": "Strait",
+        "targetClue": "Seyir darlığı veya geçit",
+        "exampleSentence": "Dalga _____ geçişini geciktirdi.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/boˈaz/"
+    },
+    {
+        "text": "FILOCUK",
+        "normalizedGridText": "FILOCUK",
+        "meaning": "Flotilla",
+        "targetClue": "Hafif teknelerden oluşan grup",
+        "exampleSentence": "Küçük bir _____ koya demirledi.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/filoˈdʒuk/"
+    },
+    {
+        "text": "KOZMOPOLIT",
+        "normalizedGridText": "KOZMOPOLIT",
+        "meaning": "Cosmopolitan",
+        "targetClue": "Farklı kültür ve dillere açık",
+        "exampleSentence": "Limanlar _____ semtleri canlandırır.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/kozmoˈpolit/"
+    },
+    {
+        "text": "PANORAMA",
+        "normalizedGridText": "PANORAMA",
+        "meaning": "Panorama",
+        "targetClue": "Geniş ufka açılan görünüm",
+        "exampleSentence": "Sırt dikkat çekici bir _____ açtı.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/panoˈɾama/"
+    },
+    {
+        "text": "EKSDUS",
+        "normalizedGridText": "EKSDUS",
+        "meaning": "Exodus",
+        "targetClue": "Yolcuların kitlesel çıkışı",
+        "exampleSentence": "Tatiller büyük bir _____ yarattı.",
+        "level": "C1",
+        "category": "Travel",
+        "phonetic": "/eksˈdus/"
+    },
+    {
+        "text": "HEGEMONYA",
+        "normalizedGridText": "HEGEMONYA",
+        "meaning": "Hegemony",
+        "targetClue": "Bir alandaki kalıcı üstünlük",
+        "exampleSentence": "Açık standartlar _____yı zorluyor.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/heɟemonˈja/"
+    },
+    {
+        "text": "VEDIATCI",
+        "normalizedGridText": "VEDIATCI",
+        "meaning": "Fiduciary",
+        "targetClue": "Gözetim ve sadakat yükümlüsü",
+        "exampleSentence": "Yöneticiler _____ sıfatıyla hareket eder.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/vediatˈdʒɯ/"
+    },
+    {
+        "text": "PRAGMATIZM",
+        "normalizedGridText": "PRAGMATIZM",
+        "meaning": "Pragmatism",
+        "targetClue": "Somut etkilere öncelik verme",
+        "exampleSentence": "_____ sade modelleri destekler.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/pɾaɟmaˈtizm/"
+    },
+    {
+        "text": "KIDEM",
+        "normalizedGridText": "KIDEM",
+        "meaning": "Tenure",
+        "targetClue": "Kurumda biriken hizmet süresi",
+        "exampleSentence": "_____ görevin hafızasını pekiştirir.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/kɯˈdem/"
+    },
+    {
+        "text": "ARBITRAJ",
+        "normalizedGridText": "ARBITRAJ",
+        "meaning": "Arbitrage",
+        "targetClue": "Fark veya seçimlerden yararlanma",
+        "exampleSentence": "İşlemciler kısa bir _____ yakaladı.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/aɾbitˈɾaʒ/"
+    },
+    {
+        "text": "HOLDING",
+        "normalizedGridText": "HOLDING",
+        "meaning": "Conglomerate",
+        "targetClue": "Çeşitli iş kollarına sahip grup",
+        "exampleSentence": "_____ birkaç iştiraki sattı.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/holˈdin/"
+    },
+    {
+        "text": "ITIRAZYOLU",
+        "normalizedGridText": "ITIRAZYOLU",
+        "meaning": "Recourse",
+        "targetClue": "Karara karşı resmi başvuru",
+        "exampleSentence": "Hata halinde _____ açıktır.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/itɯɾaz joˈlu/"
+    },
+    {
+        "text": "DEVIRHIZI",
+        "normalizedGridText": "DEVIRHIZI",
+        "meaning": "Turnover",
+        "targetClue": "Kadroda sürekli değişim oranı",
+        "exampleSentence": "Sürtünme _____nı artırır.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/deviɾ hɯˈzɯ/"
+    },
+    {
+        "text": "SAYFA",
+        "normalizedGridText": "SAYFAWK",
+        "meaning": "Folio",
+        "targetClue": "Kayıt defterinin numaralı yaprağı",
+        "exampleSentence": "Bakiyesiz bir _____ fark ettiler.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/sajˈfa/"
+    },
+    {
+        "text": "NISAP",
+        "normalizedGridText": "NISAP",
+        "meaning": "Quorum",
+        "targetClue": "Oylama için asgari katılım",
+        "exampleSentence": "Oturum _____a ulaşamadı.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/niˈsap/"
+    },
+    {
+        "text": "YETERLILIK",
+        "normalizedGridText": "YETERLILIK",
+        "meaning": "Solvency",
+        "targetClue": "Yükümlülükleri karşılama gücü",
+        "exampleSentence": "Bilançolar _____i doğruladı.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/jeteɾliˈlic/"
+    },
+    {
+        "text": "ISTISMAR",
+        "normalizedGridText": "ISTISMAR",
+        "meaning": "Exploit",
+        "targetClue": "Yazılım açığını kullanan dizi",
+        "exampleSentence": "Yama _____ı etkisiz kıldı.",
+        "level": "C1",
+        "category": "Work",
+        "phonetic": "/istisˈmaɾ/"
+    },
+    {
+        "text": "BIYOM",
+        "normalizedGridText": "BIYOM",
+        "meaning": "Biome",
+        "targetClue": "İklimle tanımlanan geniş ekoloji",
+        "exampleSentence": "Ormanlar kararlı bir _____ biçimler.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/biˈjom/"
+    },
+    {
+        "text": "ALUVYON",
+        "normalizedGridText": "ALUVYON",
+        "meaning": "Alluvium",
+        "targetClue": "Nehirlerin taşıdığı verimli çökelti",
+        "exampleSentence": "_____ vadi tabanını zenginleştirir.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/aluvˈjon/"
+    },
+    {
+        "text": "GUNDONUMU",
+        "normalizedGridText": "GUNDONUMU",
+        "meaning": "Solstice",
+        "targetClue": "En uzun veya en kısa gün",
+        "exampleSentence": "Gölgeler _____nde döner.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/ɟyn dønyˈmy/"
+    },
+    {
+        "text": "EKINOKS",
+        "normalizedGridText": "EKINOKS",
+        "meaning": "Equinox",
+        "targetClue": "Gece ve gündüzün eşitlendiği an",
+        "exampleSentence": "Gelgitler _____te büyür.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/eciˈnoks/"
+    },
+    {
+        "text": "MOREN",
+        "normalizedGridText": "MOREN",
+        "meaning": "Moraine",
+        "targetClue": "Buzulun bıraktığı taş sırtı",
+        "exampleSentence": "Bloklar _____i işaretler.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/moˈɾen/"
+    },
+    {
+        "text": "SAVAN",
+        "normalizedGridText": "SAVAN",
+        "meaning": "Savanna",
+        "targetClue": "Seyrek ağaçlı açık çayır",
+        "exampleSentence": "Akasyalar _____ı süsler.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/saˈvan/"
+    },
+    {
+        "text": "PELAJIK",
+        "normalizedGridText": "PELAJIK",
+        "meaning": "Pelagic",
+        "targetClue": "Açık okyanus sularına özgü",
+        "exampleSentence": "_____ kuşlar okyanusu aşar.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/pelaˈʒik/"
+    },
+    {
+        "text": "KALDERA",
+        "normalizedGridText": "KALDERA",
+        "meaning": "Caldera",
+        "targetClue": "Geniş volkanik çöküntü havzası",
+        "exampleSentence": "Mavi bir göl _____yı kaplar.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/kaldeˈɾa/"
+    },
+    {
+        "text": "KATMAN",
+        "normalizedGridText": "KATMAN",
+        "meaning": "Stratum",
+        "targetClue": "Belirgin jeolojik tabaka",
+        "exampleSentence": "Fosiller _____da belirir.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/katˈman/"
+    },
+    {
+        "text": "MISELYUM",
+        "normalizedGridText": "MISELYUM",
+        "meaning": "Mycelium",
+        "targetClue": "Toprak altı mantar lif ağı",
+        "exampleSentence": "_____ orman köklerini bağlar.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/miselˈjum/"
+    },
+    {
+        "text": "KSEROFIT",
+        "normalizedGridText": "KSEROFIT",
+        "meaning": "Xerophyte",
+        "targetClue": "Kurak ortama uyumlu bitki",
+        "exampleSentence": "Agavlar _____ yapı gösterir.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/kseɾoˈfit/"
+    },
+    {
+        "text": "CATLAK",
+        "normalizedGridText": "CATLAK",
+        "meaning": "Fault",
+        "targetClue": "Kayadaki dar kırık hattı",
+        "exampleSentence": "Buhar _____tan yükseliyordu.",
+        "level": "C1",
+        "category": "Nature",
+        "phonetic": "/tʃatˈlak/"
+    },
+    {
+        "text": "ETIYOLOJI",
+        "normalizedGridText": "ETIYOLOJI",
+        "meaning": "Etiology",
+        "targetClue": "Tablonun nedenlerini inceleme",
+        "exampleSentence": "Bozukluğun _____sini netleştirdiler.",
+        "level": "C1",
+        "category": "Health",
+        "phonetic": "/etjoloˈʒi/"
+    },
+    {
+        "text": "HOMEOSTAZ",
+        "normalizedGridText": "HOMEOSTAZ",
+        "meaning": "Homeostasis",
+        "targetClue": "İç dengenin kararlı tutulması",
+        "exampleSentence": "Terleme _____ı sürdürür.",
+        "level": "C1",
+        "category": "Health",
+        "phonetic": "/homeosˈtaz/"
+    },
+    {
+        "text": "PALYATIF",
+        "normalizedGridText": "PALYATIF",
+        "meaning": "Palliative",
+        "targetClue": "İyileştirmeden rahatlatmaya dönük",
+        "exampleSentence": "_____ bakım onuru korur.",
+        "level": "C1",
+        "category": "Health",
+        "phonetic": "/paljaˈtif/"
+    },
+    {
+        "text": "IZOLE",
+        "normalizedGridText": "IZOLE",
+        "meaning": "Isolate",
+        "targetClue": "Örneği analiz için ayırmak",
+        "exampleSentence": "Laboratuvarlar suşu _____ etmeyi bilir.",
+        "level": "C1",
+        "category": "Health",
+        "phonetic": "/izoˈle/"
+    },
+    {
+        "text": "NOROPATI",
+        "normalizedGridText": "NOROPATI",
+        "meaning": "Neuropathy",
+        "targetClue": "Çevresel sinir tutulumu",
+        "exampleSentence": "_____ sürekli takip ister.",
+        "level": "C1",
+        "category": "Health",
+        "phonetic": "/nøɾopaˈti/"
+    },
+    {
+        "text": "PROFILAKSI",
+        "normalizedGridText": "PROFILAKSI",
+        "meaning": "Prophylaxis",
+        "targetClue": "Koruyucu önlemler bütünü",
+        "exampleSentence": "Aşılama _____nin parçasıdır.",
+        "level": "C1",
+        "category": "Health",
+        "phonetic": "/pɾofilakˈsi/"
+    },
+    {
+        "text": "MORBIDITE",
+        "normalizedGridText": "MORBIDITE",
+        "meaning": "Morbidity",
+        "targetClue": "Grupta hasar görülme sıklığı",
+        "exampleSentence": "Tarama _____yi azalttı.",
+        "level": "C1",
+        "category": "Health",
+        "phonetic": "/moɾbidiˈte/"
+    },
+    {
+        "text": "SENKOP",
+        "normalizedGridText": "SENKOP",
+        "meaning": "Syncope",
+        "targetClue": "Kısa ve geri dönüşlü bayılma",
+        "exampleSentence": "Sıcak bir _____a yol açtı.",
+        "level": "C1",
+        "category": "Health",
+        "phonetic": "/senˈkop/"
+    },
+    {
+        "text": "HEURISTIK",
+        "normalizedGridText": "HEURISTIK",
+        "meaning": "Heuristic",
+        "targetClue": "Aramayı yönlendiren pratik kural",
+        "exampleSentence": "Üreteç hızlı bir _____ kullanır.",
+        "level": "C1",
+        "category": "Technology",
+        "phonetic": "/høɾisˈtik/"
+    },
+    {
+        "text": "KRIPTOGRAFI",
+        "normalizedGridText": "KRIPTOGRAFI",
+        "meaning": "Cryptography",
+        "targetClue": "Şifreleme ve anahtar bilimi",
+        "exampleSentence": "_____ oturumları güvenceye alır.",
+        "level": "C1",
+        "category": "Technology",
+        "phonetic": "/kɾiptoɟɾaˈfi/"
+    },
+    {
+        "text": "PARADIGMA",
+        "normalizedGridText": "PARADIGMA",
+        "meaning": "Paradigm",
+        "targetClue": "Uygulamanın kurucu çerçevesi",
+        "exampleSentence": "Tepkisel durum _____yı değiştirdi.",
+        "level": "C1",
+        "category": "Technology",
+        "phonetic": "/paɾaˈdiɟma/"
+    },
+    {
+        "text": "YENIDENYAPILMA",
+        "normalizedGridText": "YENIDENYAPILMA",
+        "meaning": "Refactoring",
+        "targetClue": "API değişmeden iç yeniden yazım",
+        "exampleSentence": "Dünkü _____ modülü temizledi.",
+        "level": "C1",
+        "category": "Technology",
+        "phonetic": "/jeniˈden japɯlma/"
+    },
+    {
+        "text": "TELEMETRI",
+        "normalizedGridText": "TELEMETRI",
+        "meaning": "Telemetry",
+        "targetClue": "Uzaktan metrik toplama",
+        "exampleSentence": "_____ kare kayıplarını işaretler.",
+        "level": "C1",
+        "category": "Technology",
+        "phonetic": "/telemetˈɾi/"
+    },
+    {
+        "text": "ARINDIRMA",
+        "normalizedGridText": "ARINDIRMA",
+        "meaning": "Sanitization",
+        "targetClue": "Girdileri risklerden temizleme",
+        "exampleSentence": "Gelen her alanı _____ gerekir.",
+        "level": "C1",
+        "category": "Technology",
+        "phonetic": "/aɾɯndɯɾˈma/"
+    },
+    {
+        "text": "TOPOLOJI",
+        "normalizedGridText": "TOPOLOJI",
+        "meaning": "Topology",
+        "targetClue": "Düğüm ve bağ dizilimi",
+        "exampleSentence": "Yönlendirme _____ hatalarını emer.",
+        "level": "C1",
+        "category": "Technology",
+        "phonetic": "/topoloˈʒi/"
+    },
+    {
+        "text": "SERILESTIRME",
+        "normalizedGridText": "SERILESTIRME",
+        "meaning": "Serialization",
+        "targetClue": "Nesneyi taşınabilir akışa çevirme",
+        "exampleSentence": "Depolar bu durumları _____ bilir.",
+        "level": "C1",
+        "category": "Technology",
+        "phonetic": "/seɾileʃtiɾˈme/"
+    },
+    {
+        "text": "ITIDALLILIK",
+        "normalizedGridText": "ITIDALLILIK",
+        "meaning": "Equanimity",
+        "targetClue": "Eleştiride korunan dinginlik",
+        "exampleSentence": "Denetimi _____le karşıladı.",
+        "level": "C1",
+        "category": "Emotion",
+        "phonetic": "/itidallɯˈlɯk/"
+    },
+    {
+        "text": "PATOS",
+        "normalizedGridText": "PATOS",
+        "meaning": "Pathos",
+        "targetClue": "Anlatıdaki belirgin duygusal yük",
+        "exampleSentence": "Parça gerçek bir _____ taşıyordu.",
+        "level": "C1",
+        "category": "Emotion",
+        "phonetic": "/paˈtos/"
+    },
+    {
+        "text": "CEKINCE",
+        "normalizedGridText": "CEKINCE",
+        "meaning": "Apprehension",
+        "targetClue": "Harekete geçmeden hafif tedirginlik",
+        "exampleSentence": "Demoya _____yle yaklaştı.",
+        "level": "C1",
+        "category": "Emotion",
+        "phonetic": "/tʃecindʒe/"
+    },
+    {
+        "text": "BIKKINLIK",
+        "normalizedGridText": "BIKKINLIK",
+        "meaning": "Lassitude",
+        "targetClue": "Tekrar sonrası manevi yorgunluk",
+        "exampleSentence": "Yeni bulmaca _____ı dağıttı.",
+        "level": "C1",
+        "category": "Emotion",
+        "phonetic": "/bɯkkɯnˈlɯk/"
+    },
+    {
+        "text": "ATESLI",
+        "normalizedGridText": "ATESLI",
+        "meaning": "Fervid",
+        "targetClue": "Canlı ve açık inançla beslenen",
+        "exampleSentence": "Salon _____ bir alkış sundu.",
+        "level": "C1",
+        "category": "Emotion",
+        "phonetic": "/ateʃˈli/"
+    },
+    {
+        "text": "STOACILIK",
+        "normalizedGridText": "STOACILIK",
+        "meaning": "Stoicism",
+        "targetClue": "Sınamalar karşısında vakur duruş",
+        "exampleSentence": "_____ grubu rahatlattı.",
+        "level": "C1",
+        "category": "Emotion",
+        "phonetic": "/stoadʒɯˈlɯk/"
+    },
+    {
+        "text": "HUSUMET",
+        "normalizedGridText": "HUSUMET",
+        "meaning": "Animosity",
+        "targetClue": "Gizli düşmanlık veya kırgınlık",
+        "exampleSentence": "Yorumlar _____ten uzak kaldı.",
+        "level": "C1",
+        "category": "Emotion",
+        "phonetic": "/husuˈmet/"
+    },
+    {
+        "text": "TESELLI",
+        "normalizedGridText": "TESELLI",
+        "meaning": "Consolation",
+        "targetClue": "Zor anlarda manevi ferahlık",
+        "exampleSentence": "Uzun bir gezi sade bir _____ sunar.",
+        "level": "C1",
+        "category": "Emotion",
+        "phonetic": "/teselˈli/"
+    },
+    {
+        "text": "AMBROSIA",
+        "normalizedGridText": "AMBROSIA",
+        "meaning": "Divine delicacy",
+        "targetClue": "Eşsiz tatlılıkta efsanevi şölen yemeği",
+        "exampleSentence": "Ilık ballı tatlı adeta bir _____ gibiydi.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/ambɾoˈzja/"
+    },
+    {
+        "text": "MUTFAKSANATI",
+        "normalizedGridText": "MUTFAKSANATI",
+        "meaning": "Culinary art",
+        "targetClue": "Ocak ve tabaklarla özdeşleşmiş ustalık",
+        "exampleSentence": "Liman kentleri benzersiz bir _____ taşır.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/mutfak sanaˈtɯ/"
+    },
+    {
+        "text": "KAVURMA",
+        "normalizedGridText": "KAVURMA",
+        "meaning": "Sear",
+        "targetClue": "Harlı ateşte yoğun biçimde kızartmak",
+        "exampleSentence": "Baharatları kuru tavada _____ uygun değildir.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/kavuɾˈma/"
+    },
+    {
+        "text": "SOLEN",
+        "normalizedGridText": "SOLEN",
+        "meaning": "Feast dishes",
+        "targetClue": "Bayram sofrasının seçkin ikramları",
+        "exampleSentence": "Gümüş tepsiler sıcak _____ler taşıyordu.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/ʃøˈlen/"
+    },
+    {
+        "text": "LEZZETLI",
+        "normalizedGridText": "LEZZETLI",
+        "meaning": "Sapid",
+        "targetClue": "Dolgun ve uyumlu tada sahip olan",
+        "exampleSentence": "Kaynamış et suları hâlâ çok _____.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/lezzeˈtli/"
+    },
+    {
+        "text": "MIDESEL",
+        "normalizedGridText": "MIDESEL",
+        "meaning": "Stomachic",
+        "targetClue": "Mide çeperi ve özsuyuyla ilgili",
+        "exampleSentence": "Ekşi soslar _____ bölgeleri tahriş eder.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/mideˈsel/"
+    },
+    {
+        "text": "NEKTAR",
+        "normalizedGridText": "NEKTAR",
+        "meaning": "Nectar",
+        "targetClue": "Tatlı öz veya seçkin içecek",
+        "exampleSentence": "O altın _____ sofrayı aydınlatıyordu.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/necˈtaɾ/"
+    },
+    {
+        "text": "ZIYAFET",
+        "normalizedGridText": "ZIYAFET",
+        "meaning": "Banquet",
+        "targetClue": "Bir arada uzayan şenlikli sofra",
+        "exampleSentence": "Pazar günü ortak bir _____ paylaştık.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/zijaˈfet/"
+    },
+    {
+        "text": "KAYNATMA",
+        "normalizedGridText": "KAYNATMA",
+        "meaning": "Decoction",
+        "targetClue": "Ot veya meyvelerin kaynatılmış özütü",
+        "exampleSentence": "Yaban meyvelerinden bir _____ hazırlayın.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/kajnatˈma/"
+    },
+    {
+        "text": "YAHNI",
+        "normalizedGridText": "YAHNI",
+        "meaning": "Stew",
+        "targetClue": "Et ve kök sebzeli koyu tencere yemeği",
+        "exampleSentence": "Ekmeğin yanında bir _____ kaynıyordu.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/jahˈnɯ/"
+    },
+    {
+        "text": "AZIK",
+        "normalizedGridText": "AZIK",
+        "meaning": "Fare",
+        "targetClue": "Temel besin kaynağı",
+        "exampleSentence": "Tahıllar güvenilir bir _____ sunar.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/aˈzɯk/"
+    },
+    {
+        "text": "OBURGURME",
+        "normalizedGridText": "OBURGURME",
+        "meaning": "Gourmand",
+        "targetClue": "Uzun ve bol menülerin uzmanı",
+        "exampleSentence": "_____ her geçişi övgüyle karşıladı.",
+        "level": "C2",
+        "category": "Food",
+        "phonetic": "/obuɾ ɟyɾˈme/"
+    },
+    {
+        "text": "GUNDELLIK",
+        "normalizedGridText": "GUNDELLIK",
+        "meaning": "Everydayness",
+        "targetClue": "Her günün sıradan niteliği",
+        "exampleSentence": "Kahve düzenli _____ini açar.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/ɟyndelˈlic/"
+    },
+    {
+        "text": "GUNDUZCU",
+        "normalizedGridText": "GUNDUZCU",
+        "meaning": "Diurnal",
+        "targetClue": "Daha çok gün ışığında etkin olan",
+        "exampleSentence": "Ofisler _____ bir tempoyu izler.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/ɟyndyzˈdʒy/"
+    },
+    {
+        "text": "HABITUS",
+        "normalizedGridText": "HABITUS",
+        "meaning": "Habitus",
+        "targetClue": "Pratikle yerleşmiş yatkınlık",
+        "exampleSentence": "Akşam okumak onun _____u oldu.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/habiˈtus/"
+    },
+    {
+        "text": "BAYATLIK",
+        "normalizedGridText": "BAYATLIK",
+        "meaning": "Banalities",
+        "targetClue": "Vurgusuz ve yıpranmış sohbet",
+        "exampleSentence": "Kısa konuşmalar _____ı yumuşatır.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/bajatˈlɯk/"
+    },
+    {
+        "text": "NESELI",
+        "normalizedGridText": "NESELI",
+        "meaning": "Jovial",
+        "targetClue": "Söyleşide neşeli ve açık",
+        "exampleSentence": "Dostlar sofrayı _____ tuttu.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/neʃeˈli/"
+    },
+    {
+        "text": "BITISIKLIK",
+        "normalizedGridText": "BITISIKLIK",
+        "meaning": "Propinquity",
+        "targetClue": "Dar mekânsal veya toplumsal yakınlık",
+        "exampleSentence": "İstasyona _____ her şeyi kolaylaştırdı.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/bitiʃicˈlic/"
+    },
+    {
+        "text": "UYGUNLUK",
+        "normalizedGridText": "UYGUNLUK",
+        "meaning": "Propriety",
+        "targetClue": "Kamusal alanda beklenen resmi doğruluk",
+        "exampleSentence": "Duruşmalar _____ gerektirir.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/ujɟunˈluk/"
+    },
+    {
+        "text": "ETKINLIK",
+        "normalizedGridText": "ETKINLIK",
+        "meaning": "Efficacy",
+        "targetClue": "Beklenen etkiyi üretme gücü",
+        "exampleSentence": "Testler gerçek _____i gösterdi.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/etcinˈlic/"
+    },
+    {
+        "text": "ITIDAL",
+        "normalizedGridText": "ITIDAL",
+        "meaning": "Temperance",
+        "targetClue": "Aşırılığa karşı gönüllü ölçü",
+        "exampleSentence": "_____ kalıcı enerjiyi korur.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/itiˈdal/"
+    },
+    {
+        "text": "IKAMETGAH",
+        "normalizedGridText": "IKAMETGAH",
+        "meaning": "Domicile",
+        "targetClue": "Konutun yasal adresi",
+        "exampleSentence": "Yeni _____ bilgisini zamanında bildirin.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/icametcˈɟah/"
+    },
+    {
+        "text": "KIYAFET",
+        "normalizedGridText": "KIYAFET",
+        "meaning": "Attire",
+        "targetClue": "Duruma göre giysi seçimi",
+        "exampleSentence": "Sade bir _____ toplantılara yakışır.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/kɯjaˈfet/"
+    },
+    {
+        "text": "CIMRILIK",
+        "normalizedGridText": "CIMRILIK",
+        "meaning": "Meanness",
+        "targetClue": "Planı aksatan dar tasarruf",
+        "exampleSentence": "_____ kritik iyileştirmeleri erteler.",
+        "level": "C2",
+        "category": "Daily Life",
+        "phonetic": "/dʒimɾiˈlic/"
+    },
+    {
+        "text": "YOLCULUK",
+        "normalizedGridText": "YOLCULUK",
+        "meaning": "Peregrination",
+        "targetClue": "Bölgeler arası uzun yürüyüş",
+        "exampleSentence": "_____ları iki defter doldurdu.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/jolˈdʒuluk/"
+    },
+    {
+        "text": "YOLCU",
+        "normalizedGridText": "YOLCU",
+        "meaning": "Wayfarer",
+        "targetClue": "Yolları izleyen gezgin",
+        "exampleSentence": "Barınaklar yorgun _____yu ağırlardı.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/jolˈdʒu/"
+    },
+    {
+        "text": "DEGISKENLIK",
+        "normalizedGridText": "DEGISKENLIK",
+        "meaning": "Mutability",
+        "targetClue": "Sık rota değiştirme eğilimi",
+        "exampleSentence": "Esnek çalışma bu _____i besler.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/deɟiʃcenˈlic/"
+    },
+    {
+        "text": "BIVAK",
+        "normalizedGridText": "BIVAK",
+        "meaning": "Bivouac",
+        "targetClue": "Yüksekte zorunlu sade kamp",
+        "exampleSentence": "Sırtta bir _____ kurdular.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/biˈvak/"
+    },
+    {
+        "text": "TASIMA",
+        "normalizedGridText": "TASIMA",
+        "meaning": "Portage",
+        "targetClue": "Tekneleri çağlayan dışından geçirme",
+        "exampleSentence": "Şelaleler kısa bir _____ gerektirdi.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/taʃɯˈma/"
+    },
+    {
+        "text": "KACAMAK",
+        "normalizedGridText": "KACAMAK",
+        "meaning": "Getaway",
+        "targetClue": "Rutinden hızlı mola",
+        "exampleSentence": "Bir kahve için _____ yapıyoruz.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/katʃaˈmak/"
+    },
+    {
+        "text": "KIYISAL",
+        "normalizedGridText": "KIYISAL",
+        "meaning": "Littoral",
+        "targetClue": "Kıyı şeridine ilişkin",
+        "exampleSentence": "Patikalar _____ kuşağı izler.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/kɯjɯˈsal/"
+    },
+    {
+        "text": "MERIDYEN",
+        "normalizedGridText": "MERIDYEN",
+        "meaning": "Meridian",
+        "targetClue": "Kutupları birleştiren yarım daire",
+        "exampleSentence": "Saat her _____de değişir.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/meɾidˈjen/"
+    },
+    {
+        "text": "OTARSI",
+        "normalizedGridText": "OTARSI",
+        "meaning": "Autarky",
+        "targetClue": "Dış ticaretsiz kendi kendine yetme",
+        "exampleSentence": "Adalar nadiren _____ sağlar.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/otaɾˈʃi/"
+    },
+    {
+        "text": "ACILMAK",
+        "normalizedGridText": "ACILMAK",
+        "meaning": "Debouch",
+        "targetClue": "Ova veya vadiye yayılma",
+        "exampleSentence": "Nehir güneyde _____ başlar.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/atʃɯlˈmak/"
+    },
+    {
+        "text": "ARTULKE",
+        "normalizedGridText": "ARTULKE",
+        "meaning": "Hinterland",
+        "targetClue": "Limanın gerisindeki iç bölge",
+        "exampleSentence": "Hatlar _____ kasabalarını bağlardı.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/aɾt ylcˈje/"
+    },
+    {
+        "text": "KERVAN",
+        "normalizedGridText": "KERVAN",
+        "meaning": "Caravan",
+        "targetClue": "Çölde ilerleyen yolcu kolu",
+        "exampleSentence": "Tacirler _____ halinde ilerliyordu.",
+        "level": "C2",
+        "category": "Travel",
+        "phonetic": "/cevˈvan/"
+    },
+    {
+        "text": "ARPALIK",
+        "normalizedGridText": "ARPALIK",
+        "meaning": "Sinecure",
+        "targetClue": "Neredeyse işsiz getirili makam",
+        "exampleSentence": "Eleştirmenler o görevi _____ saydı.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/aɾpaˈlɯk/"
+    },
+    {
+        "text": "IMPRIMATUR",
+        "normalizedGridText": "IMPRIMATUR",
+        "meaning": "Imprimatur",
+        "targetClue": "Yayın için resmi onay",
+        "exampleSentence": "Baskı _____ bekliyordu.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/impɾimaˈtuɾ/"
+    },
+    {
+        "text": "ITFA",
+        "normalizedGridText": "ITFA",
+        "meaning": "Amortize",
+        "targetClue": "Maliyeti birden çok döneme yaymak",
+        "exampleSentence": "Lisansları her çeyrekte _____ edeceğiz.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/itˈfa/"
+    },
+    {
+        "text": "SADAKAT",
+        "normalizedGridText": "SADAKATWK",
+        "meaning": "Fidelity",
+        "targetClue": "Verilen söze sıkı bağlılık",
+        "exampleSentence": "Ekip ürüne _____ gösterdi.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/sadaˈkat/"
+    },
+    {
+        "text": "SAKINMAK",
+        "normalizedGridText": "SAKINMAK",
+        "meaning": "Proscribe",
+        "targetClue": "Riskli bir pratikten bilinçli kaçınmak",
+        "exampleSentence": "Kıdemliler kararsız yamaları _____rdı.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/sakɯnˈmak/"
+    },
+    {
+        "text": "RUSVETCILIK",
+        "normalizedGridText": "RUSVETCILIK",
+        "meaning": "Venality",
+        "targetClue": "Görevi pazarlama eğilimi",
+        "exampleSentence": "Denetimler _____i frenler.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/ɾyʃvetdʒiˈlic/"
+    },
+    {
+        "text": "BOYUNEGMES",
+        "normalizedGridText": "BOYUNEGMES",
+        "meaning": "Capitulate",
+        "targetClue": "Uzun baskı altında geri çekilmek",
+        "exampleSentence": "Tarifelerde _____ reddediyorlardı.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/bojun eˈmeʃ/"
+    },
+    {
+        "text": "KINAMA",
+        "normalizedGridText": "KINAMA",
+        "meaning": "Reprobation",
+        "targetClue": "Yönergeye karşı sert itiraz",
+        "exampleSentence": "Yetkililer bir _____ yayımladı.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/kɯnaˈma/"
+    },
+    {
+        "text": "GIZLIANLASMA",
+        "normalizedGridText": "GIZLIANLASMA",
+        "meaning": "Collusion",
+        "targetClue": "Üçüncü taraf aleyhine gizli uzlaşı",
+        "exampleSentence": "Denetçiler her türlü _____yı aradı.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/ɟizli anlaʃˈma/"
+    },
+    {
+        "text": "HALEFIYET",
+        "normalizedGridText": "HALEFIYET",
+        "meaning": "Subrogation",
+        "targetClue": "Alacak veya hakta yasal geçiş",
+        "exampleSentence": "Poliçeler _____ yoluyla işler.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/halefiˈjet/"
+    },
+    {
+        "text": "GASPETMEK",
+        "normalizedGridText": "GASPETMEK",
+        "meaning": "Usurp",
+        "targetClue": "Yetkisiz biçimde güç üstlenmek",
+        "exampleSentence": "Hiçbir jeton o rolü _____memeli.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/ɡaspetˈmec/"
+    },
+    {
+        "text": "TAZMIN",
+        "normalizedGridText": "TAZMIN",
+        "meaning": "Indemnify",
+        "targetClue": "Kapsamdaki zararı karşılamak",
+        "exampleSentence": "Maddeler kesintiyi _____ etmeye izin verir.",
+        "level": "C2",
+        "category": "Work",
+        "phonetic": "/tazˈmin/"
+    },
+    {
+        "text": "YERSEKLI",
+        "normalizedGridText": "YERSEKLI",
+        "meaning": "Geomorphic",
+        "targetClue": "Doğal yeryüzü biçimlerine ilişkin",
+        "exampleSentence": "Buzullar _____ izler oyar.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/jeɾ ʃecˈli/"
+    },
+    {
+        "text": "PETRIKOR",
+        "normalizedGridText": "PETRIKOR",
+        "meaning": "Petrichor",
+        "targetClue": "Yağmur düşerken kuru toprağın kokusu",
+        "exampleSentence": "İlk damlalarla _____ yükseldi.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/petɾiˈkoɾ/"
+    },
+    {
+        "text": "YABAN",
+        "normalizedGridText": "YABAN",
+        "meaning": "Sylvan",
+        "targetClue": "Kendiliğinden oluşan ormanlara özgü",
+        "exampleSentence": "Işık _____ örtüden süzülüyordu.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/jaˈban/"
+    },
+    {
+        "text": "BATIMETRI",
+        "normalizedGridText": "BATIMETRI",
+        "meaning": "Bathymetry",
+        "targetClue": "Deniz derinliklerinin ölçümü",
+        "exampleSentence": "Sonarlar _____yi açığa çıkarır.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/batimetˈɾi/"
+    },
+    {
+        "text": "AEROSOL",
+        "normalizedGridText": "AEROSOL",
+        "meaning": "Aerosol",
+        "targetClue": "Havada asılı ince parçacıklar",
+        "exampleSentence": "Küller _____ bir perde oluşturdu.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/aeɾoˈsol/"
+    },
+    {
+        "text": "LITIK",
+        "normalizedGridText": "LITIK",
+        "meaning": "Lithic",
+        "targetClue": "Kaya veya taştan oluşan",
+        "exampleSentence": "Sırtlar _____ bir cephe kurar.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/liˈtik/"
+    },
+    {
+        "text": "AKARSUYUN",
+        "normalizedGridText": "AKARSUYUN",
+        "meaning": "Fluvial",
+        "targetClue": "Nehir yatağıyla biçimlenmiş",
+        "exampleSentence": "Teraslar _____ izi taşır.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/akaɾ suˈjun/"
+    },
+    {
+        "text": "KIYIDAKI",
+        "normalizedGridText": "KIYIDAKI",
+        "meaning": "Riparian",
+        "targetClue": "Kıyı boyunca uzanan",
+        "exampleSentence": "Söğütler _____ kıyıları tutar.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/kɯjɯdaˈci/"
+    },
+    {
+        "text": "KARLI",
+        "normalizedGridText": "KARLI",
+        "meaning": "Nival",
+        "targetClue": "Yüksek kar ve buzullarla ilgili",
+        "exampleSentence": "_____ erime kaynakları besler.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/kaɾˈlɯ/"
+    },
+    {
+        "text": "MOLZIK",
+        "normalizedGridText": "MOLZIK",
+        "meaning": "Scree",
+        "targetClue": "Yamaçta gevşek taş yığını",
+        "exampleSentence": "_____tan yukarı tırmandılar.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/molˈzɯk/"
+    },
+    {
+        "text": "DETRITUS",
+        "normalizedGridText": "DETRITUS",
+        "meaning": "Detritus",
+        "targetClue": "Hareketli bloklarla kaplı yamaç",
+        "exampleSentence": "Çakıllar _____ içinde kayıyordu.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/detɾiˈtus/"
+    },
+    {
+        "text": "KARSTIK",
+        "normalizedGridText": "KARSTIKNAT",
+        "meaning": "Karstic",
+        "targetClue": "Mağaralarla oyulmuş kireçtaşı yapısı",
+        "exampleSentence": "Oyuklar _____ dokuyu gösterir.",
+        "level": "C2",
+        "category": "Nature",
+        "phonetic": "/kaɾsˈtik/"
+    },
+    {
+        "text": "KAKSI",
+        "normalizedGridText": "KAKSI",
+        "meaning": "Cachexia",
+        "targetClue": "Hastalığa bağlı belirgin zayıflama",
+        "exampleSentence": "Klinisyenler her _____yi izler.",
+        "level": "C2",
+        "category": "Health",
+        "phonetic": "/kakˈsi/"
+    },
+    {
+        "text": "SEKEL",
+        "normalizedGridText": "SEKEL",
+        "meaning": "Sequela",
+        "targetClue": "Bölüm sonrası geç etki",
+        "exampleSentence": "Yorgunluk bilinen bir _____ olarak kalır.",
+        "level": "C2",
+        "category": "Health",
+        "phonetic": "/seˈcel/"
+    },
+    {
+        "text": "IYATROJEN",
+        "normalizedGridText": "IYATROJEN",
+        "meaning": "Iatrogenic",
+        "targetClue": "Tedavinin kendisinden kaynaklanan",
+        "exampleSentence": "Kontroller _____ etkileri azaltır.",
+        "level": "C2",
+        "category": "Health",
+        "phonetic": "/ijatɾoˈʒen/"
+    },
+    {
+        "text": "DISPNE",
+        "normalizedGridText": "DISPNE",
+        "meaning": "Dyspnea",
+        "targetClue": "Soluk almada güçlük hissi",
+        "exampleSentence": "Yükseklik bir _____ tetikledi.",
+        "level": "C2",
+        "category": "Health",
+        "phonetic": "/dispˈne/"
+    },
+    {
+        "text": "PARESTEZI",
+        "normalizedGridText": "PARESTEZI",
+        "meaning": "Paresthesia",
+        "targetClue": "Uyarısız anormal karıncalanma",
+        "exampleSentence": "Bası _____ye yol açtı.",
+        "level": "C2",
+        "category": "Health",
+        "phonetic": "/paɾesteˈzi/"
+    },
+    {
+        "text": "PRODROM",
+        "normalizedGridText": "PRODROM",
+        "meaning": "Prodrome",
+        "targetClue": "Atağın öncesindeki habercisi",
+        "exampleSentence": "Bu belirtiler bir _____u gösteriyordu.",
+        "level": "C2",
+        "category": "Health",
+        "phonetic": "/pɾodˈɾom/"
+    },
+    {
+        "text": "STAZ",
+        "normalizedGridText": "STAZ",
+        "meaning": "Stasis",
+        "targetClue": "Akışta net yavaşlama",
+        "exampleSentence": "Hareket venöz _____ı önler.",
+        "level": "C2",
+        "category": "Health",
+        "phonetic": "/staz/"
+    },
+    {
+        "text": "TONISITE",
+        "normalizedGridText": "TONISITE",
+        "meaning": "Tonicity",
+        "targetClue": "Sıvının ozmotik basıncı",
+        "exampleSentence": "Çözeltiler _____yi korur.",
+        "level": "C2",
+        "category": "Health",
+        "phonetic": "/tonisiˈte/"
+    },
+    {
+        "text": "MONADIK",
+        "normalizedGridText": "MONADIK",
+        "meaning": "Monadic",
+        "targetClue": "Saf tiplerde adım zincirleme",
+        "exampleSentence": "Boru hatları _____ durumu sarar.",
+        "level": "C2",
+        "category": "Technology",
+        "phonetic": "/monaˈdik/"
+    },
+    {
+        "text": "IZOMORFIK",
+        "normalizedGridText": "IZOMORFIK",
+        "meaning": "Isomorphic",
+        "targetClue": "Tam yapısal eşleşmeye sahip",
+        "exampleSentence": "İki çizge _____ çıktı.",
+        "level": "C2",
+        "category": "Technology",
+        "phonetic": "/izomoɾˈfik/"
+    },
+    {
+        "text": "SOMUTLANMIS",
+        "normalizedGridText": "SOMUTLANMIS",
+        "meaning": "Reified",
+        "targetClue": "İşlenebilir açık nesneye çevrilmiş",
+        "exampleSentence": "O sorgular _____ planlardır.",
+        "level": "C2",
+        "category": "Technology",
+        "phonetic": "/somutlanˈmɯʃ/"
+    },
+    {
+        "text": "DEGISKEN",
+        "normalizedGridText": "DEGISKEN",
+        "meaning": "Mutable",
+        "targetClue": "Başlatma sonrası değiştirilebilir",
+        "exampleSentence": "_____ durumlu önbelleklerden kaçının.",
+        "level": "C2",
+        "category": "Technology",
+        "phonetic": "/deɟiʃˈcen/"
+    },
+    {
+        "text": "EFIMER",
+        "normalizedGridText": "EFIMER",
+        "meaning": "Ephemeral",
+        "targetClue": "Çok kısa aralıkta geçerli olan",
+        "exampleSentence": "Kapsayıcılar _____ anahtarlar kullanır.",
+        "level": "C2",
+        "category": "Technology",
+        "phonetic": "/efiˈmeɾ/"
+    },
+    {
+        "text": "DURGUN",
+        "normalizedGridText": "DURGUN",
+        "meaning": "Quiescent",
+        "targetClue": "Etkin yük olmadan beklemede",
+        "exampleSentence": "İşçiler gece _____ kalır.",
+        "level": "C2",
+        "category": "Technology",
+        "phonetic": "/duɾˈɡun/"
+    },
+    {
+        "text": "DIKGEN",
+        "normalizedGridText": "DIKGEN",
+        "meaning": "Orthogonal",
+        "targetClue": "Bağımlılıksız bağımsız",
+        "exampleSentence": "Kimlik doğrulamayı _____ ayırın.",
+        "level": "C2",
+        "category": "Technology",
+        "phonetic": "/dicˈɟen/"
+    },
+    {
+        "text": "BIZANS",
+        "normalizedGridText": "BIZANS",
+        "meaning": "Byzantine",
+        "targetClue": "Keyfi veya çelişkili arıza",
+        "exampleSentence": "Uzlaşı _____ hatalarına dayanır.",
+        "level": "C2",
+        "category": "Technology",
+        "phonetic": "/biˈzans/"
+    },
+    {
+        "text": "ATARAKSIA",
+        "normalizedGridText": "ATARAKSIA",
+        "meaning": "Ataraxia",
+        "targetClue": "Dalgalanmalara karşı sarsılmaz sükunet",
+        "exampleSentence": "Eskiler _____yı överdi.",
+        "level": "C2",
+        "category": "Emotion",
+        "phonetic": "/ataɾakˈsja/"
+    },
+    {
+        "text": "DUNYAACISI",
+        "normalizedGridText": "DUNYAACISI",
+        "meaning": "Weltschmerz",
+        "targetClue": "Varoluşa dair yaygın hüzün",
+        "exampleSentence": "Yağmur hafif bir _____ getirdi.",
+        "level": "C2",
+        "category": "Emotion",
+        "phonetic": "/dynˈja adʒɯˈsɯ/"
+    },
+    {
+        "text": "MUTLULUK",
+        "normalizedGridText": "MUTLULUKC2",
+        "meaning": "Beatitude",
+        "targetClue": "Yazıda dingin bütünlük",
+        "exampleSentence": "Nesir bir _____ bırakıyordu.",
+        "level": "C2",
+        "category": "Emotion",
+        "phonetic": "/mutluˈluk/"
+    },
+    {
+        "text": "KASVETLI",
+        "normalizedGridText": "KASVETLI",
+        "meaning": "Tetric",
+        "targetClue": "Karanlık ve huysuzluğa yatkın",
+        "exampleSentence": "Uykusuzlukla _____ görünüyordu.",
+        "level": "C2",
+        "category": "Emotion",
+        "phonetic": "/kasvetˈli/"
+    },
+    {
+        "text": "KIN",
+        "normalizedGridText": "KIN",
+        "meaning": "Resentment",
+        "targetClue": "Biriken soğuk kırgınlık",
+        "exampleSentence": "_____ doğmadan konuşalım.",
+        "level": "C2",
+        "category": "Emotion",
+        "phonetic": "/cɯn/"
+    },
+    {
+        "text": "TASKINLIK",
+        "normalizedGridText": "TASKINLIK",
+        "meaning": "Effusion",
+        "targetClue": "Taşan duygusal atılım",
+        "exampleSentence": "Alkışlar _____ı izledi.",
+        "level": "C2",
+        "category": "Emotion",
+        "phonetic": "/taʃkɯnˈlɯk/"
+    },
+    {
+        "text": "DEHSET",
+        "normalizedGridText": "DEHSET",
+        "meaning": "Consternation",
+        "targetClue": "Eylemi donduran şaşkınlık",
+        "exampleSentence": "Olayı _____le karşıladılar.",
+        "level": "C2",
+        "category": "Emotion",
+        "phonetic": "/dehˈʃet/"
+    },
+    {
+        "text": "ICTEN",
+        "normalizedGridText": "ICTEN",
+        "meaning": "Cordial",
+        "targetClue": "Karşılamada sıcak ve açık",
+        "exampleSentence": "Meslektaşlar _____ selamlaştı.",
+        "level": "C2",
+        "category": "Emotion",
+        "phonetic": "/itʃˈten/"
+    }
+]

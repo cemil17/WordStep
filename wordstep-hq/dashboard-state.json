@@ -1,0 +1,395 @@
+{
+    "updatedAt":  "2026-12-21T07:20:54.7348076Z",
+    "project":  "WordStep HQ",
+    "alerts":  [
+                   {
+                       "dept":  "Test \u0026 Release (QA)",
+                       "lead":  "Melis",
+                       "level":  "warning",
+                       "text":  "Optional: Install Android SDK (`XA5300` on `net10.0-android` when building full `WordStep.slnx`) and `Commu..."
+                   },
+                   {
+                       "dept":  "Gap \u0026 Risk Radarı",
+                       "lead":  "Sinan",
+                       "level":  "warning",
+                       "text":  "Tekrar eden başlık tespit edildi: Step 7 (PROGRESS.md)"
+                   },
+                   {
+                       "dept":  "Gap \u0026 Risk Radarı",
+                       "lead":  "Sinan",
+                       "level":  "warning",
+                       "text":  "Pending Cleanup (Before Adding Next Languages):"
+                   },
+                   {
+                       "dept":  "Mühendislik",
+                       "lead":  "Deniz",
+                       "level":  "warning",
+                       "text":  "Next Steps:"
+                   },
+                   {
+                       "dept":  "Mühendislik",
+                       "lead":  "Deniz",
+                       "level":  "warning",
+                       "text":  "Next Steps:"
+                   },
+                   {
+                       "dept":  "Test \u0026 Release (QA)",
+                       "lead":  "Melis",
+                       "level":  "critical",
+                       "text":  "Run `dotnet test tests/WordStep.UnitTests/WordStep.UnitTests.csproj` to verify all 6-language tests pass."
+                   },
+                   {
+                       "dept":  "Test \u0026 Release (QA)",
+                       "lead":  "Melis",
+                       "level":  "critical",
+                       "text":  "Build signed Android Release APK (`net10.0-android`) and install/smoke-test on Samsung S24 FE via `adb`."
+                   },
+                   {
+                       "dept":  "Tasarım Stüdyosu",
+                       "lead":  "Zeynep",
+                       "level":  "warning",
+                       "text":  "Play Store ve App Store ekran görüntüleri hazırlanacak"
+                   },
+                   {
+                       "dept":  "Tasarım Stüdyosu",
+                       "lead":  "Zeynep",
+                       "level":  "critical",
+                       "text":  "Yeni WordStep logo varyasyonları onaylanacak"
+                   },
+                   {
+                       "dept":  "Gap \u0026 Risk Radarı",
+                       "lead":  "Sinan",
+                       "level":  "warning",
+                       "text":  "Zor kelimeler için ayrı pratik modu (Pro özellik)"
+                   },
+                   {
+                       "dept":  "Gap \u0026 Risk Radarı",
+                       "lead":  "Sinan",
+                       "level":  "critical",
+                       "text":  "7 günlük kartsız reverse trial dönüşüm metrikleri tanımlanacak"
+                   },
+                   {
+                       "dept":  "Gap \u0026 Risk Radarı",
+                       "lead":  "Sinan",
+                       "level":  "critical",
+                       "text":  "Offline modda TTS çalışmayan cihazlar için yedek ses/uyarı stratejisi"
+                   },
+                   {
+                       "dept":  "Güvenlik Kulesi",
+                       "lead":  "Sarp",
+                       "level":  "critical",
+                       "text":  "SQLite yerel veri şifreleme ihtiyacı değerlendirilecek"
+                   },
+                   {
+                       "dept":  "Güvenlik Kulesi",
+                       "lead":  "Sarp",
+                       "level":  "critical",
+                       "text":  "RevenueCat receipt/webhook doğrulama akışı kontrol edilecek"
+                   }
+               ],
+    "departments":  [
+                        {
+                            "doneCount":  10,
+                            "lead":  "Deniz",
+                            "id":  "engineering",
+                            "openCount":  2,
+                            "color":  "#3b82f6",
+                            "progress":  83,
+                            "name":  "Mühendislik",
+                            "tasks":  [
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Product scope, MVP features (Auto-Check, Hint Escalation, Flashcard Summary, Simple SRS), and CEFR (A1-C2) mechanics defined."
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  ".NET 10 / C# 14 N-Tier Clean Architecture rules (`PROJECT_RULES.md`) and bootstrap script (`setup.ps1`) created."
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 1: Initialized `WordStep.slnx` and projects `src/WordStep.Domain/WordStep.Domain.csproj`, `src/WordStep.Application/WordStep.Application.csproj`, `src/WordStep.Infrastructure/WordStep.Infrastructure.csproj`, `tests/WordStep.UnitTests/WordStep.UnitTests.csproj` with `\u003cLangVersion\u003e14\u003c/LangVersion\u003e`, `\u003cNullable\u003eenable\u003c/Nullable\u003e`, `\u003cImplicitUsings\u003eenable\u003c/ImplicitUsings\u003e` and NuGet packages restored. *(Note: `WordStep.Mobile` was skipped by `setup.ps1` because the `maui` workload is not installed on the local .NET 11.0.100 SDK; `global.json` updated to `\"rollForward\": \"latestMajor\"` while all projects strictly target `net10.0`.)*"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 2: Implemented `WordStep.Domain` layer with zero external dependencies:"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 3: Implemented `WordStep.Application` layer in C# 14:"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 5: Created curated vocabulary seed data and `WordStep.Infrastructure` layer:"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 8 (Multi-Language Infrastructure):"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 9 (Spanish Language Integration, Scope-Aware Resume \u0026 Multi-Language TTS):"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 10 (German Language Integration, Signature-Based Auto-Seeding \u0026 Multi-Language Tests):"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Next Steps:"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Next Steps:"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "engineering"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 12 (6-Language Expansion IT/FR/PT, 3×2 Grid, TTS Locale, Seed Meaning Key \u0026 Cursor Fix):"
+                                          }
+                                      ],
+                            "total":  12,
+                            "file":  "PROGRESS.md"
+                        },
+                        {
+                            "doneCount":  4,
+                            "lead":  "Sarp",
+                            "id":  "security",
+                            "openCount":  2,
+                            "color":  "#ef4444",
+                            "progress":  67,
+                            "name":  "Güvenlik Kulesi",
+                            "tasks":  [
+                                          {
+                                              "tags":  [
+                                                           "security"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Security Hygiene (NU1903 Fix): `SQLitePCLRaw.bundle_green` (max 2.1.11) transitively pulled vulnerable `2.1.11` (`GHSA-2m69-gcr7-jv3q`); pinned `SQLitePCLRaw.lib.e_sqlite3` (`2.1.14`) in `src/WordStep.Infrastructure/WordStep.Infrastructure.csproj` and `src/WordStep.Mobile/WordStep.Mobile.csproj` (+ `SQLitePCLRaw.lib.e_sqlite3.android` `2.1.14` for `android` TFM) so all builds pass with **0 warnings / 0 errors**."
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "security"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 11 (Android Stabilization, Security Patch, UI Polish \u0026 Custom App Icon):"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "security"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Android VIBRATE izni eklendi"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "security"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "NU1903 (GHSA-2m69-gcr7-jv3q) paket uyarısı 2.1.14 ile giderildi"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "security"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "SQLite yerel veri şifreleme ihtiyacı değerlendirilecek"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "security"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "RevenueCat receipt/webhook doğrulama akışı kontrol edilecek"
+                                          }
+                                      ],
+                            "total":  6,
+                            "file":  "SECURITY.md"
+                        },
+                        {
+                            "doneCount":  4,
+                            "lead":  "Zeynep",
+                            "id":  "design",
+                            "openCount":  2,
+                            "color":  "#ec4899",
+                            "progress":  67,
+                            "name":  "Tasarım Stüdyosu",
+                            "tasks":  [
+                                          {
+                                              "tags":  [
+                                                           "design"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Stitch UI design prompts prepared (Dashboard, Gameplay Grid, Summary)."
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "design"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 6: Built .NET 10 MAUI presentation layer (`src/WordStep.Mobile/WordStep.Mobile.csproj`, targeting `net10.0-android;net10.0-windows10.0.19041.0`, `\u003cLangVersion\u003e14\u003c/LangVersion\u003e`, added to `WordStep.slnx`) matching Stitch designs in `/design`:"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "design"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Uygulama içi dil bayrakları (flag_gb, flag_es, flag_de) eklendi"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "design"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Özel appicon.png ve  arka plan rengi ayarlandı"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "design"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Play Store ve App Store ekran görüntüleri hazırlanacak"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "design"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Yeni WordStep logo varyasyonları onaylanacak"
+                                          }
+                                      ],
+                            "total":  6,
+                            "file":  "DESIGN.md"
+                        },
+                        {
+                            "doneCount":  3,
+                            "lead":  "Melis",
+                            "id":  "qa",
+                            "openCount":  3,
+                            "color":  "#10b981",
+                            "progress":  50,
+                            "name":  "Test \u0026 Release (QA)",
+                            "tasks":  [
+                                          {
+                                              "tags":  [
+                                                           "qa"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 4: Implemented and verified xUnit test suite in `tests/WordStep.UnitTests/` (21/21 passing via `dotnet test`):"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "qa"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Optional: Install Android SDK (`XA5300` on `net10.0-android` when building full `WordStep.slnx`) and `CommunityToolkit.Maui` `14.2.2` if toolkit-specific behaviors/popups are needed later."
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "qa"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 7 (Manual Polish \u0026 Video QA Fixes):"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "qa"
+                                                       ],
+                                              "done":  true,
+                                              "text":  "Step 7 (Manual Polish \u0026 Video QA Fixes):"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "qa"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Run `dotnet test tests/WordStep.UnitTests/WordStep.UnitTests.csproj` to verify all 6-language tests pass."
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "qa"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Build signed Android Release APK (`net10.0-android`) and install/smoke-test on Samsung S24 FE via `adb`."
+                                          }
+                                      ],
+                            "total":  6,
+                            "file":  "PROGRESS.md"
+                        },
+                        {
+                            "doneCount":  0,
+                            "lead":  "Sinan",
+                            "id":  "radar",
+                            "openCount":  4,
+                            "color":  "#f59e0b",
+                            "progress":  0,
+                            "name":  "Gap \u0026 Risk Radarı",
+                            "tasks":  [
+                                          {
+                                              "tags":  [
+                                                           "radar"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Pending Cleanup (Before Adding Next Languages):"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "radar"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Zor kelimeler için ayrı pratik modu (Pro özellik)"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "radar"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "7 günlük kartsız reverse trial dönüşüm metrikleri tanımlanacak"
+                                          },
+                                          {
+                                              "tags":  [
+                                                           "radar"
+                                                       ],
+                                              "done":  false,
+                                              "text":  "Offline modda TTS çalışmayan cihazlar için yedek ses/uyarı stratejisi"
+                                          }
+                                      ],
+                            "total":  4,
+                            "file":  "IDEAS.md"
+                        }
+                    ]
+}

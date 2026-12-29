@@ -6,6 +6,7 @@ public partial class GamePage : ContentPage
 {
     private readonly GameViewModel _viewModel;
     private IDispatcherTimer? _timer;
+    private double _lastSquareSize;
 
     public GamePage(GameViewModel viewModel)
     {
@@ -24,12 +25,21 @@ public partial class GamePage : ContentPage
         StartTimer();
     }
 
-    protected override async void OnDisappearing()
+   protected override async void OnDisappearing()
+{
+    StopTimer();
+    try
     {
-        StopTimer();
         await _viewModel.SaveCurrentStateAsync().ConfigureAwait(true);
-        base.OnDisappearing();
     }
+    catch
+    {
+        // Avoid crashing on teardown during navigation/lifecycle transitions.
+    }
+
+    base.OnDisappearing();
+}
+
 
     public Task SaveOnSleepAsync() => _viewModel.SaveCurrentStateAsync();
 
@@ -67,18 +77,24 @@ public partial class GamePage : ContentPage
     private void OnGridViewportSizeChanged(object? sender, EventArgs e) => UpdateGridSquareDimensions();
 
     private void UpdateGridSquareDimensions()
+{
+    double availableWidth = GridViewport.Width - 32;
+    double availableHeight = GridViewport.Height - 8;
+    if (availableWidth <= 0 || availableHeight <= 0)
     {
-        double availableWidth = GridViewport.Width - 32;
-        double availableHeight = GridViewport.Height - 8;
-        if (availableWidth <= 0 || availableHeight <= 0)
-        {
-            return;
-        }
-
-        double squareSize = Math.Min(Math.Min(availableWidth, availableHeight), 380);
-        CrosswordGridContainer.WidthRequest = squareSize;
-        CrosswordGridContainer.HeightRequest = squareSize;
+        return;
     }
+
+    double squareSize = Math.Floor(Math.Min(Math.Min(availableWidth, availableHeight), 380));
+    if (Math.Abs(squareSize - _lastSquareSize) < 2)
+    {
+        return;
+    }
+
+    _lastSquareSize = squareSize;
+    CrosswordGridContainer.WidthRequest = squareSize;
+    CrosswordGridContainer.HeightRequest = squareSize;
+}
 
     private void StartTimer()
     {

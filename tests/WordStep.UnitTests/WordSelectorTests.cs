@@ -81,10 +81,19 @@ public sealed class WordSelectorTests
     {
         List<Word> words =
         [
-            new() { Id = 1, Text = "APPLE", Level = CefrLevel.A1, Category = "Food" },
-            new() { Id = 2, Text = "BREAD", Level = CefrLevel.A1, Category = "Food" },
-            new() { Id = 3, Text = "CHAIR", Level = CefrLevel.A1, Category = "Home" },
-            new() { Id = 4, Text = "DEBATE", Level = CefrLevel.B2, Category = "Society" }
+                    new() { Id = 1, Text = "APPLE", LanguageCode = "en", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 2, Text = "BREAD", LanguageCode = "en", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 3, Text = "MANZANA", LanguageCode = "es", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 4, Text = "PAN", LanguageCode = "es", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 5, Text = "APFEL", LanguageCode = "de", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 6, Text = "BROT", LanguageCode = "de", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 7, Text = "MELA", LanguageCode = "it", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 8, Text = "PANE", LanguageCode = "it", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 9, Text = "POMME", LanguageCode = "fr", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 10, Text = "PAIN", LanguageCode = "fr", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 11, Text = "MACA", LanguageCode = "pt", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 12, Text = "PAO", LanguageCode = "pt", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" }
+
         ];
 
         WordSelector selector = new(
@@ -93,7 +102,7 @@ public sealed class WordSelectorTests
 
         IReadOnlyList<Word> result = await selector.SelectCandidateWordsAsync(CefrLevel.A1, "Food", desiredPoolSize: 10);
 
-        Assert.Equal(3, result.Count);
+        Assert.Equal(2, result.Count);
         Assert.All(result, w =>
         {
             Assert.Equal(CefrLevel.A1, w.Level);
@@ -107,19 +116,19 @@ public async Task SelectCandidateWordsAsync_FiltersStrictlyByLanguageCode()
     // Arrange
     List<Word> words =
     [
-        new() { Id = 1, Text = "APPLE", LanguageCode = "en", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "elma" },
-        new() { Id = 2, Text = "BREAD", LanguageCode = "en", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "ekmek" },
-        new() { Id = 3, Text = "MANZANA", LanguageCode = "es", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "elma" },
-        new() { Id = 4, Text = "PAN", LanguageCode = "es", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "ekmek" },
-        new() { Id = 5, Text = "APFEL", LanguageCode = "de", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "elma" },
-        new() { Id = 6, Text = "BROT", LanguageCode = "de", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "ekmek" },
-        new() { Id = 7, Text = "MELA", LanguageCode = "it", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "elma" },
-        new() { Id = 8, Text = "PANE", LanguageCode = "it", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "ekmek" },
-        new() { Id = 9, Text = "POMME", LanguageCode = "fr", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "elma" },
-        new() { Id = 10, Text = "PAIN", LanguageCode = "fr", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "ekmek" },
-        new() { Id = 11, Text = "MACA", LanguageCode = "pt", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "elma" },
-        new() { Id = 12, Text = "PAO", LanguageCode = "pt", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "ekmek" }
-    ];
+        new() { Id = 1, Text = "APPLE", LanguageCode = "en", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 2, Text = "BREAD", LanguageCode = "en", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 3, Text = "MANZANA", LanguageCode = "es", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 4, Text = "PAN", LanguageCode = "es", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 5, Text = "APFEL", LanguageCode = "de", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 6, Text = "BROT", LanguageCode = "de", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 7, Text = "MELA", LanguageCode = "it", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 8, Text = "PANE", LanguageCode = "it", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 9, Text = "POMME", LanguageCode = "fr", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 10, Text = "PAIN", LanguageCode = "fr", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" },
+        new() { Id = 11, Text = "MACA", LanguageCode = "pt", Level = CefrLevel.A1, Category = "Food", Meaning = "elma" },
+        new() { Id = 12, Text = "PAO", LanguageCode = "pt", Level = CefrLevel.A1, Category = "Food", Meaning = "ekmek" }
+          ];
 
     WordSelector selector = new(new StubWordRepository(words), new StubProgressRepository([]));
     string[] langs = ["en", "es", "de", "it", "fr", "pt"];
@@ -142,13 +151,13 @@ public async Task SelectCandidateWordsAsync_FiltersStrictlyByLanguageCode()
         // Arrange: ES + Travel kategorisinde sadece 1 kelime var (fallback tetiklenecek)
         List<Word> words =
         [
-            new() { Id = 1, Text = "TREN", LanguageCode = "es", Level = CefrLevel.A1, Category = "Travel", TurkishMeaning = "tren" },
-            new() { Id = 2, Text = "CASA", LanguageCode = "es", Level = CefrLevel.A1, Category = "Home", TurkishMeaning = "ev" },
-            new() { Id = 3, Text = "AGUA", LanguageCode = "es", Level = CefrLevel.A1, Category = "Food", TurkishMeaning = "su" },
-            new() { Id = 4, Text = "TRAIN", LanguageCode = "en", Level = CefrLevel.A1, Category = "Travel", TurkishMeaning = "tren" },
-            new() { Id = 5, Text = "HOUSE", LanguageCode = "en", Level = CefrLevel.A1, Category = "Home", TurkishMeaning = "ev" },
-            new() { Id = 6, Text = "ZUG", LanguageCode = "de", Level = CefrLevel.A1, Category = "Travel", TurkishMeaning = "tren" }
-        ];
+                  new() { Id = 1, Text = "TREN", LanguageCode = "es", Level = CefrLevel.A1, Category = "Travel", Meaning = "tren" },
+        new() { Id = 2, Text = "CASA", LanguageCode = "es", Level = CefrLevel.A1, Category = "Home", Meaning = "ev" },
+        new() { Id = 3, Text = "AGUA", LanguageCode = "es", Level = CefrLevel.A1, Category = "Food", Meaning = "su" },
+        new() { Id = 4, Text = "TRAIN", LanguageCode = "en", Level = CefrLevel.A1, Category = "Travel", Meaning = "tren" },
+        new() { Id = 5, Text = "HOUSE", LanguageCode = "en", Level = CefrLevel.A1, Category = "Home", Meaning = "ev" },
+        new() { Id = 6, Text = "ZUG", LanguageCode = "de", Level = CefrLevel.A1, Category = "Travel", Meaning = "tren" }
+     ];
 
         WordSelector selector = new(new StubWordRepository(words), new StubProgressRepository([]));
 

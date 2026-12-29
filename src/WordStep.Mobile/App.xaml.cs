@@ -7,6 +7,7 @@ public partial class App : Microsoft.Maui.Controls.Application
 {
     private readonly AppShell _appShell;
     private readonly DatabaseSeeder _databaseSeeder;
+    private Window? _window;
 
     public App(AppShell appShell, DatabaseSeeder databaseSeeder)
     {
@@ -20,19 +21,62 @@ public partial class App : Microsoft.Maui.Controls.Application
         Window window = new(_appShell);
         window.Created += OnWindowCreated;
         window.Stopped += OnWindowStopped;
+        window.Destroying += OnWindowDestroying;
+        _window = window;
         return window;
     }
 
-    private void OnWindowCreated(object? sender, EventArgs e)
+    private async void OnWindowCreated(object? sender, EventArgs e)
     {
-        _ = _databaseSeeder.SeedIfEmptyAsync();
+        try
+        {
+            await _databaseSeeder.SeedIfEmptyAsync().ConfigureAwait(true);
+        }
+        catch
+        {
+            // Keep startup resilient; repositories/views can surface empty state safely.
+        }
     }
 
-    private void OnWindowStopped(object? sender, EventArgs e)
+    private async void OnWindowStopped(object? sender, EventArgs e)
     {
-        if (Shell.Current?.CurrentPage is GamePage gamePage)
+        GamePage? gamePage = ResolveActiveGamePage();
+        if (gamePage is null)
         {
-            _ = gamePage.SaveOnSleepAsync();
+            return;
         }
+
+        try
+        {
+            await gamePage.SaveOnSleepAsync().ConfigureAwait(true);
+        }
+        catch
+        {
+            // Avoid crashing on OS backgrounding.
+        }
+    }
+
+    private void OnWindowDestroying(object? sender, EventArgs e)
+    {
+        if (_window is null)
+        {
+            return;
+        }
+
+        _window.Created -= OnWindowCreated;
+        _window.Stopped -= OnWindowStopped;
+        _window.Destroying -= OnWindowDestroying;
+        _window = null;
+    }
+
+    private static GamePage? ResolveActiveGamePage()
+    {
+        Page? current = Shell.Current?.CurrentPage;
+        if (current is GamePage direct)
+        {
+            return direct;
+        }
+
+        return current?.Navigation?.NavigationStack.LastOrDefault() as GamePage;
     }
 }

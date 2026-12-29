@@ -100,14 +100,20 @@ public sealed partial class SummaryViewModel : ObservableObject
         foreach (WordClue clue in summary.SolvedClues.DistinctBy(static c => c.WordId))
         {
             bool hasMistake = progressById.TryGetValue(clue.WordId, out UserProgress? p) && p.MistakeCount > 0;
+            bool usedAssistance = hasMistake || clue.HintSentenceUsed || clue.RevealedCellCount > 0;
             string displayWord = CultureInfo.InvariantCulture.TextInfo.ToTitleCase(clue.Answer.ToLowerInvariant());
+            string primaryClue = !string.IsNullOrWhiteSpace(clue.TargetClue)
+                ? clue.TargetClue.Trim()
+                : clue.ClueText;
 
             Words.Add(new SummaryWordItemViewModel(
                 clue.WordId,
                 displayWord,
-                clue.ClueText,
+                primaryClue,
+                clue.Meaning,
                 clue.ExampleSentence ?? string.Empty,
-                hasMistake));
+                langBadge,
+                usedAssistance));
         }
     }
 

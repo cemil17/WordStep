@@ -387,7 +387,7 @@ public sealed class CrosswordGeneratorEngine(
         }
     }
 
-    private static List<WordClue> BuildNumberedClues(List<PlacedWordRecord> placed, int gridSize)
+        private static List<WordClue> BuildNumberedClues(List<PlacedWordRecord> placed, int gridSize)
     {
         List<PlacedWordRecord> ordered = placed
             .OrderBy(static p => p.Row)
@@ -408,12 +408,25 @@ public sealed class CrosswordGeneratorEngine(
                 numberByCell[cellKey] = clueNumber;
             }
 
+         string targetClue = !string.IsNullOrWhiteSpace(item.Word.TargetClue)
+    ? item.Word.TargetClue.Trim()
+    : string.Empty;
+
+string meaning = item.Word.Meaning?.Trim() ?? string.Empty;
+string primaryClue = !string.IsNullOrWhiteSpace(targetClue)
+    ? targetClue
+    : !string.IsNullOrWhiteSpace(meaning)
+        ? meaning
+        : item.Word.ExampleSentence;
+
             clues.Add(new WordClue
             {
                 WordId = item.Word.Id,
                 Number = clueNumber,
                 Answer = GetGridText(item.Word),
-                ClueText = item.Word.TurkishMeaning,
+                ClueText = primaryClue,
+                TargetClue = string.IsNullOrWhiteSpace(targetClue) ? null : targetClue,
+                Meaning = meaning,
                 ExampleSentence = item.Word.ExampleSentence,
                 Level = item.Word.Level,
                 Category = item.Word.Category,
@@ -425,6 +438,7 @@ public sealed class CrosswordGeneratorEngine(
 
         return clues;
     }
+
 
     private readonly record struct PlacedWordRecord(
         Word Word,

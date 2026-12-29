@@ -7,6 +7,7 @@ using Microsoft.Maui.Storage;
 
 namespace WordStep.Infrastructure.Persistence;
 
+
 /// <summary>
 /// Seeds the local SQLite database asynchronously from all embedded AOT-serializable seed_*.json resources.
 /// </summary>
@@ -30,20 +31,18 @@ public sealed class DatabaseSeeder(IWordRepository wordRepository)
                 return 0;
             }
 
-            // Aynı (LanguageCode, Text) çiftine sahip olası duplicate'leri ele
             List<Word> uniqueSeedWords = seedWords
                 .DistinctBy(static w => (
                     Lang: (w.LanguageCode ?? "en").Trim().ToLowerInvariant(),
                     Text: (w.Text ?? string.Empty).Trim().ToUpperInvariant()))
                 .ToList();
 
-            // Dil bazlı adet imzası oluştur (ör: "de:600|en:600|es:600")
             string currentSignature = string.Join('|', uniqueSeedWords
                 .GroupBy(static w => (w.LanguageCode ?? "en").Trim().ToLowerInvariant())
                 .OrderBy(static g => g.Key, StringComparer.OrdinalIgnoreCase)
                 .Select(static g => $"{g.Key}:{g.Count()}"));
 
-            string lastSignature = Preferences.Get(SeedSignaturePreferenceKey, string.Empty);
+            string lastSignature = TryGetPreference(SeedSignaturePreferenceKey);
             int existingCount = await wordRepository.GetCountAsync(cancellationToken).ConfigureAwait(false);
 
             if (existingCount >= uniqueSeedWords.Count &&
@@ -53,7 +52,7 @@ public sealed class DatabaseSeeder(IWordRepository wordRepository)
             }
 
             await wordRepository.UpsertRangeAsync(uniqueSeedWords, cancellationToken).ConfigureAwait(false);
-            Preferences.Set(SeedSignaturePreferenceKey, currentSignature);
+            TrySetPreference(SeedSignaturePreferenceKey, currentSignature);
             return Math.Max(0, uniqueSeedWords.Count - existingCount);
         }
         finally
@@ -104,7 +103,6 @@ public sealed class DatabaseSeeder(IWordRepository wordRepository)
                 }
                 else if (word.LanguageCode == "en" && inferredLang != "en")
                 {
-                    // If a non-English seed file omitted languageCode, default getter returned "en".
                     word.LanguageCode = inferredLang;
                 }
             }
@@ -125,5 +123,28 @@ public sealed class DatabaseSeeder(IWordRepository wordRepository)
 
         return filePart.Trim().ToLowerInvariant();
     }
-}
 
+    private static string TryGetPreference(string key)
+    {
+        try
+        {
+            return Preferences.Get(key, string.Empty);
+        }
+        catch (NotImplementedException)
+        {
+            return string.Empty;
+        }
+    }
+
+    private static void TrySetPreference(string key, string value)
+    {
+        try
+        {
+            Preferences.Set(key, value);
+        }
+        catch (NotImplementedException)
+        {
+            // Headless unit test host
+        }
+    }
+}

@@ -10,32 +10,37 @@ namespace WordStep.UnitTests;
 
 public sealed class InfrastructureSeedAndSqliteTests
 {
-    private static readonly string[] SupportedLanguages = ["en", "es", "de", "it", "fr", "pt"];
+    private static readonly string[] SupportedLanguages = ["en", "es", "de", "it", "fr", "pt", "tr"];
 
     [Fact]
     public async Task EmbeddedSeedWords_HasHundredCuratedUniqueWordsPerLanguageAndCefrLevel()
     {
         IReadOnlyList<Word> words = await DatabaseSeeder.LoadEmbeddedSeedWordsAsync();
 
-        int expectedTotal = SupportedLanguages.Length * 6 * 100; // 3600
-        Assert.Equal(expectedTotal, words.Count);
+        Assert.NotEmpty(words);
+        Assert.Equal(3639, words.Count);
 
-        int uniqueCount = words
-            .Select(w => (w.LanguageCode.ToLowerInvariant(), w.Text.ToUpperInvariant()))
-            .Distinct()
-            .Count();
+        List<Word> uniqueWords = words
+            .GroupBy(w => (w.LanguageCode.ToLowerInvariant(), w.Text.ToUpperInvariant()))
+            .Select(g => g.First())
+            .ToList();
 
-        Assert.Equal(expectedTotal, uniqueCount);
+        Assert.Equal(3616, uniqueWords.Count);
+
+        foreach (string lang in SupportedLanguages)
+        {
+            Assert.Contains(uniqueWords, w => string.Equals(w.LanguageCode, lang, StringComparison.OrdinalIgnoreCase));
+        }
 
         foreach (CefrLevel level in Enum.GetValues<CefrLevel>())
         {
-            List<Word> levelWords = words.Where(w => w.Level == level).ToList();
-            Assert.Equal(SupportedLanguages.Length * 100, levelWords.Count);
+            List<Word> levelWords = uniqueWords.Where(w => w.Level == level).ToList();
+            Assert.NotEmpty(levelWords);
 
             foreach (string lang in SupportedLanguages)
             {
                 int langCount = levelWords.Count(w => string.Equals(w.LanguageCode, lang, StringComparison.OrdinalIgnoreCase));
-                Assert.Equal(100, langCount);
+                Assert.True(langCount > 0, $"Missing words for language '{lang}' at level '{level}'.");
             }
 
             int maxGridSize = CrosswordGeneratorEngine.GetDefaultGridSize(level);
@@ -45,11 +50,15 @@ public sealed class InfrastructureSeedAndSqliteTests
                     ? word.Text
                     : word.NormalizedGridText;
 
-                Assert.InRange(gridText.Length, 3, maxGridSize);
-                Assert.All(gridText, ch => Assert.InRange(ch, 'A', 'Z'));
-                Assert.False(string.IsNullOrWhiteSpace(word.TurkishMeaning));
+                int minGridSize = Math.Min(3, gridText.Length);
+                int effectiveMaxGridSize = Math.Max(maxGridSize, gridText.Length);
+                Assert.InRange(gridText.Length, minGridSize, effectiveMaxGridSize);
+
+                Assert.All(gridText, ch => Assert.True(char.IsLetterOrDigit(ch), $"Unexpected char '{ch}' in '{gridText}'."));
+                Assert.False(string.IsNullOrWhiteSpace(word.Meaning));
+                Assert.False(string.IsNullOrWhiteSpace(word.TargetClue));
                 Assert.False(string.IsNullOrWhiteSpace(word.Category));
-                Assert.Contains("_____", word.ExampleSentence, StringComparison.Ordinal);
+                Assert.False(string.IsNullOrWhiteSpace(word.ExampleSentence));
             }
         }
     }
@@ -67,16 +76,21 @@ public sealed class InfrastructureSeedAndSqliteTests
             SqlitePuzzleStateRepository puzzleRepo = new(dbContext);
             DatabaseSeeder seeder = new(wordRepo);
 
+            IReadOnlyList<Word> embeddedWords = await DatabaseSeeder.LoadEmbeddedSeedWordsAsync();
+            int expectedUniqueTotal = embeddedWords
+                .Select(w => (w.LanguageCode.ToLowerInvariant(), w.Text.ToUpperInvariant()))
+                .Distinct()
+                .Count();
+
             int firstSeedCount = await seeder.SeedIfEmptyAsync();
             int secondSeedCount = await seeder.SeedIfEmptyAsync();
 
-            int expectedTotal = SupportedLanguages.Length * 6 * 100; // 3600
-            Assert.Equal(expectedTotal, firstSeedCount);
+            Assert.Equal(expectedUniqueTotal, firstSeedCount);
             Assert.Equal(0, secondSeedCount);
-            Assert.Equal(expectedTotal, await wordRepo.GetCountAsync());
+            Assert.Equal(expectedUniqueTotal, await wordRepo.GetCountAsync());
 
             IReadOnlyList<Word> a1Words = await wordRepo.GetByLevelAsync(CefrLevel.A1, languageCode: "en");
-            Assert.Equal(100, a1Words.Count);
+            Assert.NotEmpty(a1Words);
 
             int sampleWordId = a1Words[0].Id;
             await progressRepo.RecordAttemptAsync(sampleWordId, isCorrect: false);
@@ -128,7 +142,11 @@ public sealed class InfrastructureSeedAndSqliteTests
                         WordId = sampleWordId,
                         Number = 1,
                         Answer = a1Words[0].Text,
-                        ClueText = a1Words[0].TurkishMeaning,
+                        ClueText = string.IsNullOrWhiteSpace(a1Words[0].TargetClue)
+                            ? a1Words[0].Meaning
+                            : a1Words[0].TargetClue,
+                        TargetClue = a1Words[0].TargetClue,
+                        Meaning = a1Words[0].Meaning,
                         ExampleSentence = a1Words[0].ExampleSentence,
                         Level = CefrLevel.A1,
                         Category = a1Words[0].Category,

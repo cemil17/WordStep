@@ -19,7 +19,20 @@ public sealed class WordClue
             : value.Trim().ToUpperInvariant();
     } = string.Empty;
 
+    /// <summary>
+    /// Primary clue text resolved for the active puzzle (typically TargetClue with Meaning fallback).
+    /// </summary>
     public string ClueText { get; set; } = string.Empty;
+
+    /// <summary>
+    /// Short definition or contextual clue in the target language.
+    /// </summary>
+    public string? TargetClue { get; set; }
+
+    /// <summary>
+    /// Native-language (Turkish) meaning kept for A1-A2 support and optional lookup.
+    /// </summary>
+    public string Meaning { get; set; } = string.Empty;
 
     public string? ExampleSentence { get; set; }
 

@@ -108,16 +108,18 @@ public sealed class CrosswordGeneratorEngineTests
         return new CrosswordGeneratorEngine(selector, _validator);
     }
 
-    private static List<Word> BuildSamplePool(CefrLevel level, params string[] texts) =>
+        private static List<Word> BuildSamplePool(CefrLevel level, params string[] texts) =>
         texts.Select((text, index) => new Word
         {
             Id = index + 1,
             Text = text,
-            TurkishMeaning = $"Anlam {index + 1}",
+            Meaning = $"Anlam {index + 1}",
+            TargetClue = $"Target clue for item {index + 1}",
             ExampleSentence = $"This is _____ {index + 1}.",
             Level = level,
             Category = "General"
         }).ToList();
+
 
     private void VerifyBoardInvariants(GeneratedPuzzle puzzle)
     {

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="WordStep.Mobile.Views.LanguageHubPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#F8F9FA"
+    Shell.NavBarIsVisible="False">
+
+    <Grid RowDefinitions="Auto,*,Auto" Padding="20,24" RowSpacing="14">
+        <!-- Header -->
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto" VerticalOptions="Center">
+            <VerticalStackLayout Grid.Column="0" Spacing="4">
+                <HorizontalStackLayout Spacing="8" VerticalOptions="Center">
+                    <Image Source="wordstep_logo.png" WidthRequest="28" HeightRequest="28" Aspect="AspectFill" />
+                    <Label Text="WordStep" FontSize="20" FontAttributes="Bold" TextColor="#0F172A" VerticalOptions="Center" />
+                </HorizontalStackLayout>
+                <Label Text="Welcome back!" FontSize="26" FontAttributes="Bold" TextColor="#0F172A" />
+                <Label Text="Pick a language from the honeycomb to continue." FontSize="14" TextColor="#64748B" />
+            </VerticalStackLayout>
+
+            <Border
+                Grid.Column="1"
+                VerticalOptions="Start"
+                Padding="12,6"
+                StrokeShape="RoundRectangle 14"
+                StrokeThickness="0"
+                BackgroundColor="#FEF3C7">
+                <Label x:Name="StreakBadgeLabel" Text="🔥 7 Days" FontSize="12" FontAttributes="Bold" TextColor="#92400E" />
+            </Border>
+        </Grid>
+
+        <!-- 7-Language Honeycomb Selector -->
+        <VerticalStackLayout Grid.Row="1" VerticalOptions="Center" Spacing="8">
+            <GraphicsView
+                x:Name="HexCanvas"
+                HeightRequest="380"
+                StartInteraction="OnHexCanvasStartInteraction" />
+            <Label
+                x:Name="SelectedLanguageLabel"
+                HorizontalTextAlignment="Center"
+                FontSize="15"
+                FontAttributes="Bold"
+                TextColor="#3F51B5" />
+        </VerticalStackLayout>
+
+        <!-- Primary Action -->
+        <Button
+            Grid.Row="2"
+            x:Name="ContinueButton"
+            Text="Continue to Dashboard"
+            HeightRequest="50"
+            CornerRadius="14"
+            BackgroundColor="#3F51B5"
+            TextColor="White"
+            FontAttributes="Bold"
+            Clicked="OnContinueClicked" />
+    </Grid>
+</ContentPage>

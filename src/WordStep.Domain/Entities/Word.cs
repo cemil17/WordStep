@@ -3,14 +3,15 @@ using WordStep.Domain.Enums;
 namespace WordStep.Domain.Entities;
 
 /// <summary>
-/// Represents a multi-language vocabulary entry with Turkish meaning, contextual sentence, and CEFR metadata.
+/// Represents a multi-language vocabulary entry with native meaning, target-language clue,
+/// contextual sentence, and CEFR metadata.
 /// </summary>
 public sealed class Word
 {
     public int Id { get; set; }
 
     /// <summary>
-    /// Target language ISO code (e.g. "en", "es", "de", "fr", "it").
+    /// Target language ISO code (e.g. "en", "es", "de", "fr", "it", "pt").
     /// </summary>
     public string LanguageCode
     {
@@ -43,7 +44,15 @@ public sealed class Word
             : value.Trim().ToUpperInvariant();
     } = string.Empty;
 
-    public string TurkishMeaning { get; set; } = string.Empty;
+    /// <summary>
+    /// Native-language (Turkish) meaning used for A1-A2 support and on-demand lookup.
+    /// </summary>
+    public string Meaning { get; set; } = string.Empty;
+
+    /// <summary>
+    /// Short definition or clue in the target language (preferred for learning recall).
+    /// </summary>
+    public string TargetClue { get; set; } = string.Empty;
 
     public string ExampleSentence { get; set; } = string.Empty;
 

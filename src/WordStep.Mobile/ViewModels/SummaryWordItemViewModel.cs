@@ -1,62 +1,67 @@
-using CommunityToolkit.Mvvm.ComponentModel;
+using System.ComponentModel;
+using System.Runtime.CompilerServices;
 
 namespace WordStep.Mobile.ViewModels;
 
 /// <summary>
 /// Represents a solved vocabulary item on the post-puzzle Summary screen.
 /// </summary>
-public sealed partial class SummaryWordItemViewModel : ObservableObject
+public sealed class SummaryWordItemViewModel : INotifyPropertyChanged
 {
+    private bool _isBookmarked;
+
     public SummaryWordItemViewModel(
         int wordId,
         string wordText,
-        string turkishMeaning,
+        string clueText,
+        string meaning,
         string exampleSentence,
-        bool isBookmarked)
+        string languageBadge,
+        bool usedAssistance,
+        bool isBookmarked = false)
     {
         WordId = wordId;
         WordText = wordText;
-        TurkishMeaning = turkishMeaning;
+        ClueText = clueText;
+        Meaning = meaning;
         ExampleSentence = exampleSentence;
-        IsBookmarked = isBookmarked;
-        UpdateStarVisuals();
+        LanguageBadge = languageBadge;
+        UsedAssistance = usedAssistance;
+        _isBookmarked = isBookmarked;
     }
 
-    public int WordId { get; }
+    public event PropertyChangedEventHandler? PropertyChanged;
 
-    public string WordText { get; }
+    public int WordId { get; init; }
+    public string WordText { get; init; } = string.Empty;
+    public string ClueText { get; init; } = string.Empty;
+    public string Meaning { get; init; } = string.Empty;
+    public string ExampleSentence { get; init; } = string.Empty;
+    public string LanguageBadge { get; init; } = "EN";
+    public bool UsedAssistance { get; init; }
 
-    public string TurkishMeaning { get; }
-
-    public string ExampleSentence { get; }
-
-    [ObservableProperty]
-    public partial bool IsBookmarked { get; set; }
-
-    [ObservableProperty]
-    public partial Color BookmarkBackground { get; set; }
-
-    [ObservableProperty]
-    public partial Color BookmarkTextColor { get; set; }
-
-    [ObservableProperty]
-    public partial string BookmarkGlyph { get; set; }
-
-    partial void OnIsBookmarkedChanged(bool value) => UpdateStarVisuals();
-
-    private void UpdateStarVisuals()
+    public bool IsBookmarked
     {
-        if (IsBookmarked)
+        get => _isBookmarked;
+        set
         {
-            BookmarkBackground = Color.FromArgb("#FFEEDA");
-            BookmarkTextColor = Color.FromArgb("#FFB300");
-            BookmarkGlyph = "★";
-        }
-        else
-        {
-            BookmarkBackground = Color.FromArgb("#F8F9FA");
-            BookmarkTextColor = Color.FromArgb("#5C5D6B");
-            BookmarkGlyph = "☆";
+            if (_isBookmarked == value)
+            {
+                return;
+            }
+
+            _isBookmarked = value;
+            OnPropertyChanged();
+            OnPropertyChanged(nameof(BookmarkGlyph));
+            OnPropertyChanged(nameof(BookmarkBackground));
+            OnPropertyChanged(nameof(BookmarkTextColor));
         }
     }
+
+    public string BookmarkGlyph => IsBookmarked ? "★" : "☆";
+    public string BookmarkBackground => IsBookmarked ? "#FEF3C7" : "#EEF2FF";
+    public string BookmarkTextColor => IsBookmarked ? "#D97706" : "#3F51B5";
+
+    private void OnPropertyChanged([CallerMemberName] string? propertyName = null)
+        => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
 }

@@ -1,0 +1,474 @@
+﻿[
+    {
+        "path":  ".env",
+        "Length":  70
+    },
+    {
+        "path":  ".gitignore",
+        "Length":  344
+    },
+    {
+        "path":  "crash.txt",
+        "Length":  14887
+    },
+    {
+        "path":  "global.json",
+        "Length":  85
+    },
+    {
+        "path":  "PROGRESS.md",
+        "Length":  8283
+    },
+    {
+        "path":  "PROJECT_RULES.md",
+        "Length":  9554
+    },
+    {
+        "path":  "README.md",
+        "Length":  7128
+    },
+    {
+        "path":  "setup.ps1",
+        "Length":  2607
+    },
+    {
+        "path":  "WordStep.slnx",
+        "Length":  472
+    },
+    {
+        "path":  "antigravity\\rules.md",
+        "Length":  0
+    },
+    {
+        "path":  "design\\01_dashboard.html",
+        "Length":  30366
+    },
+    {
+        "path":  "design\\02_gameplay.html",
+        "Length":  42552
+    },
+    {
+        "path":  "design\\03_summary.html",
+        "Length":  31368
+    },
+    {
+        "path":  "src\\WordStep.Application\\DependencyInjection.cs",
+        "Length":  607
+    },
+    {
+        "path":  "src\\WordStep.Application\\WordStep.Application.csproj",
+        "Length":  502
+    },
+    {
+        "path":  "src\\WordStep.Application\\Models\\GeneratedPuzzle.cs",
+        "Length":  2146
+    },
+    {
+        "path":  "src\\WordStep.Application\\Models\\PuzzleGenerationRequest.cs",
+        "Length":  496
+    },
+    {
+        "path":  "src\\WordStep.Application\\Models\\WordValidationResult.cs",
+        "Length":  348
+    },
+    {
+        "path":  "src\\WordStep.Application\\Services\\BoardValidator.cs",
+        "Length":  6936
+    },
+    {
+        "path":  "src\\WordStep.Application\\Services\\CrosswordGeneratorEngine.cs",
+        "Length":  15509
+    },
+    {
+        "path":  "src\\WordStep.Application\\Services\\WordSelector.cs",
+        "Length":  5719
+    },
+    {
+        "path":  "src\\WordStep.Domain\\WordStep.Domain.csproj",
+        "Length":  251
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Entities\\SavedPuzzleState.cs",
+        "Length":  1076
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Entities\\UserProgress.cs",
+        "Length":  646
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Entities\\Word.cs",
+        "Length":  1949
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Entities\\WordClue.cs",
+        "Length":  1465
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Enums\\CefrLevel.cs",
+        "Length":  244
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Enums\\HapticFeedbackKind.cs",
+        "Length":  219
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Enums\\WordDirection.cs",
+        "Length":  179
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Interfaces\\IAudioPronunciationService.cs",
+        "Length":  379
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Interfaces\\IHapticService.cs",
+        "Length":  267
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Interfaces\\IProgressRepository.cs",
+        "Length":  813
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Interfaces\\IPuzzleStateRepository.cs",
+        "Length":  513
+    },
+    {
+        "path":  "src\\WordStep.Domain\\Interfaces\\IWordRepository.cs",
+        "Length":  947
+    },
+    {
+        "path":  "src\\WordStep.Domain\\ValueObjects\\GridPosition.cs",
+        "Length":  302
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\DependencyInjection.cs",
+        "Length":  1186
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\WordStep.Infrastructure.csproj",
+        "Length":  901
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Data\\old_words.json",
+        "Length":  32282
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Data\\seed_de.json",
+        "Length":  174739
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Data\\seed_en.json",
+        "Length":  184164
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Data\\seed_es.json",
+        "Length":  175177
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Data\\seed_fr.json",
+        "Length":  176008
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Data\\seed_it.json",
+        "Length":  175411
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Data\\seed_pt.json",
+        "Length":  174020
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Data\\seed_tr.json",
+        "Length":  170558
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Persistence\\DatabaseSeeder.cs",
+        "Length":  5371
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Persistence\\WordStepDbContext.cs",
+        "Length":  2293
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Persistence\\Entities\\SavedPuzzleRecord.cs",
+        "Length":  298
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Persistence\\Entities\\UserProgressRecord.cs",
+        "Length":  544
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Persistence\\Entities\\WordRecord.cs",
+        "Length":  851
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Repositories\\SqliteProgressRepository.cs",
+        "Length":  5433
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Repositories\\SqlitePuzzleStateRepository.cs",
+        "Length":  2233
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Repositories\\SqliteWordRepository.cs",
+        "Length":  7276
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Serialization\\WordStepJsonContext.cs",
+        "Length":  594
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Services\\MauiAudioPronunciationService.cs",
+        "Length":  3124
+    },
+    {
+        "path":  "src\\WordStep.Infrastructure\\Services\\MauiHapticService.cs",
+        "Length":  1178
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\.gitignore",
+        "Length":  110
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\App.xaml",
+        "Length":  687
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\App.xaml.cs",
+        "Length":  2086
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\AppShell.xaml",
+        "Length":  463
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\AppShell.xaml.cs",
+        "Length":  306
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\MauiProgram.cs",
+        "Length":  1352
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\WordStep.Mobile.csproj",
+        "Length":  4320
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Converters\\InvertedBoolConverter.cs",
+        "Length":  519
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Drawables\\HexLanguageSelectorDrawable.cs",
+        "Length":  6280
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Properties\\launchSettings.json",
+        "Length":  124
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\AppIcon\\appicon.png",
+        "Length":  2236111
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\AppIcon\\appicon.svg",
+        "Length":  231
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\AppIcon\\appiconfg.svg",
+        "Length":  1811
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\AppIcon\\appicon_.png",
+        "Length":  735977
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\AppIcon\\Gemini_Generated_Image.jpeg",
+        "Length":  1137607
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Fonts\\OpenSans-Regular.ttf",
+        "Length":  107048
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Fonts\\OpenSans-Semibold.ttf",
+        "Length":  110980
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Images\\dotnet_bot.png",
+        "Length":  92532
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Images\\flag_de.svg",
+        "Length":  251
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Images\\flag_es.svg",
+        "Length":  195
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Images\\flag_fr.svg",
+        "Length":  257
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Images\\flag_gb.svg",
+        "Length":  639
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Images\\flag_it.svg",
+        "Length":  257
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Images\\flag_pt.svg",
+        "Length":  337
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Images\\flag_tr.svg",
+        "Length":  370
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Images\\wordstep_logo.png",
+        "Length":  2236111
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Raw\\AboutAssets.txt",
+        "Length":  657
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Splash\\splash.svg",
+        "Length":  1811
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Styles\\Colors.xaml",
+        "Length":  3526
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Resources\\Styles\\Styles.xaml",
+        "Length":  11552
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Services\\PuzzleSessionService.cs",
+        "Length":  2129
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\ViewModels\\CefrLevelCardItem.cs",
+        "Length":  364
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\ViewModels\\DashboardViewModel.cs",
+        "Length":  14773
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\ViewModels\\GameViewModel.cs",
+        "Length":  30041
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\ViewModels\\GridCellViewModel.cs",
+        "Length":  4058
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\ViewModels\\SummaryViewModel.cs",
+        "Length":  6780
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\ViewModels\\SummaryWordItemViewModel.cs",
+        "Length":  2127
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Views\\DashboardPage.xaml",
+        "Length":  41246
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Views\\DashboardPage.xaml.cs",
+        "Length":  6430
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Views\\GamePage.xaml",
+        "Length":  14299
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Views\\GamePage.xaml.cs",
+        "Length":  3138
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Views\\LanguageHubPage.xaml",
+        "Length":  2540
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Views\\LanguageHubPage.xaml.cs",
+        "Length":  2605
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Views\\SummaryPage.xaml",
+        "Length":  11048
+    },
+    {
+        "path":  "src\\WordStep.Mobile\\Views\\SummaryPage.xaml.cs",
+        "Length":  488
+    },
+    {
+        "path":  "tests\\WordStep.UnitTests\\BoardValidatorTests.cs",
+        "Length":  6046
+    },
+    {
+        "path":  "tests\\WordStep.UnitTests\\CrosswordGeneratorEngineTests.cs",
+        "Length":  8466
+    },
+    {
+        "path":  "tests\\WordStep.UnitTests\\InfrastructureSeedAndSqliteTests.cs",
+        "Length":  7358
+    },
+    {
+        "path":  "tests\\WordStep.UnitTests\\WordSelectorTests.cs",
+        "Length":  11432
+    },
+    {
+        "path":  "tests\\WordStep.UnitTests\\WordStep.UnitTests.csproj",
+        "Length":  980
+    },
+    {
+        "path":  "wordstep-hq\\dashboard-state.json",
+        "Length":  24239
+    },
+    {
+        "path":  "wordstep-hq\\hq-bridge.port.json",
+        "Length":  123
+    },
+    {
+        "path":  "wordstep-hq\\hq-bridge.ps1",
+        "Length":  15783
+    },
+    {
+        "path":  "wordstep-hq\\start-hq.ps1",
+        "Length":  1653
+    },
+    {
+        "path":  "wordstep-hq\\sync-island.mjs",
+        "Length":  4371
+    },
+    {
+        "path":  "wordstep-hq\\sync-island.ps1",
+        "Length":  6704
+    },
+    {
+        "path":  "wordstep-hq\\wordstep-hq.html",
+        "Length":  67109
+    },
+    {
+        "path":  "wordstep-hq\\docs\\DESIGN.md",
+        "Length":  331
+    },
+    {
+        "path":  "wordstep-hq\\docs\\IDEAS.md",
+        "Length":  276
+    },
+    {
+        "path":  "wordstep-hq\\docs\\PROGRESS.md",
+        "Length":  2785
+    },
+    {
+        "path":  "wordstep-hq\\docs\\SECURITY.md",
+        "Length":  322
+    },
+    {
+        "path":  "wordstep-hq\\docs\\WORDSTEP_RAPOR.md",
+        "Length":  0
+    }
+]

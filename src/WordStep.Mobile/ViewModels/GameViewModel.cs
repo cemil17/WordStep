@@ -18,6 +18,7 @@ namespace WordStep.Mobile.ViewModels;
 public sealed partial class GameViewModel : ObservableObject
 {
     private const string SelectedLanguagePreferenceKey = "wordstep_selected_language";
+    private const string ClueModePreferenceKey = "wordstep_clue_mode";
 
     private readonly BoardValidator _boardValidator;
     private readonly IProgressRepository _progressRepository;
@@ -147,7 +148,7 @@ public sealed partial class GameViewModel : ObservableObject
         else if (!matchingClueIndices.Contains(_activeClueIndex))
         {
             int preferred = matchingClueIndices.FirstOrDefault(i => !_clues[i].IsSolved);
-            _activeClueIndex = _clues.ElementAtOrDefault(preferred) is not null && matchingClueIndices.Contains(preferred)
+            _activeClueIndex = matchingClueIndices.Contains(preferred)
                 ? preferred
                 : matchingClueIndices[0];
         }
@@ -158,50 +159,49 @@ public sealed partial class GameViewModel : ObservableObject
     }
 
     [RelayCommand]
-private async Task PressKeyAsync(string? key)
-{
-    if (_isCompleting || string.IsNullOrWhiteSpace(key) || _clues.Count == 0)
+    private async Task PressKeyAsync(string? key)
     {
-        return;
-    }
-
-    GridCellViewModel? cell = GetCell(_activeRow, _activeCol);
-    if (cell is null || cell.IsBlocked || cell.IsLocked)
-    {
-        AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
-        cell = GetCell(_activeRow, _activeCol);
-        if (cell is null || cell.IsBlocked || cell.IsLocked)
+        if (_isCompleting || string.IsNullOrWhiteSpace(key) || _clues.Count == 0)
         {
             return;
         }
+
+        GridCellViewModel? cell = GetCell(_activeRow, _activeCol);
+        if (cell is null || cell.IsBlocked || cell.IsLocked)
+        {
+            AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
+            cell = GetCell(_activeRow, _activeCol);
+            if (cell is null || cell.IsBlocked || cell.IsLocked)
+            {
+                return;
+            }
+        }
+
+        char upperChar = char.ToUpperInvariant(key.Trim()[0]);
+        if (upperChar is < 'A' or > 'Z')
+        {
+            return;
+        }
+
+        cell.Letter = upperChar.ToString();
+        cell.IsError = false;
+        _hapticService.Trigger(HapticFeedbackKind.Light);
+
+        bool movedToNextWord = await EvaluateAffectedCluesAsync(cell.Row, cell.Col).ConfigureAwait(true);
+
+        if (_isCompleting)
+        {
+            return;
+        }
+
+        if (!movedToNextWord && !_clues[_activeClueIndex].IsSolved)
+        {
+            AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
+        }
+
+        RefreshBoardPresentation();
+        await SaveCurrentStateAsync().ConfigureAwait(true);
     }
-
-    char upperChar = char.ToUpperInvariant(key.Trim()[0]);
-    if (upperChar is < 'A' or > 'Z')
-    {
-        return;
-    }
-
-    cell.Letter = upperChar.ToString();
-    cell.IsError = false;
-    _hapticService.Trigger(HapticFeedbackKind.Light);
-
-    bool movedToNextWord = await EvaluateAffectedCluesAsync(cell.Row, cell.Col).ConfigureAwait(true);
-
-    if (_isCompleting)
-    {
-        return;
-    }
-
-    // Yeni kelimeye geçildiyse ActivateClue'nun belirlediği hücrede (ilk kutu boşsa 1. kutuda) kal.
-    if (!movedToNextWord && !_clues[_activeClueIndex].IsSolved)
-    {
-        AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
-    }
-
-    RefreshBoardPresentation();
-    await SaveCurrentStateAsync().ConfigureAwait(true);
-}
 
     [RelayCommand]
     private async Task BackspaceAsync()
@@ -288,7 +288,7 @@ private async Task PressKeyAsync(string? key)
             return;
         }
 
-        // Stage 1: Show contextual fill-in-the-blank example sentence.
+        // Stage 1: Show contextual fill-in-the-blank example sentence only in the hint box.
         if (!clue.HintSentenceUsed && !string.IsNullOrWhiteSpace(clue.ExampleSentence))
         {
             clue.HintSentenceUsed = true;
@@ -299,40 +299,38 @@ private async Task PressKeyAsync(string? key)
             return;
         }
 
-        // Stage 2: Reveal a single cell (active cell if empty/unlocked, otherwise first unlocked cell).
-        if (clue.RevealedCellCount == 0)
+        // Stage 2: Reveal one letter at a time until no editable cells remain.
+        GridCellViewModel? targetCell = GetTargetRevealCell(clue);
+        if (targetCell is not null && !clue.IsSolved)
         {
-            GridCellViewModel? targetCell = GetTargetRevealCell(clue);
-            if (targetCell is not null)
+            int offset = clue.Direction == WordDirection.Across
+                ? targetCell.Col - clue.StartCol
+                : targetCell.Row - clue.StartRow;
+
+            targetCell.Letter = clue.Answer[offset].ToString();
+            targetCell.IsLocked = true;
+            targetCell.IsError = false;
+            clue.RevealedCellCount++;
+            _hintsUsedCount++;
+            _hapticService.Trigger(HapticFeedbackKind.Light);
+
+            bool movedToNextWord = await EvaluateAffectedCluesAsync(targetCell.Row, targetCell.Col).ConfigureAwait(true);
+            if (!_isCompleting)
             {
-                int offset = clue.Direction == WordDirection.Across
-                    ? targetCell.Col - clue.StartCol
-                    : targetCell.Row - clue.StartRow;
-
-                targetCell.Letter = clue.Answer[offset].ToString();
-                targetCell.IsLocked = true;
-                targetCell.IsError = false;
-                clue.RevealedCellCount++;
-                _hintsUsedCount++;
-                _hapticService.Trigger(HapticFeedbackKind.Light);
-
-                await EvaluateAffectedCluesAsync(targetCell.Row, targetCell.Col).ConfigureAwait(true);
-                if (!_isCompleting)
+                if (!movedToNextWord && !clue.IsSolved)
                 {
-                    if (!clue.IsSolved)
-                    {
-                        AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
-                    }
-
-                    RefreshBoardPresentation();
-                    await SaveCurrentStateAsync().ConfigureAwait(true);
+                    _activeRow = targetCell.Row;
+                    _activeCol = targetCell.Col;
                 }
 
-                return;
+                RefreshBoardPresentation();
+                await SaveCurrentStateAsync().ConfigureAwait(true);
             }
+
+            return;
         }
 
-        // Stage 3: Solve entire active word and record MistakeCount++ in UserProgress.
+        // Stage 3: Solve entire active word and record attempt in UserProgress.
         _hintsUsedCount++;
         LockAndSolveClue(clue);
         _hapticService.Trigger(HapticFeedbackKind.Error);
@@ -347,6 +345,57 @@ private async Task PressKeyAsync(string? key)
         NextWord();
         RefreshBoardPresentation();
         await SaveCurrentStateAsync().ConfigureAwait(true);
+    }
+
+    private string ResolveClueText(WordClue clue)
+    {
+        string mode = TryGetClueModePreference();
+        string targetText = !string.IsNullOrWhiteSpace(clue.TargetClue)
+            ? clue.TargetClue.Trim()
+            : string.Empty;
+        string nativeText = clue.Meaning?.Trim() ?? string.Empty;
+
+        bool isLearningTurkish = string.Equals(_languageCode, "tr", StringComparison.OrdinalIgnoreCase);
+        if (isLearningTurkish)
+        {
+            return !string.IsNullOrWhiteSpace(targetText)
+                ? targetText
+                : FirstNonEmpty(clue.ExampleSentence, nativeText);
+        }
+
+        return mode switch
+        {
+            "native" or "tr" => FirstNonEmpty(nativeText, targetText, clue.ExampleSentence),
+            "target" => FirstNonEmpty(targetText, clue.ExampleSentence, nativeText),
+            _ when _targetLevel is CefrLevel.A1 or CefrLevel.A2
+                => FirstNonEmpty(nativeText, targetText, clue.ExampleSentence),
+            _ => FirstNonEmpty(targetText, clue.ExampleSentence, nativeText)
+        };
+    }
+
+    private static string FirstNonEmpty(params string?[] candidates)
+    {
+        foreach (string? value in candidates)
+        {
+            if (!string.IsNullOrWhiteSpace(value))
+            {
+                return value.Trim();
+            }
+        }
+
+        return string.Empty;
+    }
+
+    private static string TryGetClueModePreference()
+    {
+        try
+        {
+            return Preferences.Get(ClueModePreferenceKey, "auto").Trim().ToLowerInvariant();
+        }
+        catch (NotImplementedException)
+        {
+            return "auto";
+        }
     }
 
     public async Task SaveCurrentStateAsync()
@@ -401,7 +450,9 @@ private async Task PressKeyAsync(string? key)
     {
         _targetLevel = puzzle.TargetLevel;
         _category = puzzle.Category;
-        _languageCode = Preferences.Get(SelectedLanguagePreferenceKey, "en");
+        _languageCode = !string.IsNullOrWhiteSpace(_sessionService.PendingLanguageCode)
+            ? _sessionService.PendingLanguageCode
+            : TryGetSelectedLanguagePreference();
         _clues = puzzle.Clues.Select(CloneClue).ToList();
         _elapsedSeconds = 0;
         _hintsUsedCount = 0;
@@ -414,6 +465,19 @@ private async Task PressKeyAsync(string? key)
 
         ActivateClue(0);
         UpdateFormattedTimer();
+    }
+
+    private static string TryGetSelectedLanguagePreference()
+    {
+        try
+        {
+            string value = Preferences.Get(SelectedLanguagePreferenceKey, "en").Trim().ToLowerInvariant();
+            return string.IsNullOrWhiteSpace(value) ? "en" : value;
+        }
+        catch (NotImplementedException)
+        {
+            return "en";
+        }
     }
 
     private void LoadFromSavedState(SavedPuzzleState saved)
@@ -468,18 +532,18 @@ private async Task PressKeyAsync(string? key)
         UpdateFormattedTimer();
     }
 
-private void BuildGridCells(
-    int gridSize,
-    Func<int, int, bool> isBlockedPredicate,
-    Func<int, int, string> initialLetterSelector,
-    HashSet<GridPosition> lockedPositions)
-{
-    GridSize = gridSize;
-    string langBadge = string.IsNullOrWhiteSpace(_languageCode)
-        ? "EN"
-        : _languageCode.Trim().ToUpperInvariant();
-    LevelBadgeText = $"{langBadge} • {_targetLevel} • {_category}";
-    Cells.Clear();
+    private void BuildGridCells(
+        int gridSize,
+        Func<int, int, bool> isBlockedPredicate,
+        Func<int, int, string> initialLetterSelector,
+        HashSet<GridPosition> lockedPositions)
+    {
+        GridSize = gridSize;
+        string langBadge = string.IsNullOrWhiteSpace(_languageCode)
+            ? "EN"
+            : _languageCode.Trim().ToUpperInvariant();
+        LevelBadgeText = $"{langBadge} • {_targetLevel} • {_category}";
+        Cells.Clear();
 
         Dictionary<(int Row, int Col), int> startNumbers = [];
         foreach (WordClue clue in _clues)
@@ -516,67 +580,66 @@ private void BuildGridCells(
         GridSizeInitialized?.Invoke(gridSize);
     }
 
-private async Task<bool> EvaluateAffectedCluesAsync(int row, int col)
-{
-    char[] userGrid = ExtractUserGridChars();
-    bool anySolvedNow = false;
-
-    foreach (int clueIdx in FindClueIndicesContainingCell(row, col))
+    private async Task<bool> EvaluateAffectedCluesAsync(int row, int col)
     {
-        WordClue clue = _clues[clueIdx];
-        if (clue.IsSolved)
-        {
-            continue;
-        }
+        char[] userGrid = ExtractUserGridChars();
+        bool anySolvedNow = false;
 
-        WordValidationResult result = _boardValidator.ValidateClueInput(clue, userGrid, GridSize);
-        if (!result.IsComplete)
+        foreach (int clueIdx in FindClueIndicesContainingCell(row, col))
         {
-            continue;
-        }
-
-        if (result.IsCorrect)
-        {
-            anySolvedNow = true;
-            LockAndSolveClue(clue);
-            _hapticService.Trigger(HapticFeedbackKind.Success);
-            await _progressRepository
-                .RecordAttemptAsync(clue.WordId, isCorrect: true, usedSolveHint: false)
-                .ConfigureAwait(true);
-        }
-        else
-        {
-            foreach (GridPosition pos in result.IncorrectPositions)
+            WordClue clue = _clues[clueIdx];
+            if (clue.IsSolved)
             {
-                GridCellViewModel? wrongCell = GetCell(pos.Row, pos.Col);
-                if (wrongCell is not null && !wrongCell.IsLocked)
-                {
-                    wrongCell.IsError = true;
-                }
+                continue;
             }
 
-            _hapticService.Trigger(HapticFeedbackKind.Error);
-        }
-    }
+            WordValidationResult result = _boardValidator.ValidateClueInput(clue, userGrid, GridSize);
+            if (!result.IsComplete)
+            {
+                continue;
+            }
 
-    if (anySolvedNow)
-    {
-        if (_clues.All(static c => c.IsSolved))
+            if (result.IsCorrect)
+            {
+                anySolvedNow = true;
+                LockAndSolveClue(clue);
+                _hapticService.Trigger(HapticFeedbackKind.Success);
+                await _progressRepository
+                    .RecordAttemptAsync(clue.WordId, isCorrect: true, usedSolveHint: false)
+                    .ConfigureAwait(true);
+            }
+            else
+            {
+                foreach (GridPosition pos in result.IncorrectPositions)
+                {
+                    GridCellViewModel? wrongCell = GetCell(pos.Row, pos.Col);
+                    if (wrongCell is not null && !wrongCell.IsLocked)
+                    {
+                        wrongCell.IsError = true;
+                    }
+                }
+
+                _hapticService.Trigger(HapticFeedbackKind.Error);
+            }
+        }
+
+        if (anySolvedNow)
         {
-            await CompletePuzzleAsync().ConfigureAwait(true);
-            return false;
+            if (_clues.All(static c => c.IsSolved))
+            {
+                await CompletePuzzleAsync().ConfigureAwait(true);
+                return false;
+            }
+
+            if (_clues[_activeClueIndex].IsSolved)
+            {
+                NextWord();
+                return true;
+            }
         }
 
-        if (_clues[_activeClueIndex].IsSolved)
-        {
-            NextWord();
-            return true;
-        }
+        return false;
     }
-
-    return false;
-}
-
 
     private async Task EvaluateAllUnsolvedCluesAsync()
     {
@@ -607,6 +670,7 @@ private async Task<bool> EvaluateAffectedCluesAsync(int row, int col)
 
         int xp = Math.Max(5, (_clues.Count * 5) - (_hintsUsedCount * 2));
         _sessionService.SetCompletedSummary(new PuzzleSummaryPayload(
+            _languageCode,
             _targetLevel,
             _category,
             _elapsedSeconds,
@@ -637,35 +701,33 @@ private async Task<bool> EvaluateAffectedCluesAsync(int row, int col)
 
     private void ActivateClue(int clueIndex)
     {
-          _activeClueIndex = clueIndex;
-    WordClue clue = _clues[clueIndex];
-    int dRow = clue.Direction == WordDirection.Down ? 1 : 0;
-    int dCol = clue.Direction == WordDirection.Across ? 1 : 0;
+        _activeClueIndex = clueIndex;
+        WordClue clue = _clues[clueIndex];
+        int dRow = clue.Direction == WordDirection.Down ? 1 : 0;
+        int dCol = clue.Direction == WordDirection.Across ? 1 : 0;
 
-    _activeRow = clue.StartRow;
-    _activeCol = clue.StartCol;
+        _activeRow = clue.StartRow;
+        _activeCol = clue.StartCol;
 
-    GridCellViewModel? firstCell = GetCell(clue.StartRow, clue.StartCol);
-    if (firstCell is not null && !firstCell.IsLocked && string.IsNullOrEmpty(firstCell.Letter))
-    {
-        // İlk kutu boşsa doğrudan 1. kutudan başla, 2. kutuya atlama.
-        RefreshBoardPresentation();
-        return;
-    }
-
-    // İlk kutuda harf varsa veya kilitliyse ilk boş/kilitli olmayan kutuya geç.
-    for (int i = 1; i < clue.Length; i++)
-    {
-        GridCellViewModel? cell = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
-        if (cell is not null && !cell.IsLocked && string.IsNullOrEmpty(cell.Letter))
+        GridCellViewModel? firstCell = GetCell(clue.StartRow, clue.StartCol);
+        if (firstCell is not null && !firstCell.IsLocked && string.IsNullOrEmpty(firstCell.Letter))
         {
-            _activeRow = cell.Row;
-            _activeCol = cell.Col;
-            break;
+            RefreshBoardPresentation();
+            return;
         }
-    }
 
-    RefreshBoardPresentation();
+        for (int i = 1; i < clue.Length; i++)
+        {
+            GridCellViewModel? cell = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
+            if (cell is not null && !cell.IsLocked && string.IsNullOrEmpty(cell.Letter))
+            {
+                _activeRow = cell.Row;
+                _activeCol = cell.Col;
+                break;
+            }
+        }
+
+        RefreshBoardPresentation();
     }
 
     private void AdvanceToNextEditableCellInActiveClue(bool fromCurrent)
@@ -680,7 +742,6 @@ private async Task<bool> EvaluateAffectedCluesAsync(int row, int col)
 
         int startOffset = fromCurrent ? currentOffset + 1 : 0;
 
-        // First look for an empty, unlocked cell ahead.
         for (int i = Math.Max(0, startOffset); i < clue.Length; i++)
         {
             GridCellViewModel? candidate = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -692,7 +753,6 @@ private async Task<bool> EvaluateAffectedCluesAsync(int row, int col)
             }
         }
 
-        // Wrap around to earlier empty unlocked cell in the same clue.
         for (int i = 0; i < Math.Min(clue.Length, Math.Max(0, currentOffset)); i++)
         {
             GridCellViewModel? candidate = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -704,7 +764,6 @@ private async Task<bool> EvaluateAffectedCluesAsync(int row, int col)
             }
         }
 
-        // Otherwise move to next unlocked cell even if filled.
         for (int i = Math.Max(0, startOffset); i < clue.Length; i++)
         {
             GridCellViewModel? candidate = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -782,16 +841,13 @@ private async Task<bool> EvaluateAffectedCluesAsync(int row, int col)
         ActiveClueHeader = $"{activeClue.Number} {dirLabel}:";
 
         HasActiveHintSentence = activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence);
-        ActiveHintSentence = HasActiveHintSentence ? activeClue.ExampleSentence ?? string.Empty : string.Empty;
+        ActiveHintSentence = HasActiveHintSentence ? activeClue.ExampleSentence!.Trim() : string.Empty;
 
-        // İpucu açıldığında kullanıcı baktığı ana satırda değişimi anında görsün
-        ActiveClueMeaning = HasActiveHintSentence
-            ? $"{activeClue.ClueText}  •  {activeClue.ExampleSentence}"
-            : activeClue.ClueText;
+        ActiveClueMeaning = ResolveClueText(activeClue);
 
         HintButtonText = !activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence)
             ? "Hint"
-            : activeClue.RevealedCellCount == 0
+            : !activeClue.IsSolved
                 ? "Reveal"
                 : "Solve";
 
@@ -855,6 +911,8 @@ private async Task<bool> EvaluateAffectedCluesAsync(int row, int col)
         Number = source.Number,
         Answer = source.Answer,
         ClueText = source.ClueText,
+        TargetClue = source.TargetClue,
+        Meaning = source.Meaning,
         ExampleSentence = source.ExampleSentence,
         Level = source.Level,
         Category = source.Category,

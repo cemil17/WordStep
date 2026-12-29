@@ -1,0 +1,1741 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" href="data:,">
+    <title>WordStep 3D HQ - Komuta Merkezi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        body {
+            overflow: hidden;
+            font: 14px Outfit, system-ui, sans-serif;
+            color: #0f2f3d;
+            background: #bfe6ee
+        }
+
+        canvas {
+            display: block;
+            touch-action: none
+        }
+
+        .cam {
+            position: fixed;
+            z-index: 5;
+            background: rgba(255, 255, 255, .68);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, .85);
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(12, 60, 80, .18)
+        }
+
+        #sol {
+            left: 14px;
+            top: 14px;
+            bottom: 14px;
+            width: 270px;
+            display: flex;
+            flex-direction: column;
+            padding: 14px
+        }
+
+        h1 {
+            font-size: 19px;
+            line-height: 1.2;
+            margin-bottom: 4px
+        }
+
+        #syncBilgi {
+            font-size: 11px;
+            opacity: .75;
+            margin-bottom: 8px
+        }
+
+        #liste {
+            overflow: auto;
+            flex: 1;
+            min-height: 60px;
+            margin-top: 6px
+        }
+
+        button {
+            font: inherit;
+            color: inherit;
+            cursor: pointer;
+            border: 0;
+            background: transparent;
+            border-radius: 10px
+        }
+
+        button:hover {
+            background: rgba(255, 255, 255, .75)
+        }
+
+        button:focus-visible {
+            outline: 2px solid #0b7285
+        }
+
+        .kisi {
+            display: grid;
+            grid-template-columns: 12px 1fr;
+            gap: 0 8px;
+            text-align: left;
+            width: 100%;
+            padding: 6px;
+            margin-bottom: 2px
+        }
+
+        .kisi i {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-top: 4px
+        }
+
+        .kisi small {
+            grid-column: 2;
+            opacity: .78;
+            font-size: 11.5px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis
+        }
+
+        .secili {
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .08)
+        }
+
+        #sag {
+            right: 14px;
+            top: 14px;
+            width: 290px;
+            padding: 16px;
+            display: none;
+            max-height: calc(100vh - 220px);
+            overflow: auto
+        }
+
+        #sag p {
+            margin: 5px 0;
+            font-size: 13px
+        }
+
+        .st {
+            margin-top: 8px
+        }
+
+        .st div {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12.5px
+        }
+
+        progress {
+            width: 100%;
+            height: 7px;
+            accent-color: #0b7285
+        }
+
+        .gorev-kutu {
+            margin-top: 10px;
+            border-top: 1px solid rgba(15, 47, 61, .15);
+            padding-top: 8px
+        }
+
+        .gorev-kutu h3 {
+            font-size: 12px;
+            margin-bottom: 6px;
+            color: #0f4c5c
+        }
+
+        .gorev-item {
+            font-size: 11.5px;
+            padding: 5px 7px;
+            background: rgba(255, 255, 255, .75);
+            border-radius: 8px;
+            margin-bottom: 4px;
+            line-height: 1.3
+        }
+
+        .gorev-item.bitti {
+            opacity: .55;
+            text-decoration: line-through
+        }
+
+        #takip {
+            width: 100%;
+            margin-top: 10px;
+            padding: 9px;
+            background: #0f4c5c;
+            color: #fff
+        }
+
+        #takip:hover {
+            background: #0b7285
+        }
+
+        #alt {
+            position: fixed;
+            bottom: 14px;
+            left: 294px;
+            right: 314px;
+            margin: auto;
+            width: max-content;
+            max-width: calc(100% - 608px);
+            display: flex;
+            gap: 4px;
+            padding: 6px;
+            flex-wrap: wrap;
+            justify-content: center
+        }
+
+        #alt button {
+            padding: 8px 11px;
+            font-size: 13px
+        }
+
+        #alt .acik {
+            background: #0f4c5c;
+            color: #fff
+        }
+
+        #alt select {
+            width: auto;
+            margin: 0;
+            padding: 6px 8px
+        }
+
+        .etiket {
+            position: fixed;
+            left: 0;
+            top: 0;
+            z-index: 2;
+            pointer-events: none;
+            text-align: center;
+            background: rgba(255, 255, 255, .9);
+            border-radius: 8px;
+            padding: 2px 7px;
+            font-size: 11px;
+            line-height: 1.25;
+            white-space: nowrap;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, .1)
+        }
+
+        .etiket b {
+            display: block;
+            font-size: 12px
+        }
+
+        .bina {
+            background: #0f4c5c;
+            color: #fff;
+            font-size: 12px;
+            padding: 3px 9px
+        }
+
+        .uzak span {
+            display: none
+        }
+
+        input,
+        select {
+            font: inherit;
+            width: 100%;
+            padding: 6px 8px;
+            border-radius: 9px;
+            border: 1px solid #9bc;
+            background: #fff;
+            color: #0f2f3d;
+            margin-top: 5px;
+            font-size: 13px
+        }
+
+        .ana {
+            background: #0f4c5c;
+            color: #fff;
+            padding: 8px;
+            margin-top: 6px
+        }
+
+        .ana:hover {
+            background: #0b7285
+        }
+
+        #form {
+            display: none;
+            margin-top: 4px
+        }
+
+        #form input[type=color] {
+            height: 32px;
+            padding: 2px
+        }
+
+        #uyariKutu {
+            margin-top: 8px;
+            border-top: 1px solid rgba(15, 47, 61, .15);
+            padding-top: 8px;
+            max-height: 145px;
+            overflow: auto
+        }
+
+        #uyariKutu h3 {
+            font-size: 11.5px;
+            color: #b45309;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: .4px
+        }
+
+        .uyari {
+            display: block;
+            width: 100%;
+            text-align: left;
+            font-size: 11px;
+            padding: 5px 7px;
+            margin-bottom: 4px;
+            background: rgba(239, 68, 68, .14);
+            border-left: 3px solid #ef4444;
+            border-radius: 6px;
+            line-height: 1.25
+        }
+
+        .uyari.orta {
+            background: rgba(245, 158, 11, .16);
+            border-left-color: #f59e0b
+        }
+
+        #log {
+            right: 14px;
+            bottom: 14px;
+            width: 290px;
+            padding: 10px
+        }
+
+        #log summary {
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 13px
+        }
+
+        #log ul {
+            list-style: none;
+            height: 115px;
+            overflow: auto;
+            font-size: 11.5px;
+            margin-top: 4px
+        }
+
+        #log li {
+            padding: 2px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, .05)
+        }
+
+        #gorevBtn {
+            background: #0f4c5c;
+            color: #fff;
+        }
+
+        #gorevBtn:hover {
+            background: #0b7285;
+        }
+
+        #gorevTakipPanel {
+            display: none;
+            position: fixed;
+            right: 14px;
+            top: 14px;
+            width: 360px;
+            max-width: calc(100vw - 28px);
+            max-height: calc(100vh - 96px);
+            z-index: 20;
+            padding: 14px;
+            overflow: auto;
+        }
+
+        .gt-ust {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .gt-kart {
+            background: rgba(255, 255, 255, .86);
+            border-radius: 12px;
+            padding: 9px 10px;
+            margin-bottom: 7px;
+            border-left: 4px solid #0b7285;
+            font-size: 12px;
+        }
+
+        .gt-kart.ok {
+            border-left-color: #10b981;
+        }
+
+        .gt-kart.hata {
+            border-left-color: #ef4444;
+        }
+
+        .gt-kart.bekliyor {
+            border-left-color: #f59e0b;
+        }
+
+        .gt-meta {
+            font-size: 11px;
+            opacity: .78;
+            margin-top: 3px;
+        }
+
+        .gt-log {
+            margin-top: 6px;
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 7px;
+            border-radius: 8px;
+            font-size: 10.5px;
+            max-height: 110px;
+            overflow: auto;
+            white-space: pre-wrap;
+        }
+
+        @media(max-width:950px) {
+            #sol {
+                top: auto;
+                bottom: 118px;
+                left: 8px;
+                right: 8px;
+                width: auto;
+                height: 30vh
+            }
+
+            #alt {
+                left: 8px;
+                right: 8px;
+                bottom: 8px;
+                max-width: none;
+                font-size: 12px
+            }
+
+            #log {
+                top: 8px;
+                left: 8px;
+                right: auto;
+                bottom: auto;
+                width: 170px
+            }
+
+            #sag {
+                top: 8px;
+                right: 8px;
+                width: 225px;
+                max-height: 46vh;
+                padding: 10px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <aside id="sol" class="cam">
+        <h1>🏝️ WordStep 3D HQ</h1>
+        <div id="syncBilgi">MD verileri yükleniyor...</div>
+        <div id="sayi" style="font-size:12px;font-weight:600"></div>
+        <input id="ara" placeholder="Ad, unvan veya görev ara" aria-label="Ara">
+        <select id="filtre" aria-label="Departman filtresi">
+            <option value="">Tüm departmanlar</option>
+        </select>
+        <button class="ana" id="ekle">+ Yeni Çalışan Ekle</button>
+        <form id="form">
+            <input id="fAd" placeholder="Ad" required maxlength="20">
+            <input id="fUnvan" placeholder="Unvan" required maxlength="30">
+            <select id="fDep" aria-label="Departman"></select>
+            <input id="fRenk" type="color" value="#e64980" aria-label="Karakter rengi">
+            <button class="ana">Sahneye ekle</button>
+        </form>
+        <div id="liste"></div>
+        <div id="uyariKutu">
+            <h3>⚠️ Gap & Risk Radarı</h3>
+            <div id="uyarilar"></div>
+        </div>
+        <button id="sifirla" style="margin-top:6px;font-size:12px;opacity:.8">Varsayılana Dön</button>
+    </aside>
+
+    <aside id="sag" class="cam">
+        <p><b id="kRozet">DEPARTMAN ÜYESİ</b></p>
+        <h1 id="kAd"></h1>
+        <p id="kGorev" style="opacity:.8"></p>
+        <p>Departman: <b id="kDep"></b></p>
+        <p>Anlık: <b id="kIs"></b></p>
+        <div class="st">
+            <div><span>Tamamlanan İş</span><b id="v0"></b></div>
+        </div>
+        <div class="st">
+            <div><span>Verimlilik</span><b id="v1"></b></div><progress id="p1" max="100"></progress>
+        </div>
+        <div class="st">
+            <div><span>Enerji</span><b id="v2"></b></div><progress id="p2" max="100"></progress>
+        </div>
+        <select id="komut" aria-label="Durum değiştir">
+            <option value="">Durum değiştir…</option>
+            <option value="work">Masaya Gönder</option>
+            <option value="break">Mola Verdir</option>
+            <option value="meet">Toplantıya Çağır</option>
+            <option value="stroll">Yürüyüşe Çıkar</option>
+        </select>
+        <form id="gForm">
+            <input id="gorev" placeholder="Yeni görev ata..." maxlength="60" required>
+            <button class="ana">Görevi ata</button>
+        </form>
+        <div class="gorev-kutu" id="depGorevKutu" style="display:none">
+            <h3>📂 MD Görev Listesi (<span id="depDosya"></span>)</h3>
+            <div id="depGorevler"></div>
+        </div>
+        <div class="gorev-kutu" id="aiKutu">
+            <h3>🤖 Ajana Sor (Gemini)</h3>
+            <input id="apiKeyInput" type="password" placeholder="Gemini API Key (sadece tarayıcıda saklanır)">
+            <form id="aiForm">
+                <input id="aiSoru" placeholder="Bu departmanla ilgili soru sor..." required>
+                <button class="ana" type="submit" id="aiBtn">Ajana Gönder</button>
+            </form>
+            <div id="aiCevap"
+                style="display:none;margin-top:8px;font-size:12px;line-height:1.4;background:rgba(255,255,255,.9);padding:8px;border-radius:8px;white-space:pre-wrap">
+            </div>
+        </div>
+        <div class="gorev-kutu" id="onayKutu" style="display:none">
+            <h3>⏳ Onay Bekleyen Aksiyonlar (<span id="onaySayi">0</span>)</h3>
+            <div id="onayListesi"></div>
+        </div>
+        <button id="takip" class="ana">Takip Et / Kapat</button>
+        <button id="sil" style="width:100%;margin-top:4px;padding:6px;font-size:12px;color:#b91c1c">Çalışanı
+            Sil</button>
+    </aside>
+
+    <details id="log" class="cam" open>
+        <summary>Canlı Aktivite</summary>
+        <ul id="akis"></ul>
+    </details>
+
+    <nav id="alt" class="cam">
+        <button id="yakin">+ Yakınlaş</button>
+        <button id="uzak">- Uzaklaş</button>
+        <button id="don">Otomatik döndür</button>
+        <button id="tum">Tüm şehir</button>
+        <button id="dur">Duraklat</button>
+        <button type="button" id="gorevBtn">📋 Görevlerim</button>
+        <button id="rapor" class="acik">📄 Rapor İndir (.md)</button>
+        <select id="zaman" aria-label="Zaman">
+            <option value="gun">Gündüz</option>
+            <option value="batim">Gün Batımı</option>
+            <option value="gece">Gece</option>
+            <option value="gercek">Gerçek Zamanlı</option>
+        </select>
+    </nav>
+
+    <section id="gorevTakipPanel" class="cam" aria-label="Görev Takip Ekranı">
+        <div class="gt-ust">
+            <b>📋 Verdiğim Görevler (<span id="gtSayi">0</span>)</b>
+            <div style="display:flex;gap:6px">
+                <button type="button" id="gtTemizle" style="font-size:11px;padding:4px 7px;color:#b91c1c">Bitenleri
+                    Sil</button>
+                <button type="button" id="gtKapat" style="font-size:12px;padding:4px 8px">✕</button>
+            </div>
+        </div>
+        <div id="gtListe"></div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script>
+        if (!window.THREE || !THREE.OrbitControls) { document.body.innerHTML = '<p style="padding:30px">3D kütüphanesi yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.</p>'; throw new Error('three yok') }
+        const $ = id => document.getElementById(id), V = (x, y, z) => new THREE.Vector3(x, y, z), rnd = (a, b) => a + Math.random() * (b - a), sec_ = a => a[Math.random() * a.length | 0];
+
+        let BRIDGE_URL = 'http://127.0.0.1:5579/';
+
+        async function resolveBridgeUrl() {
+            try {
+                const r = await fetch('./hq-bridge.port.json?t=' + Date.now(), { cache: 'no-store' });
+                if (r.ok) {
+                    const cfg = await r.json();
+                    if (cfg?.url) {
+                        BRIDGE_URL = cfg.url;
+                        return BRIDGE_URL;
+                    }
+                }
+            } catch { }
+
+            for (const p of [5579, 5580, 5581, 5578, 5577]) {
+                const candidate = `http://127.0.0.1:${p}/`;
+                try {
+                    const res = await fetch(candidate, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+                        body: JSON.stringify({ action: 'get_context', role: 'frontend' })
+                    });
+                    if (res.ok) {
+                        BRIDGE_URL = candidate;
+                        return BRIDGE_URL;
+                    }
+                } catch { }
+            }
+            return BRIDGE_URL;
+        }
+
+        let hqState = {
+            project: 'WordStep HQ',
+            updatedAt: new Date().toISOString(),
+            departments: [
+                { id: 'engineering', name: 'Mühendislik', color: '#3b82f6', lead: 'Deniz', file: 'PROGRESS.md', total: 10, doneCount: 8, openCount: 2, progress: 80, tasks: [] },
+                { id: 'security', name: 'Güvenlik Kulesi', color: '#ef4444', lead: 'Sarp', file: 'SECURITY.md', total: 6, doneCount: 4, openCount: 2, progress: 67, tasks: [] },
+                { id: 'design', name: 'Tasarım Stüdyosu', color: '#ec4899', lead: 'Zeynep', file: 'DESIGN.md', total: 10, doneCount: 6, openCount: 4, progress: 60, tasks: [] },
+                { id: 'qa', name: 'Test & Release', color: '#10b981', lead: 'Melis', file: 'PROGRESS.md', total: 4, doneCount: 3, openCount: 1, progress: 75, tasks: [] },
+                { id: 'radar', name: 'Gap & Risk Radarı', color: '#f59e0b', lead: 'Sinan', file: 'IDEAS.md', total: 4, doneCount: 0, openCount: 4, progress: 0, tasks: [] },
+                { id: 'publish', name: 'Yayın & Büyüme', color: '#8b5cf6', lead: 'Eren', file: 'DESIGN.md', total: 3, doneCount: 1, openCount: 2, progress: 33, tasks: [] }
+            ],
+            alerts: []
+        };
+
+        async function loadStateAndBoot() {
+            await resolveBridgeUrl();
+            try {
+                const res = await fetch('./dashboard-state.json?t=' + Date.now());
+                if (res.ok) {
+                    const json = await res.json();
+                    if (json && Array.isArray(json.departments)) {
+                        hqState = json;
+                    }
+                }
+            } catch (e) { }
+
+            if (hqState.departments.length === 5) {
+                hqState.departments.push({
+                    id: 'publish', name: 'Yayın & Büyüme', color: '#8b5cf6', lead: 'Eren', file: 'IDEAS.md',
+                    total: 3, doneCount: 1, openCount: 2, progress: 33,
+                    tasks: [
+                        { text: 'Google Play & App Store mağaza görselleri', done: false },
+                        { text: 'RevenueCat 7 günlük reverse trial dönüşüm takibi', done: false },
+                        { text: 'Çok dilli ASO anahtar kelime çalışması', done: true }
+                    ]
+                });
+            }
+
+            bootScene();
+        }
+
+        function bootScene() {
+            const DEPS = hqState.departments.map(d => d.name);
+            const RENK = hqState.departments.map(d => parseInt((d.color || '#3b82f6').replace('#', ''), 16));
+
+            $('syncBilgi').textContent = 'Senkron: ' + new Date(hqState.updatedAt).toLocaleString('tr-TR');
+
+            const scene = new THREE.Scene(); scene.background = new THREE.Color(0xbfe6ee); scene.fog = new THREE.Fog(0xbfe6ee, 150, 330);
+            const camera = new THREE.PerspectiveCamera(45, innerWidth / innerHeight, .5, 600);
+            const renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight);
+            renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+            document.body.appendChild(renderer.domElement);
+            const HOME = V(0, 70, 88), controls = new THREE.OrbitControls(camera, renderer.domElement);
+            camera.position.copy(HOME); controls.enableDamping = true; controls.maxPolarAngle = 1.45; controls.minDistance = 8; controls.maxDistance = 180; controls.autoRotateSpeed = .6;
+            scene.add(new THREE.HemisphereLight(0xeaf8ff, 0x8a9a6a, .7));
+            const hemi = scene.children[scene.children.length - 1];
+            const sun = new THREE.DirectionalLight(0xfff0d6, .75); sun.position.set(40, 70, 30); sun.castShadow = true;
+            sun.shadow.mapSize.set(2048, 2048); sun.shadow.radius = 4; sun.shadow.bias = -.0005;
+            Object.assign(sun.shadow.camera, { left: -50, right: 50, top: 50, bottom: -50, far: 180 }); scene.add(sun);
+
+            const mats = {};
+            const mat = (c, o = 1) => mats[c + '_' + o] || (mats[c + '_' + o] = new THREE.MeshLambertMaterial({ color: c, transparent: o < 1, opacity: o, depthWrite: o === 1, side: o < 1 ? THREE.DoubleSide : THREE.FrontSide }));
+            function mesh(g, c, x, y, z, p = scene, o = 1) { const m = new THREE.Mesh(g, mat(c, o)); m.position.set(x, y, z); m.castShadow = o === 1; m.receiveShadow = true; p.add(m); return m }
+            const box = (w, h, d, c, x, y, z, p, o) => mesh(new THREE.BoxGeometry(w, h, d), c, x, y, z, p, o);
+            const cyl = (a, b, h, c, x, y, z, p, s = 32) => mesh(new THREE.CylinderGeometry(a, b, h, s), c, x, y, z, p);
+            const ball = (r, c, x, y, z, p) => mesh(new THREE.SphereGeometry(r, 16, 12), c, x, y, z, p);
+            const polar = (a, r, y = 0) => V(Math.sin(a) * r, y, Math.cos(a) * r);
+
+            const seaGeo = new THREE.PlaneGeometry(600, 600, 100, 100); seaGeo.rotateX(-Math.PI / 2);
+            const sea = new THREE.Mesh(seaGeo, new THREE.MeshPhongMaterial({ color: 0x2497b5, shininess: 90, flatShading: true }));
+            sea.position.y = -2.2; scene.add(sea);
+            cyl(44, 47, 2.4, 0xecd9a6, 0, -1.6, 0, scene, 64);
+            cyl(41, 42, .5, 0x86bd62, 0, -.25, 0, scene, 64);
+            function disk(r1, r2, c, y) { const m = mesh(new THREE.RingGeometry(r1, r2, 64), c, 0, y, 0); m.rotation.x = -Math.PI / 2; m.castShadow = false }
+            disk(0, 6, 0xd9d2c3, .04); disk(12.5, 15.5, 0xcfc6b4, .05);
+
+            for (let i = 0; i < 6; i++) { const p = polar(i * Math.PI / 3 + Math.PI / 6, 4.6); cyl(.25, .3, 4, 0xf7f3ea, p.x, 2, p.z) }
+            cyl(5.2, 5.2, .35, 0xf7f3ea, 0, 4.15, 0);
+            mesh(new THREE.SphereGeometry(4.6, 32, 12, 0, Math.PI * 2, 0, Math.PI / 2), 0x3aa6a0, 0, 4.3, 0, scene, .6);
+            ball(.4, 0xf2b84b, 0, 9.1, 0);
+
+            const labels = [];
+            function label(html, cls, obj, h) { const d = document.createElement('div'); d.className = 'etiket ' + cls; d.innerHTML = html; document.body.appendChild(d); labels.push({ d, obj, h }); return d }
+
+            const jets = [], bld = [];
+            hqState.departments.forEach((depObj, i) => {
+                const a = i * Math.PI / 3, b = new THREE.Group(); b.position.copy(polar(a, 27)); b.rotation.y = a + Math.PI; scene.add(b);
+                const yol = box(2.6, .1, 17, 0xcfc6b4, 0, 0, 0); yol.position.copy(polar(a, 13, .02)); yol.rotation.y = a;
+                box(12, .2, 10, 0xe9e4da, 0, .05, 0, b);
+                box(12, 4.6, .12, 0x9fd8ee, 0, 2.4, -5, b, .35);
+                [-6, 6].forEach(x => box(.12, 4.6, 10, 0x9fd8ee, x, 2.4, 0, b, .25));
+                [-4.2, 4.2].forEach(x => box(3.6, 4.6, .1, 0x9fd8ee, x, 2.4, 5, b, .2));
+                [-6, -2.4, 2.4, 6].forEach(x => [-5, 5].forEach(z => box(.25, 4.8, .25, 0xffffff, x, 2.4, z, b)));
+                box(12.6, .2, 10.6, 0xbfe8f5, 0, 4.9, 0, b, .15);
+                [-5.2, 5.2].forEach(z => box(12.8, .45, .4, RENK[i], 0, 4.9, z, b));
+                bld.push(b);
+                label(`${depObj.name} <b>%${depObj.progress} (${depObj.doneCount}/${depObj.total})</b>`, 'bina', b, 6.2);
+                const c = a + Math.PI / 6, h = polar(c, 8.8);
+                cyl(2, 2.2, .5, 0xf7f3ea, h.x, .25, h.z); cyl(1.7, 1.7, .52, 0x4fc3dc, h.x, .27, h.z);
+                jets.push(cyl(.08, .2, 1.6, 0xdff8ff, h.x, 1.2, h.z));
+                const k = new THREE.Group(); k.position.copy(polar(c, 17)); k.rotation.y = c + Math.PI; scene.add(k);
+                box(3, .18, .8, 0x9c6b40, 0, .6, 0, k); box(3, .7, .12, 0x9c6b40, 0, 1.1, -.4, k);[-1.2, 1.2].forEach(x => box(.15, .6, .6, 0x444444, x, .3, 0, k));
+                [[24, -.06], [30, .07], [36, -.08], [38, .1], [21, .05]].forEach(([r, d]) => {
+                    const p = polar(c + d, r), s = rnd(.8, 1.3);
+                    cyl(.22, .3, 2 * s, 0x8a5a36, p.x, s, p.z, scene, 8); ball(1.3 * s, 0x4e9a51, p.x, 2.7 * s, p.z); ball(.9 * s, 0x66b35c, p.x + .5, 3.5 * s, p.z)
+                });
+            });
+
+            const boats = [0, 1, 2, 3].map(i => {
+                const g = new THREE.Group();
+                box(1.8, .9, 4.5, [0xffffff, 0xe8590c, 0xf2b84b, 0x4c6ef5][i], 0, 0, 0, g);
+                const bow = mesh(new THREE.ConeGeometry(.9, 1.8, 4), 0xffffff, 0, 0, 3, g); bow.rotation.x = Math.PI / 2;
+                cyl(.08, .08, 5, 0x8a5a36, 0, 2.8, 0, g, 8);
+                const s = mesh(new THREE.ConeGeometry(1.5, 4, 3), 0xfffaf0, 0, 3.2, -.3, g); s.scale.x = .08;
+                scene.add(g); return { g, r: 58 + i * 11, a: i * 1.7, v: .025 - i * .003 }
+            });
+
+            const lampMat = new THREE.MeshBasicMaterial(), lamps = [];
+            for (let i = 0; i < 6; i++) {
+                const a = i * Math.PI / 3;
+                [9, 19].forEach(r => { const q = polar(a, r).add(polar(a + Math.PI / 2, 1.7)); cyl(.08, .1, 2.6, 0x34404a, q.x, 1.3, q.z, scene, 8); const m = new THREE.Mesh(new THREE.SphereGeometry(.28, 10, 8), lampMat); m.position.set(q.x, 2.75, q.z); scene.add(m) });
+                const l = new THREE.PointLight(0xffc36b, 0, 20); l.position.copy(polar(a, 18, 3.5)); scene.add(l); lamps.push(l)
+            }
+            const MODLAR = { gun: [0xbfe6ee, .7, 0xfff0d6, .75, 70, 0], batim: [0xf4a582, .5, 0xff8a4c, .65, 18, .45], gece: [0x0b1630, .2, 0x8fa8ff, .18, 50, 1] };
+            const now = { sky: new THREE.Color(0xbfe6ee), sc: new THREE.Color(0xfff0d6), h: .7, s: .75, y: 70, n: 0 };
+            const glass = Object.values(mats).filter(m => m.color.getHex() === 0x9fd8ee); glass.forEach(m => m.userData.o = m.opacity);
+            const screen = mat(0x74e0ff); screen.emissive.set(0x2a7f9c);
+            function light(k) {
+                let m = $('zaman').value;
+                if (m === 'gercek') { const h = new Date().getHours(); m = h >= 8 && h < 17 ? 'gun' : (h >= 6 && h < 8) || (h >= 17 && h < 19) ? 'batim' : 'gece' }
+                const [sky, h, sc, si, y, n] = MODLAR[m], L = (a, b) => a + (b - a) * k;
+                now.sky.lerp(new THREE.Color(sky), k); now.sc.lerp(new THREE.Color(sc), k);
+                now.h = L(now.h, h); now.s = L(now.s, si); now.y = L(now.y, y); now.n = L(now.n, n);
+                scene.background = now.sky; scene.fog.color.copy(now.sky); hemi.intensity = now.h; sun.color.copy(now.sc); sun.intensity = now.s; sun.position.y = now.y;
+                glass.forEach(g => { g.emissive.set(0xffb642); g.emissiveIntensity = now.n; g.opacity = g.userData.o + now.n * .25 });
+                lamps.forEach(l => l.intensity = now.n * 1.4); lampMat.color.set(0x8a918f).lerp(new THREE.Color(0xffe08a), now.n);
+            }
+
+            const KEY = 'wordstep-hq-v1';
+            const SLOT = [[-3, -.7], [3, -.7], [0, -.7], [-3, 2.8], [3, 2.8], [0, 2.8]];
+            const ISLER = [
+                ['Kod yazıyor', '.NET MAUI geliştiriyor', 'SQLite kontrolü'],
+                ['Güvenlik taraması', 'NU1903 doğrulama', 'İzin kontrolü'],
+                ['Logo çiziyor', 'Bayrak/UI uyumu', 'Stitch revizyonu'],
+                ['xUnit testleri', 'APK smoke-test', 'adb kontrolü'],
+                ['Gap analizi', 'Risk takibi', 'Fikir değerlendirme'],
+                ['Mağaza görselleri', 'ASO analizi', 'Trial metrikleri']
+            ];
+
+            function buildInitialPeople() {
+                const list = [];
+                hqState.departments.forEach((d, i) => {
+                    const openTasks = (d.tasks || []).filter(t => !t.done).map(t => t.text);
+                    list.push({
+                        ad: d.lead || ('Lider ' + (i + 1)),
+                        unvan: d.name + ' Lideri',
+                        dep: i,
+                        renk: d.color || '#3b82f6',
+                        done: d.doneCount || 0,
+                        eff: Math.max(70, Math.min(98, d.progress || 80)),
+                        en: rnd(72, 98) | 0,
+                        task: openTasks[0] ? openTasks[0].slice(0, 38) : ''
+                    });
+                });
+                const extras = [
+                    ['Toprak', 'MAUI Geliştirici', 0, '#2563eb'],
+                    ['Ece', 'UI/UX Uzmanı', 2, '#db2777'],
+                    ['Kerem', 'Otomasyon QA', 3, '#059669'],
+                    ['Ada', 'Güvenlik Analisti', 1, '#dc2626'],
+                    ['Mert', 'Ürün Araştırmacısı', 4, '#d97706']
+                ];
+                extras.forEach(([ad, unvan, dep, renk]) => {
+                    const d = hqState.departments[dep];
+                    const openTasks = (d?.tasks || []).filter(t => !t.done).map(t => t.text);
+                    list.push({ ad, unvan, dep, renk, done: rnd(2, 12) | 0, eff: rnd(78, 95) | 0, en: rnd(68, 99) | 0, task: openTasks[1] ? openTasks[1].slice(0, 38) : '' });
+                });
+                return list;
+            }
+
+            let saved = null, people = [], sel = null, follow = false, tween = null, paused = false, noSave = false;
+            try { saved = JSON.parse(localStorage.getItem(KEY)) } catch (e) { }
+            function save() { if (noSave) return; try { localStorage.setItem(KEY, JSON.stringify({ zaman: $('zaman').value, people: people.map(({ ad, unvan, dep, renk, done, eff, en, task }) => ({ ad, unvan, dep, renk, done, eff, en, task })) })) } catch (e) { } }
+            function log(m) { const li = document.createElement('li'); li.textContent = new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' }) + ' - ' + m; $('akis').prepend(li); if ($('akis').children.length > 40) $('akis').lastChild.remove() }
+
+            const chain = pts => { const n = []; pts.forEach(v => n.push({ v, back: n.slice().reverse() })); return n };
+            const loc = (dep, x, z) => { const a = dep * Math.PI / 3; return V(x, 0, z).applyAxisAngle(V(0, 1, 0), a + Math.PI).add(polar(a, 27)) };
+            function create(d) {
+                let slot = 0; while (people.some(q => q.dep === d.dep && q.slot === slot)) slot++;
+                if (slot >= SLOT.length) return null;
+                const [x, z] = SLOT[slot], desk = new THREE.Group(); bld[d.dep].add(desk);
+                box(2, .15, 1, 0xb98a5a, x, 1.2, z - 1.2, desk);[-.85, .85].forEach(dx => box(.12, 1.1, .8, 0x555f66, x + dx, .65, z - 1.2, desk));
+                box(1.1, .7, .08, 0x222b33, x, 1.77, z - 1.5, desk); box(.96, .57, .02, 0x74e0ff, x, 1.77, z - 1.45, desk);
+                box(.8, .12, .8, RENK[d.dep], x, .75, z, desk); box(.8, .9, .1, RENK[d.dep], x, 1.25, z + .42, desk);
+                const g = new THREE.Group(), body = new THREE.Group(); g.add(body); scene.add(g);
+                const renk = parseInt(d.renk.slice(1), 16), sac = [0x3b2416, 0x151515, 0x6b3f1d, 0xd9a441][d.ad.length % 4];
+                cyl(.42, .55, 1.1, renk, 0, 1.35, 0, body, 16); ball(.5, 0xf2c29b, 0, 2.35, 0, body);
+                mesh(new THREE.SphereGeometry(.54, 16, 10, 0, Math.PI * 2, 0, 1.3), sac, 0, 2.4, -.04, body).rotation.x = -.25;
+                [-.17, .17].forEach(e => ball(.065, 0x222222, e, 2.37, .47, body));
+                const limb = (lx, y, c) => { const q = new THREE.Group(); q.position.set(lx, y, 0); cyl(.13, .13, .85, c, 0, -.42, 0, q, 8); body.add(q); return q };
+                const p = { done: 0, eff: 85, en: 90, task: '', ...d, slot, g, body, desk, path: [], mode: 'work', next: 'work', t: rnd(3, 25), legs: [limb(-.22, .85, 0x34404a), limb(.22, .85, 0x34404a)], arms: [limb(-.55, 1.8, renk), limb(.55, 1.8, renk)], phase: rnd(0, 6) };
+                const nodes = dest(p, 'work'); p.prev = nodes[nodes.length - 1]; g.position.copy(p.prev.v); g.rotation.y = p.face = d.dep * Math.PI / 3;
+                p.is = p.task || sec_(ISLER[p.dep]); g.traverse(o => o.userData.p = p);
+                p.tag = label('<b></b><span></span>', '', g, 3.4); p.tag.firstChild.textContent = p.ad;
+                const btn = p.btn = document.createElement('button'); btn.className = 'kisi'; btn.innerHTML = '<i></i><b></b><small></small><small></small>';
+                const c = btn.children; c[0].style.background = p.renk; c[1].textContent = p.ad; c[2].textContent = p.unvan;
+                btn.onclick = () => select(p); $('liste').appendChild(btn); people.push(p); return p;
+            }
+            function dest(p, mode) {
+                const k = Math.random() * 6 | 0, a = k * Math.PI / 3, c = a + Math.PI / 6;
+                if (mode === 'work') { const [x, z] = SLOT[p.slot], h = p.dep * Math.PI / 3; return chain([polar(h, 14), loc(p.dep, 0, 7), loc(p.dep, x, z > 0 ? 4 : 1.4), loc(p.dep, x, z)]) }
+                if (mode === 'meet') return chain([polar(a, 14), polar(rnd(0, 6.28), rnd(1, 3.8))]);
+                if (mode === 'break') return chain([polar(c, 14), Math.random() < .5 ? polar(c + rnd(-.06, .06), 15.9) : polar(c, 11.5)]);
+                return chain([polar(a, 14), polar(a, rnd(14, 19))]);
+            }
+            function go(p, mode) {
+                const out = dest(p, mode), mid = p.path.length > 0, off = p.prev.back.length || (mid && p.path[0].back.length);
+                const ret = !off ? [] : mid ? [p.prev, ...p.prev.back] : p.prev.back;
+                const s = ret.length ? ret[ret.length - 1].v : p.g.position, sa = Math.atan2(s.x, s.z), to = Math.atan2(out[0].v.x, out[0].v.z);
+                const d = Math.atan2(Math.sin(to - sa), Math.cos(to - sa)), n = Math.ceil(Math.abs(d) / .25), arc = [];
+                for (let i = 1; i <= n; i++)arc.push({ v: polar(sa + d * i / n, 14), back: [] });
+                p.path = [...ret, ...arc, ...(n ? [] : [out[0]]), ...out.slice(1)]; p.next = mode; p.mode = 'walk';
+                p.is = { work: 'Masasına gidiyor', meet: 'Toplantıya gidiyor', break: 'Molaya çıkıyor', stroll: 'Yürüyüşte' }[mode];
+            }
+            function arrive(p) {
+                p.mode = p.next; p.t = p.manual ? rnd(35, 50) : p.mode === 'work' ? rnd(15, 30) : p.mode === 'stroll' ? 1 : rnd(9, 16); p.manual = false;
+                p.is = { work: p.task || sec_(ISLER[p.dep]), meet: Math.random() < .5 ? 'Sunumda' : 'Toplantıda', break: 'Mola Verdi', stroll: 'Yürüyüşte' }[p.mode];
+                p.face = p.mode === 'work' ? p.dep * Math.PI / 3 : p.mode === 'meet' ? Math.atan2(-p.g.position.x, -p.g.position.z) : p.face + Math.PI;
+                log(p.ad + { work: ' masasında çalışmaya başladı', meet: ' toplantıya katıldı', break: ' mola verdi', stroll: ' yürüyüş yapıyor' }[p.mode]);
+            }
+            function update(p, dt, t) {
+                const g = p.g, walk = p.mode === 'walk';
+                if (walk) {
+                    const h = p.path[0], d = h.v.clone().sub(g.position), l = d.length(), step = 4 * dt;
+                    if (l > .01) p.face = Math.atan2(d.x, d.z);
+                    if (l <= step) { g.position.copy(h.v); p.prev = h; p.path.shift(); if (!p.path.length) arrive(p) } else g.position.addScaledVector(d, step / l);
+                    p.en = Math.max(5, p.en - dt * .4);
+                } else {
+                    p.t -= dt; p.en = Math.min(100, Math.max(5, p.en + dt * (p.mode === 'break' ? 2.5 : -.4)));
+                    if (p.t < 0) {
+                        if (p.mode === 'work') { p.done++; log(p.ad + (p.task ? ` "${p.task}" görevini tamamladı` : ' bir görevi ilerletti')) }
+                        const r = Math.random();
+                        go(p, p.en < 35 ? 'break' : p.mode === 'stroll' && r < .5 ? 'stroll' : p.mode !== 'work' ? 'work' : r < .3 ? 'meet' : r < .6 ? 'break' : 'stroll');
+                    }
+                }
+                const r = p.face - g.rotation.y; g.rotation.y += Math.atan2(Math.sin(r), Math.cos(r)) * Math.min(1, dt * 8);
+                const now_ = p.mode, sit = now_ === 'work', w = now_ === 'walk', s = Math.sin(t * 9 + p.phase);
+                p.body.position.y = sit ? 0 : w ? Math.abs(s) * .12 : 0;
+                p.legs.forEach((m, k) => m.rotation.x = w ? s * (k ? -.7 : .7) : sit ? -1.45 : 0);
+                p.arms.forEach((m, k) => m.rotation.x = w ? s * (k ? .6 : -.6) : sit ? -1.2 + Math.sin(t * 14 + k * 3) * .12 : now_ === 'meet' ? -Math.max(0, Math.sin(t * 2.5 + p.phase + k * 2)) : 0);
+            }
+
+            const last = V(0, 0, 0), HOMET = V(0, 0, 0);
+            function fly(pos, target) { tween = { p: camera.position.clone(), t: controls.target.clone(), pos, target, k: 0 } }
+            function select(p) {
+                sel = p; follow = true; last.copy(p.g.position); $('sag').style.display = 'block'; $('gorev').value = ''; $('aiCevap').style.display = 'none'; $('sil').textContent = 'Çalışanı Sil';
+                const tg = p.g.position.clone().setY(1.5); fly(tg.clone().add(polar(Math.atan2(-tg.x, -tg.z) + .35, 11, 8)), tg); ui();
+            }
+            function close() { sel = null; follow = false; $('sag').style.display = 'none'; ui() }
+            function ui() {
+                const q = $('ara').value.toLocaleLowerCase('tr'), f = $('filtre').value;
+                $('sayi').textContent = 'Toplam çalışan: ' + people.length + ' · ' + hqState.departments.length + ' departman';
+                people.forEach(p => {
+                    p.btn.lastChild.textContent = p.is; p.tag.lastChild.textContent = p.is; p.btn.classList.toggle('secili', p === sel);
+                    p.btn.style.display = (p.ad + ' ' + p.unvan + ' ' + p.is).toLocaleLowerCase('tr').includes(q) && (f === '' || +f === p.dep) ? '' : 'none';
+                });
+                if (!sel) return;
+                const dObj = hqState.departments[sel.dep];
+                $('kAd').textContent = sel.ad; $('kGorev').textContent = sel.unvan; $('kDep').textContent = DEPS[sel.dep]; $('kIs').textContent = sel.is; $('v0').textContent = sel.done;
+                [sel.eff, sel.en].forEach((v, k) => { $('v' + (k + 1)).textContent = '%' + Math.round(v); $('p' + (k + 1)).value = v });
+                if (dObj && Array.isArray(dObj.tasks) && dObj.tasks.length) {
+                    $('depGorevKutu').style.display = 'block';
+                    $('depDosya').textContent = dObj.file || 'MD';
+                    $('depGorevler').innerHTML = dObj.tasks.map(t => `<div class="gorev-item ${t.done ? 'bitti' : ''}">${t.done ? '✅' : '⬜'} ${t.text}</div>`).join('');
+                } else {
+                    $('depGorevKutu').style.display = 'none';
+                }
+            }
+
+            DEPS.forEach((d, i) => { $('filtre').add(new Option(d, i)); $('fDep').add(new Option(d, i)) });
+            if (saved && saved.zaman) $('zaman').value = saved.zaman;
+            (saved && Array.isArray(saved.people) ? saved.people : buildInitialPeople()).forEach(create);
+
+            const uEl = $('uyarilar');
+            if (hqState.alerts && hqState.alerts.length) {
+                hqState.alerts.forEach(a => {
+                    const b = document.createElement('button');
+                    b.className = 'uyari ' + (a.level === 'warning' ? 'orta' : '');
+                    b.innerHTML = `<b>${a.dept}:</b> ${a.text}`;
+                    b.onclick = () => {
+                        const targetPerson = people.find(p => p.ad === a.lead) || people.find(p => DEPS[p.dep] === a.dept);
+                        if (targetPerson) select(targetPerson);
+                    };
+                    uEl.appendChild(b);
+                });
+            } else {
+                uEl.innerHTML = '<div style="font-size:11px;opacity:.7">Aktif kritik uyarı yok 🎉</div>';
+            }
+
+            $('ara').oninput = $('filtre').onchange = ui;
+            $('zaman').onchange = save;
+            $('ekle').onclick = () => $('form').style.display = $('form').style.display === 'block' ? 'none' : 'block';
+            $('form').onsubmit = e => {
+                e.preventDefault();
+                const ad = $('fAd').value.trim(), unvan = $('fUnvan').value.trim(); if (!ad || !unvan) return;
+                const p = create({ ad, unvan, dep: +$('fDep').value, renk: $('fRenk').value });
+                if (!p) { log('Bu departmanda boş masa yok (en fazla 6 kişi)'); $('log').open = true; return }
+                e.target.reset(); e.target.style.display = 'none'; $('ara').value = $('filtre').value = ''; log(p.ad + ' ekibe katıldı'); save(); select(p)
+            };
+            $('komut').onchange = e => { const m = e.target.value; e.target.value = ''; if (sel && m) { sel.manual = true; go(sel, m); ui(); save() } };
+            $('gForm').onsubmit = e => {
+                e.preventDefault(); const v = $('gorev').value.trim(); if (!sel || !v) return;
+                sel.task = v; $('gorev').value = ''; log(sel.ad + ` için yeni görev: ${v}`);
+                upsertUserTask({ id: 'manual-' + Date.now(), assignee: sel.ad, title: v, tier: 'minor', status: 'assigned' });
+                if (sel.mode === 'work') { sel.is = v; sel.t = rnd(25, 40) } else { sel.manual = true; go(sel, 'work') } ui(); save()
+            };
+
+            const API_STORAGE_KEY = 'wordstep-gemini-key';
+            try { $('apiKeyInput').value = localStorage.getItem(API_STORAGE_KEY) || ''; } catch (e) { }
+            $('apiKeyInput').oninput = () => {
+                try { localStorage.setItem(API_STORAGE_KEY, $('apiKeyInput').value.trim()); } catch (e) { }
+            };
+
+            const TASK_TRACKER_KEY = 'wordstep-hq-tasks-v1';
+            let userTasks = [];
+            try { userTasks = JSON.parse(localStorage.getItem(TASK_TRACKER_KEY) || '[]'); } catch { userTasks = []; }
+
+            const APPROVAL_STORAGE_KEY = 'wordstep-hq-approvals-v1';
+            let pendingApprovals = [];
+            try {
+                const rawApprovals = JSON.parse(localStorage.getItem(APPROVAL_STORAGE_KEY) || '[]');
+                if (Array.isArray(rawApprovals)) {
+                    pendingApprovals = rawApprovals.map(item => {
+                        const matchedPerson = people.find(p => p.ad === item.actor);
+                        return { ...item, sender: matchedPerson || null };
+                    });
+                }
+            } catch { pendingApprovals = []; }
+
+            window.isExecutingApproval = false;
+
+            function saveApprovals() {
+                try {
+                    const serializable = pendingApprovals.map(({ sender, ...rest }) => rest);
+                    localStorage.setItem(APPROVAL_STORAGE_KEY, JSON.stringify(serializable.slice(0, 40)));
+                } catch { }
+            }
+
+            function getApprovalIndexByTaskId(taskId) {
+                return pendingApprovals.findIndex(item => item.taskId === taskId);
+            }
+
+            function saveUserTasks() {
+                try { localStorage.setItem(TASK_TRACKER_KEY, JSON.stringify(userTasks.slice(0, 60))); } catch { }
+            }
+
+            function upsertUserTask(entry) {
+                const idx = userTasks.findIndex(t => t.id === entry.id);
+                if (idx >= 0) userTasks[idx] = { ...userTasks[idx], ...entry, updatedAt: new Date().toLocaleTimeString('tr-TR') };
+                else userTasks.unshift({ ...entry, updatedAt: new Date().toLocaleTimeString('tr-TR') });
+                saveUserTasks();
+                renderTaskTracker();
+            }
+
+            function renderTaskTracker() {
+                const list = $('gtListe');
+                if (!list) return;
+                $('gtSayi').textContent = userTasks.length;
+                if (!userTasks.length) {
+                    list.innerHTML = '<div style="font-size:12px;opacity:.75">Henüz takip edilen görev yok.</div>';
+                    return;
+                }
+
+                const busy = Boolean(window.isExecutingApproval);
+                list.innerHTML = '';
+
+                userTasks.forEach(t => {
+                    const cls = t.status === 'launched' ? 'ok' : (t.status === 'test_failed' || t.status === 'build_failed' || t.status === 'error') ? 'hata' : 'bekliyor';
+                    const durumText = {
+                        assigned: 'Atandı',
+                        lead_review: 'Lider Onayında',
+                        user_approval: 'Kullanıcı Onayında',
+                        launched: 'Test Geçti & Ayağa Kalktı',
+                        test_failed: 'Test Başarısız (Lider Başlatmadı)',
+                        build_failed: 'Build Başarısız',
+                        patched_pending_lead_launch: 'Patch Uygulandı (Lider Bekleniyor)',
+                        rejected: 'Reddedildi',
+                        error: 'Hata'
+                    }[t.status] || t.status;
+
+                    const card = document.createElement('div');
+                    card.className = `gt-kart ${cls}`;
+
+                    const title = document.createElement('div');
+                    const b = document.createElement('b');
+                    b.textContent = t.assignee || 'Ekip';
+                    title.append(b, ` · ${t.title}`);
+
+                    const meta = document.createElement('div');
+                    meta.className = 'gt-meta';
+                    meta.textContent = `${durumText} · ${t.tier || 'minor'} · ${t.updatedAt || ''}`;
+
+                    card.append(title, meta);
+
+                    const appIdx = getApprovalIndexByTaskId(t.id);
+                    if (appIdx >= 0 && (t.status === 'lead_review' || t.status === 'user_approval')) {
+                        const appItem = pendingApprovals[appIdx];
+                        const row = document.createElement('div');
+                        row.style.cssText = 'display:flex;gap:6px;margin-top:6px;flex-wrap:wrap';
+
+                        if (appItem.stage === 'lead_review') {
+                            const minorBtn = document.createElement('button');
+                            minorBtn.type = 'button';
+                            minorBtn.className = 'ana';
+                            minorBtn.disabled = busy;
+                            minorBtn.style.cssText = 'margin:0;padding:4px 8px;font-size:11px';
+                            minorBtn.textContent = busy ? 'İşleniyor...' : 'Lider: minor Onayla & Derle';
+                            minorBtn.onclick = () => executeApproval(appIdx, 'lead_minor');
+
+                            const majorBtn = document.createElement('button');
+                            majorBtn.type = 'button';
+                            majorBtn.disabled = busy;
+                            majorBtn.style.cssText = 'padding:4px 8px;font-size:11px;background:#fef3c7;color:#92400e';
+                            majorBtn.textContent = 'Lider: major → Kullanıcıya Sun';
+                            majorBtn.onclick = () => executeApproval(appIdx, 'lead_major');
+                            row.append(minorBtn, majorBtn);
+                        } else {
+                            const okBtn = document.createElement('button');
+                            okBtn.type = 'button';
+                            okBtn.className = 'ana';
+                            okBtn.disabled = busy;
+                            okBtn.style.cssText = 'margin:0;padding:4px 8px;font-size:11px';
+                            okBtn.textContent = busy ? 'İşleniyor...' : 'Kullanıcı Onayla & Uygula';
+                            okBtn.onclick = () => executeApproval(appIdx, 'user_approve');
+                            row.append(okBtn);
+                        }
+
+                        const noBtn = document.createElement('button');
+                        noBtn.type = 'button';
+                        noBtn.disabled = busy;
+                        noBtn.style.cssText = 'padding:4px 8px;font-size:11px;color:#b91c1c';
+                        noBtn.textContent = 'Reddet';
+                        noBtn.onclick = () => {
+                            const removed = pendingApprovals.splice(appIdx, 1)[0];
+                            saveApprovals();
+                            if (removed?.taskId) {
+                                upsertUserTask({ id: removed.taskId, assignee: removed.actor, title: removed.title, tier: removed.tier, status: 'rejected' });
+                            }
+                            renderApprovals();
+                            renderTaskTracker();
+                        };
+
+                        row.append(noBtn);
+                        card.append(row);
+                    }
+
+                    if (t.output) {
+                        const logBox = document.createElement('div');
+                        logBox.className = 'gt-log';
+                        logBox.textContent = String(t.output).slice(-700);
+                        card.append(logBox);
+                    }
+
+                    list.append(card);
+                });
+            }
+
+            $('gorevBtn').onclick = () => {
+                const p = $('gorevTakipPanel');
+                p.style.display = p.style.display === 'block' ? 'none' : 'block';
+                renderTaskTracker();
+            };
+            $('gtKapat').onclick = () => { $('gorevTakipPanel').style.display = 'none'; };
+            $('gtTemizle').onclick = () => {
+                userTasks = userTasks.filter(t =>
+                    t.status !== 'launched' &&
+                    t.status !== 'rejected' &&
+                    t.status !== 'error' &&
+                    t.status !== 'test_failed' &&
+                    t.status !== 'build_failed'
+                );
+                saveUserTasks();
+                renderTaskTracker();
+            };
+            renderTaskTracker();
+
+            const ROLE_MAP = {
+                engineering: 'frontend',
+                qa: 'qa',
+                security: 'security',
+                design: 'design',
+                radar: 'radar',
+                publish: 'lead'
+            };
+
+            const ROLE_CAPABILITIES = {
+                lead: ['assign_tasks', 'sync_state', 'append_note', 'apply_patch', 'run_tests', 'verify_and_run'],
+                frontend: ['assign_tasks', 'append_note', 'apply_patch', 'add_button'],
+                qa: ['run_tests', 'append_note', 'apply_patch'],
+                security: ['append_note', 'apply_patch'],
+                design: ['append_note', 'apply_patch', 'add_button'],
+                radar: ['append_note']
+            };
+
+            function resolveAgentRole(person) {
+                const depObj = hqState.departments[person?.dep];
+                if (depObj && depObj.lead === person?.ad && depObj.id === 'engineering') return 'lead';
+                return ROLE_MAP[depObj?.id] || 'frontend';
+            }
+
+            function extractPlanJson(rawText) {
+                const fenced = rawText.match(/```(?:json)?\s*([\s\S]*?)```/i);
+                if (fenced) {
+                    try { return JSON.parse(fenced[1].trim()); } catch { }
+                }
+                const start = rawText.indexOf('{');
+                const end = rawText.lastIndexOf('}');
+                if (start !== -1 && end > start) {
+                    try { return JSON.parse(rawText.slice(start, end + 1)); } catch { }
+                }
+                return null;
+            }
+
+            function extractTargetFileFromQuestion(text, knownFiles = []) {
+                const match = String(text || '').match(/([a-zA-Z0-9_.-]+\.(?:xaml\.cs|xaml|cs|csproj|json|md|ps1|html))/i);
+                if (!match) return '';
+                const name = match[1].toLowerCase();
+                const found = knownFiles.find(f => String(f).toLowerCase().endsWith('\\' + name) || String(f).toLowerCase().endsWith('/' + name) || String(f).toLowerCase() === name);
+                if (found) return String(found).replace(/\\/g, '/');
+                if (name === 'dashboardpage.xaml') return 'src/WordStep.Mobile/Views/DashboardPage.xaml';
+                if (name === 'dashboardpage.xaml.cs') return 'src/WordStep.Mobile/Views/DashboardPage.xaml.cs';
+                if (name === 'dashboardviewmodel.cs') return 'src/WordStep.Mobile/ViewModels/DashboardViewModel.cs';
+                return match[1];
+            }
+
+            function renderApprovals() {
+                const box = $('onayKutu'), list = $('onayListesi');
+                $('onaySayi').textContent = pendingApprovals.length;
+                if (!pendingApprovals.length) { box.style.display = 'none'; return; }
+                box.style.display = 'block';
+                list.innerHTML = '';
+
+                const busy = Boolean(window.isExecutingApproval);
+
+                pendingApprovals.forEach((item, idx) => {
+                    const div = document.createElement('div');
+                    div.className = 'gorev-item';
+                    div.style.position = 'relative';
+                    div.style.zIndex = '2';
+
+                    const badge = item.stage === 'lead_review'
+                        ? (item.tier === 'minor' ? '[Lider Onayı · minor]' : '[Lider İnceleme · major]')
+                        : '[Kullanıcı Onayı · major]';
+
+                    const titleEl = document.createElement('div');
+                    const actorB = document.createElement('b');
+                    actorB.textContent = item.actor || 'Ajan';
+                    titleEl.append(actorB, ` ${badge} · ${item.title || ''}`);
+
+                    const detailEl = document.createElement('div');
+                    detailEl.style.opacity = '.78';
+                    detailEl.textContent = item.detail || '';
+
+                    const row = document.createElement('div');
+                    row.style.cssText = 'display:flex;gap:6px;margin-top:5px;flex-wrap:wrap';
+
+                    if (item.stage === 'lead_review') {
+                        const minorBtn = document.createElement('button');
+                        minorBtn.type = 'button';
+                        minorBtn.className = 'ana';
+                        minorBtn.disabled = busy;
+                        minorBtn.style.cssText = 'margin:0;padding:4px 8px;font-size:11px';
+                        minorBtn.textContent = busy ? 'İşleniyor...' : 'Lider: minor Onayla & Derle';
+                        minorBtn.onclick = () => executeApproval(idx, 'lead_minor');
+
+                        const majorBtn = document.createElement('button');
+                        majorBtn.type = 'button';
+                        majorBtn.disabled = busy;
+                        majorBtn.style.cssText = 'padding:4px 8px;font-size:11px;background:#fef3c7;color:#92400e';
+                        majorBtn.textContent = 'Lider: major → Kullanıcıya Sun';
+                        majorBtn.onclick = () => executeApproval(idx, 'lead_major');
+
+                        row.append(minorBtn, majorBtn);
+                    } else {
+                        const okBtn = document.createElement('button');
+                        okBtn.type = 'button';
+                        okBtn.className = 'ana';
+                        okBtn.disabled = busy;
+                        okBtn.style.cssText = 'margin:0;padding:4px 8px;font-size:11px';
+                        okBtn.textContent = busy ? 'İşleniyor...' : 'Kullanıcı Onayla & Uygula';
+                        okBtn.onclick = () => executeApproval(idx, 'user_approve');
+                        row.append(okBtn);
+                    }
+
+                    const noBtn = document.createElement('button');
+                    noBtn.type = 'button';
+                    noBtn.disabled = busy;
+                    noBtn.style.cssText = 'padding:4px 8px;font-size:11px;color:#b91c1c';
+                    noBtn.textContent = 'Reddet';
+                    noBtn.onclick = () => {
+                        const removed = pendingApprovals.splice(idx, 1)[0];
+                        saveApprovals();
+                        if (removed) {
+                            if (removed.taskId) {
+                                upsertUserTask({ id: removed.taskId, assignee: removed.actor, title: removed.title, tier: removed.tier, status: 'rejected' });
+                            }
+                            log(`Onay reddedildi: ${removed.title}`);
+                        }
+                        renderApprovals();
+                        renderTaskTracker();
+                    };
+
+                    row.append(noBtn);
+                    div.append(titleEl, detailEl, row);
+                    list.appendChild(div);
+                });
+            }
+
+            async function runBridge(payload) {
+                const postOnce = async (url) => {
+                    const res = await fetch(url, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+                        body: JSON.stringify(payload)
+                    });
+                    const data = await res.json().catch(() => ({}));
+                    if (!res.ok) {
+                        throw new Error(data.error || data.output || `Bridge HTTP ${res.status}`);
+                    }
+                    return data;
+                };
+
+                try {
+                    return await postOnce(BRIDGE_URL);
+                } catch {
+                    const refreshed = await resolveBridgeUrl();
+                    return await postOnce(refreshed);
+                }
+            }
+
+            function applyMemberTask(sender, targetName, taskText) {
+                const mate = people.find(p => p !== sender && p.ad.toLocaleLowerCase('tr').includes(targetName.toLocaleLowerCase('tr')));
+                if (!mate) return false;
+                mate.task = taskText.slice(0, 60);
+                mate.manual = true;
+                if (mate.mode === 'work') { mate.is = mate.task; mate.t = rnd(25, 40); }
+                else { go(mate, 'work'); }
+                log(`${sender.ad} -> ${mate.ad}: "${mate.task}"`);
+                return true;
+            }
+
+            async function executeApproval(idx, mode = 'user_approve') {
+                const item = pendingApprovals[idx];
+                if (!item || window.isExecutingApproval) return;
+                window.isExecutingApproval = true;
+                renderApprovals();
+                renderTaskTracker();
+                try {
+                    if (mode === 'lead_major') {
+                        await runBridge({
+                            action: 'lead_review',
+                            actor: 'Deniz',
+                            role: 'lead',
+                            subActor: item.actor,
+                            tier: 'major',
+                            summary: item.title,
+                            verifyBuild: false
+                        });
+                        item.tier = 'major';
+                        item.approvedByLead = true;
+                        item.stage = 'user_approval';
+                        saveApprovals();
+                        if (item.taskId) {
+                            upsertUserTask({ id: item.taskId, assignee: item.actor, title: item.title, tier: 'major', status: 'user_approval' });
+                        }
+                        log(`Deniz [major] kullanıcı onayına sevk etti: ${item.title}`);
+                        return;
+                    }
+
+                    if (item.kind === 'assignments') {
+                        let count = 0;
+                        for (const a of item.assignments) {
+                            if (applyMemberTask(item.sender, a.name, a.task)) count++;
+                        }
+                        if (item.taskId) {
+                            upsertUserTask({ id: item.taskId, assignee: item.actor, title: item.title, tier: item.tier, status: 'assigned' });
+                        }
+                        ui(); save();
+                        log(`${count} görev onaylandı ve dağıtıldı`);
+                    } else if (item.kind === 'action') {
+                        const isLeadMinor = (mode === 'lead_minor');
+                        const isUserApprove = (mode === 'user_approve');
+
+                        const reqPayload = {
+                            ...item.payload,
+                            actor: isLeadMinor ? 'Deniz' : item.actor,
+                            role: isLeadMinor || isUserApprove ? 'lead' : item.role,
+                            tier: isLeadMinor ? 'minor' : (item.tier || 'major'),
+                            approvedByLead: true,
+                            approvedByUser: isUserApprove
+                        };
+
+                        if (reqPayload.action === 'apply_patch') {
+                            reqPayload.verifyBuild = isLeadMinor ? true : Boolean(item.payload.verifyBuild);
+                        }
+
+                        const data = await runBridge(reqPayload);
+                        const finalStatus = data.stage || (data.ok ? 'launched' : 'error');
+                        if (item.taskId) {
+                            upsertUserTask({
+                                id: item.taskId,
+                                assignee: item.actor,
+                                title: item.title,
+                                tier: reqPayload.tier,
+                                status: finalStatus,
+                                output: data.output || data.error || ''
+                            });
+                        }
+
+                        $('aiCevap').style.display = 'block';
+                        if (finalStatus === 'test_failed') {
+                            log(`TEST BAŞARISIZ (${item.title}) — lider projeyi başlatmadı`);
+                            $('aiCevap').textContent = `❌ Testler başarısız olduğu için lider projeyi başlatmadı.\n\n${data.output || ''}`;
+                        } else if (finalStatus === 'build_failed') {
+                            log(`BUILD BAŞARISIZ (${item.title})`);
+                            $('aiCevap').textContent = `❌ Testler geçti ancak build başarısız.\n\n${data.output || ''}`;
+                        } else if (finalStatus === 'launched') {
+                            log(`✅ Testler geçti ve Deniz projeyi ayağa kaldırdı: ${item.title}`);
+                            $('aiCevap').textContent = `✅ Testler geçti ve Deniz projeyi ayağa kaldırdı: ${item.title}${data.output ? '\n\n' + data.output : ''}`;
+                        } else {
+                            log(`${item.actor} aksiyonu tamamlandı: ${item.title}`);
+                            $('aiCevap').textContent = `✅ ${item.title}${data.output ? '\n\n' + data.output : ''}`;
+                        }
+                    }
+                    pendingApprovals.splice(idx, 1);
+                    saveApprovals();
+                } catch (err) {
+                    if (item.taskId) {
+                        upsertUserTask({ id: item.taskId, assignee: item.actor, title: item.title, tier: item.tier, status: 'error', output: err.message });
+                    }
+                    log(`Bridge hatası (${item.title}): ${err.message}`);
+                    $('aiCevap').style.display = 'block';
+                    $('aiCevap').textContent = `❌ Onay çalıştırılamadı: ${err.message}`;
+                } finally {
+                    window.isExecutingApproval = false;
+                    renderApprovals();
+                    renderTaskTracker();
+                }
+            }
+
+            function queuePlanFromAI(rawText, sender) {
+                const parsed = extractPlanJson(rawText);
+                if (!parsed) return 0;
+
+                const role = resolveAgentRole(sender);
+                const isLead = (role === 'lead');
+                const caps = ROLE_CAPABILITIES[role] || ['append_note'];
+                let queued = 0;
+
+                const pushCard = (entry) => {
+                    const taskId = 'task-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6);
+                    entry.taskId = taskId;
+                    pendingApprovals.push(entry);
+                    upsertUserTask({
+                        id: taskId,
+                        assignee: entry.actor,
+                        title: entry.title,
+                        tier: entry.tier,
+                        status: entry.stage
+                    });
+                    queued++;
+                };
+
+                const assignments = Array.isArray(parsed?.assignments) ? parsed.assignments.slice(0, 4) : [];
+                if (assignments.length && caps.includes('assign_tasks')) {
+                    pushCard({
+                        kind: 'assignments',
+                        stage: isLead ? 'user_approval' : 'lead_review',
+                        tier: 'minor',
+                        approvedByLead: isLead,
+                        actor: sender.ad,
+                        role,
+                        sender,
+                        title: `${assignments.length} kişiye görev dağıtımı`,
+                        detail: assignments.map(x => `${x.name}: ${x.task}`).join(' | '),
+                        assignments
+                    });
+                }
+
+                const actions = Array.isArray(parsed?.actions) ? parsed.actions.slice(0, 2) : [];
+                for (const act of actions) {
+                    const type = String(act?.type || '');
+                    const tier = String(act?.tier || (isLead ? 'major' : 'minor')).toLowerCase() === 'minor' ? 'minor' : 'major';
+                    const stage = isLead ? (tier === 'minor' ? 'lead_review' : 'user_approval') : 'lead_review';
+
+                    if (type === 'apply_patch' && caps.includes('apply_patch')) {
+                        const file = String(act.file || '');
+                        const search = String(act.search || '');
+                        const replace = String(act.replace || '');
+                        if (file && search) {
+                            pushCard({
+                                kind: 'action',
+                                stage,
+                                tier,
+                                approvedByLead: isLead,
+                                actor: sender.ad,
+                                role,
+                                title: `Patch: ${file}`,
+                                detail: `${role} · tier=${tier} · verifyBuild=${isLead ? Boolean(act.verifyBuild) : false}`,
+                                payload: {
+                                    action: 'apply_patch',
+                                    file,
+                                    search,
+                                    replace,
+                                    verifyBuild: isLead ? Boolean(act.verifyBuild) : false
+                                }
+                            });
+                        }
+                    } else if (type === 'run_tests' && caps.includes('run_tests')) {
+                        pushCard({
+                            kind: 'action',
+                            stage,
+                            tier: 'minor',
+                            approvedByLead: isLead,
+                            actor: sender.ad,
+                            role,
+                            title: 'dotnet test çalıştır',
+                            detail: act.filter ? `Filter: ${act.filter}` : 'Tüm testler',
+                            payload: { action: 'run_tests', filter: String(act.filter || '') }
+                        });
+                    } else if (type === 'verify_and_run' && isLead) {
+                        pushCard({
+                            kind: 'action',
+                            stage: 'user_approval',
+                            tier: 'minor',
+                            approvedByLead: true,
+                            actor: sender.ad,
+                            role,
+                            title: 'Test & Projeyi Ayağa Kaldır',
+                            detail: act.targetFramework || 'net10.0-windows10.0.19041.0',
+                            payload: { action: 'verify_and_run', targetFramework: String(act.targetFramework || 'net10.0-windows10.0.19041.0') }
+                        });
+                    } else if (type === 'sync_state' && caps.includes('sync_state')) {
+                        pushCard({
+                            kind: 'action',
+                            stage: 'user_approval',
+                            tier: 'minor',
+                            approvedByLead: true,
+                            actor: sender.ad,
+                            role,
+                            title: 'MD -> JSON senkronu',
+                            detail: 'sync-island.ps1 çalıştırılacak',
+                            payload: { action: 'sync_state' }
+                        });
+                    } else if (type === 'add_button' && caps.includes('add_button')) {
+                        const file = String(act.file || 'src/WordStep.Mobile/Views/DashboardPage.xaml');
+                        pushCard({
+                            kind: 'action',
+                            stage,
+                            tier,
+                            approvedByLead: isLead,
+                            actor: sender.ad,
+                            role,
+                            title: `Buton ekle (${sender.ad})`,
+                            detail: `${file} -> "Bu butonu ${sender.ad} ekledi"`,
+                            payload: { action: 'add_button', actor: sender.ad, file }
+                        });
+                    } else if (type === 'append_note' && caps.includes('append_note')) {
+                        pushCard({
+                            kind: 'action',
+                            stage,
+                            tier: 'minor',
+                            approvedByLead: isLead,
+                            actor: sender.ad,
+                            role,
+                            title: `${act.file || 'PROGRESS.md'} notu`,
+                            detail: String(act.line || '').slice(0, 80),
+                            payload: { action: 'append_note', file: String(act.file || 'PROGRESS.md'), line: String(act.line || '') }
+                        });
+                    }
+                }
+
+                if (queued) {
+                    saveApprovals();
+                    renderApprovals();
+                    renderTaskTracker();
+                }
+                return queued;
+            }
+
+            renderApprovals();
+
+            $('aiForm').onsubmit = async (e) => {
+                e.preventDefault();
+                if (!sel) return;
+                const apiKey = ($('apiKeyInput').value || '').trim();
+                const soru = ($('aiSoru').value || '').trim();
+                if (!apiKey) {
+                    $('aiCevap').style.display = 'block';
+                    $('aiCevap').textContent = 'Lütfen önce Google AI Studio’dan aldığın ücretsiz Gemini API anahtarını gir.';
+                    return;
+                }
+                if (!soru) return;
+
+                const depObj = hqState.departments[sel.dep];
+                const role = resolveAgentRole(sel);
+                const isLead = role === 'lead';
+
+                let repoContextText = '';
+                let manifestSummaryText = '';
+                let fileSnippetText = '';
+                let targetFile = '';
+
+                try {
+                    const ctxCtrl = new AbortController();
+                    const ctxTimer = setTimeout(() => ctxCtrl.abort(), 4000);
+                    try {
+                        const ctxRes = await fetch(BRIDGE_URL, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json; charset=utf-8' },
+                            body: JSON.stringify({ action: 'get_context', role }),
+                            signal: ctxCtrl.signal
+                        });
+                        const ctxData = await ctxRes.json().catch(() => ({}));
+                        if (ctxRes.ok && ctxData.ok !== false) {
+                            const files = Array.isArray(ctxData.files) ? ctxData.files : [];
+                            if (files.length) repoContextText = files.slice(0, 40).join('\n');
+                            if (ctxData.manifestSummary) manifestSummaryText = String(ctxData.manifestSummary);
+
+                            targetFile = extractTargetFileFromQuestion(soru, files);
+                            if (targetFile) {
+                                const snipRes = await fetch(BRIDGE_URL, {
+                                    method: 'POST',
+                                    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+                                    body: JSON.stringify({ action: 'get_context', role, file: targetFile, startLine: 1, lineCount: 220 }),
+                                    signal: ctxCtrl.signal
+                                });
+                                const snipData = await snipRes.json().catch(() => ({}));
+                                if (snipRes.ok && snipData?.snippet) fileSnippetText = String(snipData.snippet);
+                            }
+                        }
+                    } finally {
+                        clearTimeout(ctxTimer);
+                    }
+                } catch (ctxErr) {
+                    console.warn('bridge get_context atlandı:', ctxErr?.message || ctxErr);
+                }
+
+                const gorevOzeti = isLead
+                    ? (depObj?.tasks || []).map(t => `${t.done ? '[x] TAMAMLANDI:' : '[ ] AÇIK:'} ${t.text}`).join('\n')
+                    : `Aktif görevi: ${sel.task || sel.is}`;
+                const tumDepartmanlar = isLead
+                    ? hqState.departments.map(d => `- ${d.name}: %${d.progress} (${d.doneCount}/${d.total} tamamlandı, ${d.openCount} açık)`).join('\n')
+                    : `- ${depObj?.name || DEPS[sel.dep]}: %${depObj?.progress ?? 0}`;
+                const uyarilar = (hqState.alerts || []).map(a => `- [${a.dept}] ${a.text}`).join('\n');
+                const ekipArkadaslari = people
+                    .filter(p => p !== sel)
+                    .map(p => `- ${p.ad} (${DEPS[p.dep]} / ${p.unvan})`)
+                    .join('\n');
+
+                const caps = (ROLE_CAPABILITIES[role] || ['append_note']).join(', ');
+                const roleRule = isLead
+                    ? 'Ekip lideri (lead) olarak tüm katmanları gözet, alt ajan işlerini minor/major olarak değerlendir; yalnızca minor işlerde kullanıcıya sormadan test+onay+ayağa kaldırma öner.'
+                    : `Rolün "${role}". Kendi klasörlerindeki tüm dosyalara erişebilirsin; ancak projeyi ayağa kaldıramaz ve doğrudan kullanıcıya onay gönderemezsin (verifyBuild=false). İşini lider (Deniz) onayına sun.`;
+                const planInstruction = `\nEğer aksiyon öneriyorsan yanıtın sonuna tek bir JSON blok ekle (yetkilerin: ${caps}, tier: "minor" | "major"):\n\`\`\`json\n{"assignments":[{"name":"KişiAdı","task":"Kısa görev"}],"actions":[{"type":"apply_patch","tier":"minor","file":"...","search":"...","replace":"...","verifyBuild":false}]}\n\`\`\``;
+
+                $('aiBtn').disabled = true;
+                $('aiBtn').textContent = 'Düşünüyor...';
+                $('aiCevap').style.display = 'block';
+                $('aiCevap').textContent = `${sel.ad} (${role}) verileri inceliyor...`;
+
+                const prompt = `Sen WordStep (.NET 10 MAUI kelime oyunu) projesinde "${depObj?.name || DEPS[sel.dep]}" departmanından "${sel.ad}" (${sel.unvan}) adlı ajansın.
+${roleRule}
+
+[Repo Klasör Envanteri (repo-manifest.json)]
+${manifestSummaryText || 'Manifest özeti alınamadı.'}
+
+[Rol Kapsamındaki Dosyalar]
+${repoContextText || 'Köprü bağlamı alınamadı; departman MD özetini kullan.'}
+
+${targetFile && fileSnippetText ? `[Hedef Dosya Kesiti: ${targetFile}]\n${fileSnippetText}\n` : ''}
+[Bağlam]
+${tumDepartmanlar}
+
+[Görev Bilgisi]
+${gorevOzeti || 'Henüz kayıtlı görev yok.'}
+
+[Ekip Arkadaşları]
+${ekipArkadaslari || 'Yok'}
+
+[Aktif Risk ve Uyarılar]
+${uyarilar || 'Yok'}
+
+Kullanıcı sorusu: ${soru}${planInstruction}`;
+
+                const models = [
+                    'models/gemini-3.5-flash',
+                    'models/gemini-3.8-flash',
+                    'models/gemini-3.5-flash-lite'
+                ];
+                const attemptTimeoutMs = 14000;
+
+                try {
+                    let data = null;
+                    let lastErr = null;
+                    let stopAll = false;
+
+                    for (const model of models) {
+                        const modelLabel = model.replace('models/', '');
+                        for (let attempt = 0; attempt < 2; attempt++) {
+                            if (attempt > 0) {
+                                $('aiCevap').textContent = `${sel.ad} yoğunluk nedeniyle tekrar deniyor (${modelLabel}, #${attempt + 1})...`;
+                                await new Promise(r => setTimeout(r, 1500 * attempt));
+                            } else {
+                                $('aiCevap').textContent = `${sel.ad} (${modelLabel}) yanıt bekliyor...`;
+                            }
+
+                            const attemptCtrl = new AbortController();
+                            const attemptTimer = setTimeout(() => attemptCtrl.abort(), attemptTimeoutMs);
+
+                            try {
+                                const uri = `https://generativelanguage.googleapis.com/v1beta/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+                                const res = await fetch(uri, {
+                                    method: 'POST',
+                                    headers: { 'Content-Type': 'application/json' },
+                                    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
+                                    signal: attemptCtrl.signal
+                                });
+                                const json = await res.json().catch(() => ({}));
+
+                                if (res.ok) {
+                                    data = json;
+                                    log(`${sel.ad} (${modelLabel}) yanıtladı`);
+                                    break;
+                                }
+
+                                lastErr = new Error(json?.error?.message || `HTTP ${res.status}`);
+                                if (res.status !== 503 && res.status !== 429) {
+                                    stopAll = true;
+                                    break;
+                                }
+                            } catch (fetchErr) {
+                                lastErr = fetchErr?.name === 'AbortError'
+                                    ? new Error(`${modelLabel} zaman aşımı (${attemptTimeoutMs / 1000} sn)`)
+                                    : fetchErr;
+                            } finally {
+                                clearTimeout(attemptTimer);
+                            }
+                        }
+                        if (data || stopAll) break;
+                    }
+
+                    if (!data) throw lastErr || new Error('Tüm modeller şu an yoğun.');
+
+                    const replyText = data?.candidates?.[0]?.content?.parts?.[0]?.text || 'Yanıt alınamadı.';
+                    const queuedCount = queuePlanFromAI(replyText, sel);
+                    $('aiCevap').textContent = replyText + (queuedCount > 0 ? `\n\n⏳ ${queuedCount} aksiyon onay kuyruğuna eklendi.` : '');
+                    log(`${sel.ad} yanıtladı${queuedCount ? ` (${queuedCount} onay bekliyor)` : ''}`);
+                } catch (err) {
+                    $('aiCevap').textContent = 'Hata: ' + (err?.message || err);
+                } finally {
+                    $('aiBtn').disabled = false;
+                    $('aiBtn').textContent = 'Ajana Gönder';
+                    $('aiSoru').value = '';
+                }
+            };
+
+            $('sil').onclick = e => {
+                if (e.target.textContent === 'Çalışanı Sil') { e.target.textContent = 'Silmek için tekrar tıklayın'; return }
+                const p = sel; scene.remove(p.g); bld[p.dep].remove(p.desk); p.btn.remove(); p.tag.remove();
+                labels.splice(labels.findIndex(l => l.d === p.tag), 1); people = people.filter(q => q !== p); log(p.ad + ' ekipten ayrıldı'); close(); save()
+            };
+            $('sifirla').onclick = e => {
+                if (e.target.textContent === 'Varsayılana Dön') { e.target.textContent = 'Onaylamak için tekrar tıklayın'; setTimeout(() => e.target.textContent = 'Varsayılana Dön', 3000); return }
+                noSave = true; try { localStorage.removeItem(KEY) } catch (x) { } location.reload()
+            };
+            $('takip').onclick = close;
+            $('rapor').onclick = () => {
+                let md = `# WordStep 3D HQ Durum Raporu\nTarih: ${new Date().toLocaleString('tr-TR')}\n\n`;
+                hqState.departments.forEach(d => {
+                    md += `## ${d.name} (%${d.progress} - ${d.doneCount}/${d.total})\n`;
+                    (d.tasks || []).forEach(t => { md += `- [${t.done ? 'x' : ' '}] ${t.text}\n` });
+                    md += '\n';
+                });
+                if (hqState.alerts && hqState.alerts.length) {
+                    md += `## Aktif Gap & Risk Uyarıları\n`;
+                    hqState.alerts.forEach(a => { md += `- **${a.dept}:** ${a.text}\n` });
+                }
+                const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' }), url = URL.createObjectURL(blob), a = document.createElement('a');
+                a.href = url; a.download = 'WORDSTEP_RAPOR.md'; a.click(); URL.revokeObjectURL(url);
+                log('WORDSTEP_RAPOR.md indirildi');
+            };
+
+            const zoom = f => { const o = camera.position.clone().sub(controls.target); o.setLength(THREE.MathUtils.clamp(o.length() * f, 8, 180)); fly(controls.target.clone().add(o), controls.target.clone()) };
+            $('yakin').onclick = () => zoom(.7); $('uzak').onclick = () => zoom(1.4);
+            $('don').onclick = () => $('don').classList.toggle('acik', controls.autoRotate = !controls.autoRotate);
+            $('tum').onclick = () => { close(); fly(HOME.clone(), HOMET.clone()) };
+            $('dur').onclick = () => { paused = !paused; $('dur').textContent = paused ? 'Devam Et' : 'Duraklat'; $('dur').classList.toggle('acik', paused) };
+
+            const ray = new THREE.Raycaster(), el = renderer.domElement; let down;
+            el.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY]; tween = null });
+            el.addEventListener('wheel', () => tween = null);
+            el.addEventListener('pointerup', e => {
+                if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
+                ray.setFromCamera({ x: e.clientX / innerWidth * 2 - 1, y: 1 - e.clientY / innerHeight * 2 }, camera);
+                const hit = ray.intersectObjects(people.map(p => p.g), true)[0]; if (hit) select(hit.object.userData.p)
+            });
+            addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight) });
+            if (innerWidth < 950) $('log').open = false;
+            setInterval(() => { if (!paused) people.forEach(p => p.eff = THREE.MathUtils.clamp(p.eff + rnd(-1.5, 1.5), 65, 99)); ui() }, 700);
+            setInterval(save, 3000); addEventListener('beforeunload', save);
+            log('WordStep 3D HQ açıldı'); ui(); light(1);
+
+            const clock = new THREE.Clock(), v = V(0, 0, 0), sp = seaGeo.attributes.position; let t = 0;
+            (function loop() {
+                requestAnimationFrame(loop);
+                const real = Math.min(clock.getDelta(), .05), dt = paused ? 0 : real; t += dt;
+                if (!paused || $('zaman').value !== 'gercek') light(Math.min(1, real * 2));
+                for (let i = 0; i < sp.count; i++)sp.setY(i, Math.sin(sp.getX(i) * .12 + t) * .35 + Math.cos(sp.getZ(i) * .15 + t * 1.3) * .3);
+                sp.needsUpdate = true;
+                jets.forEach((j, i) => j.scale.y = 1 + Math.sin(t * 5 + i) * .2);
+                boats.forEach((b, i) => { b.a += b.v * dt; b.g.position.copy(polar(b.a, b.r, -1.6 + Math.sin(t * 1.5 + i) * .2)); b.g.rotation.set(0, b.a + Math.PI / 2, Math.sin(t + i) * .05) });
+                if (!paused) people.forEach(p => update(p, dt, t));
+                if (follow && sel) {
+                    const d = sel.g.position.clone().sub(last); last.copy(sel.g.position);
+                    camera.position.add(d); controls.target.add(d);
+                    if (tween) [tween.p, tween.t, tween.pos, tween.target].forEach(x => x.add(d));
+                }
+                if (tween) {
+                    tween.k = Math.min(1, tween.k + real / 1.2); const e = tween.k * tween.k * (3 - 2 * tween.k);
+                    camera.position.lerpVectors(tween.p, tween.pos, e); controls.target.lerpVectors(tween.t, tween.target, e);
+                    if (tween.k === 1) tween = null;
+                }
+                controls.update(); renderer.render(scene, camera);
+                labels.forEach(l => {
+                    l.obj.getWorldPosition(v); v.y += l.h;
+                    l.d.classList.toggle('uzak', camera.position.distanceTo(v) > 75); v.project(camera);
+                    l.d.style.display = v.z < 1 ? '' : 'none';
+                    l.d.style.transform = `translate(${(v.x + 1) * innerWidth / 2}px,${(1 - v.y) * innerHeight / 2}px) translate(-50%,-100%)`;
+                });
+            })();
+        }
+
+        loadStateAndBoot();
+    </script>
+</body>
+
+</html>

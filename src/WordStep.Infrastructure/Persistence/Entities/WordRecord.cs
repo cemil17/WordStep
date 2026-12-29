@@ -11,7 +11,9 @@ internal sealed class WordRecord
     [Indexed(Name = "IX_Words_Lang_Text", Order = 2, Unique = true)]
     public string Text { get; set; } = string.Empty;
 
-    public string TurkishMeaning { get; set; } = string.Empty;
+    public string Meaning { get; set; } = string.Empty;
+
+    public string TargetClue { get; set; } = string.Empty;
 
     public string ExampleSentence { get; set; } = string.Empty;
 
