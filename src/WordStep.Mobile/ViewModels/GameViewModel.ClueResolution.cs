@@ -9,19 +9,19 @@ public partial class GameViewModel
     private static readonly IWordClueProvider SharedClueProvider = new WordClueProvider();
 
     [ObservableProperty]
-    private bool _showBridgeTab;
+    public partial bool ShowBridgeTab { get; set; }
 
     [ObservableProperty]
-    private bool _showNativeClue = true;
+    public partial bool ShowNativeClue { get; set; } = true;
 
     [ObservableProperty]
-    private string _activeTargetClue = string.Empty;
+    public partial string ActiveTargetClue { get; set; } = string.Empty;
 
     [ObservableProperty]
-    private string _activeBridgeClue = string.Empty;
+    public partial string ActiveBridgeClue { get; set; } = string.Empty;
 
     [ObservableProperty]
-    private string _activeNativeClue = string.Empty;
+    public partial string ActiveNativeClue { get; set; } = string.Empty;
 
     public void ApplyResolvedClues(ResolvedClues resolved, string activeTab = "native")
     {
@@ -31,28 +31,27 @@ public partial class GameViewModel
         ActiveTargetClue = resolved.TargetClue ?? string.Empty;
         ActiveBridgeClue = resolved.BridgeClue ?? string.Empty;
         ActiveNativeClue = resolved.NativeClue ?? string.Empty;
-        ActiveClueMeaning = resolved.Meaning;
 
         var normalizedTab = activeTab.ToLowerInvariant();
         if (normalizedTab == "bridge" && !ShowBridgeTab)
             normalizedTab = ShowNativeClue ? "native" : "target";
 
         if (normalizedTab == "native" && !ShowNativeClue)
-            normalizedTab = "target";
+            normalizedTab = ShowBridgeTab ? "bridge" : "target";
 
         switch (normalizedTab)
         {
             case "bridge":
                 ClueModeLabel = "Bridge";
-                ActiveClueHeader = ActiveBridgeClue;
+                ActiveClueMeaning = !string.IsNullOrWhiteSpace(ActiveBridgeClue) ? ActiveBridgeClue : resolved.Meaning;
                 break;
             case "target":
                 ClueModeLabel = "Target";
-                ActiveClueHeader = ActiveTargetClue;
+                ActiveClueMeaning = !string.IsNullOrWhiteSpace(ActiveTargetClue) ? ActiveTargetClue : resolved.Meaning;
                 break;
             default:
                 ClueModeLabel = "Native";
-                ActiveClueHeader = ActiveNativeClue;
+                ActiveClueMeaning = !string.IsNullOrWhiteSpace(ActiveNativeClue) ? ActiveNativeClue : resolved.Meaning;
                 break;
         }
     }
@@ -69,9 +68,15 @@ public partial class GameViewModel
         var nativeClues = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
         if (!string.IsNullOrWhiteSpace(clue.Meaning))
-            meanings[nativeLang] = clue.Meaning;
-        if (!string.IsNullOrWhiteSpace(clue.ClueText))
-            nativeClues[nativeLang] = clue.ClueText;
+        {
+            var trimmedMeaning = clue.Meaning.Trim();
+            meanings[nativeLang] = trimmedMeaning;
+            nativeClues[nativeLang] = trimmedMeaning;
+        }
+
+        var targetClue = !string.IsNullOrWhiteSpace(clue.TargetClue)
+            ? clue.TargetClue.Trim()
+            : clue.ClueText?.Trim() ?? string.Empty;
 
         var answer = clue.Answer ?? string.Empty;
         var entry = new WordEntry(
@@ -84,7 +89,7 @@ public partial class GameViewModel
             ExampleSentence: string.Empty,
             Meanings: meanings,
             Clues: new ClueSet(
-                Target: clue.TargetClue ?? string.Empty,
+                Target: targetClue,
                 Bridge: clue.BridgeClue,
                 Native: nativeClues
             )

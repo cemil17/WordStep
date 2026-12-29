@@ -7,19 +7,19 @@ namespace WordStep.Mobile.ViewModels;
 /// </summary>
 public sealed partial class GridCellViewModel : ObservableObject
 {
-    private static readonly Color BlockedBg = Color.FromArgb("#2E3440");
-    private static readonly Color SelectedBg = Color.FromArgb("#3F51B5");
-    private static readonly Color SelectedText = Colors.White;
+    private static readonly Color BlockedBg = Color.FromArgb("#3F51B5");
+    private static readonly Color SelectedBg = Color.FromArgb("#FFB300");
+    private static readonly Color SelectedText = Color.FromArgb("#191B26");
     private static readonly Color CompletedBg = Color.FromArgb("#E8F5E9");
     private static readonly Color CompletedBorder = Color.FromArgb("#4CAF50");
     private static readonly Color CompletedText = Color.FromArgb("#1B5E20");
     private static readonly Color ErrorBg = Color.FromArgb("#FFEBEE");
     private static readonly Color ErrorBorder = Color.FromArgb("#E53935");
     private static readonly Color ErrorText = Color.FromArgb("#B71C1C");
-    private static readonly Color ActiveRowBg = Color.FromArgb("#E6ECFF");
-    private static readonly Color ActiveRowBorder = Color.FromArgb("#7986CB");
+    private static readonly Color ActiveRowBg = Color.FromArgb("#E8EAF6");
+    private static readonly Color ActiveRowBorder = Color.FromArgb("#3F51B5");
     private static readonly Color DefaultBg = Colors.White;
-    private static readonly Color DefaultBorder = Color.FromArgb("#E2E1F1");
+    private static readonly Color DefaultBorder = Color.FromArgb("#D8DCEB");
     private static readonly Color DefaultText = Color.FromArgb("#191B26");
 
     public GridCellViewModel(int row, int col, bool isBlocked)
@@ -79,8 +79,8 @@ public sealed partial class GridCellViewModel : ObservableObject
         {
             TileBackgroundColor = BlockedBg;
             TileBorderColor = BlockedBg;
-            TileTextColor = DefaultText;
-            ClueNumberColor = DefaultText;
+            TileTextColor = Colors.White;
+            ClueNumberColor = Colors.White;
             return;
         }
 
@@ -116,7 +116,7 @@ public sealed partial class GridCellViewModel : ObservableObject
             TileBackgroundColor = ActiveRowBg;
             TileBorderColor = ActiveRowBorder;
             TileTextColor = DefaultText;
-            ClueNumberColor = SelectedBg;
+            ClueNumberColor = BlockedBg;
             return;
         }
 

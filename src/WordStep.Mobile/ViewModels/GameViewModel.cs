@@ -59,6 +59,7 @@ public sealed partial class GameViewModel : ObservableObject
         FormattedTimer = "00:00";
         ActiveClueHeader = string.Empty;
         ActiveClueMeaning = string.Empty;
+        ActiveHintSentence = string.Empty;
         HintButtonText = "Hint";
         ProgressText = "0/0";
         Cells = [];
@@ -95,10 +96,8 @@ public sealed partial class GameViewModel : ObservableObject
     [ObservableProperty]
     public partial string ProgressText { get; set; }
 
-
-[ObservableProperty]
-public partial string ClueModeLabel { get; set; } = "Native";
-
+    [ObservableProperty]
+    public partial string ClueModeLabel { get; set; } = "Native";
 
     public void InitializeFromSession()
     {
@@ -168,7 +167,8 @@ public partial string ClueModeLabel { get; set; } = "Native";
         _activeRow = cell.Row;
         _activeCol = cell.Col;
         RefreshBoardPresentation();
-string sessionKey = BuildCurrentSessionKey();
+
+        string sessionKey = BuildCurrentSessionKey();
         if (!string.IsNullOrEmpty(sessionKey) && _hydratedSessionKey != sessionKey)
         {
             _hydratedSessionKey = sessionKey;
@@ -212,14 +212,14 @@ string sessionKey = BuildCurrentSessionKey();
             return;
         }
 
-        // Yeni kelimeye geçildiyse ActivateClue'nun belirlediği hücrede (ilk kutu boşsa 1. kutuda) kal.
+        // Yeni kelimeye gecildiyse ActivateClue'nun belirledigi hucrede kal.
         if (!movedToNextWord && !_clues[_activeClueIndex].IsSolved)
         {
             AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
         }
 
         RefreshBoardPresentation();
-await SaveCurrentStateAsync().ConfigureAwait(true);
+        await SaveCurrentStateAsync().ConfigureAwait(true);
     }
 
     [RelayCommand]
@@ -248,7 +248,7 @@ await SaveCurrentStateAsync().ConfigureAwait(true);
         }
 
         RefreshBoardPresentation();
-await SaveCurrentStateAsync().ConfigureAwait(true);
+        await SaveCurrentStateAsync().ConfigureAwait(true);
     }
 
     [RelayCommand]
@@ -292,17 +292,34 @@ await SaveCurrentStateAsync().ConfigureAwait(true);
         ActivateClue((_activeClueIndex - 1 + _clues.Count) % _clues.Count);
     }
 
-        [RelayCommand]
-    private void CycleClueMode()
+       [RelayCommand]
+    private void CycleClueMode(string? requestedMode = null)
     {
-        ClueModeLabel = ClueModeLabel switch
+        List<string> availableModes = ["Target"];
+        if (ShowNativeClue)
+            availableModes.Add("Native");
+        if (ShowBridgeTab)
+            availableModes.Add("Bridge");
+
+        string nextMode;
+        if (!string.IsNullOrWhiteSpace(requestedMode))
         {
-            "Native" => "Bridge",
-            "Bridge" => "Target",
-            _ => "Native"
-        };
+            string? matched = availableModes.FirstOrDefault(
+                m => string.Equals(m, requestedMode, StringComparison.OrdinalIgnoreCase));
+            nextMode = matched ?? availableModes[0];
+        }
+        else
+        {
+            int currentIndex = availableModes.FindIndex(
+                m => string.Equals(m, ClueModeLabel, StringComparison.OrdinalIgnoreCase));
+            int nextIndex = currentIndex >= 0 ? (currentIndex + 1) % availableModes.Count : 0;
+            nextMode = availableModes[nextIndex];
+        }
+
+        ClueModeLabel = nextMode;
+        SyncClueResolutionFromActiveClue(activeTab: nextMode.ToLowerInvariant());
         RefreshBoardPresentation();
-}
+    }
 
 
     [RelayCommand]
@@ -320,16 +337,36 @@ await SaveCurrentStateAsync().ConfigureAwait(true);
             return;
         }
 
-        // Stage 1: Show contextual fill-in-the-blank example sentence.
-        if (!clue.HintSentenceUsed && !string.IsNullOrWhiteSpace(clue.ExampleSentence))
+            // Stage 1: Reveal a single cell immediately on first Hint click.
+        GridCellViewModel? revealCell = GetTargetRevealCell(clue);
+        if (revealCell is not null)
         {
-            clue.HintSentenceUsed = true;
+            int offset = clue.Direction == WordDirection.Across
+                ? revealCell.Col - clue.StartCol
+                : revealCell.Row - clue.StartRow;
+
+            revealCell.Letter = clue.Answer[offset].ToString();
+            revealCell.IsLocked = true;
+            revealCell.IsError = false;
+            clue.RevealedCellCount++;
             _hintsUsedCount++;
             _hapticService.Trigger(HapticFeedbackKind.Light);
-            RefreshBoardPresentation();
-await SaveCurrentStateAsync().ConfigureAwait(true);
+
+            await EvaluateAffectedCluesAsync(revealCell.Row, revealCell.Col).ConfigureAwait(true);
+            if (!_isCompleting)
+            {
+                if (!clue.IsSolved)
+                {
+                    AdvanceToNextEditableCellInActiveClue(fromCurrent: true);
+                }
+
+                RefreshBoardPresentation();
+                await SaveCurrentStateAsync().ConfigureAwait(true);
+            }
+
             return;
         }
+
 
         // Stage 2: Reveal a single cell (active cell if empty/unlocked, otherwise first unlocked cell).
         if (clue.RevealedCellCount == 0)
@@ -357,7 +394,7 @@ await SaveCurrentStateAsync().ConfigureAwait(true);
                     }
 
                     RefreshBoardPresentation();
-await SaveCurrentStateAsync().ConfigureAwait(true);
+                    await SaveCurrentStateAsync().ConfigureAwait(true);
                 }
 
                 return;
@@ -378,7 +415,7 @@ await SaveCurrentStateAsync().ConfigureAwait(true);
 
         NextWord();
         RefreshBoardPresentation();
-await SaveCurrentStateAsync().ConfigureAwait(true);
+        await SaveCurrentStateAsync().ConfigureAwait(true);
     }
 
     public async Task SaveCurrentStateAsync()
@@ -477,8 +514,7 @@ await SaveCurrentStateAsync().ConfigureAwait(true);
 
             await SavedPuzzleHydrator.HydrateAsync(tempState, _wordRepository).ConfigureAwait(true);
             RefreshBoardPresentation();
-            SyncClueResolutionFromActiveClue();
-}
+        }
         finally
         {
             _isHydratingClues = false;
@@ -553,7 +589,7 @@ await SaveCurrentStateAsync().ConfigureAwait(true);
         _activeCol = saved.ActiveCol;
 
         RefreshBoardPresentation();
-UpdateFormattedTimer();
+        UpdateFormattedTimer();
     }
 
     private void BuildGridCells(
@@ -690,10 +726,10 @@ UpdateFormattedTimer();
     {
         _isCompleting = true;
         RefreshBoardPresentation();
-await _puzzleStateRepository.ClearActivePuzzleAsync().ConfigureAwait(true);
+        await _puzzleStateRepository.ClearActivePuzzleAsync().ConfigureAwait(true);
 
         int xp = Math.Max(5, (_clues.Count * 5) - (_hintsUsedCount * 2));
-                _sessionService.SetCompletedSummary(new PuzzleSummaryPayload(
+        _sessionService.SetCompletedSummary(new PuzzleSummaryPayload(
             _languageCode,
             _targetLevel,
             _category,
@@ -736,12 +772,10 @@ await _puzzleStateRepository.ClearActivePuzzleAsync().ConfigureAwait(true);
         GridCellViewModel? firstCell = GetCell(clue.StartRow, clue.StartCol);
         if (firstCell is not null && !firstCell.IsLocked && string.IsNullOrEmpty(firstCell.Letter))
         {
-            // İlk kutu boşsa doğrudan 1. kutudan başla, 2. kutuya atlama.
             RefreshBoardPresentation();
-return;
+            return;
         }
 
-        // İlk kutuda harf varsa veya kilitliyse ilk boş/kilitli olmayan kutuya geç.
         for (int i = 1; i < clue.Length; i++)
         {
             GridCellViewModel? cell = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -754,7 +788,7 @@ return;
         }
 
         RefreshBoardPresentation();
-}
+    }
 
     private void AdvanceToNextEditableCellInActiveClue(bool fromCurrent)
     {
@@ -768,7 +802,6 @@ return;
 
         int startOffset = fromCurrent ? currentOffset + 1 : 0;
 
-        // First look for an empty, unlocked cell ahead.
         for (int i = Math.Max(0, startOffset); i < clue.Length; i++)
         {
             GridCellViewModel? candidate = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -780,7 +813,6 @@ return;
             }
         }
 
-        // Wrap around to earlier empty unlocked cell in the same clue.
         for (int i = 0; i < Math.Min(clue.Length, Math.Max(0, currentOffset)); i++)
         {
             GridCellViewModel? candidate = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -792,7 +824,6 @@ return;
             }
         }
 
-        // Otherwise move to next unlocked cell even if filled.
         for (int i = Math.Max(0, startOffset); i < clue.Length; i++)
         {
             GridCellViewModel? candidate = GetCell(clue.StartRow + (dRow * i), clue.StartCol + (dCol * i));
@@ -882,19 +913,20 @@ return;
         string dirLabel = activeClue.Direction == WordDirection.Across ? "ACROSS" : "DOWN";
         ActiveClueHeader = $"{activeClue.Number} {dirLabel}:";
 
+        SyncClueResolutionFromActiveClue(activeTab: ClueModeLabel.ToLowerInvariant());
+
         HasActiveHintSentence = activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence);
-        string modeClue = ResolveClueForMode(activeClue, ClueModeLabel);
+        string modeClue = !string.IsNullOrWhiteSpace(ActiveClueMeaning)
+            ? ActiveClueMeaning
+            : ResolveClueForMode(activeClue, ClueModeLabel);
+
         ActiveClueMeaning = HasActiveHintSentence
             ? $"{modeClue}  •  {activeClue.ExampleSentence}"
             : modeClue;
-        ActiveHintSentence = HasActiveHintSentence ? activeClue.ExampleSentence ?? string.Empty : string.Empty;
+        ActiveHintSentence = HasActiveHintSentence ? activeClue.ExampleSentence! : string.Empty;
 
+              HintButtonText = "Hint";
 
-        HintButtonText = !activeClue.HintSentenceUsed && !string.IsNullOrWhiteSpace(activeClue.ExampleSentence)
-            ? "Hint"
-            : activeClue.RevealedCellCount == 0
-                ? "Reveal"
-                : "Solve";
 
         int solved = _clues.Count(static c => c.IsSolved);
         ProgressText = $"{solved}/{_clues.Count}";
@@ -956,6 +988,9 @@ return;
         Number = source.Number,
         Answer = source.Answer,
         ClueText = source.ClueText,
+        TargetClue = source.TargetClue,
+        BridgeClue = source.BridgeClue,
+        Meaning = source.Meaning,
         ExampleSentence = source.ExampleSentence,
         Level = source.Level,
         Category = source.Category,

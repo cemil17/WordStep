@@ -32,9 +32,12 @@ public static class SavedPuzzleHydrator
         if (levelWords.Count == 0)
         {
             IReadOnlyList<Word> allWords = await wordRepository.GetAllAsync(cancellationToken).ConfigureAwait(false);
-            levelWords = allWords
-                .Where(w => string.Equals(w.LanguageCode, state.LanguageCode, StringComparison.OrdinalIgnoreCase))
-                .ToList();
+            levelWords = string.IsNullOrWhiteSpace(state.LanguageCode)
+                ? allWords
+                : allWords
+                    .Where(w => string.Equals(w.LanguageCode, state.LanguageCode, StringComparison.OrdinalIgnoreCase))
+                    .ToList();
+
             if (levelWords.Count == 0)
             {
                 levelWords = allWords;
@@ -44,9 +47,10 @@ public static class SavedPuzzleHydrator
         Dictionary<string, Word> byGridText = new(StringComparer.OrdinalIgnoreCase);
         foreach (Word word in levelWords)
         {
-            string key = string.IsNullOrWhiteSpace(word.NormalizedGridText)
-                ? word.Text.Trim().ToUpperInvariant()
-                : word.NormalizedGridText.Trim().ToUpperInvariant();
+            string rawKey = string.IsNullOrWhiteSpace(word.NormalizedGridText)
+                ? word.Text
+                : word.NormalizedGridText;
+            string key = NormalizeKey(rawKey);
             if (!string.IsNullOrEmpty(key))
             {
                 byGridText.TryAdd(key, word);
@@ -55,30 +59,34 @@ public static class SavedPuzzleHydrator
 
         foreach (WordClue clue in state.Clues)
         {
-            if (!byGridText.TryGetValue(clue.Answer, out Word? match))
+            string key = NormalizeKey(clue.Answer);
+            if (string.IsNullOrEmpty(key) || !byGridText.TryGetValue(key, out Word? match))
             {
                 continue;
             }
 
-            if (string.IsNullOrWhiteSpace(clue.Meaning))
+            if (string.IsNullOrWhiteSpace(clue.Meaning) && !string.IsNullOrWhiteSpace(match.Meaning))
             {
-                clue.Meaning = match.Meaning;
+                clue.Meaning = match.Meaning.Trim();
             }
 
-            if (string.IsNullOrWhiteSpace(clue.BridgeClue))
+            if (string.IsNullOrWhiteSpace(clue.BridgeClue) && !string.IsNullOrWhiteSpace(match.BridgeClue))
             {
-                clue.BridgeClue = match.BridgeClue;
+                clue.BridgeClue = match.BridgeClue.Trim();
             }
 
-            if (string.IsNullOrWhiteSpace(clue.TargetClue))
+            if (string.IsNullOrWhiteSpace(clue.TargetClue) && !string.IsNullOrWhiteSpace(match.TargetClue))
             {
-                clue.TargetClue = match.TargetClue;
+                clue.TargetClue = match.TargetClue.Trim();
             }
 
-            if (string.IsNullOrWhiteSpace(clue.ExampleSentence))
+            if (string.IsNullOrWhiteSpace(clue.ExampleSentence) && !string.IsNullOrWhiteSpace(match.ExampleSentence))
             {
-                clue.ExampleSentence = match.ExampleSentence;
+                clue.ExampleSentence = match.ExampleSentence.Trim();
             }
         }
     }
+
+    private static string NormalizeKey(string? value) =>
+        string.IsNullOrWhiteSpace(value) ? string.Empty : value.Trim().ToUpperInvariant();
 }

@@ -10,9 +10,9 @@ public static class ClueResolver
         string nativeLang,
         string bridgeLang = "en")
     {
-        var t = targetLang.ToLowerInvariant();
-        var n = nativeLang.ToLowerInvariant();
-        var b = bridgeLang.ToLowerInvariant();
+        var t = targetLang.Trim().ToLowerInvariant();
+        var n = nativeLang.Trim().ToLowerInvariant();
+        var b = bridgeLang.Trim().ToLowerInvariant();
 
         var meaning = GetFirstNonEmpty(entry.Meanings, n, b, "en") ?? entry.Text;
 
@@ -20,19 +20,26 @@ public static class ClueResolver
             ? null
             : entry.Clues.Target.Trim();
 
-        var bridgeClue = (t == b || string.IsNullOrWhiteSpace(entry.Clues.Bridge))
+        var rawBridge = string.IsNullOrWhiteSpace(entry.Clues.Bridge)
             ? null
             : entry.Clues.Bridge.Trim();
 
+        var bridgeClue = rawBridge;
         if (bridgeClue is not null && targetClue is not null &&
             string.Equals(bridgeClue, targetClue, StringComparison.OrdinalIgnoreCase))
         {
             bridgeClue = null;
         }
 
+        // Hedef dil ile köprü dili aynıysa (ör. EN -> EN), yalnızca anlamlı bir köprü ipucu varsa göster.
+        if (t == b && string.Equals(bridgeClue, meaning, StringComparison.OrdinalIgnoreCase))
+        {
+            bridgeClue = null;
+        }
+
         var showNativeClue = t != n;
         var nativeClue = showNativeClue
-            ? GetFirstNonEmpty(entry.Clues.Native, n, b, "en") ?? bridgeClue ?? targetClue
+            ? GetFirstNonEmpty(entry.Clues.Native, n, b, "en") ?? meaning ?? bridgeClue ?? targetClue
             : null;
 
         return new ResolvedClues(

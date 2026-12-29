@@ -47,8 +47,8 @@
     <Grid
         RowDefinitions="Auto,*,Auto,Auto"
         MaximumWidthRequest="480"
-        HorizontalOptions="Center"
-        RowSpacing="10"
+        HorizontalOptions="Fill"
+        RowSpacing="8"
         Padding="0,12,0,0">
 
         <!-- Top Bar -->
@@ -116,109 +116,108 @@
         <Grid
             Grid.Row="1"
             x:Name="GridViewport"
-            Padding="16,4">
+            Padding="16,2">
             <Border
                 x:Name="CrosswordGridContainer"
-                StrokeShape="RoundRectangle 16"
-                StrokeThickness="0"
-                BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceContainer}, Dark={StaticResource DarkSurfaceContainer}}"
-                Padding="8"
+                StrokeShape="RoundRectangle 14"
+                StrokeThickness="1"
+                Stroke="{AppThemeBinding Light={StaticResource OutlineVariant}, Dark={StaticResource DarkOutlineVariant}}"
+                BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceCard}, Dark={StaticResource DarkSurfaceCard}}"
+                Padding="6"
                 HorizontalOptions="Center"
                 VerticalOptions="Center">
                 <Grid
                     x:Name="CrosswordGrid"
-                    RowSpacing="4"
-                    ColumnSpacing="4" />
+                    RowSpacing="3"
+                    ColumnSpacing="3" />
             </Border>
         </Grid>
 
-        <!-- Active Clue Banner (+ Hint Stage 1 Contextual Sentence) -->
-        <Border
-            Grid.Row="2"
-            Margin="16,0"
-            Style="{StaticResource CompactCardBorder}">
-            <VerticalStackLayout Spacing="6">
-                <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="8">
+        <!-- Active Clue Banner (+ Centered Mode Switcher + Conditional Hint Stage 1) -->
+        <VerticalStackLayout Grid.Row="2" Padding="16,0" Spacing="6">
+            <Border Style="{StaticResource CompactCardBorder}" Padding="8,6">
+                <Grid ColumnDefinitions="36,*,36" ColumnSpacing="6" VerticalOptions="Center">
                     <Button
                         Grid.Column="0"
                         Text="‹"
                         FontSize="18"
-                        WidthRequest="36"
-                        HeightRequest="36"
-                        MinimumWidthRequest="36"
-                        MinimumHeightRequest="36"
-                        CornerRadius="18"
+                        WidthRequest="32"
+                        HeightRequest="32"
+                        MinimumWidthRequest="32"
+                        MinimumHeightRequest="32"
+                        CornerRadius="16"
                         Padding="0"
-                        BackgroundColor="{AppThemeBinding Light={StaticResource Surface}, Dark={StaticResource DarkSurface}}"
+                        BackgroundColor="Transparent"
                         TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
                         Command="{Binding PreviousClueCommand}" />
 
-                    <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" Spacing="2">
-                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="6" HorizontalOptions="Center">
-                            <Label
-                                Grid.Column="0"
-                                Text="{Binding ActiveClueHeader}"
-                                Style="{StaticResource LabelLg}"
-                                TextColor="{StaticResource Primary}"
-                                VerticalOptions="Start" />
-                            <Label
-                                Grid.Column="1"
-                                Text="{Binding ActiveClueMeaning}"
-                                Style="{StaticResource BodySm}"
-                                TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
-                                LineBreakMode="WordWrap"
-                                MaxLines="3"
-                                VerticalOptions="Start" />
-                            <Button
-                                Grid.Column="2"
-                                Text="{Binding ClueModeLabel}"
-                                FontSize="10"
-                                FontAttributes="Bold"
-                                Padding="8,2"
-                                HeightRequest="24"
-                                MinimumHeightRequest="24"
-                                CornerRadius="12"
-                                BackgroundColor="{StaticResource PrimaryContainer}"
-                                TextColor="{StaticResource OnPrimaryContainer}"
-                                Command="{Binding CycleClueModeCommand}"
-                                VerticalOptions="Start" />
-                        </Grid>
-                    </VerticalStackLayout>
+                    <Grid Grid.Column="1" ColumnDefinitions="Auto,Auto,*" ColumnSpacing="5" VerticalOptions="Center">
+                        <Label
+                            Grid.Column="0"
+                            Text="{Binding ActiveClueHeader}"
+                            Style="{StaticResource LabelLg}"
+                            TextColor="{StaticResource Primary}"
+                            LineBreakMode="TailTruncation"
+                            MaxLines="1"
+                            VerticalOptions="Center" />
+                        <Label
+                            Grid.Column="1"
+                            Text="•"
+                            Style="{StaticResource BodySm}"
+                            VerticalOptions="Center" />
+                        <Label
+                            Grid.Column="2"
+                            Text="{Binding ActiveClueMeaning}"
+                            Style="{StaticResource BodySm}"
+                            TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
+                            LineBreakMode="TailTruncation"
+                            MaxLines="2"
+                            VerticalOptions="Center" />
+                    </Grid>
 
                     <Button
                         Grid.Column="2"
                         Text="›"
                         FontSize="18"
-                        WidthRequest="36"
-                        HeightRequest="36"
-                        MinimumWidthRequest="36"
-                        MinimumHeightRequest="36"
-                        CornerRadius="18"
+                        WidthRequest="32"
+                        HeightRequest="32"
+                        MinimumWidthRequest="32"
+                        MinimumHeightRequest="32"
+                        CornerRadius="16"
                         Padding="0"
-                        BackgroundColor="{AppThemeBinding Light={StaticResource Surface}, Dark={StaticResource DarkSurface}}"
+                        BackgroundColor="Transparent"
                         TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}"
                         Command="{Binding NextClueCommand}" />
                 </Grid>
+            </Border>
 
-                <Border
-                    MinimumHeightRequest="36"
-                    Opacity="0"
-                    BackgroundColor="{StaticResource AccentContainer}"
-                    StrokeShape="RoundRectangle 8"
-                    Padding="10,6">
-                    <Border.Triggers>
-                        <DataTrigger TargetType="Border" Binding="{Binding HasActiveHintSentence}" Value="True">
-                            <Setter Property="Opacity" Value="1" />
-                        </DataTrigger>
-                    </Border.Triggers>
-                    <Label
-                        Text="{Binding ActiveHintSentence}"
-                        Style="{StaticResource BodySm}"
-                        TextColor="{StaticResource OnAccentContainer}"
-                        HorizontalTextAlignment="Center" />
-                </Border>
-            </VerticalStackLayout>
-        </Border>
+            <Button
+                Text="{Binding ClueModeLabel}"
+                FontSize="12"
+                FontAttributes="Bold"
+                Padding="16,4"
+                WidthRequest="124"
+                HeightRequest="34"
+                MinimumHeightRequest="34"
+                CornerRadius="17"
+                HorizontalOptions="Center"
+                BackgroundColor="{StaticResource Primary}"
+                TextColor="{StaticResource OnPrimary}"
+                Command="{Binding CycleClueModeCommand}" />
+
+            <Border
+                IsVisible="{Binding HasActiveHintSentence}"
+                BackgroundColor="{StaticResource AccentContainer}"
+                StrokeShape="RoundRectangle 8"
+                Padding="10,6">
+                <Label
+                    Text="{Binding ActiveHintSentence}"
+                    Style="{StaticResource BodySm}"
+                    TextColor="{StaticResource OnAccentContainer}"
+                    HorizontalTextAlignment="Center"
+                    LineBreakMode="WordWrap" />
+            </Border>
+        </VerticalStackLayout>
 
         <!-- Custom English-Only QWERTY Keyboard -->
         <Border
@@ -226,7 +225,7 @@
             StrokeShape="RoundRectangle 20,20,0,0"
             StrokeThickness="0"
             BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceContainer}, Dark={StaticResource DarkSurfaceContainer}}"
-            Padding="8,12,8,16">
+            Padding="8,10,8,14">
             <VerticalStackLayout Spacing="6">
 
                 <!-- Row 1: Q W E R T Y U I O P -->
@@ -278,9 +277,12 @@
                 <!-- Row 4: Dedicated Next Word Button -->
                 <Button
                     Margin="0,4,0,0"
-                    Text="Next Word  →"
-                    Style="{StaticResource PrimaryButtonStyle}"
-                    HeightRequest="44"
+                    Text="Next Word"
+                    BackgroundColor="{StaticResource Primary}"
+                    TextColor="{StaticResource OnPrimary}"
+                    CornerRadius="12"
+                    FontAttributes="Bold"
+                    HeightRequest="46"
                     Command="{Binding NextWordCommand}" />
             </VerticalStackLayout>
         </Border>

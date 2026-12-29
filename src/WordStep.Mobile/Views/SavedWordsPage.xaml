@@ -5,145 +5,243 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:vm="clr-namespace:WordStep.Mobile.ViewModels"
     x:DataType="vm:SavedWordsViewModel"
-    Shell.NavBarIsVisible="False"
-    BackgroundColor="{StaticResource Surface}">
+    BackgroundColor="#F8F9FA"
+    Shell.NavBarIsVisible="False">
 
-    <Grid RowDefinitions="Auto,Auto,*" Padding="20,12" RowSpacing="12" MaximumWidthRequest="720" HorizontalOptions="Fill">
-        <Grid Grid.Row="0" ColumnDefinitions="36,*,36" VerticalOptions="Center">
-            <Button
-                Grid.Column="0"
-                Text="←"
-                Clicked="OnBackClicked"
-                WidthRequest="36"
-                HeightRequest="36"
-                CornerRadius="18"
-                Padding="0"
-                BackgroundColor="#EEF2FF"
-                TextColor="#3F51B5" />
-            <Label
-                Grid.Column="1"
-                Text="Saved Words / Favorites"
-                FontSize="20"
-                FontAttributes="Bold"
-                HorizontalTextAlignment="Center"
-                VerticalTextAlignment="Center" />
-        </Grid>
+    <Grid RowDefinitions="*,Auto" HorizontalOptions="Fill">
 
-        <VerticalStackLayout Grid.Row="1" Spacing="8">
-            <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
-                <Picker
-                    Grid.Column="0"
-                    Title="Language"
-                    ItemsSource="{Binding LanguageOptions}"
-                    SelectedItem="{Binding SelectedLanguage}" />
-                <Picker
-                    Grid.Column="1"
-                    Title="Level"
-                    ItemsSource="{Binding LevelOptions}"
-                    SelectedItem="{Binding SelectedLevel}" />
-            </Grid>
-            <Label
-                Text="{Binding StatusText}"
-                Style="{StaticResource BodySm}"
-                TextColor="{AppThemeBinding Light={StaticResource OnSurfaceVariant}, Dark={StaticResource DarkOnSurfaceVariant}}" />
-        </VerticalStackLayout>
+        <ScrollView Grid.Row="0" HorizontalOptions="Fill">
+            <VerticalStackLayout
+                MaximumWidthRequest="480"
+                HorizontalOptions="Fill"
+                Padding="16,16"
+                Spacing="14">
 
-        <CollectionView
-            Grid.Row="2"
-            ItemsSource="{Binding VisibleItems}"
-            RemainingItemsThreshold="5"
-            RemainingItemsThresholdReachedCommand="{Binding LoadMoreCommand}"
-            Margin="0,0,10,0"
-            SelectionMode="None">
-            <CollectionView.ItemsLayout>
-                <LinearItemsLayout Orientation="Vertical" ItemSpacing="8" />
-            </CollectionView.ItemsLayout>
-            <CollectionView.EmptyView>
-                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="8" Padding="24">
-                    <Label
-                        Text="No saved words yet"
-                        Style="{StaticResource TitleMd}"
-                        HorizontalTextAlignment="Center" />
-                    <Label
-                        Text="Star words on the puzzle summary screen to review them here."
-                        Style="{StaticResource BodySm}"
-                        HorizontalTextAlignment="Center"
-                        TextColor="{AppThemeBinding Light={StaticResource OnSurfaceVariant}, Dark={StaticResource DarkOnSurfaceVariant}}" />
+                <!-- Header matching SummaryPage celebration header -->
+                <VerticalStackLayout Spacing="8" HorizontalOptions="Fill">
+                    <Grid ColumnDefinitions="40,*,40" HorizontalOptions="Fill" VerticalOptions="Center">
+                        <Button
+                            Grid.Column="0"
+                            Text="←"
+                            Clicked="OnBackClicked"
+                            WidthRequest="40"
+                            HeightRequest="40"
+                            MinimumWidthRequest="40"
+                            MinimumHeightRequest="40"
+                            CornerRadius="20"
+                            Padding="0"
+                            FontSize="18"
+                            FontAttributes="Bold"
+                            BackgroundColor="{StaticResource PrimarySoft}"
+                            TextColor="{StaticResource Primary}"
+                            VerticalOptions="Center" />
+
+                        <Border
+                            Grid.Column="1"
+                            WidthRequest="52"
+                            HeightRequest="52"
+                            StrokeShape="RoundRectangle 26"
+                            Stroke="{StaticResource Emerald}"
+                            StrokeThickness="1.5"
+                            BackgroundColor="{StaticResource CompletedWord}"
+                            HorizontalOptions="Center">
+                            <Label
+                                Text="★"
+                                FontSize="22"
+                                TextColor="{StaticResource OnCompletedWord}"
+                                HorizontalOptions="Center"
+                                VerticalOptions="Center" />
+                        </Border>
+                    </Grid>
+
+                    <VerticalStackLayout Spacing="4" HorizontalOptions="Center">
+                        <Label
+                            Text="Saved Words / Favorites"
+                            Style="{StaticResource DisplayMdMobile}"
+                            HorizontalTextAlignment="Center" />
+                        <Label
+                            Text="Review bookmarked words, definitions, and examples."
+                            Style="{StaticResource BodySm}"
+                            HorizontalTextAlignment="Center" />
+                    </VerticalStackLayout>
+
+                    <!-- Clean Filter Row -->
+                    <!-- Clean Filter Row -->
+<Grid ColumnDefinitions="*,*" ColumnSpacing="10" HorizontalOptions="Fill">
+    <VerticalStackLayout Grid.Column="0" Spacing="4">
+        <Label
+            Text="Language"
+            Style="{StaticResource LabelSm}"
+            TextColor="{AppThemeBinding Light={StaticResource OnSurfaceVariant}, Dark={StaticResource DarkOnSurfaceVariant}}" />
+        <Border
+            StrokeShape="RoundRectangle 12"
+            StrokeThickness="1"
+            Stroke="{AppThemeBinding Light={StaticResource OutlineVariant}, Dark={StaticResource DarkOutlineVariant}}"
+            BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceCard}, Dark={StaticResource DarkSurfaceCard}}"
+            HeightRequest="44"
+            Padding="10,0">
+            <Picker
+                ItemsSource="{Binding LanguageOptions}"
+                SelectedItem="{Binding SelectedLanguage}"
+                FontSize="14"
+                BackgroundColor="Transparent"
+                VerticalOptions="Center"
+                TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}" />
+        </Border>
+    </VerticalStackLayout>
+
+    <VerticalStackLayout Grid.Column="1" Spacing="4">
+        <Label
+            Text="Level"
+            Style="{StaticResource LabelSm}"
+            TextColor="{AppThemeBinding Light={StaticResource OnSurfaceVariant}, Dark={StaticResource DarkOnSurfaceVariant}}" />
+        <Border
+            StrokeShape="RoundRectangle 12"
+            StrokeThickness="1"
+            Stroke="{AppThemeBinding Light={StaticResource OutlineVariant}, Dark={StaticResource DarkOutlineVariant}}"
+            BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceCard}, Dark={StaticResource DarkSurfaceCard}}"
+            HeightRequest="44"
+            Padding="10,0">
+            <Picker
+                ItemsSource="{Binding LevelOptions}"
+                SelectedItem="{Binding SelectedLevel}"
+                FontSize="14"
+                BackgroundColor="Transparent"
+                VerticalOptions="Center"
+                TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}" />
+        </Border>
+    </VerticalStackLayout>
+</Grid>
+
                 </VerticalStackLayout>
-            </CollectionView.EmptyView>
-            <CollectionView.ItemTemplate>
-                <DataTemplate x:DataType="vm:SavedWordItemViewModel">
-                    <Border Style="{StaticResource ElevatedCardBorder}" Padding="14,10" Margin="0,0,6,0" StrokeShape="RoundRectangle 14">
-                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
-                            <VerticalStackLayout Grid.Column="0" Spacing="2" VerticalOptions="Center">
-                                <HorizontalStackLayout Spacing="6" VerticalOptions="Center">
-                                    <Label
-                                        Text="{Binding WordText}"
-                                        Style="{StaticResource TitleMd}"
-                                        TextColor="{StaticResource Primary}" />
-                                    <Border
-                                        Padding="6,1"
-                                        StrokeShape="RoundRectangle 6"
-                                        StrokeThickness="0"
-                                        BackgroundColor="{StaticResource AccentContainer}"
-                                        VerticalOptions="Center">
-                                        <Label
-                                            Text="{Binding BadgeText}"
-                                            FontSize="10"
-                                            FontAttributes="Bold"
-                                            TextColor="{StaticResource OnAccentContainer}" />
-                                    </Border>
-                                </HorizontalStackLayout>
-                                <Label
-                                    IsVisible="{Binding HasPhonetic}"
-                                    Text="{Binding Phonetic}"
-                                    Style="{StaticResource BodySm}"
-                                    TextColor="{AppThemeBinding Light={StaticResource OnSurfaceVariant}, Dark={StaticResource DarkOnSurfaceVariant}}" />
-                                <Label
-                                    Text="{Binding Meaning}"
-                                    Style="{StaticResource BodyMd}"
-                                    FontAttributes="Bold" />
-                                <Label
-                                    IsVisible="{Binding HasTargetClue}"
-                                    Text="{Binding TargetClue}"
-                                    Style="{StaticResource BodySm}"
-                                    TextColor="{AppThemeBinding Light={StaticResource OnSurfaceVariant}, Dark={StaticResource DarkOnSurfaceVariant}}" />
-                                <Label
-                                    IsVisible="{Binding HasExampleSentence}"
-                                    Text="{Binding ExampleSentence}"
-                                    Style="{StaticResource BodySm}"
-                                    FontAttributes="Italic"
-                                    TextColor="{AppThemeBinding Light={StaticResource OnSurfaceVariant}, Dark={StaticResource DarkOnSurfaceVariant}}" />
-                            </VerticalStackLayout>
 
-                            <HorizontalStackLayout Grid.Column="1" Spacing="6" VerticalOptions="Center">
-                                <Button
-                                    Text="🔊"
-                                    WidthRequest="36"
-                                    HeightRequest="36"
-                                    CornerRadius="18"
-                                    Padding="0"
-                                    BackgroundColor="#EEF2FF"
-                                    TextColor="#3F51B5"
-                                    Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SavedWordsViewModel}}, Path=SpeakWordCommand}"
-                                    CommandParameter="{Binding .}" />
-                                <Button
-                                    Text="★"
-                                    WidthRequest="36"
-                                    HeightRequest="36"
-                                    CornerRadius="18"
-                                    Padding="0"
-                                    BackgroundColor="#EEF2FF"
-                                    BorderColor="#C7D2FE"
-                                    BorderWidth="1"
-                                    TextColor="#3F51B5"
-                                    Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SavedWordsViewModel}}, Path=RemoveBookmarkCommand}"
-                                    CommandParameter="{Binding .}" />
-                            </HorizontalStackLayout>
-                        </Grid>
-                    </Border>
-                </DataTemplate>
-            </CollectionView.ItemTemplate>
-        </CollectionView>
+                <!-- Saved Words List matching SummaryPage section -->
+                <VerticalStackLayout Spacing="8" HorizontalOptions="Fill">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                        <Label
+                            Grid.Column="0"
+                            Text="Saved Words"
+                            Style="{StaticResource TitleMd}"
+                            LineBreakMode="TailTruncation" />
+                        <Label
+                            Grid.Column="1"
+                            Text="{Binding StatusText}"
+                            Style="{StaticResource BodySm}"
+                            VerticalOptions="Center" />
+                    </Grid>
+
+                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding VisibleItems}" Spacing="6">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="vm:SavedWordItemViewModel">
+                                <Border Style="{StaticResource ElevatedCardBorder}" Padding="12,8">
+                                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                                        <VerticalStackLayout Grid.Column="0" Spacing="2" VerticalOptions="Center">
+                                            <HorizontalStackLayout Spacing="6" VerticalOptions="Center">
+                                                <Label
+                                                    Text="{Binding WordText}"
+                                                    Style="{StaticResource TitleMd}"
+                                                    TextColor="{StaticResource Primary}" />
+                                                <Border
+                                                    Padding="6,1"
+                                                    StrokeShape="RoundRectangle 6"
+                                                    StrokeThickness="0"
+                                                    BackgroundColor="{StaticResource AccentContainer}"
+                                                    VerticalOptions="Center">
+                                                    <Label
+                                                        Text="{Binding BadgeText}"
+                                                        FontSize="10"
+                                                        FontAttributes="Bold"
+                                                        TextColor="{StaticResource OnAccentContainer}" />
+                                                </Border>
+                                            </HorizontalStackLayout>
+
+                                            <Label
+                                                IsVisible="{Binding HasPhonetic}"
+                                                Text="{Binding Phonetic}"
+                                                Style="{StaticResource BodySm}"
+                                                FontSize="12"
+                                                TextColor="{AppThemeBinding Light={StaticResource OnSurfaceVariant}, Dark={StaticResource DarkOnSurfaceVariant}}" />
+
+                                            <Label
+                                                Text="{Binding Meaning}"
+                                                Style="{StaticResource BodySm}"
+                                                FontAttributes="Bold"
+                                                TextColor="{AppThemeBinding Light={StaticResource OnSurface}, Dark={StaticResource DarkOnSurface}}" />
+
+                                            <Label
+                                                IsVisible="{Binding HasTargetClue}"
+                                                Text="{Binding TargetClue}"
+                                                Style="{StaticResource BodySm}"
+                                                FontSize="12"
+                                                LineBreakMode="WordWrap" />
+
+                                            <Label
+                                                IsVisible="{Binding HasExampleSentence}"
+                                                Text="{Binding ExampleSentence}"
+                                                Style="{StaticResource BodySm}"
+                                                FontSize="12"
+                                                FontAttributes="Italic"
+                                                LineBreakMode="WordWrap" />
+                                        </VerticalStackLayout>
+
+                                        <HorizontalStackLayout Grid.Column="1" Spacing="6" VerticalOptions="Center">
+                                            <Button
+                                                Text="🔊"
+                                                FontSize="14"
+                                                WidthRequest="36"
+                                                HeightRequest="36"
+                                                MinimumWidthRequest="36"
+                                                MinimumHeightRequest="36"
+                                                CornerRadius="18"
+                                                Padding="0"
+                                                BackgroundColor="{StaticResource PrimarySoft}"
+                                                TextColor="{StaticResource Primary}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SavedWordsViewModel}}, Path=SpeakWordCommand}"
+                                                CommandParameter="{Binding .}" />
+
+                                            <Button
+                                                Text="★"
+                                                FontSize="17"
+                                                WidthRequest="36"
+                                                HeightRequest="36"
+                                                MinimumWidthRequest="36"
+                                                MinimumHeightRequest="36"
+                                                CornerRadius="18"
+                                                Padding="0"
+                                                BackgroundColor="{StaticResource PrimarySoft}"
+                                                BorderColor="{StaticResource Primary}"
+                                                BorderWidth="1"
+                                                TextColor="{StaticResource Primary}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SavedWordsViewModel}}, Path=RemoveBookmarkCommand}"
+                                                CommandParameter="{Binding .}" />
+                                        </HorizontalStackLayout>
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Bottom Sticky Footer matching SummaryPage -->
+        <Border
+            Grid.Row="1"
+            StrokeShape="Rectangle"
+            StrokeThickness="0"
+            BackgroundColor="{AppThemeBinding Light={StaticResource Surface}, Dark={StaticResource DarkSurface}}"
+            Padding="16,12">
+            <VerticalStackLayout
+                MaximumWidthRequest="480"
+                HorizontalOptions="Fill"
+                Spacing="8">
+                <Button
+                    Text="Back to Home"
+                    Clicked="OnBackClicked"
+                    HorizontalOptions="Fill"
+                    Style="{StaticResource PrimaryButtonStyle}" />
+            </VerticalStackLayout>
+        </Border>
     </Grid>
 </ContentPage>

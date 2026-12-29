@@ -16,6 +16,13 @@ public partial class DashboardPage : ContentPage
         _viewModel = viewModel;
         BindingContext = _viewModel;
 
+#if !DEBUG
+        if (this.FindByName<Border>("DiagnosticsLogsCard") is { } diagnosticsCard)
+        {
+            diagnosticsCard.IsVisible = false;
+        }
+#endif
+
         HookImageDiagnostics();
         ApplyFlagSources();
     }

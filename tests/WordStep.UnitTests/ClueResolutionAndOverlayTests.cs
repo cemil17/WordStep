@@ -86,4 +86,84 @@ public sealed class ClueResolutionAndOverlayTests
                 Directory.Delete(tempRoot, recursive: true);
         }
     }
+
+    [Fact]
+public void ClueResolver_ShowsBridgeTab_WhenTargetDiffersFromBridgeAndNotSameLanguage()
+{
+    WordEntry entry = new(
+        Id: "de_a1_001",
+        Text: "BAHNHOF",
+        NormalizedGridText: "BAHNHOF",
+        Level: "A1",
+        Category: "Travel",
+        Phonetic: "/ˈbaːnhoːf/",
+        ExampleSentence: "Der Zug hält am _____.",
+        Meanings: new Dictionary<string, string> { ["tr"] = "İstasyon" },
+        Clues: new ClueSet(
+            Target: "Ort, an dem Züge halten",
+            Bridge: "Stopping point for trains",
+            Native: new Dictionary<string, string> { ["tr"] = "Trenlerin durduğu yer" }
+        )
+    );
+
+    ResolvedClues resolved = ClueResolver.Resolve(entry, targetLang: "de", nativeLang: "tr", bridgeLang: "en");
+
+    Assert.True(resolved.ShowBridgeTab);
+    Assert.Equal("Stopping point for trains", resolved.BridgeClue);
+    Assert.True(resolved.ShowNativeClue);
+    Assert.Equal("Trenlerin durduğu yer", resolved.NativeClue);
+}
+
+[Fact]
+public void ClueResolver_FallsBackToMeaning_WhenNativeClueMissingAndTargetDiffersFromNative()
+{
+    WordEntry entry = new(
+        Id: "en_a2_010",
+        Text: "INJURY",
+        NormalizedGridText: "INJURY",
+        Level: "A2",
+        Category: "Health",
+        Phonetic: "/ˈɪn.dʒər.i/",
+        ExampleSentence: "Stretching prevents muscle _____.",
+        Meanings: new Dictionary<string, string> { ["tr"] = "yaralanma" },
+        Clues: new ClueSet(
+            Target: "Physical harm from a fall or crash",
+            Bridge: "Sprain or cut needing care",
+            Native: new Dictionary<string, string>()
+        )
+    );
+
+    ResolvedClues resolved = ClueResolver.Resolve(entry, targetLang: "en", nativeLang: "tr", bridgeLang: "en");
+
+    Assert.Equal("yaralanma", resolved.Meaning);
+    Assert.True(resolved.ShowNativeClue);
+    Assert.Equal("Sprain or cut needing care", resolved.NativeClue);
+}
+[Fact]
+public void ClueResolver_ShowsBridgeTab_WhenBridgeDiffersFromTarget()
+{
+    WordEntry entry = new(
+        Id: "en_a2_010",
+        Text: "INJURY",
+        NormalizedGridText: "INJURY",
+        Level: "A2",
+        Category: "Health",
+        Phonetic: "/ˈɪn.dʒər.i/",
+        ExampleSentence: "Stretching prevents muscle _____.",
+        Meanings: new Dictionary<string, string> { ["tr"] = "yaralanma" },
+        Clues: new ClueSet(
+            Target: "Physical harm from a fall or crash",
+            Bridge: "Sprain or cut needing care",
+            Native: new Dictionary<string, string> { ["tr"] = "yaralanma" }
+        )
+    );
+
+    ResolvedClues resolved = ClueResolver.Resolve(entry, targetLang: "en", nativeLang: "tr", bridgeLang: "en");
+
+    Assert.True(resolved.ShowBridgeTab);
+    Assert.Equal("Sprain or cut needing care", resolved.BridgeClue);
+    Assert.True(resolved.ShowNativeClue);
+    Assert.Equal("yaralanma", resolved.NativeClue);
+}
+
 }
